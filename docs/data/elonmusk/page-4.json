@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "id": "2124069224855285835",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-21T09:15:41.000Z",
+      "created_at_shanghai": "2026-11-21 17:15:41",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "Grok Bot can do cool stuff on your home network:\n\n- Use @bot to optimize your wi-fi\n- Use @Tailscale in Grok Bot to access your media server",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2124069224855285835",
+      "images": [],
+      "media": [],
+      "enriched": false
+    },
+    {
       "id": "2124069102969131346",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4199,82 +4220,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2123214541756813633",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-19T00:39:28.000Z",
-      "created_at_shanghai": "2026-11-19 08:39:28",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Elon Musk on Neuralink's BlindSight:\n\n\"Our next product is what we call BlindSight. So BlindSight is a neural implant that interfaces directly with the visual cortex and enables people who are completely blind to see. So you're wearing glasses or something like that, have a camera that camera is transmitting to the neuralink device that then transfers the signals to your visual cortex enabling someone who is completely blind, meaning blind in both eyes or lost optic nerve potentially someone who has been blind from birth to see.\"",
-      "quote": {
-        "author": "cb_doge",
-        "name": "DogeDesigner",
-        "text": "Elon Musk on Neuralink's BlindSight:\n\n\"Our next product is what we call BlindSight. So BlindSight is a neural implant that interfaces directly with the visual cortex and enables people who are completely blind to see. So you're wearing glasses or something like that, have a camera that camera is transmitting to the neuralink device that then transfers the signals to your visual cortex enabling someone who is completely blind, meaning blind in both eyes or lost optic nerve potentially someone who has been blind from birth to see.\"",
-        "url": "https://x.com/cb_doge/status/2123210139595608495"
-      },
-      "retweet": {
-        "author": "cb_doge",
-        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
-        "created_at_shanghai": "2026-11-19 08:21:59",
-        "created_at_utc": "2026-11-19T00:21:59.000Z",
-        "id": "2123210139595608495",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2123209685109280769/img/4VU9dzZd7gFw_M1_.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2123209685109280769/vid/avc1/1920x1080/slziEiKKnmJXpnN9.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2123209685109280769/pl/ve-7tmb_cK-xDAwK.m3u8?tag=29&v=3b5",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2123209685109280769/img/4VU9dzZd7gFw_M1_.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 66.584
-          }
-        ],
-        "name": "DogeDesigner",
-        "text": "Elon Musk on Neuralink's BlindSight:\n\n\"Our next product is what we call BlindSight. So BlindSight is a neural implant that interfaces directly with the visual cortex and enables people who are completely blind to see. So you're wearing glasses or something like that, have a camera that camera is transmitting to the neuralink device that then transfers the signals to your visual cortex enabling someone who is completely blind, meaning blind in both eyes or lost optic nerve potentially someone who has been blind from birth to see.\"",
-        "url": "https://x.com/cb_doge/status/2123210139595608495",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 54,
-        "likes": 749,
-        "quotes": 18,
-        "replies": 66,
-        "retweets": 151,
-        "views": 93211
-      },
-      "url": "https://x.com/elonmusk/status/2123214541756813633",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2123209685109280769/img/4VU9dzZd7gFw_M1_.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2123209685109280769/vid/avc1/1920x1080/slziEiKKnmJXpnN9.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2123209685109280769/pl/ve-7tmb_cK-xDAwK.m3u8?tag=29&v=3b5",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2123209685109280769/img/4VU9dzZd7gFw_M1_.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 66.584
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 4,
   "page_size": 100,
-  "total": 2969,
+  "total": 2970,
   "total_pages": 30,
-  "updated_at_shanghai": "2026-11-29 02:25:17",
+  "updated_at_shanghai": "2026-11-29 02:38:42",
   "account": "elonmusk"
 }
