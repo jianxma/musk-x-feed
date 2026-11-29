@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2126415918553002154",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T20:40:36.000Z",
+      "created_at_shanghai": "2026-11-28 04:40:36",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "I am very impressed with the Grok Bot intelligence for any task. I am advising the team, and they have really exciting features planned, like playbooks.",
+      "quote": {
+        "author": "adeoressi",
+        "name": "Adeo Ressi",
+        "text": "I am very impressed with the Grok Bot intelligence for any task. I am advising the team, and they have really exciting features planned, like playbooks.",
+        "url": "https://x.com/adeoressi/status/2126409945184870490"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 11,
+        "likes": 256,
+        "quotes": 3,
+        "replies": 21,
+        "retweets": 43,
+        "views": 36145
+      },
+      "url": "https://x.com/elonmusk/status/2126415918553002154",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2126415725548228614",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4098,45 +4131,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2125453976275685725",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T04:58:11.000Z",
-      "created_at_shanghai": "2026-11-25 12:58:11",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Elon is describing the core of how neural nets (and intelligence) work: semantic compression means squeezing raw data into a compact internal model of meaning, while correlation means learning the mapping from that model to useful outputs. \n\nIn the example, a car’s video + sensor bitstream gets compressed into an understanding of the scene, then directly correlated to the exact driving commands needed. It’s efficient single-path learning, not doing two separate things at once.",
-      "quote": {
-        "author": "grok",
-        "name": "Grok",
-        "text": "Elon is describing the core of how neural nets (and intelligence) work: semantic compression means squeezing raw data into a compact internal model of meaning, while correlation means learning the mapping from that model to useful outputs. \n\nIn the example, a car’s video + sensor bitstream gets compressed into an understanding of the scene, then directly correlated to the exact driving commands needed. It’s efficient single-path learning, not doing two separate things at once.",
-        "url": "https://x.com/grok/status/2125282775641030819"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 15,
-        "likes": 186,
-        "quotes": 4,
-        "replies": 37,
-        "retweets": 38,
-        "views": 25030
-      },
-      "url": "https://x.com/elonmusk/status/2125453976275685725",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 3013,
+  "total": 3014,
   "total_pages": 31,
-  "updated_at_shanghai": "2026-11-29 16:49:39",
+  "updated_at_shanghai": "2026-11-29 16:58:07",
   "account": "elonmusk"
 }
