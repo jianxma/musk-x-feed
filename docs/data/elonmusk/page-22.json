@@ -1,6 +1,47 @@
 {
   "posts": [
     {
+      "id": "2110397029650477363",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-10-14T15:47:15.000Z",
+      "created_at_shanghai": "2026-10-14 23:47:15",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "🎯",
+      "quote": {
+        "author": "fchollet",
+        "avatar": "https://pbs.twimg.com/profile_images/2006806326140350470/Kd5oZv-f_200x200.jpg",
+        "created_at_shanghai": "2026-10-14 22:28:17",
+        "created_at_utc": "2026-10-14T14:28:17.000Z",
+        "id": "2110377155079385477",
+        "images": [],
+        "media": [],
+        "name": "François Chollet",
+        "text": "String theory is what happens when an intelligent system is starved of sensory input and starts hallucinating. Intelligence needs grounding.\n\nFor this reason, intelligence is practically never the bottleneck to solving impactful problems. The bottleneck is iterated contact with reality.",
+        "url": "https://x.com/fchollet/status/2110377155079385477",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 310,
+        "likes": 4035,
+        "quotes": 57,
+        "replies": 749,
+        "retweets": 386,
+        "views": 767544
+      },
+      "url": "https://x.com/elonmusk/status/2110397029650477363",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2110370768697901279",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5115,40 +5156,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2109519998691553639",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-10-12T05:42:15.000Z",
-      "created_at_shanghai": "2026-10-12 13:42:15",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "Wow\nhttps://x.com/i/grok/share/bGVnYWN5_22468d8a-a1a4-4391-9796-cda7cf1937b5",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 83,
-        "likes": 2004,
-        "quotes": 41,
-        "replies": 576,
-        "retweets": 300,
-        "views": 723084
-      },
-      "url": "https://x.com/elonmusk/status/2109519998691553639",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 22,
   "page_size": 100,
-  "total": 3005,
+  "total": 3006,
   "total_pages": 31,
-  "updated_at_shanghai": "2026-11-29 15:51:33",
+  "updated_at_shanghai": "2026-11-29 16:27:21",
   "account": "elonmusk"
 }
