@@ -1,6 +1,45 @@
 {
   "posts": [
     {
+      "id": "2110923689797808453",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-10-16T02:40:01.000Z",
+      "created_at_shanghai": "2026-10-16 10:40:01",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 3111,
+        "likes": 48395,
+        "quotes": 1721,
+        "replies": 2990,
+        "retweets": 6300,
+        "views": 1777912
+      },
+      "url": "https://x.com/elonmusk/status/2110923689797808453",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2110905334193860608/img/8jP4fpVrQqqSQRpS.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2110905334193860608/vid/avc1/1398x782/bS5HCrsq9VCpqLPu.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2110905334193860608/img/8jP4fpVrQqqSQRpS.jpg",
+          "width": 1398,
+          "height": 782,
+          "duration": 48.53
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2110923657333915889",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5367,53 +5406,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2110541887836754025",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-10-15T01:22:52.000Z",
-      "created_at_shanghai": "2026-10-15 09:22:52",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "@farzyness @amazon Just ask Grok Bot to find the best deal on the Internet for what you want. Doesn’t need to come from Amazon. \n\nMy Bot bought LEGO directly from the LEGO website no problem.",
-      "quote": null,
-      "retweet": {
-        "author": "elonmusk",
-        "avatar": "https://pbs.twimg.com/profile_images/2103567689515954176/aR-Kjpp4_200x200.jpg",
-        "created_at_shanghai": "2026-10-15 09:22:46",
-        "created_at_utc": "2026-10-15T01:22:46.000Z",
-        "id": "2110541862389911574",
-        "images": [],
-        "media": [],
-        "name": "Elon Musk",
-        "text": "@farzyness @amazon Just ask Grok Bot to find the best deal on the Internet for what you want. Doesn’t need to come from Amazon. \n\nMy Bot bought LEGO directly from the LEGO website no problem.",
-        "url": "https://x.com/elonmusk/status/2110541862389911574",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "farzyness",
-      "engagement": {
-        "bookmarks": 24,
-        "likes": 780,
-        "quotes": 13,
-        "replies": 115,
-        "retweets": 69,
-        "views": 59968
-      },
-      "url": "https://x.com/elonmusk/status/2110541887836754025",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 22,
   "page_size": 100,
-  "total": 3131,
+  "total": 3132,
   "total_pages": 32,
-  "updated_at_shanghai": "2026-12-02 04:55:03",
+  "updated_at_shanghai": "2026-12-02 05:38:58",
   "account": "elonmusk"
 }
