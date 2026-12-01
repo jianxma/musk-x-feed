@@ -1,6 +1,144 @@
 {
   "posts": [
     {
+      "id": "2126394040971301037",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T19:13:40.000Z",
+      "created_at_shanghai": "2026-11-28 03:13:40",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "15-year-olds in California are now forced to use a booster seat in a car unless they pass a test... but they can change their gender without parental consent.\n\nMake it make sense.",
+      "quote": {
+        "author": "libsoftiktok",
+        "name": "Libs of TikTok",
+        "text": "15-year-olds in California are now forced to use a booster seat in a car unless they pass a test... but they can change their gender without parental consent.\n\nMake it make sense.",
+        "url": "https://x.com/libsoftiktok/status/2126361405217509537"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 142,
+        "likes": 3489,
+        "quotes": 40,
+        "replies": 171,
+        "retweets": 813,
+        "views": 85351
+      },
+      "url": "https://x.com/elonmusk/status/2126394040971301037",
+      "images": [
+        "https://pbs.twimg.com/media/HYJaU2CXMAApHV8.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2126390700660920546",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T19:00:24.000Z",
+      "created_at_shanghai": "2026-11-28 03:00:24",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Grok Build upgrades",
+      "quote": {
+        "author": "XFreeze",
+        "name": "X Freeze",
+        "text": "Grok Build just got a solid upgrade for headless agents, MCP integrations, and remote terminal workflows\n\nHeadless sessions can now include images returned by MCP tools in streaming and JSON output, positional prompts automatically run headless when no interactive terminal is available, and local file links open directly from responses\n\nLong-running headless tasks also get better reliability, with a five-minute inactivity timeout that prevents sessions from hanging indefinitely. Image pasting now works through remote tmux and nested terminal wrappers, while session recovery and hook inspection are more dependable\n\nThere’s also a performance improvement that eliminates unnecessary directory watching when Grok only needs to track the current Git branch\n\nRelease Notes: v1.0.92\n\nFeatures:\n\n• Positional prompts without `-p` now run headless and print their reply when the process has no terminal for the TUI\n• MCP tool results that contain images now include those images in headless streaming and JSON output\n• Clickable `file://` links to local files now open the file the same way bare paths do\n\nBug Fixes:\n\n• Question cards in minimal mode now keep the first option visible instead of scrolling it off-screen\n• Headless runs (`grok -p`) now stop after 5 minutes of no model output instead of hanging indefinitely\n• Session resume errors now give the same helpful instruction on every route instead of suggesting the TUI picker\n• `grok inspect` now shows the hooks a headless run would actually load, with a note for those that still need folder trust\n• Image paste with `grok wrap` now works when Grok runs inside a remote tmux or through a second wrap\n\nPerformance:\n\n• Grok no longer watches every directory when only tracking the current Git branch",
+        "url": "https://x.com/XFreeze/status/2123959003084664952"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1241,
+        "retweets": 134,
+        "replies": 277,
+        "bookmarks": 66,
+        "quotes": 22,
+        "views": 435834
+      },
+      "url": "https://x.com/elonmusk/status/2126390700660920546",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2126390259995095203",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T18:58:39.000Z",
+      "created_at_shanghai": "2026-11-28 02:58:39",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "a recent run of our model forecasting Starship launches and its estimated cargo split over the next several years.  Hard to envision 10,000+ launches a year but when you contextualize against the 1M+ cargo ships (boat) trips or the 35M+ airline flights annually, this is just a drop in the bucket.",
+      "quote": {
+        "author": "aaronburnett",
+        "name": "Aaron Burnett",
+        "text": "a recent run of our model forecasting Starship launches and its estimated cargo split over the next several years.  Hard to envision 10,000+ launches a year but when you contextualize against the 1M+ cargo ships (boat) trips or the 35M+ airline flights annually, this is just a drop in the bucket.",
+        "url": "https://x.com/aaronburnett/status/2126102687053746276"
+      },
+      "retweet": {
+        "author": "aaronburnett",
+        "avatar": "https://pbs.twimg.com/profile_images/2049987217477513216/GJx9_LdR_200x200.jpg",
+        "created_at_shanghai": "2026-11-27 07:55:56",
+        "created_at_utc": "2026-11-26T23:55:56.000Z",
+        "id": "2126102687053746276",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2126099255051898880/img/piVuu03N_XD094Fc.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2126099255051898880/vid/avc1/1470x1582/Q8SPi26mPhVLSA6U.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2126099255051898880/pl/nqYmh3p-RqF6Q6Fi.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126099255051898880/img/piVuu03N_XD094Fc.jpg",
+            "width": 1470,
+            "height": 1582,
+            "duration": 19.131
+          }
+        ],
+        "name": "Aaron Burnett",
+        "text": "a recent run of our model forecasting Starship launches and its estimated cargo split over the next several years.  Hard to envision 10,000+ launches a year but when you contextualize against the 1M+ cargo ships (boat) trips or the 35M+ airline flights annually, this is just a drop in the bucket.",
+        "url": "https://x.com/aaronburnett/status/2126102687053746276",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 17,
+        "likes": 279,
+        "quotes": 3,
+        "replies": 29,
+        "retweets": 44,
+        "views": 32891
+      },
+      "url": "https://x.com/elonmusk/status/2126390259995095203",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2126099255051898880/img/piVuu03N_XD094Fc.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2126099255051898880/vid/avc1/1470x1582/Q8SPi26mPhVLSA6U.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2126099255051898880/pl/nqYmh3p-RqF6Q6Fi.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126099255051898880/img/piVuu03N_XD094Fc.jpg",
+          "width": 1470,
+          "height": 1582,
+          "duration": 19.131
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2126388828852105325",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4035,111 +4173,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2125383610266157090",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T00:18:35.000Z",
-      "created_at_shanghai": "2026-11-25 08:18:35",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Don’t mess with 𝕏",
-      "quote": {
-        "author": "BurnhamDC",
-        "name": "James Burnham",
-        "text": "In September, @X sued people who abused Creator Revenue Sharing by operating a network of accounts to manipulate engagement.  The UK High Court has now entered a judgment against two of them.\n\nWe aren't kidding around.   Fraudsters worldwide: Do not mess with @X.",
-        "url": "https://x.com/BurnhamDC/status/2125292603331502105"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 671,
-        "retweets": 94,
-        "replies": 137,
-        "bookmarks": 28,
-        "quotes": 15,
-        "views": 240920
-      },
-      "url": "https://x.com/elonmusk/status/2125383610266157090",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2125381945672761599",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T00:11:58.000Z",
-      "created_at_shanghai": "2026-11-25 08:11:58",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "The news is accurate",
-      "quote": {
-        "author": "cb_doge",
-        "name": "DogeDesigner",
-        "text": "BREAKING: Austin’s city government confirms a $500,000 donation from Elon Musk’s foundation to help homeless young adults find homes.\n\n• The donation unlocks another $500,000 from the city, bringing the total to $1 MILLION.\n• It will help up to 100 young adults leaving foster care get housing and support.\n• The funding will work alongside housing vouchers offering up to three years of help with rent.",
-        "url": "https://x.com/cb_doge/status/2125274077090943157"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 2392,
-        "retweets": 282,
-        "replies": 413,
-        "bookmarks": 63,
-        "quotes": 24,
-        "views": 336198
-      },
-      "url": "https://x.com/elonmusk/status/2125381945672761599",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2125363942977597554",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-24T23:00:26.000Z",
-      "created_at_shanghai": "2026-11-25 07:00:26",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Starlink",
-      "quote": {
-        "author": "SawyerMerritt",
-        "name": "Sawyer Merritt",
-        "text": "SpaceX has agreed to forgo $738 million in U.S. federal broadband subsidies and instead provide free @Starlink hardware to eligible American households.\n\nNTIA: \"To ensure that no consumer at a Covered BSL is left behind, the provider (SpaceX) will serve the covered BSLs as this agreement provides. This includes providing customer premises equipment at no cost to new subscribers, so that households at covered BSL do not face the upfront equipment costs. Additionally, the provider’s broadband service will be subject to the same delivery timelines and performance testing requirements applicable to all recipients of BEAD funds.\"\n\nUnder the new agreement, SpaceX would:\n• Provide free Starlink hardware to eligible households.\n• Guarantee minimum download speeds of 100 Mbps and upload speeds of 20 Mbps.\n• Offer a low-cost monthly internet plan.\n• Commit to providing service for 10 years.\n• Continue to comply with federal performance testing requirements.\n\nThe agreement will save American taxpayers hundreds of millions of dollars while accelerating high-speed internet access in underserved rural communities.\n\nIn exchange, SpaceX would be exempt from most BEAD-related financial audits, procurement requirements and administrative reporting, while remaining subject to network performance testing.",
-        "url": "https://x.com/SawyerMerritt/status/2125314062997467640"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 1562,
-        "retweets": 182,
-        "replies": 290,
-        "bookmarks": 42,
-        "quotes": 17,
-        "views": 328947
-      },
-      "url": "https://x.com/elonmusk/status/2125363942977597554",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 3102,
+  "total": 3105,
   "total_pages": 32,
-  "updated_at_shanghai": "2026-12-01 12:58:14",
+  "updated_at_shanghai": "2026-12-01 14:17:35",
   "account": "elonmusk"
 }
