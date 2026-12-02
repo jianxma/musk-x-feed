@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2126565603016425859",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-28T06:35:24.000Z",
+      "created_at_shanghai": "2026-11-28 14:35:24",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "🎯",
+      "quote": {
+        "author": "BasedGuitars",
+        "name": "Based Guitar 🎸",
+        "text": "@WallStreetMav Therapy:",
+        "url": "https://x.com/BasedGuitars/status/2126535950884872443"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 812,
+        "retweets": 128,
+        "replies": 204,
+        "bookmarks": 50,
+        "quotes": 14,
+        "views": 299767
+      },
+      "url": "https://x.com/elonmusk/status/2126565603016425859",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2126565564558537075",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3748,77 +3781,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2125668352932896988",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T19:10:03.000Z",
-      "created_at_shanghai": "2026-11-26 03:10:03",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Three days after the Riemann Hypothesis was proved in Lean, our agents had used it to prove 17 results.\n\nSix are named conjectures that were open until 20 November, including the Lindelöf hypothesis, Erdős Problem 985 and Euler’s idoneal numbers.\n\nSome had been open for more than 100 years.\n\n@livingbrain held the memory, OpenHuman’s agents wrote the proofs, and Lean checked every one.",
-      "quote": null,
-      "retweet": {
-        "author": "ladyxtel",
-        "avatar": "https://pbs.twimg.com/profile_images/2117494474272387072/4yizK34o_200x200.jpg",
-        "created_at_shanghai": "2026-11-25 21:50:01",
-        "created_at_utc": "2026-11-25T13:50:01.000Z",
-        "id": "2125587817082601587",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2125587001219162112/img/dIlZLAK1XSTYiZFN.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2125587001219162112/vid/avc1/1920x1080/8cDc-xITKNWnV-Ng.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2125587001219162112/pl/Z09IWbRp4iS2miNW.m3u8?tag=29&v=df5",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2125587001219162112/img/dIlZLAK1XSTYiZFN.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 190.123
-          }
-        ],
-        "name": "Christel Buchanan",
-        "text": "Three days after the Riemann Hypothesis was proved in Lean, our agents had used it to prove 17 results.\n\nSix are named conjectures that were open until 20 November, including the Lindelöf hypothesis, Erdős Problem 985 and Euler’s idoneal numbers.\n\nSome had been open for more than 100 years.\n\n@livingbrain held the memory, OpenHuman’s agents wrote the proofs, and Lean checked every one.",
-        "url": "https://x.com/ladyxtel/status/2125587817082601587",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 576,
-        "likes": 1427,
-        "quotes": 130,
-        "replies": 160,
-        "retweets": 147,
-        "views": 533225
-      },
-      "url": "https://x.com/elonmusk/status/2125668352932896988",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2125587001219162112/img/dIlZLAK1XSTYiZFN.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2125587001219162112/vid/avc1/1920x1080/8cDc-xITKNWnV-Ng.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2125587001219162112/pl/Z09IWbRp4iS2miNW.m3u8?tag=29&v=df5",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2125587001219162112/img/dIlZLAK1XSTYiZFN.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 190.123
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 3153,
+  "total": 3154,
   "total_pages": 32,
-  "updated_at_shanghai": "2026-12-02 16:53:01",
+  "updated_at_shanghai": "2026-12-02 16:57:23",
   "account": "elonmusk"
 }
