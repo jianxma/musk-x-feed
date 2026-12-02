@@ -1,6 +1,47 @@
 {
   "posts": [
     {
+      "id": "2107999887187165544",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-10-08T01:01:52.000Z",
+      "created_at_shanghai": "2026-10-08 09:01:52",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Try Grok @Bot!",
+      "quote": {
+        "author": "liam_fallen",
+        "avatar": "https://pbs.twimg.com/profile_images/2095471460286664768/-TwotnRq_200x200.jpg",
+        "created_at_shanghai": "2026-10-07 16:43:24",
+        "created_at_utc": "2026-10-07T08:43:24.000Z",
+        "id": "2107753649569214760",
+        "images": [],
+        "media": [],
+        "name": "Liam",
+        "text": "Grok Bot is absolutely incredible.",
+        "url": "https://x.com/liam_fallen/status/2107753649569214760",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 51,
+        "likes": 2650,
+        "quotes": 46,
+        "replies": 667,
+        "retweets": 304,
+        "views": 862441
+      },
+      "url": "https://x.com/elonmusk/status/2107999887187165544",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2107998540073181440",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5685,71 +5726,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2107030436103045282",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-10-05T08:49:37.000Z",
-      "created_at_shanghai": "2026-10-05 16:49:37",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok 4.7 is now available on Amazon Bedrock and on Google's Gemini Enterprise Agent Platform.\n\nBoth platforms already offered Grok 4.6. Grok 4.7 is SpaceXAI's model for coding and knowledge work, and its docs call it the most capable model SpaceXAI has built.\n\nOn the xAI API, Grok 4.7 has a 500k context window and costs $2 input and $6 output per million tokens below 200k prompt tokens.",
-      "quote": null,
-      "retweet": {
-        "author": "tetsuoai",
-        "avatar": "https://pbs.twimg.com/profile_images/2035289570598924288/kAOCyKpV_200x200.jpg",
-        "created_at_shanghai": "2026-10-05 06:29:03",
-        "created_at_utc": "2026-10-04T22:29:03.000Z",
-        "id": "2106874267019440441",
-        "images": [
-          "https://pbs.twimg.com/media/HT0ehqUbMAA0Ybk.jpg?name=small"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HT0ehqUbMAA0Ybk.jpg?name=small",
-            "width": 2160,
-            "height": 2160
-          }
-        ],
-        "name": "tetsuo",
-        "text": "Grok 4.7 is now available on Amazon Bedrock and on Google's Gemini Enterprise Agent Platform.\n\nBoth platforms already offered Grok 4.6. Grok 4.7 is SpaceXAI's model for coding and knowledge work, and its docs call it the most capable model SpaceXAI has built.\n\nOn the xAI API, Grok 4.7 has a 500k context window and costs $2 input and $6 output per million tokens below 200k prompt tokens.",
-        "url": "https://x.com/tetsuoai/status/2106874267019440441",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 10,
-        "likes": 236,
-        "quotes": 4,
-        "replies": 31,
-        "retweets": 32,
-        "views": 14525
-      },
-      "url": "https://x.com/elonmusk/status/2107030436103045282",
-      "images": [
-        "https://pbs.twimg.com/media/HT0ehqUbMAA0Ybk.jpg?name=small"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HT0ehqUbMAA0Ybk.jpg?name=small",
-          "width": 2160,
-          "height": 2160
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 27,
   "page_size": 100,
-  "total": 3176,
+  "total": 3177,
   "total_pages": 32,
-  "updated_at_shanghai": "2026-12-03 04:17:03",
+  "updated_at_shanghai": "2026-12-03 04:44:35",
   "account": "elonmusk"
 }
