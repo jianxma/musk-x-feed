@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": "2127138886363279411",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-29T20:33:25.000Z",
+      "created_at_shanghai": "2026-11-30 04:33:25",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "We are fixing a bug in the 𝕏 software that caused video dwell time on iOS to be double-counted. \n\nThis should reduce the amount of video slop you see. Sorry for the inconvenience.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 2068,
+        "retweets": 188,
+        "replies": 393,
+        "bookmarks": 46,
+        "quotes": 29,
+        "views": 364024
+      },
+      "url": "https://x.com/elonmusk/status/2127138886363279411",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2127137766521647351",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3814,47 +3842,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2126566261543076022",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-28T06:38:01.000Z",
-      "created_at_shanghai": "2026-11-28 14:38:01",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Anthropic releases a statement and clarification on Claude sabotaging your work -- on Friday night after Thanksgiving.\n\nSurprising part is they were not prepared for this backlash. Though stories have been going on for months. \n\nSomething broke.\n\nhttps://huggingnews.com/ai/anthropic-denies-claude-sabotaged-code-attributes-errors-to-overcaution-b6c08f2a",
-      "quote": {
-        "author": "ivan_bezdomny",
-        "name": "Nikolai Yakovenko",
-        "text": "Anthropic releases a statement and clarification on Claude sabotaging your work -- on Friday night after Thanksgiving.\n\nSurprising part is they were not prepared for this backlash. Though stories have been going on for months. \n\nSomething broke.\n\nhttps://huggingnews.com/ai/anthropic-denies-claude-sabotaged-code-attributes-errors-to-overcaution-b6c08f2a",
-        "url": "https://x.com/ivan_bezdomny/status/2126547116763783377"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 37,
-        "likes": 189,
-        "quotes": 3,
-        "replies": 23,
-        "retweets": 48,
-        "views": 22980
-      },
-      "url": "https://x.com/elonmusk/status/2126566261543076022",
-      "images": [
-        "https://pbs.twimg.com/media/HYMDUuxWUAEq_Cz.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 3154,
+  "total": 3155,
   "total_pages": 32,
-  "updated_at_shanghai": "2026-12-02 16:57:23",
+  "updated_at_shanghai": "2026-12-02 17:04:13",
   "account": "elonmusk"
 }
