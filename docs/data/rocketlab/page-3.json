@@ -1,6 +1,45 @@
 {
   "posts": [
     {
+      "id": "2101150195224576025",
+      "author": "rocketlab",
+      "author_name": "Rocket Lab",
+      "author_avatar": "https://pbs.twimg.com/profile_images/1494443717452709900/Y7Lg2mm__200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "organization",
+      "created_at_utc": "2026-09-19T03:23:38.000Z",
+      "created_at_shanghai": "2026-09-19 11:23:38",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "LIFTOFF! Electron has launched for the 96th time🚀",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 68,
+        "likes": 4306,
+        "quotes": 50,
+        "replies": 63,
+        "retweets": 323,
+        "views": 269365
+      },
+      "url": "https://x.com/rocketlab/status/2101150195224576025",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2101150067398713344/img/Og64p6C88EeYPTr5.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2101150067398713344/vid/avc1/1920x1080/4c7kE8xyor24SIjJ.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2101150067398713344/img/Og64p6C88EeYPTr5.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 10.619
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2101144908992332152",
       "author": "rocketlab",
       "author_name": "Rocket Lab",
@@ -916,8 +955,8 @@
   ],
   "page": 3,
   "page_size": 100,
-  "total": 224,
+  "total": 225,
   "total_pages": 3,
-  "updated_at_shanghai": "2026-12-01 06:51:58",
+  "updated_at_shanghai": "2026-12-03 05:44:48",
   "account": "rocketlab"
 }

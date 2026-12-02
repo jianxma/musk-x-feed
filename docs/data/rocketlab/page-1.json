@@ -1,6 +1,53 @@
 {
   "posts": [
     {
+      "id": "2128242784595485182",
+      "author": "rocketlab",
+      "author_name": "Rocket Lab",
+      "author_avatar": "",
+      "author_verified": false,
+      "author_verified_type": "",
+      "created_at_utc": "2026-12-02T21:39:55.000Z",
+      "created_at_shanghai": "2026-12-03 05:39:55",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "Electron, on mission for @synspective. Electron deployed their StriX SAR satellite within a single kilometer of its target 569km apogee and 537km perigee for another successful mission to grow their Earth-imaging constellation. That's 14 launches complete and another 33 launches to go with Synspective through to 2031.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 92,
+        "retweets": 11,
+        "replies": 2,
+        "bookmarks": 3,
+        "quotes": 3,
+        "views": 3664
+      },
+      "url": "https://x.com/RocketLab/status/2128242784595485182",
+      "images": [
+        "https://pbs.twimg.com/media/HYkH3wKaQAAJBcS.jpg?name=small",
+        "https://pbs.twimg.com/amplify_video_thumb/2128242434987700224/img/B_l4CZy-Ld1CtotU.jpg"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HYkH3wKaQAAJBcS.jpg?name=small",
+          "width": 4096,
+          "height": 2731
+        },
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128242434987700224/vid/avc1/3840x2160/hIr9RpTLn2m9rTE6.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2128242434987700224/pl/649kHA7KliaO19SU.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128242434987700224/img/B_l4CZy-Ld1CtotU.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 12.1
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2127535761872519486",
       "author": "rocketlab",
       "author_name": "Rocket Lab",
@@ -3657,49 +3704,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2117759817955832247",
-      "author": "rocketlab",
-      "author_name": "Rocket Lab",
-      "author_avatar": "https://pbs.twimg.com/profile_images/1494443717452709900/Y7Lg2mm__200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "organization",
-      "created_at_utc": "2026-11-03T23:24:21.000Z",
-      "created_at_shanghai": "2026-11-04 07:24:21",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "Explorer spacecraft x2 \n\nBlue & Gold are two near-identical spacecraft designed from our Explorer-class spacecraft platform – a high delta-V, interplanetary member of our advanced satellites family. They weigh 535 kilograms each when fueled (wet) or 209 kg each dry.",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "RocketLab",
-      "engagement": {
-        "bookmarks": 2,
-        "likes": 198,
-        "quotes": 0,
-        "replies": 1,
-        "retweets": 16,
-        "views": 4215
-      },
-      "url": "https://x.com/rocketlab/status/2117759817955832247",
-      "images": [
-        "https://pbs.twimg.com/media/HWPK_h1bYAAH5Ia.jpg?name=small"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HWPK_h1bYAAH5Ia.jpg?name=small",
-          "width": 4096,
-          "height": 2732
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 224,
+  "total": 225,
   "total_pages": 3,
-  "updated_at_shanghai": "2026-12-01 06:51:58",
+  "updated_at_shanghai": "2026-12-03 05:44:48",
   "account": "rocketlab"
 }
