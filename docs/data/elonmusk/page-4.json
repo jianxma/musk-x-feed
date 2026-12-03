@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2126397498071670827",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T19:27:24.000Z",
+      "created_at_shanghai": "2026-11-28 03:27:24",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Every model has its strengths and weaknesses. Grok @Bot aims to use whichever one does the best job for the task you give it!\n\nNeon is looking particularly promising, but Opus is also excellent in most cases.",
+      "quote": {
+        "author": "DWebbVA",
+        "name": "Dan Webb",
+        "text": "I stopped using Claude about two weeks ago because it was becoming increasingly difficult/combative/manipulative to work with. \n\nSwitched to Grok Bot as a test run for repeated tasks and had it scan my computers for regular file clean up. It found 22+ GBs of temp files, and bloat from Claude that I had no idea existed even though I had a daily task set up for Claude to scan my disk for file organization, space usage, and recommend deletions.\n\nIt never flagged this or told me it created a virtual Linux computer for agent work. \n\nIf you’re using Claude desktop, check your disk space, and if it looks unreasonably full, have another LLM scan your hard to see why.",
+        "url": "https://x.com/DWebbVA/status/2126328113177002258"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 825,
+        "retweets": 110,
+        "replies": 195,
+        "bookmarks": 65,
+        "quotes": 7,
+        "views": 330002
+      },
+      "url": "https://x.com/elonmusk/status/2126397498071670827",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2126396380079854034",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4140,47 +4173,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2125410949872115771",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T02:07:13.000Z",
-      "created_at_shanghai": "2026-11-25 10:07:13",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Geordie and Jess Flanagan run two home businesses on Salt Spring Island, B.C. Starlink keeps them connected at home and on remote job sites where other services drop out → https://starlink.com/saltspring",
-      "quote": {
-        "author": "Starlink",
-        "name": "Starlink",
-        "text": "Geordie and Jess Flanagan run two home businesses on Salt Spring Island, B.C. Starlink keeps them connected at home and on remote job sites where other services drop out → https://starlink.com/saltspring",
-        "url": "https://x.com/Starlink/status/2125337322468295036"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 20,
-        "likes": 502,
-        "quotes": 9,
-        "replies": 48,
-        "retweets": 73,
-        "views": 56065
-      },
-      "url": "https://x.com/elonmusk/status/2125410949872115771",
-      "images": [
-        "https://pbs.twimg.com/media/HX62ipMXkAAiy86.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 4,
   "page_size": 100,
-  "total": 3206,
+  "total": 3207,
   "total_pages": 33,
-  "updated_at_shanghai": "2026-12-04 01:53:45",
+  "updated_at_shanghai": "2026-12-04 02:07:00",
   "account": "elonmusk"
 }
