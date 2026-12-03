@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2126424190475501877",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T21:13:28.000Z",
+      "created_at_shanghai": "2026-11-28 05:13:28",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Upgrades",
+      "quote": {
+        "author": "benln",
+        "name": "Ben Lang",
+        "text": "Grok Bot team shipped in the last few days:\n\n• Flights, hotels, and rental cars bookings in chat\n• 11% more usage out of each plan\n• Up to 50% more usage for routines\n• Google Ads and Google Analytics connectors\n• Smarter Slack Bots\n• QuickBooks connector",
+        "url": "https://x.com/benln/status/2126317446097207718"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 655,
+        "retweets": 68,
+        "replies": 138,
+        "bookmarks": 26,
+        "quotes": 8,
+        "views": 292540
+      },
+      "url": "https://x.com/elonmusk/status/2126424190475501877",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2126415918553002154",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4098,45 +4131,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2125455339403546788",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T05:03:36.000Z",
-      "created_at_shanghai": "2026-11-25 13:03:36",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "I'm trying out Gemini right now. It seems good at coding, but it's not easy to use.\n\nGrok Bot is just so much easier to work with. I gave Gemini access to my Mac Studio, and it was acting weird. Same with Claude. Smart, but not easy to work with.\n\nCan anyone relate?",
-      "quote": {
-        "author": "Texas_Twins_Dad",
-        "name": "Texas Twins Dad",
-        "text": "I'm trying out Gemini right now. It seems good at coding, but it's not easy to use.\n\nGrok Bot is just so much easier to work with. I gave Gemini access to my Mac Studio, and it was acting weird. Same with Claude. Smart, but not easy to work with.\n\nCan anyone relate?",
-        "url": "https://x.com/Texas_Twins_Dad/status/2125399348389273951"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 7,
-        "likes": 258,
-        "quotes": 3,
-        "replies": 80,
-        "retweets": 31,
-        "views": 36369
-      },
-      "url": "https://x.com/elonmusk/status/2125455339403546788",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 4,
   "page_size": 100,
-  "total": 3214,
+  "total": 3215,
   "total_pages": 33,
-  "updated_at_shanghai": "2026-12-04 06:49:50",
+  "updated_at_shanghai": "2026-12-04 07:43:02",
   "account": "elonmusk"
 }
