@@ -1,6 +1,41 @@
 {
   "posts": [
     {
+      "id": "2126946336893448262",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-29T07:48:18.000Z",
+      "created_at_shanghai": "2026-11-29 15:48:18",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Throwback to 2008 ❤️\n\nElon Musk with his sister Tosca and two of his kids in their karate uniforms at SpaceX’s Hawthorne facility\n\nThe same year SpaceX nearly ran out of money before Falcon 1 finally reached orbit on its fourth attempt",
+      "quote": {
+        "author": "XFreeze",
+        "name": "X Freeze",
+        "text": "Throwback to 2008 ❤️\n\nElon Musk with his sister Tosca and two of his kids in their karate uniforms at SpaceX’s Hawthorne facility\n\nThe same year SpaceX nearly ran out of money before Falcon 1 finally reached orbit on its fourth attempt",
+        "url": "https://x.com/XFreeze/status/2126926410480841170"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 24,
+        "likes": 346,
+        "quotes": 4,
+        "replies": 37,
+        "retweets": 42,
+        "views": 13930
+      },
+      "url": "https://x.com/elonmusk/status/2126946336893448262",
+      "images": [
+        "https://pbs.twimg.com/media/HYRcKqLaEAAE1LN.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2126946192798134546",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3691,44 +3726,11 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2126390700660920546",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-27T19:00:24.000Z",
-      "created_at_shanghai": "2026-11-28 03:00:24",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Grok Build upgrades",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "Grok Build just got a solid upgrade for headless agents, MCP integrations, and remote terminal workflows\n\nHeadless sessions can now include images returned by MCP tools in streaming and JSON output, positional prompts automatically run headless when no interactive terminal is available, and local file links open directly from responses\n\nLong-running headless tasks also get better reliability, with a five-minute inactivity timeout that prevents sessions from hanging indefinitely. Image pasting now works through remote tmux and nested terminal wrappers, while session recovery and hook inspection are more dependable\n\nThere’s also a performance improvement that eliminates unnecessary directory watching when Grok only needs to track the current Git branch\n\nRelease Notes: v1.0.92\n\nFeatures:\n\n• Positional prompts without `-p` now run headless and print their reply when the process has no terminal for the TUI\n• MCP tool results that contain images now include those images in headless streaming and JSON output\n• Clickable `file://` links to local files now open the file the same way bare paths do\n\nBug Fixes:\n\n• Question cards in minimal mode now keep the first option visible instead of scrolling it off-screen\n• Headless runs (`grok -p`) now stop after 5 minutes of no model output instead of hanging indefinitely\n• Session resume errors now give the same helpful instruction on every route instead of suggesting the TUI picker\n• `grok inspect` now shows the hooks a headless run would actually load, with a note for those that still need folder trust\n• Image paste with `grok wrap` now works when Grok runs inside a remote tmux or through a second wrap\n\nPerformance:\n\n• Grok no longer watches every directory when only tracking the current Git branch",
-        "url": "https://x.com/XFreeze/status/2123959003084664952"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 1241,
-        "retweets": 134,
-        "replies": 277,
-        "bookmarks": 66,
-        "quotes": 22,
-        "views": 435834
-      },
-      "url": "https://x.com/elonmusk/status/2126390700660920546",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 3203,
+  "total": 3204,
   "total_pages": 33,
   "updated_at_shanghai": "2026-12-03T14:29:31.838298+08:00",
   "account": "elonmusk"
