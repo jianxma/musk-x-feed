@@ -1,6 +1,85 @@
 {
   "posts": [
     {
+      "id": "2128359354445553969",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-03T05:23:07.000Z",
+      "created_at_shanghai": "2026-12-03 13:23:07",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@RelaxingNews I’ve been meeting triage all day and missed the request to include SpaceX",
+      "quote": {
+        "author": "RelaxingNews",
+        "name": "Relaxing News",
+        "text": "@elonmusk Why was SpaceX removed from the Cloudflare announcement?",
+        "id": "2128358316548252091",
+        "url": "https://x.com/RelaxingNews/status/2128358316548252091",
+        "images": [
+          "https://pbs.twimg.com/media/HYlynA_bEAABuUy.jpg"
+        ],
+        "reply_to": true
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 43,
+        "retweets": 3,
+        "replies": 6,
+        "bookmarks": 2,
+        "quotes": 0,
+        "views": 10817
+      },
+      "url": "https://x.com/elonmusk/status/2128359354445553969",
+      "images": [
+        "https://pbs.twimg.com/media/HYlynA_bEAABuUy.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2128358917470318873",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-03T05:21:23.000Z",
+      "created_at_shanghai": "2026-12-03 13:21:23",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Highway operations coming soon",
+      "quote": {
+        "author": "SawyerMerritt",
+        "name": "Sawyer Merritt",
+        "text": "Tesla has just expanded its Robotaxi service area in Austin, Texas, by 56%, adding 248 square miles and bringing the total coverage to 690 square miles (up from 442 before).",
+        "id": "2128230550578053521",
+        "url": "https://x.com/SawyerMerritt/status/2128230550578053521",
+        "images": [
+          "https://pbs.twimg.com/media/HYj-G97WIAEegHW.jpg"
+        ]
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 528,
+        "retweets": 77,
+        "replies": 127,
+        "bookmarks": 14,
+        "quotes": 13,
+        "views": 272219
+      },
+      "url": "https://x.com/elonmusk/status/2128358917470318873",
+      "images": [
+        "https://pbs.twimg.com/media/HYj-G97WIAEegHW.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2128358567296319538",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -84,22 +163,44 @@
       "text": "Starlink saves lives",
       "quote": {
         "author": "cb_doge",
+        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
+        "created_at_shanghai": "2026-12-03 01:51:12",
+        "created_at_utc": "2026-12-02T17:51:12.000Z",
+        "id": "2128185226878923122",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2128184990110543872/img/DU09b0SGjEEaHNNs.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2128184990110543872/vid/avc1/1080x1080/eNCQ_2NKEVaai73i.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2128184990110543872/pl/TphTNk7gvulmN-5A.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128184990110543872/img/DU09b0SGjEEaHNNs.jpg",
+            "width": 1080,
+            "height": 1080,
+            "duration": 9.76
+          }
+        ],
         "name": "DogeDesigner",
         "text": "BREAKING: Papua New Guinea’s government announced Starlink now connects 71 rural health facilities.\n\nThis connectivity enables remote health workers to:\n\n• Contact medical specialists\n• Arrange emergency transfers\n• Request essential medical supplies\n• Seek urgent advice during pregnancy and childbirth complications\n\nThe pilot targets 88 health facilities across all 22 provinces, strengthening access to medical support in remote communities.",
-        "url": "https://x.com/cb_doge/status/2128185226878923122"
+        "url": "https://x.com/cb_doge/status/2128185226878923122",
+        "verified": true,
+        "verified_type": "individual"
       },
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 504,
-        "retweets": 94,
-        "replies": 137,
-        "bookmarks": 11,
-        "quotes": 7,
-        "views": 277830
+        "likes": 454,
+        "retweets": 88,
+        "replies": 127,
+        "bookmarks": 10,
+        "quotes": 6,
+        "views": 270204
       },
       "url": "https://x.com/elonmusk/status/2128358421061890203",
-      "images": [],
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2128184990110543872/img/DU09b0SGjEEaHNNs.jpg"
+      ],
       "media": [],
       "enriched": true
     },
@@ -4458,80 +4559,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2127298350517256286",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-30T07:07:04.000Z",
-      "created_at_shanghai": "2026-11-30 15:07:04",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state, while the ~700 schools still waiting for internet are ALL in urban areas 🇲🇽\n\nHere's where the state's school internet rollout stands:\n\n• Rural schools — 100% connected through Starlink across all 43 municipalities\n• February 2024 — Program launched to connect 1,365 rural schools across 40 municipalities\n• Urban schools still waiting — Around 700\n• January 2027 — Target for 100% statewide school connectivity\n• 3,000 tablets to be rotated among schools for online math and reading\n\nThe remote rural classrooms that are usually the last to get internet already have high-speed access, while hundreds of city schools are still waiting\n\nStarlink has eliminated the geographical disadvantage for rural schools across an entire Mexican state, bringing students online without having to wait for traditional internet infrastructure to reach them",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state, while the ~700 schools still waiting for internet are ALL in urban areas 🇲🇽\n\nHere's where the state's school internet rollout stands:\n\n• Rural schools — 100% connected through Starlink across all 43 municipalities\n• February 2024 — Program launched to connect 1,365 rural schools across 40 municipalities\n• Urban schools still waiting — Around 700\n• January 2027 — Target for 100% statewide school connectivity\n• 3,000 tablets to be rotated among schools for online math and reading\n\nThe remote rural classrooms that are usually the last to get internet already have high-speed access, while hundreds of city schools are still waiting\n\nStarlink has eliminated the geographical disadvantage for rural schools across an entire Mexican state, bringing students online without having to wait for traditional internet infrastructure to reach them",
-        "url": "https://x.com/XFreeze/status/2127258488296571318"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 18,
-        "likes": 249,
-        "quotes": 4,
-        "replies": 26,
-        "retweets": 45,
-        "views": 27237
-      },
-      "url": "https://x.com/elonmusk/status/2127298350517256286",
-      "images": [
-        "https://pbs.twimg.com/media/HYWKUEEaMAAhTPa.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2127294666638839825",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-30T06:52:26.000Z",
-      "created_at_shanghai": "2026-11-30 14:52:26",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Hire Grok @Bot",
-      "quote": {
-        "author": "RampCapitalLLC",
-        "name": "Ramp Capital",
-        "text": "Since I’ve been using agents for past few months, specifically @bot, I essentially stopped checking my Gmail (I used to check it hourly). \n\nI have agents set to flag and alert me to important things and mark as read and file unimportant things (>95% of email). I have it give me summaries from schools and teachers and action items on a twice daily basis (morning and night).\n\nI also use it to draft replies in which I review and edit them before I send but I tell it what I want to say via voice chat. Most times I don’t even have to make an edit because it’s usually perfect.\n\nEmail as we currently know it is going away if you use agents. There’s no reason to waste time in that interface anymore.",
-        "url": "https://x.com/RampCapitalLLC/status/2127224795125207273"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 584,
-        "retweets": 67,
-        "replies": 206,
-        "bookmarks": 46,
-        "quotes": 12,
-        "views": 371759
-      },
-      "url": "https://x.com/elonmusk/status/2127294666638839825",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 3182,
+  "total": 3184,
   "total_pages": 32,
-  "updated_at_shanghai": "2026-12-03 13:24:20",
+  "updated_at_shanghai": "2026-12-03 13:24:49",
   "account": "elonmusk"
 }
