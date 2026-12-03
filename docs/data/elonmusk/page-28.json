@@ -1,6 +1,56 @@
 {
   "posts": [
     {
+      "id": "2107494267816186338",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-10-06T15:32:43.000Z",
+      "created_at_shanghai": "2026-10-06 23:32:43",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Grok 4.7 is excellent at dealing with large code repositories",
+      "quote": {
+        "author": "XFreeze",
+        "avatar": "https://pbs.twimg.com/profile_images/1876785200010539008/2_HFJjq9_200x200.jpg",
+        "created_at_shanghai": "2026-10-06 18:17:52",
+        "created_at_utc": "2026-10-06T10:17:52.000Z",
+        "id": "2107415031667392567",
+        "images": [
+          "https://pbs.twimg.com/media/HT8Ky3kbgAArjFo.jpg?name=small"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HT8Ky3kbgAArjFo.jpg?name=small",
+            "width": 4000,
+            "height": 2500
+          }
+        ],
+        "name": "X Freeze",
+        "text": "Grok 4.7 takes the TOP 3 spots on VulcanBench Frontier v4, outperforming Fable 5.1, Opus 5.5, GPT-6 Astra, GPT-6.1 Sol and other leading frontier models\n\n• Grok 4.7 xHigh - 93.15\n• Grok 4.7 High - 92.71\n• Grok 4.7 Medium - 92.30\n\nVulcanBench Frontier v4 tests whether AI models can handle difficult repository-level software engineering work rather than simply generate isolated code snippets\n\nThe benchmark contains 23 behavioural-reconstruction tasks where models have to rebuild legacy software to match its actual behaviour, with functional correctness tested through hidden tests alongside security, lint/complexity and code quality\n\nAnd the task results are just as impressive:\n• Grok 4.7 xHigh - 23/23 passed\n• Grok 4.7 High - 22/23 passed\n• Grok 4.7 Medium - 21/23 passed\n\nGrok 4.7 took all #1, #2 and #3 spots",
+        "url": "https://x.com/XFreeze/status/2107415031667392567",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 203,
+        "likes": 3875,
+        "quotes": 42,
+        "replies": 486,
+        "retweets": 411,
+        "views": 2702748
+      },
+      "url": "https://x.com/elonmusk/status/2107494267816186338",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2107493516741939571",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5622,62 +5672,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2106100526744240519",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-10-02T19:14:29.000Z",
-      "created_at_shanghai": "2026-10-03 03:14:29",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Actual amount that SpaceX saved taxpayers is even higher now",
-      "quote": {
-        "author": "TeslaLarry",
-        "avatar": "https://pbs.twimg.com/profile_images/1991840372314525696/cHOyCMBy_200x200.jpg",
-        "created_at_shanghai": "2026-10-03 01:12:12",
-        "created_at_utc": "2026-10-02T17:12:12.000Z",
-        "id": "2106069752883888391",
-        "images": [
-          "https://pbs.twimg.com/media/HTpDPTpWkAAP3Xm.jpg?name=small"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HTpDPTpWkAAP3Xm.jpg?name=small",
-            "width": 1200,
-            "height": 1350
-          }
-        ],
-        "name": "Larry Goldberg",
-        "text": "The Washington Post famously claimed Elon Musk's companies received $38B from US governments. The truth? Elon Musk's company, SpaceX, SAVED the US Government (and taxpayers) an estimated $14B. I've covered that in detail in the upcoming article, but here's the graphic:",
-        "url": "https://x.com/TeslaLarry/status/2106069752883888391",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 12,
-        "likes": 335,
-        "quotes": 5,
-        "replies": 64,
-        "retweets": 56,
-        "views": 225411
-      },
-      "url": "https://x.com/elonmusk/status/2106100526744240519",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 28,
   "page_size": 100,
-  "total": 3200,
-  "total_pages": 32,
+  "total": 3201,
+  "total_pages": 33,
   "updated_at_shanghai": "2026-12-03T14:29:31.838298+08:00",
   "account": "elonmusk"
 }
