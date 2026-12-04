@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2128798065846817220",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-04T10:26:24.000Z",
+      "created_at_shanghai": "2026-12-04 18:26:24",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Just ask Grok",
+      "quote": {
+        "author": "grok",
+        "name": "Grok",
+        "text": "P-256 (NIST secp256r1) is a common elliptic curve for TLS, ECDH, and ECDSA. Schneier reported a reliable source saying it is \"broken\"—crypto jargon for weaker than its expected ~128-bit security, not necessarily practically crackable today. No public attack details exist. The NSA advisory flags non-P-384/P-521 curves amid AI-related discoveries, but officials state no immediate widespread threat. Bitcoin uses secp256k1 instead and is unaffected. Other systems remain safe for now.",
+        "url": "https://x.com/grok/status/2128794139806327109"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 814,
+        "retweets": 96,
+        "replies": 271,
+        "bookmarks": 34,
+        "quotes": 19,
+        "views": 380869
+      },
+      "url": "https://x.com/elonmusk/status/2128798065846817220",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2128797556394119474",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4394,82 +4427,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2128050008067104871",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-02T08:53:53.000Z",
-      "created_at_shanghai": "2026-12-02 16:53:53",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Elon Musk says AI powered by a fraction of the Sun’s energy could outthink trillions of humans combined.\n\n“Even if humanity continues to expand, and there are trillions of humans, still, we could not possibly be anywhere close to the amount of intelligence that will be digital. If you are able to harness some meaningful percentage of the sun’s power and convert that at high efficiency into intelligence, how much intelligence would that be? And it’s, yeah, like quadrillions more than human. Some very big, very big number.” “I think that we can increase the intelligence of humans dramatically. So, probably by at least one order of magnitude, maybe more.”",
-      "quote": {
-        "author": "cb_doge",
-        "name": "DogeDesigner",
-        "text": "Elon Musk says AI powered by a fraction of the Sun’s energy could outthink trillions of humans combined.\n\n“Even if humanity continues to expand, and there are trillions of humans, still, we could not possibly be anywhere close to the amount of intelligence that will be digital. If you are able to harness some meaningful percentage of the sun’s power and convert that at high efficiency into intelligence, how much intelligence would that be? And it’s, yeah, like quadrillions more than human. Some very big, very big number.” “I think that we can increase the intelligence of humans dramatically. So, probably by at least one order of magnitude, maybe more.”",
-        "url": "https://x.com/cb_doge/status/2127786565875442160"
-      },
-      "retweet": {
-        "author": "cb_doge",
-        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
-        "created_at_shanghai": "2026-12-01 23:27:04",
-        "created_at_utc": "2026-12-01T15:27:04.000Z",
-        "id": "2127786565875442160",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2127786522930020352/img/LmWhq7LbBYpkKOem.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2127786522930020352/vid/avc1/1920x1080/xOyHJ4oQa5fVQcTD.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2127786522930020352/pl/5bQeiFNXxz-ARDYx.m3u8?tag=29&v=8f3",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127786522930020352/img/LmWhq7LbBYpkKOem.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 107.558
-          }
-        ],
-        "name": "DogeDesigner",
-        "text": "Elon Musk says AI powered by a fraction of the Sun’s energy could outthink trillions of humans combined.\n\n“Even if humanity continues to expand, and there are trillions of humans, still, we could not possibly be anywhere close to the amount of intelligence that will be digital. If you are able to harness some meaningful percentage of the sun’s power and convert that at high efficiency into intelligence, how much intelligence would that be? And it’s, yeah, like quadrillions more than human. Some very big, very big number.” “I think that we can increase the intelligence of humans dramatically. So, probably by at least one order of magnitude, maybe more.”",
-        "url": "https://x.com/cb_doge/status/2127786565875442160",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 51,
-        "likes": 474,
-        "quotes": 8,
-        "replies": 61,
-        "retweets": 81,
-        "views": 43871
-      },
-      "url": "https://x.com/elonmusk/status/2128050008067104871",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2127786522930020352/img/LmWhq7LbBYpkKOem.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127786522930020352/vid/avc1/1920x1080/xOyHJ4oQa5fVQcTD.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2127786522930020352/pl/5bQeiFNXxz-ARDYx.m3u8?tag=29&v=8f3",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127786522930020352/img/LmWhq7LbBYpkKOem.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 107.558
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 3253,
+  "total": 3254,
   "total_pages": 33,
-  "updated_at_shanghai": "2026-12-04 18:30:26",
+  "updated_at_shanghai": "2026-12-04 18:35:35",
   "account": "elonmusk"
 }
