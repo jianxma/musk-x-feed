@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2129050854821126270",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-05T03:10:54.000Z",
+      "created_at_shanghai": "2026-12-05 11:10:54",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @cb_doge",
+      "quote": {
+        "author": "cb_doge",
+        "name": "DogeDesigner",
+        "text": "Everyone’s talking about Bitcoin lately, but here’s Elon Musk explaining Dogecoin, the coin that made crypto fun 😂",
+        "url": "https://x.com/cb_doge/status/2128792783599349836"
+      },
+      "retweet": {
+        "author": "cb_doge",
+        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
+        "created_at_shanghai": "2026-12-04 18:05:25",
+        "created_at_utc": "2026-12-04T10:05:25.000Z",
+        "id": "2128792783599349836",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2128792749327679488/img/dn5GLpd3uwRZZjEp.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2128792749327679488/vid/avc1/1268x720/q_hCf2i2vIu7eOYi.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2128792749327679488/pl/XssxcKBGB2XFKUda.m3u8?tag=29&v=62f",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128792749327679488/img/dn5GLpd3uwRZZjEp.jpg",
+            "width": 1268,
+            "height": 720,
+            "duration": 102.771
+          }
+        ],
+        "name": "DogeDesigner",
+        "text": "Everyone’s talking about Bitcoin lately, but here’s Elon Musk explaining Dogecoin, the coin that made crypto fun 😂",
+        "url": "https://x.com/cb_doge/status/2128792783599349836",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 2222,
+        "retweets": 356,
+        "replies": 242,
+        "bookmarks": 249,
+        "quotes": 54,
+        "views": 132674
+      },
+      "url": "https://x.com/elonmusk/status/2129050854821126270",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2128792749327679488/img/dn5GLpd3uwRZZjEp.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2128792749327679488/vid/avc1/1268x720/q_hCf2i2vIu7eOYi.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2128792749327679488/pl/XssxcKBGB2XFKUda.m3u8?tag=29&v=62f",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128792749327679488/img/dn5GLpd3uwRZZjEp.jpg",
+          "width": 1268,
+          "height": 720,
+          "duration": 102.771
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2129050262547689852",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4341,44 +4411,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2128375500145926209",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-03T06:27:17.000Z",
-      "created_at_shanghai": "2026-12-03 14:27:17",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@minchoi The inevitable",
-      "quote": {
-        "id": "2128373823976169951",
-        "author": "minchoi",
-        "text": "@elonmusk What did they see though?"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 101,
-        "retweets": 4,
-        "replies": 44,
-        "quotes": 3,
-        "views": 16469,
-        "bookmarks": 4
-      },
-      "url": "https://x.com/elonmusk/status/2128375500145926209",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 3289,
+  "total": 3290,
   "total_pages": 33,
-  "updated_at_shanghai": "2026-12-05 11:15:24",
+  "updated_at_shanghai": "2026-12-05 11:18:58",
   "account": "elonmusk"
 }
