@@ -1,6 +1,44 @@
 {
   "posts": [
     {
+      "id": "2129229123621110202",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-05T14:59:16.000Z",
+      "created_at_shanghai": "2026-12-05 22:59:16",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @XFreeze",
+      "quote": {
+        "author": "XFreeze",
+        "name": "X Freeze",
+        "text": "SpaceXSI just launched a new post-quantum cryptography migration tool in Grok Build and is offering $1,000 in credits to eligible organizations to help secure their codebases\n\nJust days after the NSA urged an immediate transition toward quantum-resistant cryptography, Grok Build is giving engineering teams the tools to accelerate that transition\n\nThe new Post-Quantum Upgrade Project coordinates multiple agents to:\n\n• Audit entire codebases for vulnerable cryptography\n• Upgrade TLS connections to quantum-resistant or hybrid key exchange\n• Identify outdated encryption algorithms and keys\n• Upgrade digital certificates and software signatures\n• Update dependencies and remove insecure defaults\n• Create mitigation plans for systems that cannot be upgraded yet\n\nGrok Build creates a prioritized migration plan and opens pull requests containing proposed fixes for engineers to review\n\nSpaceXSI has also upgraded its security agents to detect newly introduced cryptographic weaknesses and identify existing vulnerabilities across entire repositories\n\nDedicated engineering support is available for organizations with complex infrastructure\n\nEligible paid Teams and Enterprise organizations receive $1,000 in Grok credits to support their migration\n\nElon Musk:\n\n“Grok Build can help assess and improve your security and it costs peanuts”\n\nCryptographic migrations that traditionally required years of manual engineering work are now being accelerated by intelligent agents\n\nhttps://grok.com/news/post-quantum-migration-with-grok-build",
+        "url": "https://x.com/XFreeze/status/2129134830088847653"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 335,
+        "retweets": 70,
+        "replies": 30,
+        "bookmarks": 54,
+        "quotes": 10,
+        "views": 31715
+      },
+      "url": "https://x.com/elonmusk/status/2129229123621110202",
+      "images": [
+        "https://pbs.twimg.com/media/HYw00VnaQAEfpUD.jpg?name=small",
+        "https://pbs.twimg.com/media/HYw00UpakAAejZM.jpg?name=small",
+        "https://pbs.twimg.com/media/HYw00UAbwAAUtOE.jpg?name=small",
+        "https://pbs.twimg.com/media/HYw00UrboAAoMZR.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2129225134032765345",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4211,45 +4249,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2128622506563055705",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-03T22:48:48.000Z",
-      "created_at_shanghai": "2026-12-04 06:48:48",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Welcome to the Singularity",
-      "quote": {
-        "author": "jefftangx",
-        "name": "Jeff Tang",
-        "text": "i can't stop thinking about these two charts",
-        "url": "https://x.com/jefftangx/status/2126841203895529872"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 8795,
-        "retweets": 1149,
-        "replies": 999,
-        "bookmarks": 1047,
-        "quotes": 172,
-        "views": 797712
-      },
-      "url": "https://x.com/elonmusk/status/2128622506563055705",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 3314,
+  "total": 3315,
   "total_pages": 34,
-  "updated_at_shanghai": "2026-12-05 22:51:23",
+  "updated_at_shanghai": "2026-12-05 23:02:01",
   "account": "elonmusk"
 }

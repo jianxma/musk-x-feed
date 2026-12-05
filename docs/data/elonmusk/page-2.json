@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2128622506563055705",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-03T22:48:48.000Z",
+      "created_at_shanghai": "2026-12-04 06:48:48",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Welcome to the Singularity",
+      "quote": {
+        "author": "jefftangx",
+        "name": "Jeff Tang",
+        "text": "i can't stop thinking about these two charts",
+        "url": "https://x.com/jefftangx/status/2126841203895529872"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 8795,
+        "retweets": 1149,
+        "replies": 999,
+        "bookmarks": 1047,
+        "quotes": 172,
+        "views": 797712
+      },
+      "url": "https://x.com/elonmusk/status/2128622506563055705",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2128621591873417581",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4527,45 +4560,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2127767663716040768",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-01T14:11:57.000Z",
-      "created_at_shanghai": "2026-12-01 22:11:57",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Performance is significantly higher than a standard Vera Rubin rack.\n\nHow much higher? \n\nYou’ll see.",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "SpaceX and NVIDIA have officially unveiled their jointly developed supercomputer designed to bring Super Intelligence (SI) compute into space at massive scale\n\nMeet Kyber Galaxy, a space-qualified computing platform based on NVIDIA's Vera Rubin NVL72 architecture, specifically engineered for orbital data centers.\n\nThe engineering behind it:\n\n• 72 NVIDIA Rubin GPUs and 36 Vera CPUs connected through NVLink as a unified computing system\n• One-third the size and weight of its terrestrial counterpart\n• Approximately 500 kg per computing system\n• Compact, cableless and radiation-tolerant architecture\n• Automatic recovery from radiation-induced errors\n• Integrated into 100% solar-powered SpaceX satellites in low Earth orbit\n• Liquid cooling loops and deployable radiators to dissipate heat into space\n• The same CUDA software ecosystem across Earth and orbit\n\nElon Musk: \"The most economically compelling place to put compute will be space\"\n\nElon explained that achieving full Starship reusability will enable SpaceX to deploy its Starmind satellites at a previously unimaginable scale\n\nThese orbital data centers will provide additional inference capacity for workloads on Earth while processing satellite data directly in orbit\n\nThe first launch is targeted for 2027\n\nThe SpaceX and NVIDIA partnership will also establish a reference architecture for other companies developing orbital data centers\n\nWhile SpaceX is already building gigawatts of SI compute infrastructure on Earth, Elon is working toward a future where the availability of terrestrial power and cooling no longer defines the scale at which Super Intelligence infrastructure grows",
-        "url": "https://x.com/XFreeze/status/2127730522420109500"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 1525,
-        "retweets": 201,
-        "replies": 293,
-        "bookmarks": 68,
-        "quotes": 35,
-        "views": 384640
-      },
-      "url": "https://x.com/elonmusk/status/2127767663716040768",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 3314,
+  "total": 3315,
   "total_pages": 34,
-  "updated_at_shanghai": "2026-12-05 22:51:23",
+  "updated_at_shanghai": "2026-12-05 23:02:01",
   "account": "elonmusk"
 }
