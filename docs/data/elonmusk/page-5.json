@@ -1,6 +1,79 @@
 {
   "posts": [
     {
+      "id": "2126398247552037042",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T19:30:23.000Z",
+      "created_at_shanghai": "2026-11-28 03:30:23",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "Beautiful engineering",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1355,
+        "retweets": 184,
+        "replies": 228,
+        "bookmarks": 58,
+        "quotes": 21,
+        "views": 286907
+      },
+      "url": "https://x.com/elonmusk/status/2126398247552037042",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2126197726488526848/img/m_xCKibvfqG8QBH0.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2126197726488526848/vid/avc1/1080x1900/-e5ECsrS6hzV-rH0.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2126197726488526848/pl/yF2hXIu_hxVPDIQs.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126197726488526848/img/m_xCKibvfqG8QBH0.jpg",
+          "width": 1080,
+          "height": 1900,
+          "duration": 24.311
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2126397498071670827",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T19:27:24.000Z",
+      "created_at_shanghai": "2026-11-28 03:27:24",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Every model has its strengths and weaknesses. Grok @Bot aims to use whichever one does the best job for the task you give it!\n\nNeon is looking particularly promising, but Opus is also excellent in most cases.",
+      "quote": {
+        "author": "DWebbVA",
+        "name": "Dan Webb",
+        "text": "I stopped using Claude about two weeks ago because it was becoming increasingly difficult/combative/manipulative to work with. \n\nSwitched to Grok Bot as a test run for repeated tasks and had it scan my computers for regular file clean up. It found 22+ GBs of temp files, and bloat from Claude that I had no idea existed even though I had a daily task set up for Claude to scan my disk for file organization, space usage, and recommend deletions.\n\nIt never flagged this or told me it created a virtual Linux computer for agent work. \n\nIf you’re using Claude desktop, check your disk space, and if it looks unreasonably full, have another LLM scan your hard to see why.",
+        "url": "https://x.com/DWebbVA/status/2126328113177002258"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 825,
+        "retweets": 110,
+        "replies": 195,
+        "bookmarks": 65,
+        "quotes": 7,
+        "views": 330002
+      },
+      "url": "https://x.com/elonmusk/status/2126397498071670827",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2126396380079854034",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4102,85 +4175,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2125410983544017343",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T02:07:21.000Z",
-      "created_at_shanghai": "2026-11-25 10:07:21",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Falcon 9 launches USSF-266 to orbit from pad 4E in California",
-      "quote": {
-        "author": "SpaceX",
-        "name": "SpaceX",
-        "text": "Falcon 9 launches USSF-266 to orbit from pad 4E in California",
-        "url": "https://x.com/SpaceX/status/2125342179216261600"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 95,
-        "likes": 4718,
-        "quotes": 49,
-        "replies": 196,
-        "retweets": 487,
-        "views": 306877
-      },
-      "url": "https://x.com/elonmusk/status/2125410983544017343",
-      "images": [
-        "https://pbs.twimg.com/media/HX67SAcWYAACwJm.jpg?name=small",
-        "https://pbs.twimg.com/media/HX67W62WcAAdueb.jpg?name=small",
-        "https://pbs.twimg.com/media/HX67YR9W8AAC6fA.jpg?name=small",
-        "https://pbs.twimg.com/media/HX67aRzWkAAbWIk.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2125410949872115771",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T02:07:13.000Z",
-      "created_at_shanghai": "2026-11-25 10:07:13",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Geordie and Jess Flanagan run two home businesses on Salt Spring Island, B.C. Starlink keeps them connected at home and on remote job sites where other services drop out → https://starlink.com/saltspring",
-      "quote": {
-        "author": "Starlink",
-        "name": "Starlink",
-        "text": "Geordie and Jess Flanagan run two home businesses on Salt Spring Island, B.C. Starlink keeps them connected at home and on remote job sites where other services drop out → https://starlink.com/saltspring",
-        "url": "https://x.com/Starlink/status/2125337322468295036"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 20,
-        "likes": 502,
-        "quotes": 9,
-        "replies": 48,
-        "retweets": 73,
-        "views": 56065
-      },
-      "url": "https://x.com/elonmusk/status/2125410949872115771",
-      "images": [
-        "https://pbs.twimg.com/media/HX62ipMXkAAiy86.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 3306,
+  "total": 3308,
   "total_pages": 34,
-  "updated_at_shanghai": "2026-12-05 15:24:27",
+  "updated_at_shanghai": "2026-12-05 16:18:24",
   "account": "elonmusk"
 }
