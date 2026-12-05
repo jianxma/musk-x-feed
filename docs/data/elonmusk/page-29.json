@@ -1,6 +1,232 @@
 {
   "posts": [
     {
+      "id": "2107689502508781586",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2103567689515954176/aR-Kjpp4_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-10-07T04:20:09.000Z",
+      "created_at_shanghai": "2026-10-07 12:20:09",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok Build just got one of its biggest updates yet.....a massive upgrade touching almost every part of the agent stack\n\nCompact mode gets a major upgrade, timestamps are now configurable, shell commands clearly show when they’re running or finished, tables can export directly as TSV, CSV or Markdown, and the dashboard now gives much better visibility and control over worktrees\n\nUnder the hood, the update is even bigger: stalled model calls now retry, long sessions are more resilient, permission handling is much tighter, failed file writes preserve existing contents, CJK memory search improves, concurrent config edits are safer, MCP tool discovery is more reliable, and worktree creation + deletion gets a huge reliability pass\n\nThere’s even a breaking safety change: grok worktree rm now refuses to delete active worktrees or ones with unsaved changes unless you explicitly force it\n\nRelease Notes: v1.0.50\n\nBreaking Changes:\n• grok worktree rm without -f now refuses to delete worktrees that are in use or contain unsaved changes and exits with an error.\n\nFeatures:\n• Compact mode now collapses recaps and keeps inner spacing on tall terminals.\n• Clicking the git branch in the header now copies the full branch name.\n• Long branch names now abbreviate on narrow terminals while remaining copyable.\n• Targeted cancels now stop only the specific response when requested by clients.\n• Compact mode now hides the dock (or tasks pane) the same way Ctrl+G does.\n• New timestamps setting offers off, minimal, and on modes in Settings and /timestamps.\n• Shell command output now shows \"Running …\" while executing and \"Ran …\" when finished.\n• Live preview pins now include whether an app was observed behind the URL.\n• Command palette (Ctrl+P) and model picker now open at the same width as the settings modal.\n• Tables rendered by grok now show copy buttons underneath that export clean TSV, CSV or Markdown suitable for spreadsheets.\n• Dashboard now shows which worktree each session belongs to, displays the -m model in the new-agent box, and lets you toggle worktree mode in the folder picker.\n\nBug Fixes:\n• Shell permission decisions now correctly prompt or approve commands matching the permission manager.\n• Cancelled turns now correctly mark unanswered tool calls as cancelled instead of succeeded.\n• Long error messages in the /usage and /session-info modals now wrap instead of being truncated.\n• Em-dashes no longer appear in status messages and subagent rows.\n• Stalled model calls during turns now retry before failing the turn.\n• Queue pane and Ctrl+; now appear and work when the dock is hidden with Ctrl+G.\n• Long sessions no longer disconnect when the conversation exceeds 4 MiB.\n• Permission rules now accept native tool names such as run_terminal_command and Shell.\n• /rewind now places the cursor at the end of the restored prompt.\n• Failed file writes now leave the previous contents instead of an empty file.\n• Fixed /loop and scheduler_create so non-ASCII intervals like 5分 no longer crash the session.\n• Fixed --disallowed-tools when only one scheduler tool is named; the other two no longer cause startup failure.\n• Fixed closing a busy tab so queued prompts are no longer sent to the model.\n• Fixed relative --cwd so grok --cwd a no longer ends up running inside a/a.\n• The terminal title now shows \"Action Required\" for any background session waiting on approval.\n• grok now accepts a prompt via piped stdin in headless mode instead of trying to open the UI.\n• An admin-set [features] title_refresh = false in requirements.toml now correctly disables title refresh even when GROK_TITLE_REFRESH is set.\n• Custom notification commands defined under [[ui.notifications.hooks]] now execute on matching events.\n• An admin pin of [cli] use_leader = false now correctly prevents --leader from starting a leader process.\n• When multiple MCP servers expose a tool with the same name, search_tool now returns all of them.\n• Concurrent Grok windows editing settings no longer lose or corrupt config.toml entries such as MCP servers or permission rules.\n• web_fetch no longer downloads huge files into memory before rejecting them.\n• memory_get no longer returns huge files that exceed the read limit.\n• Continue to run no longer kills commands running inside background subagents.\n• memory_search now finds Japanese, Chinese, and Korean words inside longer notes.\n• Drafts saved by the model now appear under their actual titles in /feedback.\n• Imagine replies that are not valid images are now rejected instead of being saved as .jpg files.\n• A workflow file that fails to parse now reports the exact file and parse error instead of 'unknown workflow'.\n• Re-encoded images are now oriented correctly using their EXIF tags instead of appearing sideways.\n• Image and log paths reported after /fork --worktree now point to real files instead of missing locations.\n• Tab characters in terminal command output are now preserved when shown to the model.\n• Transparent images are now kept as PNG when re-encoded instead of turning black.\n• The bundled ripgrep is now available to terminal commands even on images that do not install it.\n• Request bodies now stay under a small configured max_request_bytes limit instead of growing past it.\n• Effort level now stays the same after a bare /model switch instead of jumping to the new model's default.\n• Ctrl+\\ and other modified digits no longer accidentally select options on permission or cancel cards.\n• Feedback submissions now show accurate success or failure messages without premature thanks or duplicated prefixes.\n• grok doctor now reports the exact config file or setting that prevents Grok from starting instead of saying zero issues.\n• Recap summaries now appear on screen automatically instead of requiring manual scrolling.\n• grok doctor fix now opens its confirmation card on Cancel to prevent accidental edits to shell or tmux config.\n• Slash commands now run regardless of case (e.g. /COMPACT or /Compact).\n• /context no longer shows an invented auto-compact threshold when the agent does not report one.\n• Agent text no longer keeps the pager redrawing when a tool call interrupts the sentence.\n• CLI tool calls no longer fail or overflow when the workspace directory is deleted or output is huge.\n• Logs written to files or when NO_COLOR is set are now plain text instead of containing color codes.\n• Prompts now fail immediately with a clear message if the session's working directory no longer exists instead of failing later or recreating it.\n• grok -w now works correctly with separate-git-dir repositories and shows clear errors when run outside a git repo or on an empty repo.\n• Shell tool descriptions now correctly state the actual output truncation limit, and grep respects globs relative to the current session directory.\n• Compaction messages now scroll into view instead of appearing below the bottom of the screen after a turn finishes.\n• Git-mode worktrees created with -w now preserve uncommitted changes instead of dropping them.\n• Worktrees created with --worktree-ref no longer contain wrong submodule contents or LFS pointer text.\n• Worktree creation now shows the same clear error messages on every code path.\n• Failed worktree creates now show a clear error on the home screen instead of being hidden.\n• Merge and rebase conflicts now appear in the changes list instead of being hidden.\n• Fixed a crash when starting a new session with durable rewind checkpoints enabled.\n• Managed permission files with one bad key no longer lose all their valid rules.\n• Simultaneous worktree creates with the same label now succeed instead of one failing with \"already exists\".\n• grok worktree rm without -f no longer deletes arbitrary folders that happen to share a name with a removed worktree.\n• Discard now affects only the exact files you select instead of also deleting or reverting similarly-named files.\n• Permission rules with one bad entry no longer lose the other rules in the same section.\n• Chat Completions streams that end without a finish reason are now retried instead of returning partial output.\n• grok worktree rm by label now refuses when the label exists in multiple repos.\n• Grep now respects Read deny rules that use a leading ./.\n\nPerformance:\n• Command hooks no longer cause large memory spikes when they print a lot of output.\n• Retry waits now vary between processes instead of being identical.",
+      "quote": {
+        "author": "XFreeze",
+        "avatar": "https://pbs.twimg.com/profile_images/1876785200010539008/2_HFJjq9_200x200.jpg",
+        "created_at_shanghai": "2026-10-03 05:10:47",
+        "created_at_utc": "2026-10-02T21:10:47.000Z",
+        "id": "2106129795277103534",
+        "images": [
+          "https://pbs.twimg.com/media/HTp2fuXbUAAHQdW.jpg?name=small"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HTp2fuXbUAAHQdW.jpg?name=small",
+            "width": 1742,
+            "height": 980
+          }
+        ],
+        "name": "X Freeze",
+        "text": "Grok Build just got another bug-fix update, this time focused heavily on permissions and tool safety\n\nHook permission prompts now show up regardless of approval mode, WebSearch/WebFetch and image generation properly respect prompt_policy and rule decisions, and “Allow once” now really means once......only the next shell command\n\nThere’s also an extra safeguard for pkill -f and pgrep -f patterns that could accidentally kill their own shell wrapper\n\nRelease Notes: v1.0.49\n\nBug Fixes:\n• Hook permission prompts now appear regardless of approval mode.\n• Web searches, fetches, and image generation now correctly respect the prompt_policy setting and rule decisions before prompting.\n• Allow once in permission cards now applies only to the next shell command instead of the whole session.\n• pkill -f and pgrep -f commands are now rejected earlier when the pattern would kill their own shell wrapper.",
+        "url": "https://x.com/XFreeze/status/2106129795277103534",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": {
+        "author": "XFreeze",
+        "avatar": "https://pbs.twimg.com/profile_images/1876785200010539008/2_HFJjq9_200x200.jpg",
+        "created_at_shanghai": "2026-10-07 12:20:09",
+        "created_at_utc": "2026-10-07T04:20:09.000Z",
+        "id": "2107687399509913967",
+        "images": [
+          "https://pbs.twimg.com/media/HUACfTfbkAAah4C.jpg?name=small"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HUACfTfbkAAah4C.jpg?name=small",
+            "width": 1742,
+            "height": 980
+          }
+        ],
+        "name": "X Freeze",
+        "text": "Grok Build just got one of its biggest updates yet.....a massive upgrade touching almost every part of the agent stack\n\nCompact mode gets a major upgrade, timestamps are now configurable, shell commands clearly show when they’re running or finished, tables can export directly as TSV, CSV or Markdown, and the dashboard now gives much better visibility and control over worktrees\n\nUnder the hood, the update is even bigger: stalled model calls now retry, long sessions are more resilient, permission handling is much tighter, failed file writes preserve existing contents, CJK memory search improves, concurrent config edits are safer, MCP tool discovery is more reliable, and worktree creation + deletion gets a huge reliability pass\n\nThere’s even a breaking safety change: grok worktree rm now refuses to delete active worktrees or ones with unsaved changes unless you explicitly force it\n\nRelease Notes: v1.0.50\n\nBreaking Changes:\n• grok worktree rm without -f now refuses to delete worktrees that are in use or contain unsaved changes and exits with an error.\n\nFeatures:\n• Compact mode now collapses recaps and keeps inner spacing on tall terminals.\n• Clicking the git branch in the header now copies the full branch name.\n• Long branch names now abbreviate on narrow terminals while remaining copyable.\n• Targeted cancels now stop only the specific response when requested by clients.\n• Compact mode now hides the dock (or tasks pane) the same way Ctrl+G does.\n• New timestamps setting offers off, minimal, and on modes in Settings and /timestamps.\n• Shell command output now shows \"Running …\" while executing and \"Ran …\" when finished.\n• Live preview pins now include whether an app was observed behind the URL.\n• Command palette (Ctrl+P) and model picker now open at the same width as the settings modal.\n• Tables rendered by grok now show copy buttons underneath that export clean TSV, CSV or Markdown suitable for spreadsheets.\n• Dashboard now shows which worktree each session belongs to, displays the -m model in the new-agent box, and lets you toggle worktree mode in the folder picker.\n\nBug Fixes:\n• Shell permission decisions now correctly prompt or approve commands matching the permission manager.\n• Cancelled turns now correctly mark unanswered tool calls as cancelled instead of succeeded.\n• Long error messages in the /usage and /session-info modals now wrap instead of being truncated.\n• Em-dashes no longer appear in status messages and subagent rows.\n• Stalled model calls during turns now retry before failing the turn.\n• Queue pane and Ctrl+; now appear and work when the dock is hidden with Ctrl+G.\n• Long sessions no longer disconnect when the conversation exceeds 4 MiB.\n• Permission rules now accept native tool names such as run_terminal_command and Shell.\n• /rewind now places the cursor at the end of the restored prompt.\n• Failed file writes now leave the previous contents instead of an empty file.\n• Fixed /loop and scheduler_create so non-ASCII intervals like 5分 no longer crash the session.\n• Fixed --disallowed-tools when only one scheduler tool is named; the other two no longer cause startup failure.\n• Fixed closing a busy tab so queued prompts are no longer sent to the model.\n• Fixed relative --cwd so grok --cwd a no longer ends up running inside a/a.\n• The terminal title now shows \"Action Required\" for any background session waiting on approval.\n• grok now accepts a prompt via piped stdin in headless mode instead of trying to open the UI.\n• An admin-set [features] title_refresh = false in requirements.toml now correctly disables title refresh even when GROK_TITLE_REFRESH is set.\n• Custom notification commands defined under [[ui.notifications.hooks]] now execute on matching events.\n• An admin pin of [cli] use_leader = false now correctly prevents --leader from starting a leader process.\n• When multiple MCP servers expose a tool with the same name, search_tool now returns all of them.\n• Concurrent Grok windows editing settings no longer lose or corrupt config.toml entries such as MCP servers or permission rules.\n• web_fetch no longer downloads huge files into memory before rejecting them.\n• memory_get no longer returns huge files that exceed the read limit.\n• Continue to run no longer kills commands running inside background subagents.\n• memory_search now finds Japanese, Chinese, and Korean words inside longer notes.\n• Drafts saved by the model now appear under their actual titles in /feedback.\n• Imagine replies that are not valid images are now rejected instead of being saved as .jpg files.\n• A workflow file that fails to parse now reports the exact file and parse error instead of 'unknown workflow'.\n• Re-encoded images are now oriented correctly using their EXIF tags instead of appearing sideways.\n• Image and log paths reported after /fork --worktree now point to real files instead of missing locations.\n• Tab characters in terminal command output are now preserved when shown to the model.\n• Transparent images are now kept as PNG when re-encoded instead of turning black.\n• The bundled ripgrep is now available to terminal commands even on images that do not install it.\n• Request bodies now stay under a small configured max_request_bytes limit instead of growing past it.\n• Effort level now stays the same after a bare /model switch instead of jumping to the new model's default.\n• Ctrl+\\ and other modified digits no longer accidentally select options on permission or cancel cards.\n• Feedback submissions now show accurate success or failure messages without premature thanks or duplicated prefixes.\n• grok doctor now reports the exact config file or setting that prevents Grok from starting instead of saying zero issues.\n• Recap summaries now appear on screen automatically instead of requiring manual scrolling.\n• grok doctor fix now opens its confirmation card on Cancel to prevent accidental edits to shell or tmux config.\n• Slash commands now run regardless of case (e.g. /COMPACT or /Compact).\n• /context no longer shows an invented auto-compact threshold when the agent does not report one.\n• Agent text no longer keeps the pager redrawing when a tool call interrupts the sentence.\n• CLI tool calls no longer fail or overflow when the workspace directory is deleted or output is huge.\n• Logs written to files or when NO_COLOR is set are now plain text instead of containing color codes.\n• Prompts now fail immediately with a clear message if the session's working directory no longer exists instead of failing later or recreating it.\n• grok -w now works correctly with separate-git-dir repositories and shows clear errors when run outside a git repo or on an empty repo.\n• Shell tool descriptions now correctly state the actual output truncation limit, and grep respects globs relative to the current session directory.\n• Compaction messages now scroll into view instead of appearing below the bottom of the screen after a turn finishes.\n• Git-mode worktrees created with -w now preserve uncommitted changes instead of dropping them.\n• Worktrees created with --worktree-ref no longer contain wrong submodule contents or LFS pointer text.\n• Worktree creation now shows the same clear error messages on every code path.\n• Failed worktree creates now show a clear error on the home screen instead of being hidden.\n• Merge and rebase conflicts now appear in the changes list instead of being hidden.\n• Fixed a crash when starting a new session with durable rewind checkpoints enabled.\n• Managed permission files with one bad key no longer lose all their valid rules.\n• Simultaneous worktree creates with the same label now succeed instead of one failing with \"already exists\".\n• grok worktree rm without -f no longer deletes arbitrary folders that happen to share a name with a removed worktree.\n• Discard now affects only the exact files you select instead of also deleting or reverting similarly-named files.\n• Permission rules with one bad entry no longer lose the other rules in the same section.\n• Chat Completions streams that end without a finish reason are now retried instead of returning partial output.\n• grok worktree rm by label now refuses when the label exists in multiple repos.\n• Grep now respects Read deny rules that use a leading ./.\n\nPerformance:\n• Command hooks no longer cause large memory spikes when they print a lot of output.\n• Retry waits now vary between processes instead of being identical.",
+        "url": "https://x.com/XFreeze/status/2107687399509913967",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 134,
+        "likes": 992,
+        "quotes": 14,
+        "replies": 88,
+        "retweets": 140,
+        "views": 335781
+      },
+      "url": "https://x.com/elonmusk/status/2107689502508781586",
+      "images": [
+        "https://pbs.twimg.com/media/HUACfTfbkAAah4C.jpg?name=small"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HUACfTfbkAAah4C.jpg?name=small",
+          "width": 1742,
+          "height": 980
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2107722464591794325",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2103567689515954176/aR-Kjpp4_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-10-07T04:00:55.000Z",
+      "created_at_shanghai": "2026-10-07 12:00:55",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok bot proactively helping every day is like having many executive assistants for each area of your life. \n\nThere hasn’t been a technology that’s this well put together in a long time. \n\nI can’t wait to see what else the @SpaceXAI team is cooking 👨‍🍳 🥔",
+      "quote": null,
+      "retweet": {
+        "author": "thecsguy",
+        "avatar": "https://pbs.twimg.com/profile_images/1880377637086064640/FT14IBXr_200x200.jpg",
+        "created_at_shanghai": "2026-10-07 12:00:55",
+        "created_at_utc": "2026-10-07T04:00:55.000Z",
+        "id": "2107682560763654325",
+        "images": [],
+        "media": [],
+        "name": "nick",
+        "text": "Grok bot proactively helping every day is like having many executive assistants for each area of your life. \n\nThere hasn’t been a technology that’s this well put together in a long time. \n\nI can’t wait to see what else the @SpaceXAI team is cooking 👨‍🍳 🥔",
+        "url": "https://x.com/thecsguy/status/2107682560763654325",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 42,
+        "likes": 895,
+        "quotes": 5,
+        "replies": 49,
+        "retweets": 100,
+        "views": 277626
+      },
+      "url": "https://x.com/elonmusk/status/2107722464591794325",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2107696566870114470",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2103567689515954176/aR-Kjpp4_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-10-07T03:56:06.000Z",
+      "created_at_shanghai": "2026-10-07 11:56:06",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Bro… after connecting all my Gmail accounts to Grok Bot, I don’t even need to open Gmail anymore. Today it cleaned up 2,000+ emails, and all I had to tell it was: “Mark these as read,” “Unsubscribe me from these mailing lists,” “Move these to trash,” or respond with whatever. \n\nI’m literally managing my inbox by texting my bot… thousands of emails cleaned up with a few simple instructions. And unsubscribing means less junk coming in tomorrow, too. This might be my favorite email hack ever. \n\nWhat a game changer.",
+      "quote": null,
+      "retweet": {
+        "author": "Teslaconomics",
+        "avatar": "https://pbs.twimg.com/profile_images/1882967991362727936/bySD-Rwj_200x200.jpg",
+        "created_at_shanghai": "2026-10-07 11:56:06",
+        "created_at_utc": "2026-10-07T03:56:06.000Z",
+        "id": "2107681345178923367",
+        "images": [],
+        "media": [],
+        "name": "Teslaconomics",
+        "text": "Bro… after connecting all my Gmail accounts to Grok Bot, I don’t even need to open Gmail anymore. Today it cleaned up 2,000+ emails, and all I had to tell it was: “Mark these as read,” “Unsubscribe me from these mailing lists,” “Move these to trash,” or respond with whatever. \n\nI’m literally managing my inbox by texting my bot… thousands of emails cleaned up with a few simple instructions. And unsubscribing means less junk coming in tomorrow, too. This might be my favorite email hack ever. \n\nWhat a game changer.",
+        "url": "https://x.com/Teslaconomics/status/2107681345178923367",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 528,
+        "likes": 2010,
+        "quotes": 26,
+        "replies": 156,
+        "retweets": 172,
+        "views": 383871
+      },
+      "url": "https://x.com/elonmusk/status/2107696566870114470",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2107696927068536968",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2103567689515954176/aR-Kjpp4_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-10-07T00:04:45.000Z",
+      "created_at_shanghai": "2026-10-07 08:04:45",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 4.7 is now live on Microsoft Foundry",
+      "quote": null,
+      "retweet": {
+        "author": "SpaceXSI",
+        "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_200x200.jpg",
+        "created_at_shanghai": "2026-10-07 08:04:45",
+        "created_at_utc": "2026-10-07T00:04:45.000Z",
+        "id": "2107623124909060174",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2107622270839717888/img/DZTpqseG5VXRPmDd.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2107622270839717888/vid/avc1/2400x1260/ER2kWpwUDjMbY800.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2107622270839717888/img/DZTpqseG5VXRPmDd.jpg",
+            "width": 2400,
+            "height": 1260,
+            "duration": 19.233
+          }
+        ],
+        "name": "SpaceX Super Intelligence",
+        "text": "Grok 4.7 is now live on Microsoft Foundry",
+        "url": "https://x.com/SpaceXSI/status/2107623124909060174",
+        "verified": true,
+        "verified_type": "organization"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 74,
+        "likes": 2012,
+        "quotes": 45,
+        "replies": 118,
+        "retweets": 227,
+        "views": 380067
+      },
+      "url": "https://x.com/elonmusk/status/2107696927068536968",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2107622270839717888/img/DZTpqseG5VXRPmDd.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2107622270839717888/vid/avc1/2400x1260/ER2kWpwUDjMbY800.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2107622270839717888/img/DZTpqseG5VXRPmDd.jpg",
+          "width": 2400,
+          "height": 1260,
+          "duration": 19.233
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2107644163219202213",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5383,190 +5609,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2106486577728041083",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-10-03T20:48:31.000Z",
-      "created_at_shanghai": "2026-10-04 04:48:31",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "What happened at Cornell is disgusting\n\nBut if you think it’s bad, go look into what the migrant rape gangs in Europe have been doing",
-      "quote": null,
-      "retweet": {
-        "author": "shaunmmaguire",
-        "avatar": "https://pbs.twimg.com/profile_images/1942940317784719360/47aIqszK_200x200.jpg",
-        "created_at_shanghai": "2026-10-03 23:13:59",
-        "created_at_utc": "2026-10-03T15:13:59.000Z",
-        "id": "2106402390903803932",
-        "images": [],
-        "media": [],
-        "name": "Shaun Maguire",
-        "text": "What happened at Cornell is disgusting\n\nBut if you think it’s bad, go look into what the migrant rape gangs in Europe have been doing",
-        "url": "https://x.com/shaunmmaguire/status/2106402390903803932",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 61,
-        "likes": 2740,
-        "quotes": 14,
-        "replies": 122,
-        "retweets": 163,
-        "views": 111146
-      },
-      "url": "https://x.com/elonmusk/status/2106486577728041083",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2106486495657803946",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-10-03T20:48:11.000Z",
-      "created_at_shanghai": "2026-10-04 04:48:11",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "First @united flight with @Starlink today (ATX to LAX)\n\nSuch a game changer… can't wait for it to show up on the Japan and MENA routes",
-      "quote": null,
-      "retweet": {
-        "author": "Jason",
-        "avatar": "https://pbs.twimg.com/profile_images/1828870492633104384/o37xorx4_200x200.jpg",
-        "created_at_shanghai": "2026-10-04 00:24:14",
-        "created_at_utc": "2026-10-03T16:24:14.000Z",
-        "id": "2106420067709882574",
-        "images": [],
-        "media": [],
-        "name": "@jason",
-        "text": "First @united flight with @Starlink today (ATX to LAX)\n\nSuch a game changer… can't wait for it to show up on the Japan and MENA routes",
-        "url": "https://x.com/Jason/status/2106420067709882574",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 15,
-        "likes": 1332,
-        "quotes": 2,
-        "replies": 63,
-        "retweets": 70,
-        "views": 77356
-      },
-      "url": "https://x.com/elonmusk/status/2106486495657803946",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2106454808676716916",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-10-03T18:42:17.000Z",
-      "created_at_shanghai": "2026-10-04 02:42:17",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "Starship deploying Starlink V3 satellites",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 51,
-        "likes": 1476,
-        "quotes": 31,
-        "replies": 279,
-        "retweets": 197,
-        "views": 321725
-      },
-      "url": "https://x.com/elonmusk/status/2106454808676716916",
-      "images": [
-        "https://pbs.twimg.com/media/HTuhe-KXUAANxEg.jpg?name=small"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HTuhe-KXUAANxEg.jpg?name=small",
-          "width": 1916,
-          "height": 1717
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2106454043895964113",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-10-03T18:39:14.000Z",
-      "created_at_shanghai": "2026-10-04 02:39:14",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Falcon 9 flew more missions in ONE YEAR than the entire Space Shuttle program flew in 30 years\n\n• The entire Shuttle fleet:\n135 missions from 1981–2011\n\n• Falcon 9 in 2025 alone:\n165 launches\n\nSpaceX exceeded the Shuttle program’s entire lifetime mission count by 30 launches in just 12 months\n\nAnd Falcon 9 also launched more times than every other orbital launch vehicle combined that year\n\nAt the Shuttle program’s historical average cadence, reaching 165 missions would have taken roughly 37 years\n\nFalcon 9 did it in ONE\n\nAnd the hardware reuse comparison is just as insane:\n\n• Space Shuttle Discovery — 39 flights across roughly 27 years\n• Falcon 9 booster B1067 — 37 flights in just over 5 years\n\nB1067 first flew on June 3, 2021\n\nBy August 25, 2026, the same booster had launched and landed successfully 37 times\n\nA single Falcon 9 first stage came within TWO flights of the most-flown Shuttle orbiter’s lifetime flight count in about one-fifth of the time\n\nWhat once took decades of launch operations now happens within a single year of Falcon 9 cadence\n\nSpaceX turned reusability into an industrial-scale operation",
-      "quote": null,
-      "retweet": {
-        "author": "XFreeze",
-        "avatar": "https://pbs.twimg.com/profile_images/1876785200010539008/2_HFJjq9_200x200.jpg",
-        "created_at_shanghai": "2026-10-04 01:41:50",
-        "created_at_utc": "2026-10-03T17:41:50.000Z",
-        "id": "2106439595860857017",
-        "images": [
-          "https://pbs.twimg.com/media/HTuTkVqacAAu-UK.jpg?name=small"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HTuTkVqacAAu-UK.jpg?name=small",
-            "width": 3000,
-            "height": 2400
-          }
-        ],
-        "name": "X Freeze",
-        "text": "Falcon 9 flew more missions in ONE YEAR than the entire Space Shuttle program flew in 30 years\n\n• The entire Shuttle fleet:\n135 missions from 1981–2011\n\n• Falcon 9 in 2025 alone:\n165 launches\n\nSpaceX exceeded the Shuttle program’s entire lifetime mission count by 30 launches in just 12 months\n\nAnd Falcon 9 also launched more times than every other orbital launch vehicle combined that year\n\nAt the Shuttle program’s historical average cadence, reaching 165 missions would have taken roughly 37 years\n\nFalcon 9 did it in ONE\n\nAnd the hardware reuse comparison is just as insane:\n\n• Space Shuttle Discovery — 39 flights across roughly 27 years\n• Falcon 9 booster B1067 — 37 flights in just over 5 years\n\nB1067 first flew on June 3, 2021\n\nBy August 25, 2026, the same booster had launched and landed successfully 37 times\n\nA single Falcon 9 first stage came within TWO flights of the most-flown Shuttle orbiter’s lifetime flight count in about one-fifth of the time\n\nWhat once took decades of launch operations now happens within a single year of Falcon 9 cadence\n\nSpaceX turned reusability into an industrial-scale operation",
-        "url": "https://x.com/XFreeze/status/2106439595860857017",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 18,
-        "likes": 517,
-        "quotes": 9,
-        "replies": 46,
-        "retweets": 105,
-        "views": 28163
-      },
-      "url": "https://x.com/elonmusk/status/2106454043895964113",
-      "images": [
-        "https://pbs.twimg.com/media/HTuTkVqacAAu-UK.jpg?name=small"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HTuTkVqacAAu-UK.jpg?name=small",
-          "width": 3000,
-          "height": 2400
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 29,
   "page_size": 100,
-  "total": 3316,
+  "total": 3320,
   "total_pages": 34,
-  "updated_at_shanghai": "2026-12-05 23:17:55",
+  "updated_at_shanghai": "2026-12-05 23:28:41",
   "account": "elonmusk"
 }
