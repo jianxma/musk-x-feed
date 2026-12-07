@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2129973749931758026",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-07T16:18:09.000Z",
+      "created_at_shanghai": "2026-12-08 00:18:09",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @cb_doge",
+      "quote": {
+        "author": "cb_doge",
+        "name": "DogeDesigner",
+        "text": "ELON MUSK: The claim that DOGE cut off food money for kids in Africa is completely false.\n\n“People who are receiving waste and fraud wish to continue receiving it. And they get very upset if you stop sending them free money. … They’ll say like, well, Elon Musk cut off money for food for kids in Africa, which they’ve said many times. And I’m like, that is completely false.”",
+        "url": "https://x.com/cb_doge/status/2129892928319603004"
+      },
+      "retweet": {
+        "author": "cb_doge",
+        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
+        "created_at_shanghai": "2026-12-07 18:57:00",
+        "created_at_utc": "2026-12-07T10:57:00.000Z",
+        "id": "2129892928319603004",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2129888059261112320/img/lX11me2xRevYWRNq.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2129888059261112320/vid/avc1/1280x720/4eg8xycLjIdhzB6K.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2129888059261112320/pl/sfZCd3oysF4thoC-.m3u8?tag=29&v=2cf",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129888059261112320/img/lX11me2xRevYWRNq.jpg",
+            "width": 1280,
+            "height": 720,
+            "duration": 40.6
+          }
+        ],
+        "name": "DogeDesigner",
+        "text": "ELON MUSK: The claim that DOGE cut off food money for kids in Africa is completely false.\n\n“People who are receiving waste and fraud wish to continue receiving it. And they get very upset if you stop sending them free money. … They’ll say like, well, Elon Musk cut off money for food for kids in Africa, which they’ve said many times. And I’m like, that is completely false.”",
+        "url": "https://x.com/cb_doge/status/2129892928319603004",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 1061,
+        "retweets": 287,
+        "replies": 88,
+        "bookmarks": 47,
+        "quotes": 20,
+        "views": 82818
+      },
+      "url": "https://x.com/elonmusk/status/2129973749931758026",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2129888059261112320/img/lX11me2xRevYWRNq.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2129888059261112320/vid/avc1/1280x720/4eg8xycLjIdhzB6K.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2129888059261112320/pl/sfZCd3oysF4thoC-.m3u8?tag=29&v=2cf",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129888059261112320/img/lX11me2xRevYWRNq.jpg",
+          "width": 1280,
+          "height": 720,
+          "duration": 40.6
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2129959710019526757",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4409,45 +4479,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2129475483335115040",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-06T07:18:13.000Z",
-      "created_at_shanghai": "2026-12-06 15:18:13",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Try 𝕏 Money",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "𝕏 Money is now officially post-quantum ready, protecting users against the next generation of cybersecurity threats\n\nThe latest security upgrades include:\n\n• TLS 1.3 exclusively for browser connections, eliminating older TLS protocols\n\n• X25519MLKEM768 hybrid key exchange, combining conventional cryptography with quantum-resistant technology\n\n• P-384 certificates aligned with interim NSA cybersecurity guidance\n\n• Protection against “Harvest Now, Decrypt Later” attacks, where attackers collect encrypted data today to decrypt it in the future using quantum computers\n\nWhile building out its financial ecosystem, 𝕏 Money is already securing browser connections against the cybersecurity threats of tomorrow",
-        "url": "https://x.com/XFreeze/status/2129471081077719250"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 544,
-        "retweets": 71,
-        "replies": 230,
-        "bookmarks": 27,
-        "quotes": 15,
-        "views": 282713
-      },
-      "url": "https://x.com/elonmusk/status/2129475483335115040",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 3446,
+  "total": 3447,
   "total_pages": 35,
-  "updated_at_shanghai": "2026-12-07 23:31:08",
+  "updated_at_shanghai": "2026-12-08 00:23:29",
   "account": "elonmusk"
 }
