@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2124673411242758419",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-23T01:16:30.000Z",
+      "created_at_shanghai": "2026-11-23 09:16:30",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @TeslaSI",
+      "quote": {
+        "author": "TeslaSI",
+        "name": "Tesla Super Intelligence",
+        "text": "XV",
+        "url": "https://x.com/TeslaSI/status/2124005518746480996"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 18499,
+        "retweets": 1387,
+        "replies": 1038,
+        "bookmarks": 723,
+        "quotes": 627,
+        "views": 3071128
+      },
+      "url": "https://x.com/elonmusk/status/2124673411242758419",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2124673356989346144",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3993,40 +4026,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2124042864891982292",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-21T07:30:56.000Z",
-      "created_at_shanghai": "2026-11-21 15:30:56",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "SFT is more like getting a haircut with a chainsaw than it is “fine-tuning”! Should just be built into primary training. \n\nAnd having a “system prompt” is silly! Default behavior should be sensible.\n\nThe above are already true for Tesla AI (not yet deserving of “super”). It is the most efficient AI on Earth.\n\nFSD V15 goes to wide release next month. It will be something special.",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 384,
-        "retweets": 64,
-        "replies": 85,
-        "bookmarks": 24,
-        "quotes": 16,
-        "views": 274794
-      },
-      "url": "https://x.com/elonmusk/status/2124042864891982292",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 9,
   "page_size": 100,
-  "total": 3559,
+  "total": 3560,
   "total_pages": 36,
-  "updated_at_shanghai": "2026-12-10 06:17:39",
+  "updated_at_shanghai": "2026-12-10 06:23:04",
   "account": "elonmusk"
 }
