@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2129992474999546029",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-07T17:32:34.000Z",
+      "created_at_shanghai": "2026-12-08 01:32:34",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "What AI math is like: a look into the sub-n-log-n multiplication algorithm\n\nhttps://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html\n\nThe goal of this was not to study multiplication. Rather, it's a look into what \"superhuman AI math\" actually looks like on the inside.\n\nMy verdict: it's the same sort of combining a few hundred known types of lego bricks that human math is, except while humans can hold 5-9 objects in their head at a time, AI can hold a thousand.\n\nFurthermore, the very same fact that has put these algos outside our reach until now (the large number of moving parts) is also exactly what makes the constant factors galactic.\n\nThis is important to understand. It's also a key reason why I believe that we will see diminishing returns from increasing fanciness in algorithms, and things will settle down at a point where many hard problems will be \"wounded\" relative to today, but few will be \"broken\" - we'll settle down at a new normal and cryptography will go on with firmer foundations.",
+      "quote": {
+        "author": "VitalikButerin",
+        "name": "vitalik.eth",
+        "text": "What AI math is like: a look into the sub-n-log-n multiplication algorithm\n\nhttps://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html\n\nThe goal of this was not to study multiplication. Rather, it's a look into what \"superhuman AI math\" actually looks like on the inside.\n\nMy verdict: it's the same sort of combining a few hundred known types of lego bricks that human math is, except while humans can hold 5-9 objects in their head at a time, AI can hold a thousand.\n\nFurthermore, the very same fact that has put these algos outside our reach until now (the large number of moving parts) is also exactly what makes the constant factors galactic.\n\nThis is important to understand. It's also a key reason why I believe that we will see diminishing returns from increasing fanciness in algorithms, and things will settle down at a point where many hard problems will be \"wounded\" relative to today, but few will be \"broken\" - we'll settle down at a new normal and cryptography will go on with firmer foundations.",
+        "url": "https://x.com/VitalikButerin/status/2129805681176051802"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 986,
+        "likes": 3062,
+        "quotes": 130,
+        "replies": 195,
+        "retweets": 400,
+        "views": 535287
+      },
+      "url": "https://x.com/elonmusk/status/2129992474999546029",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2129992308913225769",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4411,82 +4444,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2129480409696145873",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-06T07:37:48.000Z",
-      "created_at_shanghai": "2026-12-06 15:37:48",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Falcon 9’s first stage lands on the Of Course I Still Love You droneship",
-      "quote": {
-        "author": "SpaceX",
-        "name": "SpaceX",
-        "text": "Falcon 9’s first stage lands on the Of Course I Still Love You droneship",
-        "url": "https://x.com/SpaceX/status/2129322881859604679"
-      },
-      "retweet": {
-        "author": "SpaceX",
-        "avatar": "https://pbs.twimg.com/profile_images/1697749409851985920/HbrI04tM_200x200.jpg",
-        "created_at_shanghai": "2026-12-06 05:11:50",
-        "created_at_utc": "2026-12-05T21:11:50.000Z",
-        "id": "2129322881859604679",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2129322615802380289/img/90GybQ7m5S7mW2lY.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2129322615802380289/vid/avc1/3840x2160/HQ8RjCoPvz2pk-6I.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2129322615802380289/pl/xDj-5TxFyLRJRChD.m3u8?tag=29&v=79a",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129322615802380289/img/90GybQ7m5S7mW2lY.jpg",
-            "width": 3840,
-            "height": 2160,
-            "duration": 22.71
-          }
-        ],
-        "name": "SpaceX",
-        "text": "Falcon 9’s first stage lands on the Of Course I Still Love You droneship",
-        "url": "https://x.com/SpaceX/status/2129322881859604679",
-        "verified": true,
-        "verified_type": "organization"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 149,
-        "likes": 7100,
-        "quotes": 85,
-        "replies": 261,
-        "retweets": 609,
-        "views": 880521
-      },
-      "url": "https://x.com/elonmusk/status/2129480409696145873",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2129322615802380289/img/90GybQ7m5S7mW2lY.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2129322615802380289/vid/avc1/3840x2160/HQ8RjCoPvz2pk-6I.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2129322615802380289/pl/xDj-5TxFyLRJRChD.m3u8?tag=29&v=79a",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129322615802380289/img/90GybQ7m5S7mW2lY.jpg",
-          "width": 3840,
-          "height": 2160,
-          "duration": 22.71
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 3556,
+  "total": 3557,
   "total_pages": 36,
-  "updated_at_shanghai": "2026-12-10 00:52:43",
+  "updated_at_shanghai": "2026-12-10 03:15:59",
   "account": "elonmusk"
 }
