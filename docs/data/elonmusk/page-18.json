@@ -1,6 +1,65 @@
 {
   "posts": [
     {
+      "id": "2116993181405606125",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-01T20:38:00.000Z",
+      "created_at_shanghai": "2026-11-02 04:38:00",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "@elonmusk",
+      "quote": null,
+      "retweet": {
+        "author": "KittyMidge",
+        "avatar": "https://pbs.twimg.com/profile_images/2104503516299509760/5kzcutY9_200x200.jpg",
+        "created_at_shanghai": "2026-11-02 04:35:43",
+        "created_at_utc": "2026-11-01T20:35:43.000Z",
+        "id": "2116992604466467181",
+        "images": [
+          "https://pbs.twimg.com/media/HWERjPpXwAAWHCK.jpg?name=small"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HWERjPpXwAAWHCK.jpg?name=small",
+            "width": 1080,
+            "height": 1042
+          }
+        ],
+        "name": "KittyKittyKitty",
+        "text": "@elonmusk",
+        "url": "https://x.com/KittyMidge/status/2116992604466467181",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "elonmusk",
+      "engagement": {
+        "bookmarks": 480,
+        "likes": 7762,
+        "quotes": 30,
+        "replies": 129,
+        "retweets": 458,
+        "views": 421923
+      },
+      "url": "https://x.com/elonmusk/status/2116993181405606125",
+      "images": [
+        "https://pbs.twimg.com/media/HWERjPpXwAAWHCK.jpg?name=small"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWERjPpXwAAWHCK.jpg?name=small",
+          "width": 1080,
+          "height": 1042
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2116991729660575998",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5233,71 +5292,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2116360100134965332",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-10-31T02:42:22.000Z",
-      "created_at_shanghai": "2026-10-31 10:42:22",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Voted in Texas for Paxton!",
-      "quote": null,
-      "retweet": {
-        "author": "gailalfaratx",
-        "avatar": "https://pbs.twimg.com/profile_images/2114915452761575424/qvaS6KDi_200x200.jpg",
-        "created_at_shanghai": "2026-10-31 06:21:01",
-        "created_at_utc": "2026-10-30T22:21:01.000Z",
-        "id": "2116294330638074103",
-        "images": [
-          "https://pbs.twimg.com/media/HV6Wef9WMAAQolH.jpg?name=small"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HV6Wef9WMAAQolH.jpg?name=small",
-            "width": 1080,
-            "height": 1440
-          }
-        ],
-        "name": "Gail Alfar",
-        "text": "Voted in Texas for Paxton!",
-        "url": "https://x.com/gailalfaratx/status/2116294330638074103",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 31,
-        "likes": 5135,
-        "quotes": 16,
-        "replies": 318,
-        "retweets": 399,
-        "views": 290513
-      },
-      "url": "https://x.com/elonmusk/status/2116360100134965332",
-      "images": [
-        "https://pbs.twimg.com/media/HV6Wef9WMAAQolH.jpg?name=small"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HV6Wef9WMAAQolH.jpg?name=small",
-          "width": 1080,
-          "height": 1440
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 18,
   "page_size": 100,
-  "total": 3571,
+  "total": 3572,
   "total_pages": 36,
-  "updated_at_shanghai": "2026-12-10 16:47:41",
+  "updated_at_shanghai": "2026-12-10 16:59:28",
   "account": "elonmusk"
 }
