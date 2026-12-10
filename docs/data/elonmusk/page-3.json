@@ -1,6 +1,109 @@
 {
   "posts": [
     {
+      "id": "2129719145511965159",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-06T23:26:27.000Z",
+      "created_at_shanghai": "2026-12-07 07:26:27",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Hugging Face CEO Clem Delangue on Nvidia acquiring his company amid investigations:\n\n@margbrennan: “Given the controversy, do you still trust Nvidia with your company?”\n\nDelangue: “Yeah, we do. I mean, for me, and I think a lot of people, this whole thing sounds kind of like a lot right now. It's almost like, you know, a smear campaign, character assassination…almost kind of like trial by headlines, not really based on facts.”",
+      "quote": {
+        "author": "FaceTheNation",
+        "name": "Face The Nation",
+        "text": "Hugging Face CEO Clem Delangue on Nvidia acquiring his company amid investigations:\n\n@margbrennan: “Given the controversy, do you still trust Nvidia with your company?”\n\nDelangue: “Yeah, we do. I mean, for me, and I think a lot of people, this whole thing sounds kind of like a lot right now. It's almost like, you know, a smear campaign, character assassination…almost kind of like trial by headlines, not really based on facts.”",
+        "url": "https://x.com/FaceTheNation/status/2129622815192105429"
+      },
+      "retweet": {
+        "author": "FaceTheNation",
+        "avatar": "https://pbs.twimg.com/profile_images/1591191757693280256/XAVM86-A_200x200.jpg",
+        "created_at_shanghai": "2026-12-07 01:03:40",
+        "created_at_utc": "2026-12-06T17:03:40.000Z",
+        "id": "2129622815192105429",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2129622776537313280/img/vnInN6ANCfX9KETN.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2129622776537313280/vid/avc1/1920x1080/tyRF3v1m2hya8qCq.mp4?tag=16",
+            "hls_url": "https://video.twimg.com/amplify_video/2129622776537313280/pl/Ah8tQEr6KuMuzW_R.m3u8?tag=16&v=08e",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129622776537313280/img/vnInN6ANCfX9KETN.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 72.605
+          }
+        ],
+        "name": "Face The Nation",
+        "text": "Hugging Face CEO Clem Delangue on Nvidia acquiring his company amid investigations:\n\n@margbrennan: “Given the controversy, do you still trust Nvidia with your company?”\n\nDelangue: “Yeah, we do. I mean, for me, and I think a lot of people, this whole thing sounds kind of like a lot right now. It's almost like, you know, a smear campaign, character assassination…almost kind of like trial by headlines, not really based on facts.”",
+        "url": "https://x.com/FaceTheNation/status/2129622815192105429",
+        "verified": true,
+        "verified_type": "organization"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 464,
+        "likes": 5515,
+        "quotes": 68,
+        "replies": 267,
+        "retweets": 839,
+        "views": 570431
+      },
+      "url": "https://x.com/elonmusk/status/2129719145511965159",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2129622776537313280/img/vnInN6ANCfX9KETN.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2129622776537313280/vid/avc1/1920x1080/tyRF3v1m2hya8qCq.mp4?tag=16",
+          "hls_url": "https://video.twimg.com/amplify_video/2129622776537313280/pl/Ah8tQEr6KuMuzW_R.m3u8?tag=16&v=08e",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2129622776537313280/img/vnInN6ANCfX9KETN.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 72.605
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2129718744012218491",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-06T23:24:51.000Z",
+      "created_at_shanghai": "2026-12-07 07:24:51",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "This is why rental prices for large, coherent GPU clusters with excellent networking are so valuable!\n\nThe prices we are being offered are eye-wateringly high. Feels almost wrong.",
+      "quote": {
+        "author": "GavinSBaker",
+        "name": "Gavin Baker",
+        "text": "Training spend is going to accelerate given these loss curves even if the cost of the final pretraining run asymptotes to zero.\n\nThe expense is not in the final run, it’s in all of the experimentation and ablation to get there. Experiments drive AI progress and experiments are compute intensive. RSI is going to amplify all of this by massively amplifying the number of experiments that labs can/should run.\n\nThe ROI on training is going up and spend is following.\n\nHence Elon seeing rental prices for large coherent GPU clusters increase rapidly.",
+        "url": "https://x.com/GavinSBaker/status/2129710296076026308"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 8297,
+        "retweets": 954,
+        "replies": 793,
+        "bookmarks": 1144,
+        "quotes": 196,
+        "views": 1442521
+      },
+      "url": "https://x.com/elonmusk/status/2129718744012218491",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2129706654359036267",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3970,80 +4073,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2129098363853496811",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-05T06:19:41.000Z",
-      "created_at_shanghai": "2026-12-05 14:19:41",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "\"When you see that in order to produce, you need to obtain permission from men who produce nothing... you may know that your society is doomed.” - Ayn Rand",
-      "quote": {
-        "author": "saranormous",
-        "name": "sarah guo",
-        "text": "\"When you see that in order to produce, you need to obtain permission from men who produce nothing... you may know that your society is doomed.” - Ayn Rand",
-        "url": "https://x.com/saranormous/status/2129056372822278547"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 177,
-        "likes": 1516,
-        "quotes": 28,
-        "replies": 73,
-        "retweets": 173,
-        "views": 49079
-      },
-      "url": "https://x.com/elonmusk/status/2129098363853496811",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2129073161304207585",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-05T04:39:32.000Z",
-      "created_at_shanghai": "2026-12-05 12:39:32",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "We’re proud to be TSMC Arizona’s first and largest customer and we’re thrilled to support their expansion as part of our $600 billion commitment to America. This year alone, this facility will produce over 100 million cutting-edge chips for Apple products.",
-      "quote": {
-        "author": "tim_cook",
-        "name": "Tim Cook",
-        "text": "We’re proud to be TSMC Arizona’s first and largest customer and we’re thrilled to support their expansion as part of our $600 billion commitment to America. This year alone, this facility will produce over 100 million cutting-edge chips for Apple products.",
-        "url": "https://x.com/tim_cook/status/2128956706797576596"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 451,
-        "likes": 10967,
-        "quotes": 73,
-        "replies": 262,
-        "retweets": 800,
-        "views": 372594
-      },
-      "url": "https://x.com/elonmusk/status/2129073161304207585",
-      "images": [
-        "https://pbs.twimg.com/media/HYuS1kjbIAAnaVg.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 3594,
+  "total": 3596,
   "total_pages": 36,
-  "updated_at_shanghai": "2026-12-11 07:03:16",
+  "updated_at_shanghai": "2026-12-11 07:10:11",
   "account": "elonmusk"
 }
