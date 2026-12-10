@@ -1,6 +1,130 @@
 {
   "posts": [
     {
+      "id": "2102412843635384508",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-09-22T15:00:57.000Z",
+      "created_at_shanghai": "2026-09-22 23:00:57",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 4.7 just outperformed GPT-6 Astra on professional work\n\nOn the same Artificial Analysis run:\n\n• GDPval-AA — Grok leads by +153 Elo\n• AA-Briefcase — Grok leads by +88 Elo\n\nGrok 4.7 is now ahead on both professional deliverables and multi-hour office work\n\nSpaceXAI is pushing Grok hard into real-world knowledge work",
+      "quote": null,
+      "retweet": {
+        "author": "XFreeze",
+        "avatar": "https://pbs.twimg.com/profile_images/1876785200010539008/2_HFJjq9_200x200.jpg",
+        "created_at_shanghai": "2026-09-22 14:07:56",
+        "created_at_utc": "2026-09-22T06:07:56.000Z",
+        "id": "2102278706651861345",
+        "images": [
+          "https://pbs.twimg.com/media/HSzKt_ra8AA-7ef.jpg?name=small"
+        ],
+        "name": "X Freeze",
+        "text": "Grok 4.7 just outperformed GPT-6 Astra on professional work\n\nOn the same Artificial Analysis run:\n\n• GDPval-AA — Grok leads by +153 Elo\n• AA-Briefcase — Grok leads by +88 Elo\n\nGrok 4.7 is now ahead on both professional deliverables and multi-hour office work\n\nSpaceXAI is pushing Grok hard into real-world knowledge work",
+        "url": "https://x.com/XFreeze/status/2102278706651861345",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 46,
+        "likes": 1108,
+        "quotes": 9,
+        "replies": 87,
+        "retweets": 173,
+        "views": 276244
+      },
+      "url": "https://x.com/elonmusk/status/2102412843635384508",
+      "images": [
+        "https://pbs.twimg.com/media/HSzKt_ra8AA-7ef.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2102412796042629466",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-09-22T15:00:46.000Z",
+      "created_at_shanghai": "2026-09-22 23:00:46",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "@XFreeze Not a big fan of benchmarking. \n\nI just took it out for a real life test. Asked it to build me a bash only, self contained agenda, based on some sparse text files with tasks. Finished in 45 minutes end to end. \n\nFull video and repo link\nhttps://youtu.be/HI0ea6urJMw\n\nSolid model.",
+      "quote": null,
+      "retweet": {
+        "author": "dragosroua",
+        "avatar": "https://pbs.twimg.com/profile_images/2100081100043567104/FmEt4Qd5_200x200.jpg",
+        "created_at_shanghai": "2026-09-22 18:07:41",
+        "created_at_utc": "2026-09-22T10:07:41.000Z",
+        "id": "2102339041341714509",
+        "images": [],
+        "name": "Dragos Roua",
+        "text": "@XFreeze Not a big fan of benchmarking. \n\nI just took it out for a real life test. Asked it to build me a bash only, self contained agenda, based on some sparse text files with tasks. Finished in 45 minutes end to end. \n\nFull video and repo link\nhttps://youtu.be/HI0ea6urJMw\n\nSolid model.",
+        "url": "https://x.com/dragosroua/status/2102339041341714509",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "XFreeze",
+      "engagement": {
+        "bookmarks": 47,
+        "likes": 592,
+        "quotes": 4,
+        "replies": 28,
+        "retweets": 83,
+        "views": 398267
+      },
+      "url": "https://x.com/elonmusk/status/2102412796042629466",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2102412363332805078",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-09-22T14:59:03.000Z",
+      "created_at_shanghai": "2026-09-22 22:59:03",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Grok 4.7 with our Build harness is a strong daily workhorse",
+      "quote": {
+        "author": "WR4NYGov",
+        "avatar": "https://pbs.twimg.com/profile_images/2094269019662798849/W_67we2g_200x200.jpg",
+        "created_at_shanghai": "2026-09-22 19:57:33",
+        "created_at_utc": "2026-09-22T11:57:33.000Z",
+        "id": "2102366688608149618",
+        "images": [],
+        "name": "Warren Redlich - Chasing Dreams 🇺🇸",
+        "text": "I’ve been building with Grok 4.7 extra high in Grok Build today for hours. It’s fantastic and my usage percent (Cursor Ultra) is barely moving. \n\nGetting so much done. \n\nWhile Build works on one thing, I discuss the next feature/change with my Grok Bot team and have Engineer Bot explain our conclusion so I can give that to Build. \n\nAt the start of the day I had 4.7 do a full code review in Cursor, then had Fable 5.1 review the review and it largely agreed with only a slight change in priorities.",
+        "url": "https://x.com/WR4NYGov/status/2102366688608149618",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 145,
+        "likes": 4452,
+        "quotes": 38,
+        "replies": 625,
+        "retweets": 648,
+        "views": 4065788
+      },
+      "url": "https://x.com/elonmusk/status/2102412363332805078",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2102408239774151050",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4312,8 +4436,8 @@
   ],
   "page": 36,
   "page_size": 100,
-  "total": 3587,
+  "total": 3590,
   "total_pages": 36,
-  "updated_at_shanghai": "2026-12-11 02:18:30",
+  "updated_at_shanghai": "2026-12-11 02:59:41",
   "account": "elonmusk"
 }
