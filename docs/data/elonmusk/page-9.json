@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2124877252412281142",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-23T14:46:29.000Z",
+      "created_at_shanghai": "2026-11-23 22:46:29",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Grok Bot can find you Black Friday deals",
+      "quote": {
+        "author": "nima_owji",
+        "name": "Nima Owji",
+        "text": "I created a Grok Bot template called “DEAL HUNTER” for BLACK FRIDAY!\n\nIt checks the internet for the best deals, every couple of hours, and notifies you when it finds something!\n\nIt takes a couple of seconds to set it up.\nAdd it from here: https://grok-bot.directory/bots/deal-hunter",
+        "url": "https://x.com/nima_owji/status/2124856242027831663"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1544,
+        "retweets": 186,
+        "replies": 372,
+        "bookmarks": 165,
+        "quotes": 23,
+        "views": 513562
+      },
+      "url": "https://x.com/elonmusk/status/2124877252412281142",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2124876058227007726",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4029,33 +4062,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2124069224855285835",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-21T09:15:41.000Z",
-      "created_at_shanghai": "2026-11-21 17:15:41",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "Grok Bot can do cool stuff on your home network:\n\n- Use @bot to optimize your wi-fi\n- Use @Tailscale in Grok Bot to access your media server",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2124069224855285835",
-      "images": [],
-      "media": [],
-      "enriched": false
     }
   ],
   "page": 9,
   "page_size": 100,
-  "total": 3569,
+  "total": 3570,
   "total_pages": 36,
-  "updated_at_shanghai": "2026-12-10 16:25:46",
+  "updated_at_shanghai": "2026-12-10 16:31:39",
   "account": "elonmusk"
 }
