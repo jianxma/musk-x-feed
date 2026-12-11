@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2129507934644396418",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-06T09:27:10.000Z",
+      "created_at_shanghai": "2026-12-06 17:27:10",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Colossus 2 will be ~double that number within ~30 days",
+      "quote": {
+        "author": "teslaownersSV",
+        "name": "Tesla Owners Silicon Valley",
+        "text": "Colossus 2 is the largest AI data center in the world.\n\n1,246 MW of IT power, ahead of Amazon's New Carlisle campus at 1,037 MW and OpenAI's Stargate Abilene at 824 MW.\n\nSource: Epoch AI\nhttps://epoch.ai/data/ai-data-centers/directory/colossus-2",
+        "url": "https://x.com/teslaownersSV/status/2129482666055434367"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 482,
+        "retweets": 82,
+        "replies": 145,
+        "bookmarks": 15,
+        "quotes": 14,
+        "views": 285635
+      },
+      "url": "https://x.com/elonmusk/status/2129507934644396418",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2129481968559825360",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3885,82 +3918,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2128956352936460702",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-04T20:55:23.000Z",
-      "created_at_shanghai": "2026-12-05 04:55:23",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "A few quality-of-life updates to Grok Bot.\n\nGrok Bot can now make calls from your own phone number.",
-      "quote": {
-        "author": "bot",
-        "name": "Grok Bot",
-        "text": "A few quality-of-life updates to Grok Bot.\n\nGrok Bot can now make calls from your own phone number.",
-        "url": "https://x.com/bot/status/2128928386970255681"
-      },
-      "retweet": {
-        "author": "bot",
-        "avatar": "https://pbs.twimg.com/profile_images/2087219239275069440/KW6C403V_200x200.jpg",
-        "created_at_shanghai": "2026-12-05 03:04:15",
-        "created_at_utc": "2026-12-04T19:04:15.000Z",
-        "id": "2128928386970255681",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2128911451700301824/img/-SzgFYQOz58vHFjR.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/1920x1080/rU5F4LdCK6Vg_IRG.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2128911451700301824/pl/3oeBOGFKFar88vYi.m3u8?tag=29&v=c74",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128911451700301824/img/-SzgFYQOz58vHFjR.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 23.966
-          }
-        ],
-        "name": "Grok Bot",
-        "text": "A few quality-of-life updates to Grok Bot.\n\nGrok Bot can now make calls from your own phone number.",
-        "url": "https://x.com/bot/status/2128928386970255681",
-        "verified": true,
-        "verified_type": "organization"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 1061,
-        "likes": 4201,
-        "quotes": 199,
-        "replies": 682,
-        "retweets": 247,
-        "views": 298026
-      },
-      "url": "https://x.com/elonmusk/status/2128956352936460702",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2128911451700301824/img/-SzgFYQOz58vHFjR.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2128911451700301824/vid/avc1/1920x1080/rU5F4LdCK6Vg_IRG.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2128911451700301824/pl/3oeBOGFKFar88vYi.m3u8?tag=29&v=c74",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128911451700301824/img/-SzgFYQOz58vHFjR.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 23.966
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 4,
   "page_size": 100,
-  "total": 3663,
+  "total": 3664,
   "total_pages": 37,
-  "updated_at_shanghai": "2026-12-12 03:27:10",
+  "updated_at_shanghai": "2026-12-12 03:47:36",
   "account": "elonmusk"
 }
