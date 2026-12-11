@@ -1,6 +1,109 @@
 {
   "posts": [
     {
+      "id": "2126396380079854034",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T19:22:58.000Z",
+      "created_at_shanghai": "2026-11-28 03:22:58",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "While white liberals in Boston officially recognize Thanksgiving as a “Day of Mourning,” I‘d like to take a moment to remember the Huron who were constantly displaced by the Iroquois. \n\nThe Apache who were displaced, enslaved, tortured, raped and scalped by the Comanche.  \n\nThe Pueblo, who were often enslaved as part of a wider slave trade run by the Navajo nations.  \n\nMaybe we can revisit the awful and inhumane wars between the Blackfoot and Cree nations? \n\nPerhaps we can make a statue to the inhumane treatment of captured Kiowa women and children at the hands of the Osage?  \n\nWill we forget the long running and inhumane conflicts between the Lakota alliances against the Cheyenne?  \n\nYou see, American history is far more complex than your white liberal professors taught you.\n\nAnd all those atrocities didn’t end until the white man came and conquered this land and colonized the fuck out of it. \n\nYOU’RE WELCOME. 🇺🇸 \n\nP.s. But sorry about the blankets. That was our bad.",
+      "quote": {
+        "author": "LuckyMcGee",
+        "name": "☘️𝕃𝕦𝕔𝕜𝕪 𝕄𝕔𝔾𝕖𝕖‎",
+        "text": "While white liberals in Boston officially recognize Thanksgiving as a “Day of Mourning,” I‘d like to take a moment to remember the Huron who were constantly displaced by the Iroquois. \n\nThe Apache who were displaced, enslaved, tortured, raped and scalped by the Comanche.  \n\nThe Pueblo, who were often enslaved as part of a wider slave trade run by the Navajo nations.  \n\nMaybe we can revisit the awful and inhumane wars between the Blackfoot and Cree nations? \n\nPerhaps we can make a statue to the inhumane treatment of captured Kiowa women and children at the hands of the Osage?  \n\nWill we forget the long running and inhumane conflicts between the Lakota alliances against the Cheyenne?  \n\nYou see, American history is far more complex than your white liberal professors taught you.\n\nAnd all those atrocities didn’t end until the white man came and conquered this land and colonized the fuck out of it. \n\nYOU’RE WELCOME. 🇺🇸 \n\nP.s. But sorry about the blankets. That was our bad.",
+        "url": "https://x.com/LuckyMcGee/status/2126148322838605889"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 2691,
+        "likes": 14520,
+        "quotes": 205,
+        "replies": 554,
+        "retweets": 3906,
+        "views": 394301
+      },
+      "url": "https://x.com/elonmusk/status/2126396380079854034",
+      "images": [
+        "https://pbs.twimg.com/media/HYGYoXGXAAA8YNB.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2126394040971301037",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T19:13:40.000Z",
+      "created_at_shanghai": "2026-11-28 03:13:40",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "15-year-olds in California are now forced to use a booster seat in a car unless they pass a test... but they can change their gender without parental consent.\n\nMake it make sense.",
+      "quote": {
+        "author": "libsoftiktok",
+        "name": "Libs of TikTok",
+        "text": "15-year-olds in California are now forced to use a booster seat in a car unless they pass a test... but they can change their gender without parental consent.\n\nMake it make sense.",
+        "url": "https://x.com/libsoftiktok/status/2126361405217509537"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 142,
+        "likes": 3489,
+        "quotes": 40,
+        "replies": 171,
+        "retweets": 813,
+        "views": 85351
+      },
+      "url": "https://x.com/elonmusk/status/2126394040971301037",
+      "images": [
+        "https://pbs.twimg.com/media/HYJaU2CXMAApHV8.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2126390700660920546",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T19:00:24.000Z",
+      "created_at_shanghai": "2026-11-28 03:00:24",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Grok Build upgrades",
+      "quote": {
+        "author": "XFreeze",
+        "name": "X Freeze",
+        "text": "Grok Build just got a solid upgrade for headless agents, MCP integrations, and remote terminal workflows\n\nHeadless sessions can now include images returned by MCP tools in streaming and JSON output, positional prompts automatically run headless when no interactive terminal is available, and local file links open directly from responses\n\nLong-running headless tasks also get better reliability, with a five-minute inactivity timeout that prevents sessions from hanging indefinitely. Image pasting now works through remote tmux and nested terminal wrappers, while session recovery and hook inspection are more dependable\n\nThere’s also a performance improvement that eliminates unnecessary directory watching when Grok only needs to track the current Git branch\n\nRelease Notes: v1.0.92\n\nFeatures:\n\n• Positional prompts without `-p` now run headless and print their reply when the process has no terminal for the TUI\n• MCP tool results that contain images now include those images in headless streaming and JSON output\n• Clickable `file://` links to local files now open the file the same way bare paths do\n\nBug Fixes:\n\n• Question cards in minimal mode now keep the first option visible instead of scrolling it off-screen\n• Headless runs (`grok -p`) now stop after 5 minutes of no model output instead of hanging indefinitely\n• Session resume errors now give the same helpful instruction on every route instead of suggesting the TUI picker\n• `grok inspect` now shows the hooks a headless run would actually load, with a note for those that still need folder trust\n• Image paste with `grok wrap` now works when Grok runs inside a remote tmux or through a second wrap\n\nPerformance:\n\n• Grok no longer watches every directory when only tracking the current Git branch",
+        "url": "https://x.com/XFreeze/status/2123959003084664952"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1241,
+        "retweets": 134,
+        "replies": 277,
+        "bookmarks": 66,
+        "quotes": 22,
+        "views": 435834
+      },
+      "url": "https://x.com/elonmusk/status/2126390700660920546",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2126390259995095203",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4072,111 +4175,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2125383859592479201",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T00:19:34.000Z",
-      "created_at_shanghai": "2026-11-25 08:19:34",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Starlink is now approved in 30 of 54 countries in Africa!",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "Starlink is rapidly expanding across Africa, and it has already reached more than half the continent\n\nWhat started in Nigeria in 2023 has now grown into a satellite internet network spanning West, East, Central and Southern Africa\n\nThe scale today:\n\n• 30 of Africa's 54 countries listed as having Starlink service\n• 15 more countries on the upcoming launch list\n• Expanding into remote regions where traditional broadband infrastructure is difficult and expensive to build\n\nAnd the impact goes far beyond connecting homes\n\nIn Zambia, Starlink has connected more than 600 healthcare facilities, helping medical workers access digital health systems, remote consultations and essential medical information\n\nIn Mozambique, over 300 schools have been connected, giving students and teachers access to online learning in rural communities\n\nAcross Africa, Starlink is helping connect:\n\n• Rural homes and underserved communities\n• Schools and healthcare facilities\n• Farms, businesses and remote industries\n• Emergency and disaster response teams\n• Government services in hard-to-reach regions\n\nFor decades, connecting remote communities meant building expensive infrastructure, laying cables and extending networks over enormous distances\n\nStarlink is changing that\n\nA village, school or hospital no longer has to wait years for fiber infrastructure to reach it before getting access to high-speed internet\n\nAll it needs is a Starlink terminal, power and a clear view of the sky\n\nThat's what makes satellite connectivity so important for Africa's future",
-        "url": "https://x.com/XFreeze/status/2125303227256320111"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 418,
-        "retweets": 57,
-        "replies": 99,
-        "bookmarks": 12,
-        "quotes": 9,
-        "views": 240268
-      },
-      "url": "https://x.com/elonmusk/status/2125383859592479201",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2125383610266157090",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T00:18:35.000Z",
-      "created_at_shanghai": "2026-11-25 08:18:35",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Don’t mess with 𝕏",
-      "quote": {
-        "author": "BurnhamDC",
-        "name": "James Burnham",
-        "text": "In September, @X sued people who abused Creator Revenue Sharing by operating a network of accounts to manipulate engagement.  The UK High Court has now entered a judgment against two of them.\n\nWe aren't kidding around.   Fraudsters worldwide: Do not mess with @X.",
-        "url": "https://x.com/BurnhamDC/status/2125292603331502105"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 671,
-        "retweets": 94,
-        "replies": 137,
-        "bookmarks": 28,
-        "quotes": 15,
-        "views": 240920
-      },
-      "url": "https://x.com/elonmusk/status/2125383610266157090",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2125381945672761599",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T00:11:58.000Z",
-      "created_at_shanghai": "2026-11-25 08:11:58",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "The news is accurate",
-      "quote": {
-        "author": "cb_doge",
-        "name": "DogeDesigner",
-        "text": "BREAKING: Austin’s city government confirms a $500,000 donation from Elon Musk’s foundation to help homeless young adults find homes.\n\n• The donation unlocks another $500,000 from the city, bringing the total to $1 MILLION.\n• It will help up to 100 young adults leaving foster care get housing and support.\n• The funding will work alongside housing vouchers offering up to three years of help with rent.",
-        "url": "https://x.com/cb_doge/status/2125274077090943157"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 2392,
-        "retweets": 282,
-        "replies": 413,
-        "bookmarks": 63,
-        "quotes": 24,
-        "views": 336198
-      },
-      "url": "https://x.com/elonmusk/status/2125381945672761599",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 8,
   "page_size": 100,
-  "total": 3603,
+  "total": 3606,
   "total_pages": 37,
-  "updated_at_shanghai": "2026-12-11 14:33:31",
+  "updated_at_shanghai": "2026-12-11 14:34:20",
   "account": "elonmusk"
 }
