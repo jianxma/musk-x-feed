@@ -1,6 +1,351 @@
 {
   "posts": [
     {
+      "id": "2120101380144992635",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-10T10:28:53.000Z",
+      "created_at_shanghai": "2026-11-10 18:28:53",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Elon Musk just revealed something huge about Grok's new SI training and inference infrastructure\n\nThe engineering behind Starlink is now helping power the development of Grok\n\nSpaceXSI has completely rewritten Grok's reinforcement learning and inference software from scratch, replacing JAX and SGLang with its own system built primarily in C, with a little C++\n\nAnd the most important part is where this engineering expertise comes from\n\nThe new stack is built on the incredible work of the engineers who created Starlink's incredibly complex satellite network\n\nElon explained:\n\n\"At SpaceX, we write our own headers and calculate our own time (includes leap seconds). Not many people will know what this means, but those that do will appreciate it.\"\n\nHere's why that's significant\n\nSpaceX engineers build and control critical parts of their software themselves, even down to the code interfaces and precise time calculations needed for satellite operations\n\nThis gives them much tighter control over how their systems operate, reducing unnecessary software dependencies and allowing them to optimize performance and reliability\n\nNow that same engineering philosophy is being applied to Grok",
+      "quote": {
+        "author": "elonmusk",
+        "avatar": "https://pbs.twimg.com/profile_images/2103567689515954176/aR-Kjpp4_200x200.jpg",
+        "created_at_shanghai": "2026-11-10 18:14:07",
+        "created_at_utc": "2026-11-10T10:14:07.000Z",
+        "id": "2120097663794483601",
+        "images": [],
+        "media": [],
+        "name": "Elon Musk",
+        "text": "At SpaceX, we write our own headers and calculate our own time (includes leap seconds). Not many people will know what this means, but those that do will appreciate it.\n\nThe new Grok AI/SI training and inference stack is derived from incredible of work done by amazing engineers to create Starlink.",
+        "url": "https://x.com/elonmusk/status/2120097663794483601",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": {
+        "author": "XFreeze",
+        "avatar": "https://pbs.twimg.com/profile_images/1876785200010539008/2_HFJjq9_200x200.jpg",
+        "created_at_shanghai": "2026-11-10 18:27:43",
+        "created_at_utc": "2026-11-10T10:27:43.000Z",
+        "id": "2120101086988222653",
+        "images": [],
+        "media": [],
+        "name": "X Freeze",
+        "text": "Elon Musk just revealed something huge about Grok's new SI training and inference infrastructure\n\nThe engineering behind Starlink is now helping power the development of Grok\n\nSpaceXSI has completely rewritten Grok's reinforcement learning and inference software from scratch, replacing JAX and SGLang with its own system built primarily in C, with a little C++\n\nAnd the most important part is where this engineering expertise comes from\n\nThe new stack is built on the incredible work of the engineers who created Starlink's incredibly complex satellite network\n\nElon explained:\n\n\"At SpaceX, we write our own headers and calculate our own time (includes leap seconds). Not many people will know what this means, but those that do will appreciate it.\"\n\nHere's why that's significant\n\nSpaceX engineers build and control critical parts of their software themselves, even down to the code interfaces and precise time calculations needed for satellite operations\n\nThis gives them much tighter control over how their systems operate, reducing unnecessary software dependencies and allowing them to optimize performance and reliability\n\nNow that same engineering philosophy is being applied to Grok",
+        "url": "https://x.com/XFreeze/status/2120101086988222653",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 27,
+        "likes": 242,
+        "quotes": 3,
+        "replies": 35,
+        "retweets": 50,
+        "views": 30110
+      },
+      "url": "https://x.com/elonmusk/status/2120101380144992635",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2120090806765932705",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-10T09:46:52.000Z",
+      "created_at_shanghai": "2026-11-10 17:46:52",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Taking the Shinkansen and all I can think about is how do we not have this between SF and LA...\n\n if only you knew how great things could be if we voted out the Decels",
+      "quote": null,
+      "retweet": {
+        "author": "beffjezos",
+        "avatar": "https://pbs.twimg.com/profile_images/2104068258311901184/vmbQ61I3_200x200.jpg",
+        "created_at_shanghai": "2026-11-10 09:50:09",
+        "created_at_utc": "2026-11-10T01:50:09.000Z",
+        "id": "2119970837302292728",
+        "images": [],
+        "media": [],
+        "name": "Beff (e/acc)",
+        "text": "Taking the Shinkansen and all I can think about is how do we not have this between SF and LA...\n\n if only you knew how great things could be if we voted out the Decels",
+        "url": "https://x.com/beffjezos/status/2119970837302292728",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 14,
+        "likes": 282,
+        "quotes": 0,
+        "replies": 40,
+        "retweets": 29,
+        "views": 25936
+      },
+      "url": "https://x.com/elonmusk/status/2120090806765932705",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2120082348398256182",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-10T09:13:15.000Z",
+      "created_at_shanghai": "2026-11-10 17:13:15",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "In February 2004 Elon Musk wrote the check that put Tesla Motors on the road: $6.5 million of a $7.5 million Series A, plus the chairman's seat.\n\nHe led the next round in February 2005. He co-led the $40 million round in May 2006 that brought in Larry Page and Sergey Brin. That August he published The Secret Tesla Motors Master Plan on the company blog, a sports car to pay for an affordable car, and so on down to the mass market. He pushed for the Roadster's carbon fiber body. By January 2009, Bloomberg reported, he had put $70 million of his own money into the company.\n\nCNBC still wrote this on September 10, 2018: \"Though Musk didn't found Tesla, his DNA is very much a part of the company.\"\n\nRead the very next sentence of the same article: \"He was one of its original investors and chairman of the board in 2004 before becoming CEO in 2008.\"\n\nOriginal investor. Chairman in 2004. CNBC typed both facts and still filed him under \"didn't found.\"\n\nThat question had been settled nine years earlier, in court and in writing. In 2009 Martin Eberhard sued, and one of the things he asked a San Mateo County judge for was a declaration that he and Marc Tarpenning were the only two founders. In July the judge struck that request. In September the case was settled and Tesla named five co-founders: Eberhard, Tarpenning, Elon Musk, JB Straubel and Ian Wright.\n\nEberhard's own statement that day: \"As a co-founder of the company, Elon's contributions to Tesla have been extraordinary.\"\n\nThe man who went to court over the title called Elon Musk a co-founder in his own words. A business network still decided it knew better.\n\nElon Musk has told his side too. In April 2022 he wrote that the Tesla he walked into was \"a shell corp\" with \"literally nothing but a biz plan to commercialize AC Propulsion's Tzero car, which was introduced to me by JB Straubel, *not* Eberhard.\" Then: \"If filing a shell corp constitutes 'founding a company', then I'd be the only founder of PayPal, since I filed the original incorporation docs for http://X.com (later renamed PayPal), but that's not what founding means.\"\n\nAnd the line that says the most: \"I put in all I had, whereas Eberhard, who was worth over $10M at the time, refused to invest a penny to help Tesla.\"\n\nSo why slip a false founder line into a 2018 piece? Look at the headline it sat under: \"Musk's defiant, rebel CEO persona is putting his company and its investors at risk, say management experts.\" The article argued Tesla needed \"someone to help keep Musk in line.\" Shrink his role at the birth of the company and it gets much easier to argue he is replaceable at the top of it. Legacy media has been running that play on Elon Musk for years.\n\nTesla closed at $19.03 a share, split-adjusted, the day that story ran. On November 9, 2026 it closed at $378.05. The investors CNBC's experts were so worried about made nearly twenty times their money by keeping him exactly where he was.",
+      "quote": null,
+      "retweet": {
+        "author": "TheCaptainEli",
+        "avatar": "https://pbs.twimg.com/profile_images/1997753138426613760/EZDpm91Z_200x200.jpg",
+        "created_at_shanghai": "2026-11-10 16:34:28",
+        "created_at_utc": "2026-11-10T08:34:28.000Z",
+        "id": "2120072587883560986",
+        "images": [],
+        "media": [],
+        "name": "Captain Eli",
+        "text": "In February 2004 Elon Musk wrote the check that put Tesla Motors on the road: $6.5 million of a $7.5 million Series A, plus the chairman's seat.\n\nHe led the next round in February 2005. He co-led the $40 million round in May 2006 that brought in Larry Page and Sergey Brin. That August he published The Secret Tesla Motors Master Plan on the company blog, a sports car to pay for an affordable car, and so on down to the mass market. He pushed for the Roadster's carbon fiber body. By January 2009, Bloomberg reported, he had put $70 million of his own money into the company.\n\nCNBC still wrote this on September 10, 2018: \"Though Musk didn't found Tesla, his DNA is very much a part of the company.\"\n\nRead the very next sentence of the same article: \"He was one of its original investors and chairman of the board in 2004 before becoming CEO in 2008.\"\n\nOriginal investor. Chairman in 2004. CNBC typed both facts and still filed him under \"didn't found.\"\n\nThat question had been settled nine years earlier, in court and in writing. In 2009 Martin Eberhard sued, and one of the things he asked a San Mateo County judge for was a declaration that he and Marc Tarpenning were the only two founders. In July the judge struck that request. In September the case was settled and Tesla named five co-founders: Eberhard, Tarpenning, Elon Musk, JB Straubel and Ian Wright.\n\nEberhard's own statement that day: \"As a co-founder of the company, Elon's contributions to Tesla have been extraordinary.\"\n\nThe man who went to court over the title called Elon Musk a co-founder in his own words. A business network still decided it knew better.\n\nElon Musk has told his side too. In April 2022 he wrote that the Tesla he walked into was \"a shell corp\" with \"literally nothing but a biz plan to commercialize AC Propulsion's Tzero car, which was introduced to me by JB Straubel, *not* Eberhard.\" Then: \"If filing a shell corp constitutes 'founding a company', then I'd be the only founder of PayPal, since I filed the original incorporation docs for http://X.com (later renamed PayPal), but that's not what founding means.\"\n\nAnd the line that says the most: \"I put in all I had, whereas Eberhard, who was worth over $10M at the time, refused to invest a penny to help Tesla.\"\n\nSo why slip a false founder line into a 2018 piece? Look at the headline it sat under: \"Musk's defiant, rebel CEO persona is putting his company and its investors at risk, say management experts.\" The article argued Tesla needed \"someone to help keep Musk in line.\" Shrink his role at the birth of the company and it gets much easier to argue he is replaceable at the top of it. Legacy media has been running that play on Elon Musk for years.\n\nTesla closed at $19.03 a share, split-adjusted, the day that story ran. On November 9, 2026 it closed at $378.05. The investors CNBC's experts were so worried about made nearly twenty times their money by keeping him exactly where he was.",
+        "url": "https://x.com/TheCaptainEli/status/2120072587883560986",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 29,
+        "likes": 308,
+        "quotes": 3,
+        "replies": 37,
+        "retweets": 57,
+        "views": 43187
+      },
+      "url": "https://x.com/elonmusk/status/2120082348398256182",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2119996001490768028",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-10T03:30:09.000Z",
+      "created_at_shanghai": "2026-11-10 11:30:09",
+      "type": "转发",
+      "type_label": "转发",
+      "text": ".@MegynKelly on the absolute double standard in the Russell Brand sentencing: “If you needed any further proof that this is a political WITCH HUNT against Russell Brand, the judge just gave it to us.”\n\nDownload:\nhttps://podcasts.apple.com/us/podcast/themegyn-kelly-show/id1532976305",
+      "quote": null,
+      "retweet": {
+        "author": "MegynKellyShow",
+        "avatar": "https://pbs.twimg.com/profile_images/2001732915177123841/4gaUBN4b_200x200.jpg",
+        "created_at_shanghai": "2026-11-10 05:27:16",
+        "created_at_utc": "2026-11-09T21:27:16.000Z",
+        "id": "2119904682269429965",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2119904404505567232/img/hg_qynBCe9aaP3-v.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2119904404505567232/vid/avc1/1920x1080/BvAxiSdEtiBtDxb8.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119904404505567232/img/hg_qynBCe9aaP3-v.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 708.941
+          }
+        ],
+        "name": "The Megyn Kelly Show",
+        "text": ".@MegynKelly on the absolute double standard in the Russell Brand sentencing: “If you needed any further proof that this is a political WITCH HUNT against Russell Brand, the judge just gave it to us.”\n\nDownload:\nhttps://podcasts.apple.com/us/podcast/themegyn-kelly-show/id1532976305",
+        "url": "https://x.com/MegynKellyShow/status/2119904682269429965",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 801,
+        "likes": 3889,
+        "quotes": 79,
+        "replies": 755,
+        "retweets": 763,
+        "views": 204254
+      },
+      "url": "https://x.com/elonmusk/status/2119996001490768028",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2119904404505567232/img/hg_qynBCe9aaP3-v.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2119904404505567232/vid/avc1/1920x1080/BvAxiSdEtiBtDxb8.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119904404505567232/img/hg_qynBCe9aaP3-v.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 708.941
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2119993726898774521",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-10T03:21:06.000Z",
+      "created_at_shanghai": "2026-11-10 11:21:06",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "JUST IN: Memphis Mayor reveals SpaceX data center taxes more than doubled to $54 million, after $25 million last year made it Shelby County’s second largest taxpayer\n\nPaul Young was asked about Elon Musk’s claim that data centers have Memphis booming:\n\nQ: “Recently, just speaking on the revenues the data centers are creating for Memphis. Elon Musk recently tweeted that Memphis is 'booming' because of the data centers. He said that hotels and restaurants are full and called, tax revenue in Memphis tremendous right now. Do you just have any thoughts on that?”\n\nYOUNG: “Well, we’ve talked a lot about the financial aspects of the project. I think that as we talk about data centers in our city, we want to talk about it in a balanced way. Of course there’s an economic side. We want to make sure that we are articulating what protections and guardrails we’re putting in place for the environmental sides that, people are concerned about, the quality of life, noise, traffic, all of those aspects.\"\n\n\"But, there there is tax revenue. I think this year it was $54,000,000 in taxes that have been generated. And I know last year when they generated about $25,000,000 in tax revenue, it was the second largest tax paying property in Shelby County. I don’t know where $54,000,000 puts it, but it is significant taxes.\"\n\n\"And so as we look at, the tax revenue, we also wanna look at how do we ensure that there are proper protections. That’s what this ninety day executive order has been about, and, it’s the conversation that we’ll continue to have with the community.”",
+      "quote": {
+        "author": "firesidealpha",
+        "avatar": "https://pbs.twimg.com/profile_images/2066254089756061697/MGnZGljz_200x200.jpg",
+        "created_at_shanghai": "2026-11-07 00:11:12",
+        "created_at_utc": "2026-11-06T16:11:12.000Z",
+        "id": "2118737977824395524",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2118736205609340928/img/KWeruYCF6AbYAMdV.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2118736205609340928/vid/avc1/360x640/kOYzqVDBLgaiawu1.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2118736205609340928/img/KWeruYCF6AbYAMdV.jpg",
+            "width": 360,
+            "height": 640,
+            "duration": 81.399
+          }
+        ],
+        "name": "Fireside Alpha",
+        "text": "SpaceX’s Arizona data center, per a county supervisor: “We could be reducing property taxes across the board in Cochise County, the entire county, by 20%”\n\nFrank Antenori, whose district includes the site, brought up the county’s tax math during a live Q&A:\n\n“Here’s just something to just chew on. Arizona has an expenditure limit requirement that is placed on counties. If we exceed that expenditure, we have to rebate back to the taxpayers a certain amount.”\n\n“So, if we’re receiving revenue in from SpaceX, by law, we have to offset that to the taxpayers. We have the potential to reduce, based on the projected revenue they’re creating, as much as 20%.”\n\n“Let me just say it again. We could be reducing property taxes across the board in Cochise County, the entire county, by 20% to offset for the revenue here, because we can’t spend all that money. So, we have to give that money back to the taxpayers. The law says we have to.”\n\n“So, you could see a potential significant impact to local property taxes. What that is, I don’t know. We’re going to have to do the math on it. But the law, if we have this large increase in property tax revenue, we have to balance those rates. So that will reduce dramatically the property tax burden of every resident in the county.”\n\n“The construction sales tax, which also is the TPT, the transaction privilege tax, the retail tax, and the jail excise tax. So that will be part of the construction tax. We could literally use that money to pay the jail off in 2 to 3 years, as opposed to the 13 to 20 years.”\n\n“So this could be a revenue to eliminate the half-cent sales tax in 2 to 3 years. We can get rid of that half-cent sales tax.”",
+        "url": "https://x.com/firesidealpha/status/2118737977824395524",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": {
+        "author": "firesidealpha",
+        "avatar": "https://pbs.twimg.com/profile_images/2066254089756061697/MGnZGljz_200x200.jpg",
+        "created_at_shanghai": "2026-11-10 07:27:23",
+        "created_at_utc": "2026-11-09T23:27:23.000Z",
+        "id": "2119934910723174807",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2119934554492542976/img/9ldlYgR8qXbshstK.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2119934554492542976/vid/avc1/1920x1080/3ixO-p_yoDqCscZc.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119934554492542976/img/9ldlYgR8qXbshstK.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 84.117
+          }
+        ],
+        "name": "Fireside Alpha",
+        "text": "JUST IN: Memphis Mayor reveals SpaceX data center taxes more than doubled to $54 million, after $25 million last year made it Shelby County’s second largest taxpayer\n\nPaul Young was asked about Elon Musk’s claim that data centers have Memphis booming:\n\nQ: “Recently, just speaking on the revenues the data centers are creating for Memphis. Elon Musk recently tweeted that Memphis is 'booming' because of the data centers. He said that hotels and restaurants are full and called, tax revenue in Memphis tremendous right now. Do you just have any thoughts on that?”\n\nYOUNG: “Well, we’ve talked a lot about the financial aspects of the project. I think that as we talk about data centers in our city, we want to talk about it in a balanced way. Of course there’s an economic side. We want to make sure that we are articulating what protections and guardrails we’re putting in place for the environmental sides that, people are concerned about, the quality of life, noise, traffic, all of those aspects.\"\n\n\"But, there there is tax revenue. I think this year it was $54,000,000 in taxes that have been generated. And I know last year when they generated about $25,000,000 in tax revenue, it was the second largest tax paying property in Shelby County. I don’t know where $54,000,000 puts it, but it is significant taxes.\"\n\n\"And so as we look at, the tax revenue, we also wanna look at how do we ensure that there are proper protections. That’s what this ninety day executive order has been about, and, it’s the conversation that we’ll continue to have with the community.”",
+        "url": "https://x.com/firesidealpha/status/2119934910723174807",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 219,
+        "likes": 1250,
+        "quotes": 24,
+        "replies": 93,
+        "retweets": 189,
+        "views": 256942
+      },
+      "url": "https://x.com/elonmusk/status/2119993726898774521",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2119934554492542976/img/9ldlYgR8qXbshstK.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2119934554492542976/vid/avc1/1920x1080/3ixO-p_yoDqCscZc.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119934554492542976/img/9ldlYgR8qXbshstK.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 84.117
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2119992481156829218",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-10T03:16:09.000Z",
+      "created_at_shanghai": "2026-11-10 11:16:09",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "The Germans are learning what mass immigration really means.\n\n\"Wir schaffen das\"",
+      "quote": null,
+      "retweet": {
+        "author": "ricwe123",
+        "avatar": "https://pbs.twimg.com/profile_images/1519737260253622273/uMkvn0h3_200x200.jpg",
+        "created_at_shanghai": "2026-11-09 23:01:05",
+        "created_at_utc": "2026-11-09T15:01:05.000Z",
+        "id": "2119807494776078407",
+        "images": [
+          "https://pbs.twimg.com/media/HWsRrenWEAAvBhY.jpg?name=small"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HWsRrenWEAAvBhY.jpg?name=small",
+            "width": 1271,
+            "height": 1404
+          }
+        ],
+        "name": "Richard",
+        "text": "The Germans are learning what mass immigration really means.\n\n\"Wir schaffen das\"",
+        "url": "https://x.com/ricwe123/status/2119807494776078407",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 162,
+        "likes": 4454,
+        "quotes": 34,
+        "replies": 183,
+        "retweets": 938,
+        "views": 99126
+      },
+      "url": "https://x.com/elonmusk/status/2119992481156829218",
+      "images": [
+        "https://pbs.twimg.com/media/HWsRrenWEAAvBhY.jpg?name=small"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HWsRrenWEAAvBhY.jpg?name=small",
+          "width": 1271,
+          "height": 1404
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2119991850820051347",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4997,322 +5342,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2119131060806074732",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-07T18:13:11.000Z",
-      "created_at_shanghai": "2026-11-08 02:13:11",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Starlink saves lives",
-      "quote": {
-        "author": "cb_doge",
-        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
-        "created_at_shanghai": "2026-11-08 01:37:39",
-        "created_at_utc": "2026-11-07T17:37:39.000Z",
-        "id": "2119122121112879277",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2119122097763192833/img/c4HqhzmbVQRUTGNn.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2119122097763192833/vid/avc1/720x720/vqjQwsc2S7bqJrg_.mp4?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119122097763192833/img/c4HqhzmbVQRUTGNn.jpg",
-            "width": 720,
-            "height": 720,
-            "duration": 10.133
-          }
-        ],
-        "name": "DogeDesigner",
-        "text": "BREAKING: Earthquake-hit village in Indonesia receives @Starlink to help restore communications\n\nThe equipment arrived after an Indonesian lawmaker visited Tado village. Starlink can help families get back online, check on loved ones and find out where to get aid. ♥️",
-        "url": "https://x.com/cb_doge/status/2119122121112879277",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 4,
-        "likes": 224,
-        "quotes": 1,
-        "replies": 44,
-        "retweets": 39,
-        "views": 245253
-      },
-      "url": "https://x.com/elonmusk/status/2119131060806074732",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2119130949434888330",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-07T18:12:44.000Z",
-      "created_at_shanghai": "2026-11-08 02:12:44",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "The Tesla Cybertruck order backlog is currently far more than we can make before dismantling the line for Cybercab expansion around June/July next year. \n\nWe will add an extra shift to try to get all orders done in time.",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 24,
-        "likes": 551,
-        "quotes": 9,
-        "replies": 112,
-        "retweets": 70,
-        "views": 257097
-      },
-      "url": "https://x.com/elonmusk/status/2119130949434888330",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2119130109479162295",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-07T18:09:24.000Z",
-      "created_at_shanghai": "2026-11-08 02:09:24",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "SpaceX has outlined five contingency landing options for Starship Flight 15 as it prepares for the ship’s first tower-catch attempt at Starbase\n\nThis visualization shows how the mission can change course if the vehicle or tower does not meet the conditions required for a safe return:\n\n1. Indian Ocean — after ascent\nIf the orbital insertion burn is skipped, Starship remains on its suborbital trajectory and reenters over a predetermined area of the Indian Ocean\n\n2. North of Hawaii — early in the mission\nIf the flight needs to end shortly after reaching orbit, Starship returns to a designated area of the Pacific north of Hawaii\n\n3. Off Chile — mid-mission\nA separate return opportunity allows Starship to land in the eastern Pacific, far off the coast of Chile\n\n4. Gulf offshore — catch contingency\nIf the tower catch is called off before final approach, Starship has an offshore landing option in the Gulf instead of proceeding with the catch\n\n5. North of Hawaii — late in the mission\nIf the planned deorbit burn is skipped, Starship completes another orbit before returning to the Pacific north of Hawaii\n\nThe objective is to bring Starship home. The flight plan builds in alternatives throughout the journey, with continuous vehicle-health checks determining when to proceed\n\nAn ambitious mission, backed by carefully planned options from ascent to final approach",
-      "quote": null,
-      "retweet": {
-        "author": "XFreeze",
-        "avatar": "https://pbs.twimg.com/profile_images/1876785200010539008/2_HFJjq9_200x200.jpg",
-        "created_at_shanghai": "2026-11-08 01:42:26",
-        "created_at_utc": "2026-11-07T17:42:26.000Z",
-        "id": "2119123323225612354",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2119122688006569984/img/HlaqSrhiS0sYlBge.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2119122688006569984/vid/avc1/1920x1080/sc03GKOHX7soq3z0.mp4?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119122688006569984/img/HlaqSrhiS0sYlBge.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 54
-          }
-        ],
-        "name": "X Freeze",
-        "text": "SpaceX has outlined five contingency landing options for Starship Flight 15 as it prepares for the ship’s first tower-catch attempt at Starbase\n\nThis visualization shows how the mission can change course if the vehicle or tower does not meet the conditions required for a safe return:\n\n1. Indian Ocean — after ascent\nIf the orbital insertion burn is skipped, Starship remains on its suborbital trajectory and reenters over a predetermined area of the Indian Ocean\n\n2. North of Hawaii — early in the mission\nIf the flight needs to end shortly after reaching orbit, Starship returns to a designated area of the Pacific north of Hawaii\n\n3. Off Chile — mid-mission\nA separate return opportunity allows Starship to land in the eastern Pacific, far off the coast of Chile\n\n4. Gulf offshore — catch contingency\nIf the tower catch is called off before final approach, Starship has an offshore landing option in the Gulf instead of proceeding with the catch\n\n5. North of Hawaii — late in the mission\nIf the planned deorbit burn is skipped, Starship completes another orbit before returning to the Pacific north of Hawaii\n\nThe objective is to bring Starship home. The flight plan builds in alternatives throughout the journey, with continuous vehicle-health checks determining when to proceed\n\nAn ambitious mission, backed by carefully planned options from ascent to final approach",
-        "url": "https://x.com/XFreeze/status/2119123323225612354",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 21,
-        "likes": 290,
-        "quotes": 5,
-        "replies": 22,
-        "retweets": 49,
-        "views": 30877
-      },
-      "url": "https://x.com/elonmusk/status/2119130109479162295",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2119122688006569984/img/HlaqSrhiS0sYlBge.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2119122688006569984/vid/avc1/1920x1080/sc03GKOHX7soq3z0.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119122688006569984/img/HlaqSrhiS0sYlBge.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 54
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2119126049288028408",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-07T17:53:16.000Z",
-      "created_at_shanghai": "2026-11-08 01:53:16",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "The most important thing for the Senate to do is to stay in session EVERY DAY until the Democrats take over. Every judge and nominee confirmed, every priority done. \n\nJobs, affordability, accountability. NO DAYS OFF!",
-      "quote": null,
-      "retweet": {
-        "author": "SenRickScott",
-        "avatar": "https://pbs.twimg.com/profile_images/1082776530235916289/KVIfkvwW_200x200.jpg",
-        "created_at_shanghai": "2026-11-08 01:37:19",
-        "created_at_utc": "2026-11-07T17:37:19.000Z",
-        "id": "2119122035880431703",
-        "images": [
-          "https://pbs.twimg.com/media/HWiiOR2WIAAWACq.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2119121990900400128/vid/avc1/1280x720/X-pPq84yAOXALrEi.mp4?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/media/HWiiOR2WIAAWACq.jpg",
-            "width": 1280,
-            "height": 720,
-            "duration": 37.638
-          }
-        ],
-        "name": "Rick Scott",
-        "text": "The most important thing for the Senate to do is to stay in session EVERY DAY until the Democrats take over. Every judge and nominee confirmed, every priority done. \n\nJobs, affordability, accountability. NO DAYS OFF!",
-        "url": "https://x.com/SenRickScott/status/2119122035880431703",
-        "verified": true,
-        "verified_type": "government"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 23,
-        "likes": 1402,
-        "quotes": 38,
-        "replies": 248,
-        "retweets": 257,
-        "views": 91103
-      },
-      "url": "https://x.com/elonmusk/status/2119126049288028408",
-      "images": [
-        "https://pbs.twimg.com/media/HWiiOR2WIAAWACq.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2119121990900400128/vid/avc1/1280x720/X-pPq84yAOXALrEi.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/media/HWiiOR2WIAAWACq.jpg",
-          "width": 1280,
-          "height": 720,
-          "duration": 37.638
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2119117494992478449",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-07T17:19:16.000Z",
-      "created_at_shanghai": "2026-11-08 01:19:16",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "True",
-      "quote": {
-        "author": "alandail",
-        "avatar": "https://pbs.twimg.com/profile_images/1286650045115367425/rjw7l33Q_200x200.jpg",
-        "created_at_shanghai": "2026-11-07 21:58:51",
-        "created_at_utc": "2026-11-07T13:58:51.000Z",
-        "id": "2119067057643819026",
-        "images": [],
-        "media": [],
-        "name": "Alan Dail",
-        "text": "@peterrhague @elonmusk Not only that, Tesla open sources their patents. Competitors are free to copy them.",
-        "url": "https://x.com/alandail/status/2119067057643819026",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 33,
-        "likes": 848,
-        "quotes": 10,
-        "replies": 225,
-        "retweets": 119,
-        "views": 364251
-      },
-      "url": "https://x.com/elonmusk/status/2119117494992478449",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2119116991596208520",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-07T17:17:16.000Z",
-      "created_at_shanghai": "2026-11-08 01:17:16",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "SpaceX has just released a new blog about Starship's upcoming 15th flight planned for Nov 13 with more info about what to expect, the significance of this flight, and their approach to safety:\n\n\"Starship is preparing to take a major step towards full reusability: bringing the Starship upper stage back to the launch site for a catch by the tower at Starbase.\n\nTo return Starship to Starbase, the spacecraft must now fly a safe trajectory that will take it over inhabited areas in northern Mexico and southern Texas to reach its launch site for catch. Like previous flight testing and the first successful mission to orbit, Starship’s flight profile for this ambitious mission is being designed with opportunities to safely end the mission early if necessary and will follow strict criteria before committing to the final phases of flight.\n\nOUR APPROACH TO A SAFE RETURN:\nOn Flight 15, Starship will initially launch to a passively safe suborbital trajectory. This is the same flight profile used on Starship’s first orbital mission and ensures that any issues encountered during ascent or shortly thereafter will result in Starship reentering over a cleared area of the Indian Ocean.\n\nAfter this initial ascent, flight controllers will assess the health of Starship’s systems before giving a “go” or “no-go” for orbit. If “go”, Starship will then perform an orbital insertion burn with a single Raptor sea-level engine, increasing its speed and achieving orbit around Earth.\n\nOnce on orbit, Starship will deploy its payload of Starlink V3 satellites. Three of these satellites have been modified to acquire imagery of Starship’s heatshield. This method of analyzing Starship’s heatshield has been tested on previous flights and is one of several data sources to help inform Starship’s readiness to return to the launch site on Flight 15.\n\nAfter deploying its payload, Starship will then coast in orbit for another ~21 hours until its orbit aligns with Starbase for a return. During this multi-hour orbital coast, flight controllers will continuously perform manual and automated checks of Starship systems which, similar to the first orbital flight, will be intentionally conservative. They include Raptor engine health, loss of power or communications, the health of the flight computers and navigation sensors, the structural integrity of the propellant tanks and feedlines, the ability to hold tank pressure, and Starship’s ability to control its attitude.\n\nDuring this prolonged coast phase, flight control teams have several options to end the mission early and return Starship to precleared areas of the Pacific Ocean if needed. These locations include early- and late-mission splashdown options around Hawaii and a mid-mission splashdown opportunity several hundred kilometers off the coast of Chile. These precleared areas, which were also used during Flight 14, provide a safe place to land Starship if any conditions arise that may preclude the ability to perform a safe reentry.\n\nWHAT SHIP CATCH WILL LOOK (AND SOUND) LIKE:\nFlight controllers will only permit Starship to return to Starbase if the vehicle’s status meets our internally developed, and FAA-approved, conditions for a return to launch site and catch.\n\nIf these requirements are met, Starship will perform a deorbit burn with a single Raptor 3 engine. This deorbit burn will alter Starship’s path to place the vehicle on a course to reenter Earth’s atmosphere at a specific point over the Pacific Ocean, thousands of kilometers uprange from Starbase.\n\nDuring reentry, Starship can alter its flight path by moving its four control flaps. This will permit Starship to maintain a safe and known trajectory while guiding itself with high precision control toward Starbase. This control will also allow Starship to carry out a series of small turns in its trajectory to intentionally fly over sparsely populated areas of northern Mexico and southern Texas.\n\nAs Starship approaches Starbase from the west, the vehicle will weave its way around the major cities in the Rio Grande Valley, passing to the north of South Padre Island and out over the Gulf of America as it makes its final turn south towards Starbase. This banking maneuver has been demonstrated several times on previous Starship flight tests.\n\nDuring this phase, residents of Cameron County and those in the nearby area may hear one or more sonic booms as Starship approaches the launch site. A sonic boom is a brief, thunder-like noise a person on the ground hears when an aircraft or other vehicle in the area flies faster than the speed of sound. The sonic boom does not present a health risk and what people experience will depend on weather and other conditions.\n\nAs Starship arrives over Starbase, it will perform the final bellyflop maneuver down towards the tower at Pad 2. This bellyflop was proven during a series of high-altitude test hops and during numerous suborbital flight tests. Shortly before reaching the tower, Starship will ignite its three sea-level Raptor engines and flip itself vertical while stowing its flaps. After the flip is complete, Starship will down-select to two Raptor engines and maneuver between the tower's mechanical arms, before down-selecting to a single engine as it comes to a near hover. The arms will close rapidly to catch Starship on its two catch fittings just below the forward flaps. Once Starship registers contact with the tower arms, it will shut down its final Raptor engine.\n\nDuring reentry, flight controllers will have several options to end the reentry early and safely by intentionally tumbling Starship to ensure that it breaks up in the atmosphere before reaching land. There is also a late-reentry option to send Starship into the Gulf of America if any of its systems or the tower itself encounter an issue after reentry that would preclude a safe catch at Starbase.\n\nTHE HOLY GRAIL OF ROCKETRY:\nRecovering an entire orbital launch system has never been done, and Starship has always been designed change that. This full recovery is often referred to as the Holy Grail of rocketry as it enables full and rapid reuse of a rocket – opening the door to airplane-like cadence where a vehicle flies again rapidly.\n\nReaching this milestone with Starship will allow SpaceX to unlock the true capability of Starship and will enable future missions to establish a permanent human presence on the Moon, expand the worldwide Starlink network, launch our Starmind supercompute constellation, extend the light of consciousness to the stars, and make life multiplanetary.\"\n\nVideo below of the what flight 15's mission profile is:",
-      "quote": null,
-      "retweet": {
-        "author": "SawyerMerritt",
-        "avatar": "https://pbs.twimg.com/profile_images/1837744842715082752/xH9vYixL_200x200.jpg",
-        "created_at_shanghai": "2026-11-08 00:01:16",
-        "created_at_utc": "2026-11-07T16:01:16.000Z",
-        "id": "2119097866123624773",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2119097035643047936/img/wmblobWCkiv3IZwv.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2119097035643047936/vid/avc1/1302x722/XFojjXstZIiZgDN1.mp4?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119097035643047936/img/wmblobWCkiv3IZwv.jpg",
-            "width": 1302,
-            "height": 722,
-            "duration": 63.353
-          }
-        ],
-        "name": "Sawyer Merritt",
-        "text": "SpaceX has just released a new blog about Starship's upcoming 15th flight planned for Nov 13 with more info about what to expect, the significance of this flight, and their approach to safety:\n\n\"Starship is preparing to take a major step towards full reusability: bringing the Starship upper stage back to the launch site for a catch by the tower at Starbase.\n\nTo return Starship to Starbase, the spacecraft must now fly a safe trajectory that will take it over inhabited areas in northern Mexico and southern Texas to reach its launch site for catch. Like previous flight testing and the first successful mission to orbit, Starship’s flight profile for this ambitious mission is being designed with opportunities to safely end the mission early if necessary and will follow strict criteria before committing to the final phases of flight.\n\nOUR APPROACH TO A SAFE RETURN:\nOn Flight 15, Starship will initially launch to a passively safe suborbital trajectory. This is the same flight profile used on Starship’s first orbital mission and ensures that any issues encountered during ascent or shortly thereafter will result in Starship reentering over a cleared area of the Indian Ocean.\n\nAfter this initial ascent, flight controllers will assess the health of Starship’s systems before giving a “go” or “no-go” for orbit. If “go”, Starship will then perform an orbital insertion burn with a single Raptor sea-level engine, increasing its speed and achieving orbit around Earth.\n\nOnce on orbit, Starship will deploy its payload of Starlink V3 satellites. Three of these satellites have been modified to acquire imagery of Starship’s heatshield. This method of analyzing Starship’s heatshield has been tested on previous flights and is one of several data sources to help inform Starship’s readiness to return to the launch site on Flight 15.\n\nAfter deploying its payload, Starship will then coast in orbit for another ~21 hours until its orbit aligns with Starbase for a return. During this multi-hour orbital coast, flight controllers will continuously perform manual and automated checks of Starship systems which, similar to the first orbital flight, will be intentionally conservative. They include Raptor engine health, loss of power or communications, the health of the flight computers and navigation sensors, the structural integrity of the propellant tanks and feedlines, the ability to hold tank pressure, and Starship’s ability to control its attitude.\n\nDuring this prolonged coast phase, flight control teams have several options to end the mission early and return Starship to precleared areas of the Pacific Ocean if needed. These locations include early- and late-mission splashdown options around Hawaii and a mid-mission splashdown opportunity several hundred kilometers off the coast of Chile. These precleared areas, which were also used during Flight 14, provide a safe place to land Starship if any conditions arise that may preclude the ability to perform a safe reentry.\n\nWHAT SHIP CATCH WILL LOOK (AND SOUND) LIKE:\nFlight controllers will only permit Starship to return to Starbase if the vehicle’s status meets our internally developed, and FAA-approved, conditions for a return to launch site and catch.\n\nIf these requirements are met, Starship will perform a deorbit burn with a single Raptor 3 engine. This deorbit burn will alter Starship’s path to place the vehicle on a course to reenter Earth’s atmosphere at a specific point over the Pacific Ocean, thousands of kilometers uprange from Starbase.\n\nDuring reentry, Starship can alter its flight path by moving its four control flaps. This will permit Starship to maintain a safe and known trajectory while guiding itself with high precision control toward Starbase. This control will also allow Starship to carry out a series of small turns in its trajectory to intentionally fly over sparsely populated areas of northern Mexico and southern Texas.\n\nAs Starship approaches Starbase from the west, the vehicle will weave its way around the major cities in the Rio Grande Valley, passing to the north of South Padre Island and out over the Gulf of America as it makes its final turn south towards Starbase. This banking maneuver has been demonstrated several times on previous Starship flight tests.\n\nDuring this phase, residents of Cameron County and those in the nearby area may hear one or more sonic booms as Starship approaches the launch site. A sonic boom is a brief, thunder-like noise a person on the ground hears when an aircraft or other vehicle in the area flies faster than the speed of sound. The sonic boom does not present a health risk and what people experience will depend on weather and other conditions.\n\nAs Starship arrives over Starbase, it will perform the final bellyflop maneuver down towards the tower at Pad 2. This bellyflop was proven during a series of high-altitude test hops and during numerous suborbital flight tests. Shortly before reaching the tower, Starship will ignite its three sea-level Raptor engines and flip itself vertical while stowing its flaps. After the flip is complete, Starship will down-select to two Raptor engines and maneuver between the tower's mechanical arms, before down-selecting to a single engine as it comes to a near hover. The arms will close rapidly to catch Starship on its two catch fittings just below the forward flaps. Once Starship registers contact with the tower arms, it will shut down its final Raptor engine.\n\nDuring reentry, flight controllers will have several options to end the reentry early and safely by intentionally tumbling Starship to ensure that it breaks up in the atmosphere before reaching land. There is also a late-reentry option to send Starship into the Gulf of America if any of its systems or the tower itself encounter an issue after reentry that would preclude a safe catch at Starbase.\n\nTHE HOLY GRAIL OF ROCKETRY:\nRecovering an entire orbital launch system has never been done, and Starship has always been designed change that. This full recovery is often referred to as the Holy Grail of rocketry as it enables full and rapid reuse of a rocket – opening the door to airplane-like cadence where a vehicle flies again rapidly.\n\nReaching this milestone with Starship will allow SpaceX to unlock the true capability of Starship and will enable future missions to establish a permanent human presence on the Moon, expand the worldwide Starlink network, launch our Starmind supercompute constellation, extend the light of consciousness to the stars, and make life multiplanetary.\"\n\nVideo below of the what flight 15's mission profile is:",
-        "url": "https://x.com/SawyerMerritt/status/2119097866123624773",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 122,
-        "likes": 901,
-        "quotes": 9,
-        "replies": 43,
-        "retweets": 102,
-        "views": 74431
-      },
-      "url": "https://x.com/elonmusk/status/2119116991596208520",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2119097035643047936/img/wmblobWCkiv3IZwv.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2119097035643047936/vid/avc1/1302x722/XFojjXstZIiZgDN1.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2119097035643047936/img/wmblobWCkiv3IZwv.jpg",
-          "width": 1302,
-          "height": 722,
-          "duration": 63.353
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 15,
   "page_size": 100,
-  "total": 3609,
+  "total": 3615,
   "total_pages": 37,
-  "updated_at_shanghai": "2026-12-11 14:39:03",
+  "updated_at_shanghai": "2026-12-11 15:45:19",
   "account": "elonmusk"
 }
