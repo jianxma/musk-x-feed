@@ -1,6 +1,104 @@
 {
   "posts": [
     {
+      "id": "2131467023230353736",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-11T19:11:53.000Z",
+      "created_at_shanghai": "2026-12-12 03:11:53",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "@cb_doge 😂",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 166,
+        "retweets": 11,
+        "replies": 48,
+        "bookmarks": 4,
+        "quotes": 2,
+        "views": 14545
+      },
+      "url": "https://x.com/elonmusk/status/2131467023230353736",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2131467009263108334",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-11T19:11:50.000Z",
+      "created_at_shanghai": "2026-12-12 03:11:50",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @cb_doge",
+      "quote": {
+        "author": "cb_doge",
+        "name": "DogeDesigner",
+        "text": "Trust me, this man is who they are afraid of.",
+        "url": "https://x.com/cb_doge/status/2131337800993972478"
+      },
+      "retweet": {
+        "author": "cb_doge",
+        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
+        "created_at_shanghai": "2026-12-11 18:38:24",
+        "created_at_utc": "2026-12-11T10:38:24.000Z",
+        "id": "2131337800993972478",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2131337787890917376/img/LYW475noD5VB8F4n.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2131337787890917376/vid/avc1/720x720/Dv_3UUKQoaIqYeGd.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2131337787890917376/pl/F16xEaZfwkflieIF.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131337787890917376/img/LYW475noD5VB8F4n.jpg",
+            "width": 720,
+            "height": 720,
+            "duration": 3.575
+          }
+        ],
+        "name": "DogeDesigner",
+        "text": "Trust me, this man is who they are afraid of.",
+        "url": "https://x.com/cb_doge/status/2131337800993972478",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 1006,
+        "retweets": 151,
+        "replies": 129,
+        "bookmarks": 51,
+        "quotes": 24,
+        "views": 53036
+      },
+      "url": "https://x.com/elonmusk/status/2131467009263108334",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131337787890917376/img/LYW475noD5VB8F4n.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131337787890917376/vid/avc1/720x720/Dv_3UUKQoaIqYeGd.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2131337787890917376/pl/F16xEaZfwkflieIF.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131337787890917376/img/LYW475noD5VB8F4n.jpg",
+          "width": 720,
+          "height": 720,
+          "duration": 3.575
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2131450831811588247",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3758,81 +3856,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2130932695723311325",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-10T07:48:40.000Z",
-      "created_at_shanghai": "2026-12-10 15:48:40",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "BREAKING: The Cochise County Planning and Zoning Commission has just voted and approved @SpaceX’s proposed $50+ billion, 6 GW data center in Arizona.\n\nThis marks a major milestone for what would become the largest AI compute facility in the world:\n\n• 6 GW of compute infrastructure\n• 9 supercomputing buildings\n• $3.6B in grid upgrades funded by SpaceX at no cost to cooperative members.\n• 24 GWh of battery storage to improve grid stability and reliability.\n• Additional solar energy to reduce strain on the local grid.\n• Up to 5,500 construction workers\n• 1,000 permanent jobs\n• Up to $103M annually in new property tax revenue\n• 10-40% lower electricity bills projected for local SSVEC residential customers.\n• Up to $250M in one-time county sales tax revenue.\n• Up to $460M annually in additional benefits for Arizona electric cooperative members.\n• Closed-loop water system, with no new wells and zero ongoing industrial water consumption projected.\n• Reduced noise and light pollution through noise mitigation and dark-sky protections.\n• Support for local schools, infrastructure, businesses, and essential services.\n• Aquifer and wildlife protection, including conservation initiatives.\n\nSpaceX still needs to secure additional permits and regulatory approvals before construction can begin, but the company is targeting 2027 to begin Phase 1 construction and tonight's approval is the first big hurdle  to starting that.",
-      "quote": {
-        "author": "SawyerMerritt",
-        "name": "Sawyer Merritt",
-        "text": "BREAKING: The Cochise County Planning and Zoning Commission has just voted and approved @SpaceX’s proposed $50+ billion, 6 GW data center in Arizona.\n\nThis marks a major milestone for what would become the largest AI compute facility in the world:\n\n• 6 GW of compute infrastructure\n• 9 supercomputing buildings\n• $3.6B in grid upgrades funded by SpaceX at no cost to cooperative members.\n• 24 GWh of battery storage to improve grid stability and reliability.\n• Additional solar energy to reduce strain on the local grid.\n• Up to 5,500 construction workers\n• 1,000 permanent jobs\n• Up to $103M annually in new property tax revenue\n• 10-40% lower electricity bills projected for local SSVEC residential customers.\n• Up to $250M in one-time county sales tax revenue.\n• Up to $460M annually in additional benefits for Arizona electric cooperative members.\n• Closed-loop water system, with no new wells and zero ongoing industrial water consumption projected.\n• Reduced noise and light pollution through noise mitigation and dark-sky protections.\n• Support for local schools, infrastructure, businesses, and essential services.\n• Aquifer and wildlife protection, including conservation initiatives.\n\nSpaceX still needs to secure additional permits and regulatory approvals before construction can begin, but the company is targeting 2027 to begin Phase 1 construction and tonight's approval is the first big hurdle  to starting that.",
-        "url": "https://x.com/SawyerMerritt/status/2130914671821525109"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 85,
-        "likes": 1255,
-        "quotes": 31,
-        "replies": 109,
-        "retweets": 160,
-        "views": 46818
-      },
-      "url": "https://x.com/elonmusk/status/2130932695723311325",
-      "images": [
-        "https://pbs.twimg.com/media/HZKHNcjXAAAOJTd.jpg?name=small",
-        "https://pbs.twimg.com/media/HZKHONVW0AA-X7x.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2130788938759757941",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-09T22:17:25.000Z",
-      "created_at_shanghai": "2026-12-10 06:17:25",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Wow. Watch this doc on Elon’s Neuralink work and compare it to Commie Madani’s tax the rich struggle session…",
-      "quote": {
-        "author": "spencerpratt",
-        "name": "Spencer Pratt",
-        "text": "Wow. Watch this doc on Elon’s Neuralink work and compare it to Commie Madani’s tax the rich struggle session…",
-        "url": "https://x.com/spencerpratt/status/2130710464740864211"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 165,
-        "likes": 1542,
-        "quotes": 3,
-        "replies": 36,
-        "retweets": 325,
-        "views": 54374
-      },
-      "url": "https://x.com/elonmusk/status/2130788938759757941",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 3659,
+  "total": 3661,
   "total_pages": 37,
-  "updated_at_shanghai": "2026-12-12 02:14:44",
+  "updated_at_shanghai": "2026-12-12 03:14:39",
   "account": "elonmusk"
 }
