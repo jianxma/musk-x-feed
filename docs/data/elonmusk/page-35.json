@@ -1,6 +1,69 @@
 {
   "posts": [
     {
+      "id": "2104715560734838855",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-09-28T23:31:08.000Z",
+      "created_at_shanghai": "2026-09-29 07:31:08",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 4.7 is now on Amazon Bedrock",
+      "quote": null,
+      "retweet": {
+        "author": "SpaceXAI",
+        "avatar": "https://pbs.twimg.com/profile_images/2074224934159876096/aelorWHq_200x200.jpg",
+        "created_at_shanghai": "2026-09-29 07:10:53",
+        "created_at_utc": "2026-09-28T23:10:53.000Z",
+        "id": "2104710467512058027",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2104710247701270528/img/OalW3xOGeRtf4xSm.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2104710247701270528/vid/avc1/2400x1260/2RcQYXqRchHNsU-q.mp4?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2104710247701270528/img/OalW3xOGeRtf4xSm.jpg",
+            "width": 2400,
+            "height": 1260,
+            "duration": 19.233
+          }
+        ],
+        "name": "SpaceXAI",
+        "text": "Grok 4.7 is now on Amazon Bedrock",
+        "url": "https://x.com/SpaceXAI/status/2104710467512058027",
+        "verified": true,
+        "verified_type": "organization"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 20,
+        "likes": 489,
+        "quotes": 9,
+        "replies": 56,
+        "retweets": 65,
+        "views": 51165
+      },
+      "url": "https://x.com/elonmusk/status/2104715560734838855",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2104710247701270528/img/OalW3xOGeRtf4xSm.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2104710247701270528/vid/avc1/2400x1260/2RcQYXqRchHNsU-q.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2104710247701270528/img/OalW3xOGeRtf4xSm.jpg",
+          "width": 2400,
+          "height": 1260,
+          "duration": 19.233
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2104715520759271702",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -6000,40 +6063,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2103590779385954434",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-09-25T21:01:39.000Z",
-      "created_at_shanghai": "2026-09-26 05:01:39",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "So beautiful",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "elonmusk",
-      "engagement": {
-        "bookmarks": 4,
-        "likes": 220,
-        "quotes": 1,
-        "replies": 50,
-        "retweets": 6,
-        "views": 27006
-      },
-      "url": "https://x.com/elonmusk/status/2103590779385954434",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 35,
   "page_size": 100,
-  "total": 3672,
+  "total": 3673,
   "total_pages": 37,
-  "updated_at_shanghai": "2026-12-12 04:23:55",
+  "updated_at_shanghai": "2026-12-12 04:27:59",
   "account": "elonmusk"
 }
