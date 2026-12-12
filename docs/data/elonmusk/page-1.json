@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2131572162364678625",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-12T02:09:40.000Z",
+      "created_at_shanghai": "2026-12-12 10:09:40",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @RGVaerialphotos",
+      "quote": {
+        "author": "RGVaerialphotos",
+        "name": "RGV Aerial Photography",
+        "text": "Booster 23 Static Fire!",
+        "url": "https://x.com/RGVaerialphotos/status/2131501605635965157"
+      },
+      "retweet": {
+        "author": "RGVaerialphotos",
+        "avatar": "https://pbs.twimg.com/profile_images/2019953617743097856/PJqBBhpU_200x200.jpg",
+        "created_at_shanghai": "2026-12-12 05:29:18",
+        "created_at_utc": "2026-12-11T21:29:18.000Z",
+        "id": "2131501605635965157",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2131501544738529280/img/ZFGoFYaIWaDl_OEH.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2131501544738529280/vid/avc1/2330x1290/PgVgNGVY5cD_3pEl.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2131501544738529280/pl/qJmfu__hAPrdYBTU.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131501544738529280/img/ZFGoFYaIWaDl_OEH.jpg",
+            "width": 2330,
+            "height": 1290,
+            "duration": 25.135
+          }
+        ],
+        "name": "RGV Aerial Photography",
+        "text": "Booster 23 Static Fire!",
+        "url": "https://x.com/RGVaerialphotos/status/2131501605635965157",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 1142,
+        "retweets": 70,
+        "replies": 23,
+        "bookmarks": 29,
+        "quotes": 4,
+        "views": 25782
+      },
+      "url": "https://x.com/elonmusk/status/2131572162364678625",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131501544738529280/img/ZFGoFYaIWaDl_OEH.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131501544738529280/vid/avc1/2330x1290/PgVgNGVY5cD_3pEl.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2131501544738529280/pl/qJmfu__hAPrdYBTU.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131501544738529280/img/ZFGoFYaIWaDl_OEH.jpg",
+          "width": 2330,
+          "height": 1290,
+          "duration": 25.135
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2131571267430240451",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3933,45 +4003,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2131275144165474310",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-11T06:29:26.000Z",
-      "created_at_shanghai": "2026-12-11 14:29:26",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.\n1. abc (over number fields, uniform, optimal to first order, Szpiro, …)\n2. effective Roth (subspace, …)\n3. effective Mordell (Shafarevich, …)\n4. Vojta (Bombieri-Lang, …)\n5. effective Zilber-Pink for all mixed Shimura varieties\n6. a plausible candidate notion of absolute shtuki\n7. a new proof of erh, artin, dedekind (i’ve a line towards rh for motives which i believe has worked for E/\\Q, like with artin i expect automorphy via a particular converse theorem and continuing over the line)\n8. [lots of corollaries further afield, e.g. Skolem decidability etc.]\n\nthe key thing searched for and eventually found was the right definition, at which point everything was ready. in number theory we all felt some such thing must be behind the scenes somewhere, but i think it’s reasonable to say it’s quite sci-fi to actually have in hand. personally it feels like finally being able to meet the integers for the first time. certainly i think next year people will have fun revisiting all definitions and flying through the theory building! (I’ve been careful about contamination e.g. I don’t know the work but with things like 6. and perhaps a number of others I am certain Scholze and collaborators were there first!)\n\nthe first hard-fought proof of grh i expect to teach us lots, but i think this one will be the one of the two that lasts, and certainly when i give talks im hoping to use this one, if i can fit stuff. (it’s also via stepanov, yes i love it, more weil-like ideas aren’t quite there yet)\n\nwith respect to advances of this type in number theory, it’s a lot. clearly we’ve taken our time since last month ignoring rumour-and-then-repro potential, but it’ll be out soon. for now i’ve got http://alpo.ge/statements_only.tar.gz (less than last time but some garbage still in there, i am sorry, yes this is driving me fully crazy).",
-      "quote": {
-        "author": "__alpoge__",
-        "name": "levent",
-        "text": "a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude.\n1. abc (over number fields, uniform, optimal to first order, Szpiro, …)\n2. effective Roth (subspace, …)\n3. effective Mordell (Shafarevich, …)\n4. Vojta (Bombieri-Lang, …)\n5. effective Zilber-Pink for all mixed Shimura varieties\n6. a plausible candidate notion of absolute shtuki\n7. a new proof of erh, artin, dedekind (i’ve a line towards rh for motives which i believe has worked for E/\\Q, like with artin i expect automorphy via a particular converse theorem and continuing over the line)\n8. [lots of corollaries further afield, e.g. Skolem decidability etc.]\n\nthe key thing searched for and eventually found was the right definition, at which point everything was ready. in number theory we all felt some such thing must be behind the scenes somewhere, but i think it’s reasonable to say it’s quite sci-fi to actually have in hand. personally it feels like finally being able to meet the integers for the first time. certainly i think next year people will have fun revisiting all definitions and flying through the theory building! (I’ve been careful about contamination e.g. I don’t know the work but with things like 6. and perhaps a number of others I am certain Scholze and collaborators were there first!)\n\nthe first hard-fought proof of grh i expect to teach us lots, but i think this one will be the one of the two that lasts, and certainly when i give talks im hoping to use this one, if i can fit stuff. (it’s also via stepanov, yes i love it, more weil-like ideas aren’t quite there yet)\n\nwith respect to advances of this type in number theory, it’s a lot. clearly we’ve taken our time since last month ignoring rumour-and-then-repro potential, but it’ll be out soon. for now i’ve got http://alpo.ge/statements_only.tar.gz (less than last time but some garbage still in there, i am sorry, yes this is driving me fully crazy).",
-        "url": "https://x.com/__alpoge__/status/2130080183470411888"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 10102,
-        "likes": 31159,
-        "quotes": 2749,
-        "replies": 1955,
-        "retweets": 4104,
-        "views": 9735165
-      },
-      "url": "https://x.com/elonmusk/status/2131275144165474310",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 3702,
+  "total": 3703,
   "total_pages": 38,
-  "updated_at_shanghai": "2026-12-12 10:08:17",
+  "updated_at_shanghai": "2026-12-12 10:12:10",
   "account": "elonmusk"
 }
