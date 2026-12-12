@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2125262848159006858",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-24T15:55:56.000Z",
+      "created_at_shanghai": "2026-11-24 23:55:56",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @SpaceX",
+      "quote": {
+        "author": "SpaceX",
+        "name": "SpaceX",
+        "text": "Watch Falcon 9 launch the USSF-266 mission from pad 4E in California https://x.com/i/broadcasts/2JQXBjLyYOQrpX",
+        "url": "https://x.com/SpaceX/status/2125257116449648858"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 12088,
+        "retweets": 1589,
+        "replies": 613,
+        "bookmarks": 752,
+        "quotes": 157,
+        "views": 792949
+      },
+      "url": "https://x.com/elonmusk/status/2125262848159006858",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2125253316917739534",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4128,45 +4161,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2124294755316310346",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-22T00:11:51.000Z",
-      "created_at_shanghai": "2026-11-22 08:11:51",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Tesla FSD V15 is a banger release!\n\nCompletely new architecture that deserves being called “super” intelligence, as it drives better than human intelligence.",
-      "quote": {
-        "author": "TeslaSI",
-        "name": "Tesla Super Intelligence",
-        "text": "Full release notes below\n\n– – –  \n\nv15 upgrades every part of the end-to-end driving network. Includes:\n\nUpgraded vision encoder shared between FSD, Robotaxi, and Optimus, which is trained on millions of internet videos for improved generalization and data efficiency, improving the critical intervention rate by 25x.\n\nIntroduced Tesla Reality View, replacing all of the explicit model signals into a single end-to-end visualization using less total compute.\n\nImproved navigation by using an end-to-end learned model based on route preference data from the fleet.\n\nImproved parking location selection by using personalized parking history, and the map will now display multiple parking options at your destination.\n\nImproved driver monitoring by increasing vision-based attention monitoring availability with hats and sunglasses and decreasing strictness in higher speed driver profiles.\n\nImproved detection of road signs, small animals, road debris, and chains.\n\nImproved detection of potholes, road details, and avoidance of deep standing water.\n\nImproved speed handling for each driver profile, school zones and speed limits, and inclement weather.  \n\nImproved Autoshift functionality by unifying with FSD-based gear predictions.",
-        "url": "https://x.com/TeslaSI/status/2124229673056113100"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 977,
-        "retweets": 141,
-        "replies": 231,
-        "bookmarks": 46,
-        "quotes": 26,
-        "views": 272941
-      },
-      "url": "https://x.com/elonmusk/status/2124294755316310346",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 10,
   "page_size": 100,
-  "total": 3697,
+  "total": 3698,
   "total_pages": 37,
-  "updated_at_shanghai": "2026-12-12 09:42:03",
+  "updated_at_shanghai": "2026-12-12 09:43:21",
   "account": "elonmusk"
 }
