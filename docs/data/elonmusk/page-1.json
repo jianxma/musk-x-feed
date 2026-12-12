@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "2131584203816919455",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-12T02:57:31.000Z",
+      "created_at_shanghai": "2026-12-12 10:57:31",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@StephenFleming ❤️",
+      "quote": {
+        "author": "StephenFleming",
+        "name": "Stephen Fleming",
+        "text": "As I’ve posted here before: Elon was absolutely right on lidar/sensor-fusion, and I was absolutely wrong. Smart guy…",
+        "url": "https://x.com/StephenFleming/status/2131529932576874515"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 158,
+        "retweets": 9,
+        "replies": 29,
+        "bookmarks": 2,
+        "quotes": 2,
+        "views": 13762
+      },
+      "url": "https://x.com/elonmusk/status/2131584203816919455",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2131584186163068975",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-12T02:57:27.000Z",
+      "created_at_shanghai": "2026-12-12 10:57:27",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "As I’ve posted here before: Elon was absolutely right on lidar/sensor-fusion, and I was absolutely wrong. Smart guy…",
+      "quote": {
+        "author": "StephenFleming",
+        "name": "Stephen Fleming",
+        "text": "As I’ve posted here before: Elon was absolutely right on lidar/sensor-fusion, and I was absolutely wrong. Smart guy…",
+        "url": "https://x.com/StephenFleming/status/2131529932576874515",
+        "nested_quote": {
+          "author": "brivael",
+          "name": "Brivael Le Pogam",
+          "text": "What fascinates me watching this is the story of lidar.\n\nFor years, Elon was almost alone defending a crazy idea: you can build a self-driving car with cameras only.\n\nThe whole industry laughed at him.\n\nWhat he understood very early is scaling laws.\n\nLidar is just one more modality to train your model on.\n\nCameras give you images, so video. Lidar gives you a 3D representation of the scene. That's two modalities.\n\nA lot of average engineers looked at that and thought: \"More information = easier. With 3D, the car knows more.\"\n\nWrong.\n\nTwo modalities make the model much harder to train. You have to fuse them, align them, and decide which one to trust when they disagree.\n\nEvery extra sensor also makes each car more expensive. That means fewer cars on the road and less data.\n\nCameras are cheap. Put them on millions of cars and you get the one thing scaling laws reward: massive amounts of data.\n\nThen there's the simplest argument of all.\n\nMost humans drive just fine without sonar.\n\nWe're not bats. We don't echolocate. Two eyes and a brain are enough.\n\nHe kept repeating this against the entire industry.\n\nMeanwhile, lidar cars ended up being:\n\nextremely expensive\nextremely ugly (have you seen a Waymo?)\nextremely dumb, because they cost far more to train and to scale\n\nOnce again, he was right.\n\nLook at Musk's track record on technology bets over the last 20 years: reusable rockets, EVs, batteries, vision-only autonomy.\n\nOn superintelligence, we should listen to him.\n\nNot to Bill Gates, the guy who kept meeting Epstein after his conviction.",
+          "url": "https://x.com/brivael/status/2131517208438153349"
+        }
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 848,
+        "retweets": 48,
+        "replies": 36,
+        "bookmarks": 75,
+        "quotes": 6,
+        "views": 89466
+      },
+      "url": "https://x.com/elonmusk/status/2131584186163068975",
+      "images": [
+        "/workspace/musk-feed/notify-20261212-1100/stephen_thumb.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2131583150673322473",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -15,21 +89,23 @@
       "quote": {
         "author": "boringcompany",
         "name": "The Boring Company",
-        "text": "Prufrock-1 has broken through in Vegas, completing its 8th tunnel!  \n\nWhen opened, this tunnel will add 2 additional stations to Vegas Loop, including the first on-property UNLV Station.",
+        "text": "Prufrock-1 has broken through in Vegas, completing its 8th tunnel!\n\nWhen opened, this tunnel will add 2 additional stations to Vegas Loop, including the first on-property UNLV Station.",
         "url": "https://x.com/boringcompany/status/2131578918113354158"
       },
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 1077,
-        "retweets": 124,
-        "replies": 178,
-        "bookmarks": 34,
-        "quotes": 11,
-        "views": 321162
+        "likes": 1209,
+        "retweets": 135,
+        "replies": 195,
+        "bookmarks": 37,
+        "quotes": 13,
+        "views": 333686
       },
       "url": "https://x.com/elonmusk/status/2131583150673322473",
-      "images": [],
+      "images": [
+        "/workspace/musk-feed/notify-20261212-1100/boring_thumb.jpg"
+      ],
       "media": [],
       "enriched": true
     },
@@ -3980,61 +4056,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2131276135011176479",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-11T06:33:22.000Z",
-      "created_at_shanghai": "2026-12-11 14:33:22",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "@p_ferragu 🎯",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 162,
-        "retweets": 10,
-        "replies": 36,
-        "bookmarks": 6,
-        "quotes": 6,
-        "views": 16246
-      },
-      "url": "https://x.com/elonmusk/status/2131276135011176479",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2131275653827960843",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-11T06:31:27.000Z",
-      "created_at_shanghai": "2026-12-11 14:31:27",
-      "type": "转发 @cb_doge",
-      "type_label": "转发 @cb_doge",
-      "text": "RT @cb_doge: This is what a SpaceX stock certificate looks like in Trump Accounts.\n\nSpaceX shares are now starting to roll out to American kids.",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2131275653827960843",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 3705,
+  "total": 3707,
   "total_pages": 38,
-  "updated_at_shanghai": "2026-12-12 10:59:35",
+  "updated_at_shanghai": "2026-12-12 11:01:55",
   "account": "elonmusk"
 }
