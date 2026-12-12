@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2129238132570636417",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-05T15:35:04.000Z",
+      "created_at_shanghai": "2026-12-05 23:35:04",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking.\n\nPrices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.\n\nWe ourselves desperately want to rent AI/SI compute for Grok inference, so that we can focus all unrented Colossus 2 on training! Please reach out to us if you have any available right now.",
+      "quote": {
+        "author": "elonmusk",
+        "name": "Elon Musk",
+        "text": "SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking.\n\nPrices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.\n\nWe ourselves desperately want to rent AI/SI compute for Grok inference, so that we can focus all unrented Colossus 2 on training! Please reach out to us if you have any available right now.",
+        "url": "https://x.com/elonmusk/status/2129238004443009475"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 49,
+        "likes": 743,
+        "quotes": 20,
+        "replies": 124,
+        "retweets": 92,
+        "views": 79077
+      },
+      "url": "https://x.com/elonmusk/status/2129238132570636417",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2129236082772615380",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4194,82 +4227,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2128698714025791746",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-04T03:51:37.000Z",
-      "created_at_shanghai": "2026-12-04 11:51:37",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "“Unpopular Opinion, don’t drive a Tesla”  \n\nHe’s not wrong 😂 \n\nTake a listen 🎧",
-      "quote": {
-        "author": "DigitalDaisyX",
-        "name": "Digital Daisy🌸",
-        "text": "“Unpopular Opinion, don’t drive a Tesla”  \n\nHe’s not wrong 😂 \n\nTake a listen 🎧",
-        "url": "https://x.com/DigitalDaisyX/status/2128203294971740198"
-      },
-      "retweet": {
-        "author": "DigitalDaisyX",
-        "avatar": "https://pbs.twimg.com/profile_images/2036243590188507139/HGdABkqW_200x200.jpg",
-        "created_at_shanghai": "2026-12-03 03:03:00",
-        "created_at_utc": "2026-12-02T19:03:00.000Z",
-        "id": "2128203294971740198",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2128186321608859648/img/1dIhjScWHH7PuSrO.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2128186321608859648/vid/avc1/576x1024/jiay47R0kcAe_6EH.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2128186321608859648/pl/iC94SwbaB2TydqwT.m3u8?tag=29&v=3a6",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128186321608859648/img/1dIhjScWHH7PuSrO.jpg",
-            "width": 576,
-            "height": 1024,
-            "duration": 110.466
-          }
-        ],
-        "name": "Digital Daisy🌸",
-        "text": "“Unpopular Opinion, don’t drive a Tesla”  \n\nHe’s not wrong 😂 \n\nTake a listen 🎧",
-        "url": "https://x.com/DigitalDaisyX/status/2128203294971740198",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 886,
-        "likes": 4152,
-        "quotes": 114,
-        "replies": 350,
-        "retweets": 501,
-        "views": 363556
-      },
-      "url": "https://x.com/elonmusk/status/2128698714025791746",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2128186321608859648/img/1dIhjScWHH7PuSrO.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2128186321608859648/vid/avc1/576x1024/jiay47R0kcAe_6EH.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2128186321608859648/pl/iC94SwbaB2TydqwT.m3u8?tag=29&v=3a6",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128186321608859648/img/1dIhjScWHH7PuSrO.jpg",
-          "width": 576,
-          "height": 1024,
-          "duration": 110.466
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 3722,
+  "total": 3723,
   "total_pages": 38,
-  "updated_at_shanghai": "2026-12-12 15:48:33",
+  "updated_at_shanghai": "2026-12-12 15:49:44",
   "account": "elonmusk"
 }
