@@ -1,6 +1,41 @@
 {
   "posts": [
     {
+      "id": "2129509168558358997",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-06T09:32:04.000Z",
+      "created_at_shanghai": "2026-12-06 17:32:04",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "You can't walk 5ft in Austin without seeing a Cybercab. Not joking.",
+      "quote": {
+        "author": "OwenSparks",
+        "name": "Owen Sparks",
+        "text": "You can't walk 5ft in Austin without seeing a Cybercab. Not joking.",
+        "url": "https://x.com/OwenSparks/status/2129363200886079717"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 28,
+        "likes": 756,
+        "quotes": 6,
+        "replies": 62,
+        "retweets": 59,
+        "views": 37601
+      },
+      "url": "https://x.com/elonmusk/status/2129509168558358997",
+      "images": [
+        "https://pbs.twimg.com/media/HY0EgmHbUAApYP2.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2129508342988943691",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3885,45 +3920,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2128958339111641387",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-04T21:03:16.000Z",
-      "created_at_shanghai": "2026-12-05 05:03:16",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Good assessment",
-      "quote": {
-        "author": "LH",
-        "name": "Luke Hutchison",
-        "text": "Unlike 𝖯 = 𝖭𝖯, 𝖯 = 𝖡𝖰𝖯 violates no widely believed post-quantum assumption (LWE, BPR12, PH infinite, P != NP, ETH all survive unscathed).\n\nEven if true, this would collapse Abelian Cryptomania only (RSA, ECC, DH). Leaves LWE, hashes, PH, 3-SAT, and all 5 post-quantum Impagliazzo worlds 100% intact.\n\nDecision BQP is strictly weaker than quantum sampling: Full 𝖯 = 𝖡𝖰𝖯 only requires estimating a single scalar expectation ⟨0ⁿ|U^†Z₁U|0ⁿ⟩ to additive error ±1/3 — not sampling from the 2ⁿ-dimensional output distribution (RCS/BosonSampling can stay hard even if 𝖯 = 𝖡𝖰𝖯).",
-        "url": "https://x.com/LH/status/2128949990693437755"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 505,
-        "retweets": 78,
-        "replies": 150,
-        "bookmarks": 37,
-        "quotes": 13,
-        "views": 287341
-      },
-      "url": "https://x.com/elonmusk/status/2128958339111641387",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 3766,
+  "total": 3767,
   "total_pages": 38,
-  "updated_at_shanghai": "2026-12-13 10:15:24",
+  "updated_at_shanghai": "2026-12-13 10:42:05",
   "account": "elonmusk"
 }
