@@ -15,9 +15,18 @@
       "quote": null,
       "retweet": null,
       "reply_to": "",
-      "engagement": {},
+      "engagement": {
+        "likes": 867,
+        "retweets": 112,
+        "replies": 24,
+        "bookmarks": 13,
+        "quotes": 24,
+        "views": 33322
+      },
       "url": "https://x.com/RocketLab/status/2132477014527598702",
-      "images": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZgUIPrbcAAeuoz.jpg?name=small"
+      ],
       "media": [],
       "enriched": true
     },
@@ -36,7 +45,14 @@
       "quote": null,
       "retweet": null,
       "reply_to": "",
-      "engagement": {},
+      "engagement": {
+        "likes": 106,
+        "retweets": 5,
+        "replies": 1,
+        "bookmarks": 4,
+        "quotes": 0,
+        "views": 7395
+      },
       "url": "https://x.com/RocketLab/status/2132473425939824641",
       "images": [],
       "media": [],
@@ -57,7 +73,14 @@
       "quote": null,
       "retweet": null,
       "reply_to": "",
-      "engagement": {},
+      "engagement": {
+        "likes": 257,
+        "retweets": 23,
+        "replies": 5,
+        "bookmarks": 5,
+        "quotes": 5,
+        "views": 11024
+      },
       "url": "https://x.com/RocketLab/status/2132473044065280432",
       "images": [],
       "media": [],
@@ -78,9 +101,18 @@
       "quote": null,
       "retweet": null,
       "reply_to": "",
-      "engagement": {},
+      "engagement": {
+        "likes": 1666,
+        "retweets": 217,
+        "replies": 59,
+        "bookmarks": 62,
+        "quotes": 71,
+        "views": 68794
+      },
       "url": "https://x.com/RocketLab/status/2132472535208038823",
-      "images": [],
+      "images": [
+        "https://pbs.twimg.com/media/HZgQMZ4aYAAE6KF.jpg?name=small"
+      ],
       "media": [],
       "enriched": true
     },
@@ -3466,6 +3498,6 @@
   "page_size": 100,
   "total": 252,
   "total_pages": 3,
-  "updated_at_shanghai": "2026-12-14 22:11:43",
+  "updated_at_shanghai": "2026-12-15 00:04:35",
   "account": "rocketlab"
 }
