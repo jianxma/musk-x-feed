@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2132608947328573682",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-14T22:49:29.000Z",
+      "created_at_shanghai": "2026-12-15 06:49:29",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @davidellison",
+      "quote": {
+        "author": "davidellison",
+        "name": "David Ellison",
+        "text": "The Hunt begins here. The Lord of the Rings: The Hunt for Gollum - only in theaters December 17, 2027.",
+        "url": "https://x.com/davidellison/status/2132547934088786104"
+      },
+      "retweet": {
+        "author": "davidellison",
+        "avatar": "https://pbs.twimg.com/profile_images/2106002624713457664/qIDrMVmF_200x200.jpg",
+        "created_at_shanghai": "2026-12-15 02:47:02",
+        "created_at_utc": "2026-12-14T18:47:02.000Z",
+        "id": "2132547934088786104",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2132547862819176449/img/E1we9cacVvskMRz4.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2132547862819176449/vid/avc1/1920x1080/WFFGNmAiUfaPYjmj.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2132547862819176449/pl/C-swtbXY4sXiMwCr.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132547862819176449/img/E1we9cacVvskMRz4.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 83.375
+          }
+        ],
+        "name": "David Ellison",
+        "text": "The Hunt begins here. The Lord of the Rings: The Hunt for Gollum - only in theaters December 17, 2027.",
+        "url": "https://x.com/davidellison/status/2132547934088786104",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 1046,
+        "retweets": 139,
+        "replies": 76,
+        "bookmarks": 55,
+        "quotes": 15,
+        "views": 25983
+      },
+      "url": "https://x.com/elonmusk/status/2132608947328573682",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2132547862819176449/img/E1we9cacVvskMRz4.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2132547862819176449/vid/avc1/1920x1080/WFFGNmAiUfaPYjmj.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2132547862819176449/pl/C-swtbXY4sXiMwCr.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132547862819176449/img/E1we9cacVvskMRz4.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 83.375
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2132607433767895185",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4424,47 +4494,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2131792938417995804",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-12T16:46:57.000Z",
-      "created_at_shanghai": "2026-12-13 00:46:57",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "HMD Trucking CEO took delivery of 50 @Tesla Semis.\n\nHis estimate: about $50,000 a year in savings per truck vs diesel.\n\n\"This is a dream come true.\" $TSLA",
-      "quote": {
-        "author": "SuperMariossss",
-        "name": "Super Mario 🇺🇸",
-        "text": "HMD Trucking CEO took delivery of 50 @Tesla Semis.\n\nHis estimate: about $50,000 a year in savings per truck vs diesel.\n\n\"This is a dream come true.\" $TSLA",
-        "url": "https://x.com/SuperMariossss/status/2131596350475432017"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 1048,
-        "retweets": 168,
-        "replies": 32,
-        "bookmarks": 79,
-        "quotes": 7,
-        "views": 48009
-      },
-      "url": "https://x.com/elonmusk/status/2131792938417995804",
-      "images": [
-        "/workspace/musk-feed/notify-20261213-0049/semi.jpg"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 3843,
+  "total": 3844,
   "total_pages": 39,
-  "updated_at_shanghai": "2026-12-15 06:46:44",
+  "updated_at_shanghai": "2026-12-15 06:51:42",
   "account": "elonmusk"
 }
