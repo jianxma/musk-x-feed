@@ -1,6 +1,37 @@
 {
   "posts": [
     {
+      "id": "2132591289594265766",
+      "author": "rocketlab",
+      "author_name": "Rocket Lab",
+      "author_avatar": "",
+      "author_verified": false,
+      "author_verified_type": "",
+      "created_at_utc": "2026-12-14T21:39:19.000Z",
+      "created_at_shanghai": "2026-12-15 05:39:19",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "\"Insight In Shining Armor\" on its way to orbit.\n\nDedicated access to space, delivered on Electron from LC-1. No other small orbital rocket comes close.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 39,
+        "retweets": 6,
+        "replies": 1,
+        "bookmarks": 0,
+        "quotes": 0,
+        "views": 2333
+      },
+      "url": "https://x.com/RocketLab/status/2132591289594265766",
+      "images": [
+        "https://pbs.twimg.com/media/HZh8cAUaQAAiJj2.jpg?name=small",
+        "https://pbs.twimg.com/media/HZh8cCtbAAAcoBU.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2132584294719852689",
       "author": "rocketlab",
       "author_name": "Rocket Lab",
@@ -15,10 +46,29 @@
       "quote": null,
       "retweet": null,
       "reply_to": "",
-      "engagement": {},
+      "engagement": {
+        "likes": 402,
+        "retweets": 39,
+        "replies": 12,
+        "bookmarks": 5,
+        "quotes": 2,
+        "views": 10691
+      },
       "url": "https://x.com/RocketLab/status/2132584294719852689",
-      "images": [],
-      "media": [],
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2132579608658923520/img/qd_-z3rZ2nO15XmT.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2132579608658923520/vid/avc1/3840x2160/Qs4PFA4LsndUBZH_.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2132579608658923520/pl/wKTH4zmUH5rAG1rQ.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132579608658923520/img/qd_-z3rZ2nO15XmT.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 17.62
+        }
+      ],
       "enriched": true
     },
     {
@@ -3433,64 +3483,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2121315229800030438",
-      "author": "rocketlab",
-      "author_name": "Rocket Lab",
-      "author_avatar": "https://pbs.twimg.com/profile_images/1494443717452709900/Y7Lg2mm__200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "organization",
-      "created_at_utc": "2026-11-13T18:52:17.000Z",
-      "created_at_shanghai": "2026-11-14 02:52:17",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Proud to deliver tactically responsive space capabilities to the @USSpaceForce",
-      "quote": {
-        "author": "USSpaceForce",
-        "avatar": "https://pbs.twimg.com/profile_images/1839021693961990144/Lgi_WnUj_200x200.jpg",
-        "created_at_shanghai": "2026-11-14 01:45:03",
-        "created_at_utc": "2026-11-13T17:45:03.000Z",
-        "id": "2121298310757601345",
-        "images": [
-          "https://pbs.twimg.com/ext_tw_video_thumb/2121297088210194432/pu/img/NXgBR2YIHvRFNhaf.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/ext_tw_video/2121297088210194432/pu/vid/avc1/720x1280/1XWC-g16SXkfi1X5.mp4?tag=12",
-            "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2121297088210194432/pu/img/NXgBR2YIHvRFNhaf.jpg",
-            "width": 720,
-            "height": 1280,
-            "duration": 60.226
-          }
-        ],
-        "name": "United States Space Force",
-        "text": "VICTUS HAZE is a multi-launch, multi-vehicle mission designed to demonstrate the Nation’s capability to rapidly acquire, launch, and operate space vehicles on operationally relevant timelines in response to urgent on-orbit threats.\n\nSpace Systems Command demonstrated a Tactically Responsive Space launch capability with the liftoff of Rocket Lab’s Electron launch vehicle from the company’s Launch Complex-1 back in June 2026, as part of the TacRS VICTUS HAZE mission.\n\nCheck out the clip below⬇️",
-        "url": "https://x.com/USSpaceForce/status/2121298310757601345",
-        "verified": true,
-        "verified_type": "government"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 5,
-        "likes": 108,
-        "quotes": 0,
-        "replies": 1,
-        "retweets": 11,
-        "views": 3791
-      },
-      "url": "https://x.com/rocketlab/status/2121315229800030438",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 253,
+  "total": 254,
   "total_pages": 3,
-  "updated_at_shanghai": "2026-12-15 05:14:14",
+  "updated_at_shanghai": "2026-12-15 05:40:52",
   "account": "rocketlab"
 }
