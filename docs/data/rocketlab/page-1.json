@@ -1,6 +1,46 @@
 {
   "posts": [
     {
+      "id": "2133292273106620471",
+      "author": "rocketlab",
+      "author_name": "Rocket Lab",
+      "author_avatar": "",
+      "author_verified": false,
+      "author_verified_type": "",
+      "created_at_utc": "2026-12-16T20:04:47.000Z",
+      "created_at_shanghai": "2026-12-17 04:04:47",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "We hit a new annual launch record this year. We're set to beat it in 2027. \n\nWith more launches than ever on the manifest and increased rocket production rates, we're building new test infrastructure to match demand. \n\nMore launches, streamlined speed, same testing rigor = increased, reliable access to space.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 135,
+        "retweets": 23,
+        "replies": 8,
+        "bookmarks": 3,
+        "quotes": 1,
+        "views": 4186
+      },
+      "url": "https://x.com/RocketLab/status/2133292273106620471",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133286106116603904/img/CC_fNMMzYx6Ude3b.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133286106116603904/vid/avc1/1920x1080/H3AxEzVzCsLtWcTf.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2133286106116603904/pl/7xs1k6UqWzM_Vih3.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133286106116603904/img/CC_fNMMzYx6Ude3b.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 135.44
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2132948366778864120",
       "author": "rocketlab",
       "author_name": "Rocket Lab",
@@ -3445,40 +3485,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2121361199094972461",
-      "author": "rocketlab",
-      "author_name": "Rocket Lab",
-      "author_avatar": "https://pbs.twimg.com/profile_images/1494443717452709900/Y7Lg2mm__200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "organization",
-      "created_at_utc": "2026-11-13T21:54:57.000Z",
-      "created_at_shanghai": "2026-11-14 05:54:57",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "Watch LIVE from 04:30 UTC: https://x.com/i/broadcasts/2zkVqoRYKyojyK",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "RocketLab",
-      "engagement": {
-        "bookmarks": 5,
-        "likes": 137,
-        "quotes": 3,
-        "replies": 2,
-        "retweets": 12,
-        "views": 10738
-      },
-      "url": "https://x.com/rocketlab/status/2121361199094972461",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 257,
+  "total": 258,
   "total_pages": 3,
-  "updated_at_shanghai": "2026-12-16 05:23:40",
+  "updated_at_shanghai": "2026-12-17 04:09:21",
   "account": "rocketlab"
 }
