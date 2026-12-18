@@ -1,6 +1,147 @@
 {
   "posts": [
     {
+      "id": "2109811103525958068",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-10-13T00:59:00.000Z",
+      "created_at_shanghai": "2026-10-13 08:59:00",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Finally my X bookmarks doing something. My Grok bot looks at what I bookmark, processes it and saves into my Second brain on Notion. From there all agents and workflows have access to it and I can also use notion ai to make sense of lots of new information",
+      "quote": null,
+      "retweet": {
+        "author": "mrfundman",
+        "avatar": "https://pbs.twimg.com/profile_images/1844590451933810701/SJ70OFpA_200x200.jpg",
+        "created_at_shanghai": "2026-10-12 22:50:23",
+        "created_at_utc": "2026-10-12T14:50:23.000Z",
+        "id": "2109657940244480282",
+        "images": [
+          "https://pbs.twimg.com/media/HUcCt0zX0AA0Fy4.jpg?name=small"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HUcCt0zX0AA0Fy4.jpg?name=small",
+            "width": 1320,
+            "height": 593
+          }
+        ],
+        "name": "mr fundman",
+        "text": "Finally my X bookmarks doing something. My Grok bot looks at what I bookmark, processes it and saves into my Second brain on Notion. From there all agents and workflows have access to it and I can also use notion ai to make sense of lots of new information",
+        "url": "https://x.com/mrfundman/status/2109657940244480282",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 156,
+        "likes": 579,
+        "quotes": 6,
+        "replies": 38,
+        "retweets": 57,
+        "views": 167439
+      },
+      "url": "https://x.com/elonmusk/status/2109811103525958068",
+      "images": [
+        "https://pbs.twimg.com/media/HUcCt0zX0AA0Fy4.jpg?name=small"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HUcCt0zX0AA0Fy4.jpg?name=small",
+          "width": 1320,
+          "height": 593
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2109811014489272676",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-10-13T00:58:38.000Z",
+      "created_at_shanghai": "2026-10-13 08:58:38",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Try @Grok @Bot\n\nIt gets better every day",
+      "quote": {
+        "author": "jerrod_lew",
+        "avatar": "https://pbs.twimg.com/profile_images/2037818589714202624/gM2tduRH_200x200.jpg",
+        "created_at_shanghai": "2026-10-12 15:44:08",
+        "created_at_utc": "2026-10-12T07:44:08.000Z",
+        "id": "2109550671813128266",
+        "images": [],
+        "media": [],
+        "name": "Jerrod Lew",
+        "text": "Grok Bot is the strongest personal agent I've used yet.\n\nJust the usage on it increases so fast, and so I'm afraid to give it too much.\n\nReally hope there are some solutions to the overall 𝕏, Grok, Grok Bot subscriptions so they role into one.",
+        "url": "https://x.com/jerrod_lew/status/2109550671813128266",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 74,
+        "likes": 2395,
+        "quotes": 32,
+        "replies": 449,
+        "retweets": 272,
+        "views": 694172
+      },
+      "url": "https://x.com/elonmusk/status/2109811014489272676",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2109809802889314556",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-10-13T00:53:50.000Z",
+      "created_at_shanghai": "2026-10-13 08:53:50",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Grok @Bot rocks",
+      "quote": {
+        "author": "emigal",
+        "avatar": "https://pbs.twimg.com/profile_images/1672725049919381504/Zg-2fbuV_200x200.jpg",
+        "created_at_shanghai": "2026-10-12 23:49:23",
+        "created_at_utc": "2026-10-12T15:49:23.000Z",
+        "id": "2109672788264910948",
+        "images": [],
+        "media": [],
+        "name": "Emi Gal",
+        "text": "I've been using Grok @Bot as my daily driver for a few weeks now and: \n\n- it has replaced 100% of my search-like queries on chatgpt / claude\n- it has replaced 100% of my Hermes usage & automations\n- it now runs 100% of my Cursor cloud agents, reviews PRs, merges for me\n\nIt also does things that other agents can't do (or can, but do it unreliably) - it has the most available connectors, it's VM is linked to my tailscale and has access to all my machines over ssh, can spin up claude code or codex agents in the terminal, can create other bots on the fly when it needs to, and my main Bot can manage other bots for me. And so much more!  \n\nWhat a time to be alive.",
+        "url": "https://x.com/emigal/status/2109672788264910948",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 119,
+        "likes": 2551,
+        "quotes": 31,
+        "replies": 393,
+        "retweets": 253,
+        "views": 963959
+      },
+      "url": "https://x.com/elonmusk/status/2109809802889314556",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2109808344223621417",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5335,170 +5476,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2108718057220653374",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-10-10T00:35:37.000Z",
-      "created_at_shanghai": "2026-10-10 08:35:37",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Watch @Grok @Bot build Grokipedia LIVE!\n\nThis is the how all process will take place now and into the future.\n\nDeploying expert workers building 24/7.\n\nIt is quite a thing to see, but I am a nerd.\n\nLink: https://grokipedia.com/live",
-      "quote": null,
-      "retweet": {
-        "author": "BrianRoemmele",
-        "avatar": "https://pbs.twimg.com/profile_images/1492616506/Brian-Med-Green-Fin_200x200.png",
-        "created_at_shanghai": "2026-10-09 15:58:53",
-        "created_at_utc": "2026-10-09T07:58:53.000Z",
-        "id": "2108467219600671051",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2108467139468578816/img/PW4tFYYYlSHMP0iY.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2108467139468578816/vid/avc1/1288x2160/3cp4UpX0K7fj02Xi.mp4?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2108467139468578816/img/PW4tFYYYlSHMP0iY.jpg",
-            "width": 1288,
-            "height": 2160,
-            "duration": 13.93
-          }
-        ],
-        "name": "Brian Roemmele",
-        "text": "Watch @Grok @Bot build Grokipedia LIVE!\n\nThis is the how all process will take place now and into the future.\n\nDeploying expert workers building 24/7.\n\nIt is quite a thing to see, but I am a nerd.\n\nLink: https://grokipedia.com/live",
-        "url": "https://x.com/BrianRoemmele/status/2108467219600671051",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 68,
-        "likes": 662,
-        "quotes": 7,
-        "replies": 52,
-        "retweets": 105,
-        "views": 196628
-      },
-      "url": "https://x.com/elonmusk/status/2108718057220653374",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2108467139468578816/img/PW4tFYYYlSHMP0iY.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2108467139468578816/vid/avc1/1288x2160/3cp4UpX0K7fj02Xi.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2108467139468578816/img/PW4tFYYYlSHMP0iY.jpg",
-          "width": 1288,
-          "height": 2160,
-          "duration": 13.93
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2108717955529990523",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-10-10T00:35:13.000Z",
-      "created_at_shanghai": "2026-10-10 08:35:13",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "ANATEL just scored a huge win for the people of Brazil by voting to approve Starlink Mobile's full 2 GHz access with our global S-band priority. \n\nStarlink will put this critical mid-band spectrum to work to make sure every Brazilian has access to high-speed mobile broadband on their devices 🛰️📱",
-      "quote": null,
-      "retweet": {
-        "author": "Starlink",
-        "avatar": "https://pbs.twimg.com/profile_images/1720501511271383040/FXz_jiJu_200x200.jpg",
-        "created_at_shanghai": "2026-10-10 05:49:13",
-        "created_at_utc": "2026-10-09T21:49:13.000Z",
-        "id": "2108676180467724397",
-        "images": [],
-        "media": [],
-        "name": "Starlink",
-        "text": "ANATEL just scored a huge win for the people of Brazil by voting to approve Starlink Mobile's full 2 GHz access with our global S-band priority. \n\nStarlink will put this critical mid-band spectrum to work to make sure every Brazilian has access to high-speed mobile broadband on their devices 🛰️📱",
-        "url": "https://x.com/Starlink/status/2108676180467724397",
-        "verified": true,
-        "verified_type": "organization"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 171,
-        "likes": 4656,
-        "quotes": 72,
-        "replies": 168,
-        "retweets": 469,
-        "views": 299369
-      },
-      "url": "https://x.com/elonmusk/status/2108717955529990523",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2108717744090669456",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-10-10T00:34:22.000Z",
-      "created_at_shanghai": "2026-10-10 08:34:22",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "10 years ago this might have sounded crazy but today I have a Neuralink N1 BCI in my head that allows me to talk without moving my mouth so who's to say anymore what's crazy about your ideas.",
-      "quote": {
-        "author": "elonmusk",
-        "avatar": "https://pbs.twimg.com/profile_images/2103567689515954176/aR-Kjpp4_200x200.jpg",
-        "created_at_shanghai": "2026-10-09 05:55:03",
-        "created_at_utc": "2026-10-08T21:55:03.000Z",
-        "id": "2108315261044445330",
-        "images": [],
-        "media": [],
-        "name": "Elon Musk",
-        "text": "This will sound super crazy, but I see a path to SpaceX being worth orders of magnitude more than the current Earth economy",
-        "url": "https://x.com/elonmusk/status/2108315261044445330",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "retweet": {
-        "author": "Cyborg21",
-        "avatar": "https://pbs.twimg.com/profile_images/2013266691782848513/0TcBjmbK_200x200.jpg",
-        "created_at_shanghai": "2026-10-10 07:26:55",
-        "created_at_utc": "2026-10-09T23:26:55.000Z",
-        "id": "2108700768555700562",
-        "images": [],
-        "media": [],
-        "name": "Kenneth Shock",
-        "text": "10 years ago this might have sounded crazy but today I have a Neuralink N1 BCI in my head that allows me to talk without moving my mouth so who's to say anymore what's crazy about your ideas.",
-        "url": "https://x.com/Cyborg21/status/2108700768555700562",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 78,
-        "likes": 3305,
-        "quotes": 26,
-        "replies": 119,
-        "retweets": 315,
-        "views": 206653
-      },
-      "url": "https://x.com/elonmusk/status/2108717744090669456",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 33,
   "page_size": 100,
-  "total": 4025,
+  "total": 4028,
   "total_pages": 41,
-  "updated_at_shanghai": "2026-12-19 02:26:53",
+  "updated_at_shanghai": "2026-12-19 02:44:53",
   "account": "elonmusk"
 }
