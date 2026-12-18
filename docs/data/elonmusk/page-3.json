@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2132729718835425443",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-15T06:49:23.000Z",
+      "created_at_shanghai": "2026-12-15 14:49:23",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Make and manage apps with Grok @Bot",
+      "quote": {
+        "author": "bot",
+        "name": "Grok Bot",
+        "text": "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in.",
+        "url": "https://x.com/bot/status/2132582066567123369"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 554,
+        "retweets": 75,
+        "replies": 164,
+        "bookmarks": 53,
+        "quotes": 15,
+        "views": 335529
+      },
+      "url": "https://x.com/elonmusk/status/2132729718835425443",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2132729236146577832",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4364,82 +4397,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2131821224502366595",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-12T18:39:21.000Z",
-      "created_at_shanghai": "2026-12-13 02:39:21",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "No one else has ever been allowed to film inside of @neuralink before. \n\nHere's some BTS of the last two years of filming at the company and with its patients as part of our exclusive film series. \n\nAll done in partnership with @LIFE and presented by @figma. \n\nCome see the first episode of The Merge right here - https://www.youtube.com/watch?v=1v21azjM9Gg",
-      "quote": {
-        "author": "ashleevance",
-        "name": "Ashlee Vance",
-        "text": "No one else has ever been allowed to film inside of @neuralink before. \n\nHere's some BTS of the last two years of filming at the company and with its patients as part of our exclusive film series. \n\nAll done in partnership with @LIFE and presented by @figma. \n\nCome see the first episode of The Merge right here - https://www.youtube.com/watch?v=1v21azjM9Gg",
-        "url": "https://x.com/ashleevance/status/2131803632500891660"
-      },
-      "retweet": {
-        "author": "ashleevance",
-        "avatar": "https://pbs.twimg.com/profile_images/1878247739949273088/tE5Gx-SN_200x200.jpg",
-        "created_at_shanghai": "2026-12-13 01:29:27",
-        "created_at_utc": "2026-12-12T17:29:27.000Z",
-        "id": "2131803632500891660",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2131803155407241216/img/ORw4i45S56txxpTc.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131803155407241216/vid/avc1/1920x1080/6bqWA3oDLMc6KYtT.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2131803155407241216/pl/NJBSyp7QtJUSVKCC.m3u8?tag=29&v=1e4",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131803155407241216/img/ORw4i45S56txxpTc.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 105.458
-          }
-        ],
-        "name": "Ashlee Vance",
-        "text": "No one else has ever been allowed to film inside of @neuralink before. \n\nHere's some BTS of the last two years of filming at the company and with its patients as part of our exclusive film series. \n\nAll done in partnership with @LIFE and presented by @figma. \n\nCome see the first episode of The Merge right here - https://www.youtube.com/watch?v=1v21azjM9Gg",
-        "url": "https://x.com/ashleevance/status/2131803632500891660",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 38,
-        "likes": 316,
-        "quotes": 3,
-        "replies": 8,
-        "retweets": 52,
-        "views": 18786
-      },
-      "url": "https://x.com/elonmusk/status/2131821224502366595",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2131803155407241216/img/ORw4i45S56txxpTc.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131803155407241216/vid/avc1/1920x1080/6bqWA3oDLMc6KYtT.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2131803155407241216/pl/NJBSyp7QtJUSVKCC.m3u8?tag=29&v=1e4",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131803155407241216/img/ORw4i45S56txxpTc.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 105.458
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 4057,
+  "total": 4058,
   "total_pages": 41,
-  "updated_at_shanghai": "2026-12-19 07:13:42",
+  "updated_at_shanghai": "2026-12-19 07:14:42",
   "account": "elonmusk"
 }
