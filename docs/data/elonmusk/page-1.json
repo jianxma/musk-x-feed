@@ -1,6 +1,144 @@
 {
   "posts": [
     {
+      "id": "2133975583457747018",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T17:20:01.000Z",
+      "created_at_shanghai": "2026-12-19 01:20:01",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "True",
+      "quote": {
+        "author": "tobi",
+        "name": "tobi lutke",
+        "text": "The next two weeks will produce some of the best and most creative software and libraries ever created. \n\nIt’s going to be non stop on X.",
+        "url": "https://x.com/tobi/status/2133749233966559706"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 330,
+        "retweets": 44,
+        "replies": 91,
+        "bookmarks": 12,
+        "quotes": 5,
+        "views": 266359
+      },
+      "url": "https://x.com/elonmusk/status/2133975583457747018",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2133975211787645209",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T17:18:32.000Z",
+      "created_at_shanghai": "2026-12-19 01:18:32",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @cb_doge",
+      "quote": {
+        "author": "cb_doge",
+        "name": "DogeDesigner",
+        "text": "BREAKING: United’s Starlink rollout just reached 788 aircraft, covering 52% of its fleet.\n\n• 355 regional jets\n• 419 narrowbody aircraft\n• 14 widebodies\n• 56% of daily flights now offer Starlink\n\nFull fleet rollout remains on track for the end of 2027.",
+        "url": "https://x.com/cb_doge/status/2133916736936460599"
+      },
+      "retweet": {
+        "author": "cb_doge",
+        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
+        "created_at_shanghai": "2026-12-18 21:26:10",
+        "created_at_utc": "2026-12-18T13:26:10.000Z",
+        "id": "2133916736936460599",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2133916720238637056/img/FC7aCSpTRGjS5ww4.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2133916720238637056/vid/avc1/1080x1080/pIz2icCXlB2T4FtY.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2133916720238637056/pl/bGYAWJivJd2od387.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133916720238637056/img/FC7aCSpTRGjS5ww4.jpg",
+            "width": 1080,
+            "height": 1080,
+            "duration": 7.569
+          }
+        ],
+        "name": "DogeDesigner",
+        "text": "BREAKING: United’s Starlink rollout just reached 788 aircraft, covering 52% of its fleet.\n\n• 355 regional jets\n• 419 narrowbody aircraft\n• 14 widebodies\n• 56% of daily flights now offer Starlink\n\nFull fleet rollout remains on track for the end of 2027.",
+        "url": "https://x.com/cb_doge/status/2133916736936460599",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 638,
+        "retweets": 117,
+        "replies": 51,
+        "bookmarks": 15,
+        "quotes": 9,
+        "views": 44063
+      },
+      "url": "https://x.com/elonmusk/status/2133975211787645209",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133916720238637056/img/FC7aCSpTRGjS5ww4.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133916720238637056/vid/avc1/1080x1080/pIz2icCXlB2T4FtY.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2133916720238637056/pl/bGYAWJivJd2od387.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133916720238637056/img/FC7aCSpTRGjS5ww4.jpg",
+          "width": 1080,
+          "height": 1080,
+          "duration": 7.569
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2133974636652077101",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T17:16:15.000Z",
+      "created_at_shanghai": "2026-12-19 01:16:15",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @TeslaLarry",
+      "quote": {
+        "author": "TeslaLarry",
+        "name": "Larry Goldberg",
+        "text": "We just took our Musk Enterprises map worldwide, and the scale of what Elon Musk and his teams have built is even harder to take in once you zoom out from the United States. The map now tracks 14,395 core sites across 74 countries, plus more than 10,000 optional Tesla Destination Chargers, bringing the total to 24,474 locations tied to Tesla, SpaceX, xAI, X, Neuralink, The Boring Company, and the Musk Foundation.\n\nBecause the global footprint pushed our conservative onsite employee floor past 156,000, we updated the title to \"What One Man (and a Supporting Cast of Over 150,000 Superstars) Hath Wrought.\" We also added a filter for sites with over $100 million in capital cost, which highlights 44 major factories, launch complexes, and AI compute campuses around the world, and turned the entire map legend into clickable on/off filters so you can isolate any combination of companies, facility types, or future projects.",
+        "url": "https://x.com/TeslaLarry/status/2133932121362190771"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 372,
+        "retweets": 63,
+        "replies": 34,
+        "bookmarks": 44,
+        "quotes": 5,
+        "views": 31976
+      },
+      "url": "https://x.com/elonmusk/status/2133974636652077101",
+      "images": [
+        "https://pbs.twimg.com/media/HZ0_6pSXYAAx_oh.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2133971208396025876",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3858,111 +3996,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2133228522890264886",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-16T15:51:27.000Z",
-      "created_at_shanghai": "2026-12-16 23:51:27",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "RT @Bcidesign: I’m grateful to Elon and the whole Neuralink team for helping me get back to what I love: designing parts and building things. Seeing an idea turn into something real never gets old.\n\nI don’t have any fundraisers or crypto coins. If you see one using my name, it isn’t mine.",
-      "quote": {
-        "id": "2132920221686169985",
-        "author": "neuralink",
-        "text": "Alex used to build with his hands. Now, after suffering a spinal cord injury, he uses his Neuralink implant to build using only his thoughts."
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 1220,
-        "retweets": 139,
-        "replies": 51,
-        "quotes": 6,
-        "views": 60982
-      },
-      "url": "https://x.com/elonmusk/status/2133228522890264886",
-      "images": [
-        "media/neuralink_thumb.jpg"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2133228421266522448",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-16T15:51:03.000Z",
-      "created_at_shanghai": "2026-12-16 23:51:03",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Cool",
-      "quote": {
-        "id": "2132936613068239355",
-        "author": "shubgaur",
-        "text": "PSA: If you really need a specific model for a Grok Bot task, you can ask your Bot to use that model in Grok Build. \n\nYou can even get your Bots to orchestrate swarms of agents in end-to-end Grok Build Projects that get better as you use them- all you have to do is ask!"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 978,
-        "retweets": 100,
-        "replies": 223,
-        "quotes": 13,
-        "views": 390287
-      },
-      "url": "https://x.com/elonmusk/status/2133228421266522448",
-      "images": [
-        "media/shubgaur_thumb.jpg"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2133228211089866975",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-16T15:50:13.000Z",
-      "created_at_shanghai": "2026-12-16 23:50:13",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "RT @parkersmith: That's 30% more usage for more tasks!",
-      "quote": {
-        "id": "2132945446033133958",
-        "author": "bot",
-        "text": "Your Grok Bot usage now goes much further.\n\nUsing code mode, we transform routines into repeatable scripts. Routines now run twice as fast and uses 30% fewer tokens on complex tasks."
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 248,
-        "retweets": 25,
-        "replies": 16,
-        "quotes": 0,
-        "views": 26884
-      },
-      "url": "https://x.com/elonmusk/status/2133228211089866975",
-      "images": [
-        "media/HZm-SWmXUAEh2ov.jpg"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4016,
+  "total": 4019,
   "total_pages": 41,
-  "updated_at_shanghai": "2026-12-19 01:05:15",
+  "updated_at_shanghai": "2026-12-19 01:23:06",
   "account": "elonmusk"
 }
