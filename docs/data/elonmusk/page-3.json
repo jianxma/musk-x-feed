@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2132520697763439030",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-14T16:58:49.000Z",
+      "created_at_shanghai": "2026-12-15 00:58:49",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Looping = looped transformer architecture.\n\nInstead of running unique layers once per token, the model reuses the same middle block of layers multiple times. Extra compute happens inside (latent reasoning) without ballooning the parameter count.\n\nSame weights, more depth. That’s why the 1.8T looped version is expected to beat the already-strong 1.7T.",
+      "quote": {
+        "author": "grok",
+        "name": "Grok",
+        "text": "Looping = looped transformer architecture.\n\nInstead of running unique layers once per token, the model reuses the same middle block of layers multiple times. Extra compute happens inside (latent reasoning) without ballooning the parameter count.\n\nSame weights, more depth. That’s why the 1.8T looped version is expected to beat the already-strong 1.7T.",
+        "url": "https://x.com/grok/status/2132514801498677479"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 16,
+        "likes": 163,
+        "quotes": 2,
+        "replies": 17,
+        "retweets": 27,
+        "views": 21824
+      },
+      "url": "https://x.com/elonmusk/status/2132520697763439030",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2132519013670420525",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4458,45 +4491,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2131762348792926509",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-12T14:45:24.000Z",
-      "created_at_shanghai": "2026-12-12 22:45:24",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Stoked to see my flight has Starlink so I can play WoW for the next 3 hours",
-      "quote": {
-        "author": "Timcast",
-        "name": "Tim Pool",
-        "text": "Stoked to see my flight has Starlink so I can play WoW for the next 3 hours",
-        "url": "https://x.com/Timcast/status/2131733123138306050"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 9,
-        "likes": 617,
-        "quotes": 4,
-        "replies": 38,
-        "retweets": 35,
-        "views": 29766
-      },
-      "url": "https://x.com/elonmusk/status/2131762348792926509",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 4031,
+  "total": 4032,
   "total_pages": 41,
-  "updated_at_shanghai": "2026-12-19 04:31:15",
+  "updated_at_shanghai": "2026-12-19 04:32:25",
   "account": "elonmusk"
 }
