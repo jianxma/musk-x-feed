@@ -1,6 +1,453 @@
 {
   "posts": [
     {
+      "id": "2126396380079854034",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T19:22:58.000Z",
+      "created_at_shanghai": "2026-11-28 03:22:58",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "While white liberals in Boston officially recognize Thanksgiving as a “Day of Mourning,” I‘d like to take a moment to remember the Huron who were constantly displaced by the Iroquois. \n\nThe Apache who were displaced, enslaved, tortured, raped and scalped by the Comanche.  \n\nThe Pueblo, who were often enslaved as part of a wider slave trade run by the Navajo nations.  \n\nMaybe we can revisit the awful and inhumane wars between the Blackfoot and Cree nations? \n\nPerhaps we can make a statue to the inhumane treatment of captured Kiowa women and children at the hands of the Osage?  \n\nWill we forget the long running and inhumane conflicts between the Lakota alliances against the Cheyenne?  \n\nYou see, American history is far more complex than your white liberal professors taught you.\n\nAnd all those atrocities didn’t end until the white man came and conquered this land and colonized the fuck out of it. \n\nYOU’RE WELCOME. 🇺🇸 \n\nP.s. But sorry about the blankets. That was our bad.",
+      "quote": {
+        "author": "LuckyMcGee",
+        "name": "☘️𝕃𝕦𝕔𝕜𝕪 𝕄𝕔𝔾𝕖𝕖‎",
+        "text": "While white liberals in Boston officially recognize Thanksgiving as a “Day of Mourning,” I‘d like to take a moment to remember the Huron who were constantly displaced by the Iroquois. \n\nThe Apache who were displaced, enslaved, tortured, raped and scalped by the Comanche.  \n\nThe Pueblo, who were often enslaved as part of a wider slave trade run by the Navajo nations.  \n\nMaybe we can revisit the awful and inhumane wars between the Blackfoot and Cree nations? \n\nPerhaps we can make a statue to the inhumane treatment of captured Kiowa women and children at the hands of the Osage?  \n\nWill we forget the long running and inhumane conflicts between the Lakota alliances against the Cheyenne?  \n\nYou see, American history is far more complex than your white liberal professors taught you.\n\nAnd all those atrocities didn’t end until the white man came and conquered this land and colonized the fuck out of it. \n\nYOU’RE WELCOME. 🇺🇸 \n\nP.s. But sorry about the blankets. That was our bad.",
+        "url": "https://x.com/LuckyMcGee/status/2126148322838605889"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 2691,
+        "likes": 14520,
+        "quotes": 205,
+        "replies": 554,
+        "retweets": 3906,
+        "views": 394301
+      },
+      "url": "https://x.com/elonmusk/status/2126396380079854034",
+      "images": [
+        "https://pbs.twimg.com/media/HYGYoXGXAAA8YNB.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2126394040971301037",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T19:13:40.000Z",
+      "created_at_shanghai": "2026-11-28 03:13:40",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "15-year-olds in California are now forced to use a booster seat in a car unless they pass a test... but they can change their gender without parental consent.\n\nMake it make sense.",
+      "quote": {
+        "author": "libsoftiktok",
+        "name": "Libs of TikTok",
+        "text": "15-year-olds in California are now forced to use a booster seat in a car unless they pass a test... but they can change their gender without parental consent.\n\nMake it make sense.",
+        "url": "https://x.com/libsoftiktok/status/2126361405217509537"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 142,
+        "likes": 3489,
+        "quotes": 40,
+        "replies": 171,
+        "retweets": 813,
+        "views": 85351
+      },
+      "url": "https://x.com/elonmusk/status/2126394040971301037",
+      "images": [
+        "https://pbs.twimg.com/media/HYJaU2CXMAApHV8.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2126390700660920546",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T19:00:24.000Z",
+      "created_at_shanghai": "2026-11-28 03:00:24",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Grok Build upgrades",
+      "quote": {
+        "author": "XFreeze",
+        "name": "X Freeze",
+        "text": "Grok Build just got a solid upgrade for headless agents, MCP integrations, and remote terminal workflows\n\nHeadless sessions can now include images returned by MCP tools in streaming and JSON output, positional prompts automatically run headless when no interactive terminal is available, and local file links open directly from responses\n\nLong-running headless tasks also get better reliability, with a five-minute inactivity timeout that prevents sessions from hanging indefinitely. Image pasting now works through remote tmux and nested terminal wrappers, while session recovery and hook inspection are more dependable\n\nThere’s also a performance improvement that eliminates unnecessary directory watching when Grok only needs to track the current Git branch\n\nRelease Notes: v1.0.92\n\nFeatures:\n\n• Positional prompts without `-p` now run headless and print their reply when the process has no terminal for the TUI\n• MCP tool results that contain images now include those images in headless streaming and JSON output\n• Clickable `file://` links to local files now open the file the same way bare paths do\n\nBug Fixes:\n\n• Question cards in minimal mode now keep the first option visible instead of scrolling it off-screen\n• Headless runs (`grok -p`) now stop after 5 minutes of no model output instead of hanging indefinitely\n• Session resume errors now give the same helpful instruction on every route instead of suggesting the TUI picker\n• `grok inspect` now shows the hooks a headless run would actually load, with a note for those that still need folder trust\n• Image paste with `grok wrap` now works when Grok runs inside a remote tmux or through a second wrap\n\nPerformance:\n\n• Grok no longer watches every directory when only tracking the current Git branch",
+        "url": "https://x.com/XFreeze/status/2123959003084664952"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1241,
+        "retweets": 134,
+        "replies": 277,
+        "bookmarks": 66,
+        "quotes": 22,
+        "views": 435834
+      },
+      "url": "https://x.com/elonmusk/status/2126390700660920546",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2126390259995095203",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T18:58:39.000Z",
+      "created_at_shanghai": "2026-11-28 02:58:39",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "a recent run of our model forecasting Starship launches and its estimated cargo split over the next several years.  Hard to envision 10,000+ launches a year but when you contextualize against the 1M+ cargo ships (boat) trips or the 35M+ airline flights annually, this is just a drop in the bucket.",
+      "quote": {
+        "author": "aaronburnett",
+        "name": "Aaron Burnett",
+        "text": "a recent run of our model forecasting Starship launches and its estimated cargo split over the next several years.  Hard to envision 10,000+ launches a year but when you contextualize against the 1M+ cargo ships (boat) trips or the 35M+ airline flights annually, this is just a drop in the bucket.",
+        "url": "https://x.com/aaronburnett/status/2126102687053746276"
+      },
+      "retweet": {
+        "author": "aaronburnett",
+        "avatar": "https://pbs.twimg.com/profile_images/2049987217477513216/GJx9_LdR_200x200.jpg",
+        "created_at_shanghai": "2026-11-27 07:55:56",
+        "created_at_utc": "2026-11-26T23:55:56.000Z",
+        "id": "2126102687053746276",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2126099255051898880/img/piVuu03N_XD094Fc.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2126099255051898880/vid/avc1/1470x1582/Q8SPi26mPhVLSA6U.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2126099255051898880/pl/nqYmh3p-RqF6Q6Fi.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126099255051898880/img/piVuu03N_XD094Fc.jpg",
+            "width": 1470,
+            "height": 1582,
+            "duration": 19.131
+          }
+        ],
+        "name": "Aaron Burnett",
+        "text": "a recent run of our model forecasting Starship launches and its estimated cargo split over the next several years.  Hard to envision 10,000+ launches a year but when you contextualize against the 1M+ cargo ships (boat) trips or the 35M+ airline flights annually, this is just a drop in the bucket.",
+        "url": "https://x.com/aaronburnett/status/2126102687053746276",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 17,
+        "likes": 279,
+        "quotes": 3,
+        "replies": 29,
+        "retweets": 44,
+        "views": 32891
+      },
+      "url": "https://x.com/elonmusk/status/2126390259995095203",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2126099255051898880/img/piVuu03N_XD094Fc.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2126099255051898880/vid/avc1/1470x1582/Q8SPi26mPhVLSA6U.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2126099255051898880/pl/nqYmh3p-RqF6Q6Fi.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126099255051898880/img/piVuu03N_XD094Fc.jpg",
+          "width": 1470,
+          "height": 1582,
+          "duration": 19.131
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2126388828852105325",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T18:52:57.000Z",
+      "created_at_shanghai": "2026-11-28 02:52:57",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Accurate",
+      "quote": {
+        "author": "sourceryy",
+        "name": "sourcery",
+        "text": "Gavin Baker says SpaceX engineers believe they have solved orbital compute and are actually stressed about Starship reusability\n\n“I think catching the Starship, that was amazing. It was a huge moment for SpaceX.”\n\n“I will just say having spent a lot of time at Starbase, the SpaceX engineers, you know, all of these experts online are very skeptical about orbital compute, and oh the cooling and oh this. And you know, to the SpaceX engineers, they have solved those problems.”\n\n“They’re operating 11,000 satellites today. Starlink V3 actually consumes a significant, we call it maybe 10 to 15% the power of like an orbital compute satellite. It has to be cooled. The compute isn’t as densely packed, but you could do different things in space. They regard the design of the orbital compute satellite, that in their mind, I think they’ve figured that out.”\n\n“What they’re actually stressed about is Starship and reusability, and so catching the upper stage of Starship, that’s a huge step towards making Starlink, direct to cell, orbital compute, all of that a reality.”",
+        "url": "https://x.com/sourceryy/status/2126356627003744717"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 645,
+        "retweets": 94,
+        "replies": 152,
+        "bookmarks": 24,
+        "quotes": 7,
+        "views": 324192
+      },
+      "url": "https://x.com/elonmusk/status/2126388828852105325",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2126388636325499201",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T18:52:11.000Z",
+      "created_at_shanghai": "2026-11-28 02:52:11",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Grok Bot is great at finding you the best deals on the Internet",
+      "quote": {
+        "author": "firesidealpha",
+        "name": "Fireside Alpha",
+        "text": "JUST IN: Shopify reveals Grok Bot and other agents are playing a \"real role\" this shopping season, and calls it the first agentic Black Friday\n\nHarley Finkelstein (President): \"The reason I mention that is those are very specific products. And I think one of the new things that's happening in 2026 is this is the first real Black Friday where agentic is playing a real role. [Agentic meaning] Muse or Instinct or Grok Bot. These agents reward specificity.\"\n\n\"So what you're seeing is that consumers are not just saying, I want to buy a phone for my kids. I want to buy a screenless phone for my kids so I can call them when I'm traveling for work, like I do for Shopify. And instead of showing Best Buy, what's coming up is the Tin Can phone, who's already reported a 4x increase in sales from agentic sourcing.\"",
+        "url": "https://x.com/firesidealpha/status/2126383852025463152"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 492,
+        "retweets": 73,
+        "replies": 158,
+        "bookmarks": 24,
+        "quotes": 10,
+        "views": 292196
+      },
+      "url": "https://x.com/elonmusk/status/2126388636325499201",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2126388416514601251",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T18:51:19.000Z",
+      "created_at_shanghai": "2026-11-28 02:51:19",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "15 year olds in California may to have to ride in a booster seat starting in January? We're now well into the territory of self-parody. This law should go.",
+      "quote": {
+        "author": "paulg",
+        "name": "Paul Graham",
+        "text": "15 year olds in California may to have to ride in a booster seat starting in January? We're now well into the territory of self-parody. This law should go.",
+        "url": "https://x.com/paulg/status/2126310099475956175"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 112,
+        "likes": 1948,
+        "quotes": 35,
+        "replies": 200,
+        "retweets": 114,
+        "views": 154204
+      },
+      "url": "https://x.com/elonmusk/status/2126388416514601251",
+      "images": [
+        "https://pbs.twimg.com/media/HYIrXRLXgAECPfc.png?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2126387684952404350",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T18:48:25.000Z",
+      "created_at_shanghai": "2026-11-28 02:48:25",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Must Listen to the end! @GavinNewsom rises above politics &amp; nails it.  “I emphatically encourage people to claim their Trump Account… don’t fall prey to the political cynicism… this is your money.  It is direct, tangible, results oriented, not lost in bureaucracy.” 🎯🇺🇸🚀",
+      "quote": {
+        "author": "altcap",
+        "name": "Brad Gerstner",
+        "text": "Must Listen to the end! @GavinNewsom rises above politics & nails it.  “I emphatically encourage people to claim their Trump Account… don’t fall prey to the political cynicism… this is your money.  It is direct, tangible, results oriented, not lost in bureaucracy.” 🎯🇺🇸🚀",
+        "url": "https://x.com/altcap/status/2126380906843979898"
+      },
+      "retweet": {
+        "author": "altcap",
+        "avatar": "https://pbs.twimg.com/profile_images/2062920101762838529/UbUmfkvG_200x200.jpg",
+        "created_at_shanghai": "2026-11-28 02:21:29",
+        "created_at_utc": "2026-11-27T18:21:29.000Z",
+        "id": "2126380906843979898",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2126380865836257280/img/A8UcYc81REA_sNM7.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2126380865836257280/vid/avc1/848x480/syKBLibdigL3R4tv.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2126380865836257280/pl/_H9sCDMNKBmsHsJ6.m3u8?tag=29&v=8e0",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126380865836257280/img/A8UcYc81REA_sNM7.jpg",
+            "width": 848,
+            "height": 480,
+            "duration": 113.958
+          }
+        ],
+        "name": "Brad Gerstner",
+        "text": "Must Listen to the end! @GavinNewsom rises above politics & nails it.  “I emphatically encourage people to claim their Trump Account… don’t fall prey to the political cynicism… this is your money.  It is direct, tangible, results oriented, not lost in bureaucracy.” 🎯🇺🇸🚀",
+        "url": "https://x.com/altcap/status/2126380906843979898",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 63,
+        "likes": 842,
+        "quotes": 11,
+        "replies": 96,
+        "retweets": 99,
+        "views": 63970
+      },
+      "url": "https://x.com/elonmusk/status/2126387684952404350",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2126380865836257280/img/A8UcYc81REA_sNM7.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2126380865836257280/vid/avc1/848x480/syKBLibdigL3R4tv.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2126380865836257280/pl/_H9sCDMNKBmsHsJ6.m3u8?tag=29&v=8e0",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126380865836257280/img/A8UcYc81REA_sNM7.jpg",
+          "width": 848,
+          "height": 480,
+          "duration": 113.958
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2126378174103929005",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T18:10:37.000Z",
+      "created_at_shanghai": "2026-11-28 02:10:37",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Tim Urban on @elonmusk: \"He's truly trying to do these big things for the right reasons.\"",
+      "quote": {
+        "author": "teslaownersSV",
+        "name": "Tesla Owners Silicon Valley",
+        "text": "Tim Urban on @elonmusk: \"He's truly trying to do these big things for the right reasons.\"",
+        "url": "https://x.com/teslaownersSV/status/2126376230920626285"
+      },
+      "retweet": {
+        "author": "teslaownersSV",
+        "avatar": "https://pbs.twimg.com/profile_images/2120919412295577601/oQpYa5Zu_200x200.jpg",
+        "created_at_shanghai": "2026-11-28 02:02:54",
+        "created_at_utc": "2026-11-27T18:02:54.000Z",
+        "id": "2126376230920626285",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2126376126293725184/img/Nzq7K7MDd4KPDwCn.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2126376126293725184/vid/avc1/1920x1080/_GiGMTXHouaYKtWq.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2126376126293725184/pl/4Qk62UBRFB13N81b.m3u8?tag=29&v=a9a",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126376126293725184/img/Nzq7K7MDd4KPDwCn.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 91.3
+          }
+        ],
+        "name": "Tesla Owners Silicon Valley",
+        "text": "Tim Urban on @elonmusk: \"He's truly trying to do these big things for the right reasons.\"",
+        "url": "https://x.com/teslaownersSV/status/2126376230920626285",
+        "verified": true,
+        "verified_type": "organization"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 19,
+        "likes": 363,
+        "quotes": 2,
+        "replies": 32,
+        "retweets": 49,
+        "views": 34593
+      },
+      "url": "https://x.com/elonmusk/status/2126378174103929005",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2126376126293725184/img/Nzq7K7MDd4KPDwCn.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2126376126293725184/vid/avc1/1920x1080/_GiGMTXHouaYKtWq.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2126376126293725184/pl/4Qk62UBRFB13N81b.m3u8?tag=29&v=a9a",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2126376126293725184/img/Nzq7K7MDd4KPDwCn.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 91.3
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2126378132982911208",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-27T18:10:27.000Z",
+      "created_at_shanghai": "2026-11-28 02:10:27",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "\"If printing money would end poverty, printing diplomas would end stupidity.\" Javier Milei.\n\nThis is France's problem in one sentence.\n\nWe did with degrees what central banks do with money: we printed them until they were worth nothing.\n\nThe master's degree has become a debased currency. And like all inflation, it leaves no visible victims. It quietly destroys the signal.\n\nThe result: average people, holding some forgettable master's from a second-rate university, sincerely believe they belong to the elite. They have the title. They have the stamp. They expect the status that's supposed to come with it. And when reality refuses to hand it over, they conclude the system is unfair.\n\nBut that's not even the real tragedy.\n\nThe real tragedy is that when everyone has the same degree, the degree says nothing. Truly brilliant people become invisible, drowned in a sea of identical CVs. We built a machine that makes mediocrity comfortable and excellence undetectable.\n\nA country doesn't move forward because of how many graduates it produces. It moves forward because of a handful of exceptional people it knows how to spot, fund, and let build.\n\nFrance doesn't need more graduates. It needs more brilliant people, recognized as brilliant for what they built, not for the paper on their wall.\n\nYour degree says what you studied. What you built says who you are.\n\nPrinting diplomas never created intelligence. Only inflation.",
+      "quote": {
+        "author": "brivael",
+        "name": "Brivael Le Pogam",
+        "text": "\"If printing money would end poverty, printing diplomas would end stupidity.\" Javier Milei.\n\nThis is France's problem in one sentence.\n\nWe did with degrees what central banks do with money: we printed them until they were worth nothing.\n\nThe master's degree has become a debased currency. And like all inflation, it leaves no visible victims. It quietly destroys the signal.\n\nThe result: average people, holding some forgettable master's from a second-rate university, sincerely believe they belong to the elite. They have the title. They have the stamp. They expect the status that's supposed to come with it. And when reality refuses to hand it over, they conclude the system is unfair.\n\nBut that's not even the real tragedy.\n\nThe real tragedy is that when everyone has the same degree, the degree says nothing. Truly brilliant people become invisible, drowned in a sea of identical CVs. We built a machine that makes mediocrity comfortable and excellence undetectable.\n\nA country doesn't move forward because of how many graduates it produces. It moves forward because of a handful of exceptional people it knows how to spot, fund, and let build.\n\nFrance doesn't need more graduates. It needs more brilliant people, recognized as brilliant for what they built, not for the paper on their wall.\n\nYour degree says what you studied. What you built says who you are.\n\nPrinting diplomas never created intelligence. Only inflation.",
+        "url": "https://x.com/brivael/status/2126254601028477111"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 87,
+        "likes": 648,
+        "quotes": 8,
+        "replies": 26,
+        "retweets": 169,
+        "views": 10797
+      },
+      "url": "https://x.com/elonmusk/status/2126378132982911208",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2126378019312812099",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3728,421 +4175,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2125383859592479201",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T00:19:34.000Z",
-      "created_at_shanghai": "2026-11-25 08:19:34",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Starlink is now approved in 30 of 54 countries in Africa!",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "Starlink is rapidly expanding across Africa, and it has already reached more than half the continent\n\nWhat started in Nigeria in 2023 has now grown into a satellite internet network spanning West, East, Central and Southern Africa\n\nThe scale today:\n\n• 30 of Africa's 54 countries listed as having Starlink service\n• 15 more countries on the upcoming launch list\n• Expanding into remote regions where traditional broadband infrastructure is difficult and expensive to build\n\nAnd the impact goes far beyond connecting homes\n\nIn Zambia, Starlink has connected more than 600 healthcare facilities, helping medical workers access digital health systems, remote consultations and essential medical information\n\nIn Mozambique, over 300 schools have been connected, giving students and teachers access to online learning in rural communities\n\nAcross Africa, Starlink is helping connect:\n\n• Rural homes and underserved communities\n• Schools and healthcare facilities\n• Farms, businesses and remote industries\n• Emergency and disaster response teams\n• Government services in hard-to-reach regions\n\nFor decades, connecting remote communities meant building expensive infrastructure, laying cables and extending networks over enormous distances\n\nStarlink is changing that\n\nA village, school or hospital no longer has to wait years for fiber infrastructure to reach it before getting access to high-speed internet\n\nAll it needs is a Starlink terminal, power and a clear view of the sky\n\nThat's what makes satellite connectivity so important for Africa's future",
-        "url": "https://x.com/XFreeze/status/2125303227256320111"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 418,
-        "retweets": 57,
-        "replies": 99,
-        "bookmarks": 12,
-        "quotes": 9,
-        "views": 240268
-      },
-      "url": "https://x.com/elonmusk/status/2125383859592479201",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2125383610266157090",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T00:18:35.000Z",
-      "created_at_shanghai": "2026-11-25 08:18:35",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Don’t mess with 𝕏",
-      "quote": {
-        "author": "BurnhamDC",
-        "name": "James Burnham",
-        "text": "In September, @X sued people who abused Creator Revenue Sharing by operating a network of accounts to manipulate engagement.  The UK High Court has now entered a judgment against two of them.\n\nWe aren't kidding around.   Fraudsters worldwide: Do not mess with @X.",
-        "url": "https://x.com/BurnhamDC/status/2125292603331502105"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 671,
-        "retweets": 94,
-        "replies": 137,
-        "bookmarks": 28,
-        "quotes": 15,
-        "views": 240920
-      },
-      "url": "https://x.com/elonmusk/status/2125383610266157090",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2125381945672761599",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-25T00:11:58.000Z",
-      "created_at_shanghai": "2026-11-25 08:11:58",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "The news is accurate",
-      "quote": {
-        "author": "cb_doge",
-        "name": "DogeDesigner",
-        "text": "BREAKING: Austin’s city government confirms a $500,000 donation from Elon Musk’s foundation to help homeless young adults find homes.\n\n• The donation unlocks another $500,000 from the city, bringing the total to $1 MILLION.\n• It will help up to 100 young adults leaving foster care get housing and support.\n• The funding will work alongside housing vouchers offering up to three years of help with rent.",
-        "url": "https://x.com/cb_doge/status/2125274077090943157"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 2392,
-        "retweets": 282,
-        "replies": 413,
-        "bookmarks": 63,
-        "quotes": 24,
-        "views": 336198
-      },
-      "url": "https://x.com/elonmusk/status/2125381945672761599",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2125363942977597554",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-24T23:00:26.000Z",
-      "created_at_shanghai": "2026-11-25 07:00:26",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Starlink",
-      "quote": {
-        "author": "SawyerMerritt",
-        "name": "Sawyer Merritt",
-        "text": "SpaceX has agreed to forgo $738 million in U.S. federal broadband subsidies and instead provide free @Starlink hardware to eligible American households.\n\nNTIA: \"To ensure that no consumer at a Covered BSL is left behind, the provider (SpaceX) will serve the covered BSLs as this agreement provides. This includes providing customer premises equipment at no cost to new subscribers, so that households at covered BSL do not face the upfront equipment costs. Additionally, the provider’s broadband service will be subject to the same delivery timelines and performance testing requirements applicable to all recipients of BEAD funds.\"\n\nUnder the new agreement, SpaceX would:\n• Provide free Starlink hardware to eligible households.\n• Guarantee minimum download speeds of 100 Mbps and upload speeds of 20 Mbps.\n• Offer a low-cost monthly internet plan.\n• Commit to providing service for 10 years.\n• Continue to comply with federal performance testing requirements.\n\nThe agreement will save American taxpayers hundreds of millions of dollars while accelerating high-speed internet access in underserved rural communities.\n\nIn exchange, SpaceX would be exempt from most BEAD-related financial audits, procurement requirements and administrative reporting, while remaining subject to network performance testing.",
-        "url": "https://x.com/SawyerMerritt/status/2125314062997467640"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 1562,
-        "retweets": 182,
-        "replies": 290,
-        "bookmarks": 42,
-        "quotes": 17,
-        "views": 328947
-      },
-      "url": "https://x.com/elonmusk/status/2125363942977597554",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2125363875189252425",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-24T23:00:09.000Z",
-      "created_at_shanghai": "2026-11-25 07:00:09",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "SpaceX has agreed to forgo $738 million in U.S. federal broadband subsidies and instead provide free @Starlink hardware to eligible American households.\n\nNTIA: \"To ensure that no consumer at a Covered BSL is left behind, the provider (SpaceX) will serve the covered BSLs as this agreement provides. This includes providing customer premises equipment at no cost to new subscribers, so that households at covered BSL do not face the upfront equipment costs. Additionally, the provider’s broadband service will be subject to the same delivery timelines and performance testing requirements applicable to all recipients of BEAD funds.\"\n\nUnder the new agreement, SpaceX would:\n• Provide free Starlink hardware to eligible households.\n• Guarantee minimum download speeds of 100 Mbps and upload speeds of 20 Mbps.\n• Offer a low-cost monthly internet plan.\n• Commit to providing service for 10 years.\n• Continue to comply with federal performance testing requirements.\n\nThe agreement will save American taxpayers hundreds of millions of dollars while accelerating high-speed internet access in underserved rural communities.\n\nIn exchange, SpaceX would be exempt from most BEAD-related financial audits, procurement requirements and administrative reporting, while remaining subject to network performance testing.",
-      "quote": {
-        "author": "SawyerMerritt",
-        "name": "Sawyer Merritt",
-        "text": "SpaceX has agreed to forgo $738 million in U.S. federal broadband subsidies and instead provide free @Starlink hardware to eligible American households.\n\nNTIA: \"To ensure that no consumer at a Covered BSL is left behind, the provider (SpaceX) will serve the covered BSLs as this agreement provides. This includes providing customer premises equipment at no cost to new subscribers, so that households at covered BSL do not face the upfront equipment costs. Additionally, the provider’s broadband service will be subject to the same delivery timelines and performance testing requirements applicable to all recipients of BEAD funds.\"\n\nUnder the new agreement, SpaceX would:\n• Provide free Starlink hardware to eligible households.\n• Guarantee minimum download speeds of 100 Mbps and upload speeds of 20 Mbps.\n• Offer a low-cost monthly internet plan.\n• Commit to providing service for 10 years.\n• Continue to comply with federal performance testing requirements.\n\nThe agreement will save American taxpayers hundreds of millions of dollars while accelerating high-speed internet access in underserved rural communities.\n\nIn exchange, SpaceX would be exempt from most BEAD-related financial audits, procurement requirements and administrative reporting, while remaining subject to network performance testing.",
-        "url": "https://x.com/SawyerMerritt/status/2125314062997467640"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 289,
-        "likes": 3440,
-        "quotes": 71,
-        "replies": 164,
-        "retweets": 359,
-        "views": 223833
-      },
-      "url": "https://x.com/elonmusk/status/2125363875189252425",
-      "images": [
-        "https://pbs.twimg.com/media/HX6gbzmWAAEl_Au.png?name=small",
-        "https://pbs.twimg.com/media/HX6hCrNXYAAlxPR.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2125263096432255145",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-24T16:19:42.000Z",
-      "created_at_shanghai": "2026-11-25 00:19:42",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "just added my work experience \ni love my very professional job",
-      "quote": {
-        "author": "IterIntellectus",
-        "name": "vittorio",
-        "text": "just added my work experience \ni love my very professional job",
-        "url": "https://x.com/IterIntellectus/status/2125246814580592758"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 14,
-        "likes": 344,
-        "quotes": 18,
-        "replies": 27,
-        "retweets": 45,
-        "views": 32325
-      },
-      "url": "https://x.com/elonmusk/status/2125263096432255145",
-      "images": [
-        "https://pbs.twimg.com/media/HX5N24DXEAAvKla.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2125261800748769296",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-24T16:14:33.000Z",
-      "created_at_shanghai": "2026-11-25 00:14:33",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "RT @SpaceX",
-      "quote": {
-        "author": "SpaceX",
-        "name": "SpaceX",
-        "text": "Liftoff!",
-        "url": "https://x.com/SpaceX/status/2125260653560562086"
-      },
-      "retweet": {
-        "author": "SpaceX",
-        "avatar": "https://pbs.twimg.com/profile_images/1697749409851985920/HbrI04tM_200x200.jpg",
-        "created_at_shanghai": "2026-11-25 00:09:59",
-        "created_at_utc": "2026-11-24T16:09:59.000Z",
-        "id": "2125260653560562086",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2125260578801287174/img/vZ8V5ya_NxaFsv42.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2125260578801287174/vid/avc1/3840x2160/uv9KiDut3uhnlxOm.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2125260578801287174/pl/SJRQb9i8BLOtv07_.m3u8?tag=29&v=386",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2125260578801287174/img/vZ8V5ya_NxaFsv42.jpg",
-            "width": 3840,
-            "height": 2160,
-            "duration": 31.2
-          }
-        ],
-        "name": "SpaceX",
-        "text": "Liftoff!",
-        "url": "https://x.com/SpaceX/status/2125260653560562086",
-        "verified": true,
-        "verified_type": "organization"
-      },
-      "reply_to": "",
-      "engagement": {
-        "likes": 1413,
-        "retweets": 211,
-        "replies": 129,
-        "bookmarks": 39,
-        "quotes": 21,
-        "views": 98226
-      },
-      "url": "https://x.com/elonmusk/status/2125261800748769296",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2125260578801287174/img/vZ8V5ya_NxaFsv42.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2125260578801287174/vid/avc1/3840x2160/uv9KiDut3uhnlxOm.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2125260578801287174/pl/SJRQb9i8BLOtv07_.m3u8?tag=29&v=386",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2125260578801287174/img/vZ8V5ya_NxaFsv42.jpg",
-          "width": 3840,
-          "height": 2160,
-          "duration": 31.2
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2125259800636195028",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-24T16:06:36.000Z",
-      "created_at_shanghai": "2026-11-25 00:06:36",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Andrej Karpathy on Elon Musk: \"Elon is a very efficient warrior in the fight against entropy in organizations.\"",
-      "quote": {
-        "author": "teslaownersSV",
-        "name": "Tesla Owners Silicon Valley",
-        "text": "Andrej Karpathy on Elon Musk: \"Elon is a very efficient warrior in the fight against entropy in organizations.\"",
-        "url": "https://x.com/teslaownersSV/status/2124928801553428777"
-      },
-      "retweet": {
-        "author": "teslaownersSV",
-        "avatar": "https://pbs.twimg.com/profile_images/2120919412295577601/oQpYa5Zu_200x200.jpg",
-        "created_at_shanghai": "2026-11-24 02:11:20",
-        "created_at_utc": "2026-11-23T18:11:20.000Z",
-        "id": "2124928801553428777",
-        "images": [
-          "https://pbs.twimg.com/ext_tw_video_thumb/2124928771102846976/pu/img/H9MvngLm4YnvfdJ6.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/ext_tw_video/2124928771102846976/pu/vid/avc1/1280x720/ErOWl6FINXGuPaN2.mp4?tag=12",
-            "hls_url": "https://video.twimg.com/ext_tw_video/2124928771102846976/pu/pl/bfsCCQpqy3w9HGl-.m3u8?tag=12&v=fbc",
-            "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2124928771102846976/pu/img/H9MvngLm4YnvfdJ6.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 64.9
-          }
-        ],
-        "name": "Tesla Owners Silicon Valley",
-        "text": "Andrej Karpathy on Elon Musk: \"Elon is a very efficient warrior in the fight against entropy in organizations.\"",
-        "url": "https://x.com/teslaownersSV/status/2124928801553428777",
-        "verified": true,
-        "verified_type": "organization"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 24,
-        "likes": 309,
-        "quotes": 5,
-        "replies": 37,
-        "retweets": 53,
-        "views": 31318
-      },
-      "url": "https://x.com/elonmusk/status/2125259800636195028",
-      "images": [
-        "https://pbs.twimg.com/ext_tw_video_thumb/2124928771102846976/pu/img/H9MvngLm4YnvfdJ6.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2124928771102846976/pu/vid/avc1/1280x720/ErOWl6FINXGuPaN2.mp4?tag=12",
-          "hls_url": "https://video.twimg.com/ext_tw_video/2124928771102846976/pu/pl/bfsCCQpqy3w9HGl-.m3u8?tag=12&v=fbc",
-          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2124928771102846976/pu/img/H9MvngLm4YnvfdJ6.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 64.9
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2125262848159006858",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-24T15:55:56.000Z",
-      "created_at_shanghai": "2026-11-24 23:55:56",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "RT @SpaceX",
-      "quote": {
-        "author": "SpaceX",
-        "name": "SpaceX",
-        "text": "Watch Falcon 9 launch the USSF-266 mission from pad 4E in California https://x.com/i/broadcasts/2JQXBjLyYOQrpX",
-        "url": "https://x.com/SpaceX/status/2125257116449648858"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 12088,
-        "retweets": 1589,
-        "replies": 613,
-        "bookmarks": 752,
-        "quotes": 157,
-        "views": 792949
-      },
-      "url": "https://x.com/elonmusk/status/2125262848159006858",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2125253316917739534",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-24T15:40:50.000Z",
-      "created_at_shanghai": "2026-11-24 23:40:50",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "You can literally turn your X bookmarks into instructions for Grok Bot.\n\nIt finds the guides, prompts and tools you've saved.\n\nThen follows the tutorials and tests the ideas for you.\n\nFull guide with every prompt to build your own 👇 https://x.com/i/article/2125241714935742464",
-      "quote": {
-        "author": "liam_fallen",
-        "name": "Liam",
-        "text": "You can literally turn your X bookmarks into instructions for Grok Bot.\n\nIt finds the guides, prompts and tools you've saved.\n\nThen follows the tutorials and tests the ideas for you.\n\nFull guide with every prompt to build your own 👇 https://x.com/i/article/2125241714935742464",
-        "url": "https://x.com/liam_fallen/status/2125248925334454647"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 211,
-        "likes": 321,
-        "quotes": 5,
-        "replies": 49,
-        "retweets": 60,
-        "views": 45421
-      },
-      "url": "https://x.com/elonmusk/status/2125253316917739534",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 12,
   "page_size": 100,
-  "total": 3996,
-  "total_pages": 40,
-  "updated_at_shanghai": "2026-12-19 00:39:29",
+  "total": 4006,
+  "total_pages": 41,
+  "updated_at_shanghai": "2026-12-19 00:42:19",
   "account": "elonmusk"
 }
