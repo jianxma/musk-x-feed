@@ -1,6 +1,72 @@
 {
   "posts": [
     {
+      "id": "2133234026949595541",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-16T16:13:20.000Z",
+      "created_at_shanghai": "2026-12-17 00:13:20",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "I first met Charlie Munger around 2009, when he invited me to lunch at in LA with two other CEOs. \n\nAt the time, I really admired Charlie. He spent the whole lunch telling me that Tesla would fail and it was a dumb idea. I told him he was probably right, as we were barely surviving from one week to another. Made me very sad. \n\nHe didn’t mention then that he had already invested in BYD.",
+      "quote": {
+        "id": "2133212577173819653",
+        "author": "ICannot_Enough",
+        "text": "Former Berkshire Hathaway executive Todd Combs curiously seems to believe Charlie Munger was “very, very, very right” to ignore @elonmusk ’s 2016 advice (to invest in Tesla and/or SpaceX instead of BYD).\n\nBut time has proven Elon right. Since 2016:\n$BYDDF is up 5x\n$TSLA is up 25x\n$SPCX is up 170x\n\nEven though @Grok is available to instantly fact check this, the post has hundreds of likes with most commenters in unquestioning agreement with Todd’s ice cold take.\n\nBTW— I am not disparaging Charlie Munger. He’s a legendary investor for good reason. I just question why this is the anecdote Todd chose to tell about what made Charlie a good investor, when— in this instance— Charlie could have made vastly more money following Elon Musk’s advice than ignoring it."
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1215,
+        "retweets": 151,
+        "replies": 252,
+        "quotes": 25,
+        "views": 419176
+      },
+      "url": "https://x.com/elonmusk/status/2133234026949595541",
+      "images": [
+        "media/icannot_thumb.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2133231427001167943",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-16T16:03:00.000Z",
+      "created_at_shanghai": "2026-12-17 00:03:00",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "True",
+      "quote": {
+        "id": "2133211777706213708",
+        "author": "firesidealpha",
+        "text": "Walter Isaacson reveals the day Elon Musk bought Twitter he spent two hours on the Raptor engine heat shield\n\n\"He has an ability to serially task. People sometimes say he multitasks. No, that's not true. I remember one day when he was buying Twitter. The day the board of Twitter votes to sell it to him, and he's officially going to get Twitter, he flies from San Jose down to Boca Chica, where Starbase is, and he goes into a conference room.\"\n\n\"The whole world is going, oh my god, Elon just bought Twitter. And you've got about 15 engineers in the room. They're all thinking, man, he just bought Twitter. All he did for two hours is focus on the heat shield of the Raptor engine: whether or not it had to be as long, whether or not they needed them all, whether stainless steel versus Inconel was best for some of the components.\"\n\n\"And he focused like a laser on that, and that's why you got a Raptor engine that now gets Starship into orbit.\""
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 295,
+        "retweets": 45,
+        "replies": 54,
+        "quotes": 1,
+        "views": 39834
+      },
+      "url": "https://x.com/elonmusk/status/2133231427001167943",
+      "images": [
+        "media/fireside_thumb.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2133230161286049800",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3888,117 +3954,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2132372272425886191",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-14T07:09:01.000Z",
-      "created_at_shanghai": "2026-12-14 15:09:01",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Token prices got way cheaper, but we're using so many more of them that token spend still tripled\n\nSince April:\n- Tokens used up ~10x\n- Token spend up ~3x\n- Price per token down ~70%\n\nMeanwhile, most of the GPUs that serve those tokens got more expensive to rent:\n- H200 ~2.2x\n- B200 ~2.1x\n- H100 +68%\n- RTX PRO 6000 +47%\n- A100 -16%\n\nThat's Jevons paradox in action, cheaper tokens are driving even more demand\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
-      "quote": {
-        "author": "a16z",
-        "name": "a16z",
-        "text": "Token prices got way cheaper, but we're using so many more of them that token spend still tripled\n\nSince April:\n- Tokens used up ~10x\n- Token spend up ~3x\n- Price per token down ~70%\n\nMeanwhile, most of the GPUs that serve those tokens got more expensive to rent:\n- H200 ~2.2x\n- B200 ~2.1x\n- H100 +68%\n- RTX PRO 6000 +47%\n- A100 -16%\n\nThat's Jevons paradox in action, cheaper tokens are driving even more demand\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-week-agents-take-cache",
-        "url": "https://x.com/a16z/status/2132135972896936425"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 606,
-        "likes": 1368,
-        "quotes": 93,
-        "replies": 86,
-        "retweets": 221,
-        "views": 144639
-      },
-      "url": "https://x.com/elonmusk/status/2132372272425886191",
-      "images": [
-        "https://pbs.twimg.com/media/HZbeXiba0AA-C0z.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2132371253801697337",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-14T07:04:59.000Z",
-      "created_at_shanghai": "2026-12-14 15:04:59",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Here's Tesla's new Roadster game. You can use your phone as the controller. A little notification pops up on your phone and the Tesla apps automatically pairs your phone.\n\nIt's actually really fun lol.",
-      "quote": {
-        "author": "SawyerMerritt",
-        "name": "Sawyer Merritt",
-        "text": "Here's Tesla's new Roadster game. You can use your phone as the controller. A little notification pops up on your phone and the Tesla apps automatically pairs your phone.\n\nIt's actually really fun lol.",
-        "url": "https://x.com/SawyerMerritt/status/2132311885928132976"
-      },
-      "retweet": {
-        "author": "SawyerMerritt",
-        "avatar": "https://pbs.twimg.com/profile_images/1837744842715082752/xH9vYixL_200x200.jpg",
-        "created_at_shanghai": "2026-12-14 11:09:04",
-        "created_at_utc": "2026-12-14T03:09:04.000Z",
-        "id": "2132311885928132976",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2132311318891765760/img/Xx8dVy_oW1XGDCid.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2132311318891765760/vid/avc1/1920x1080/Rkm1xKviRXCuNx4k.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2132311318891765760/pl/qDk3taaPV62OMf3l.m3u8?tag=29&v=cfc",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132311318891765760/img/Xx8dVy_oW1XGDCid.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 49.256
-          }
-        ],
-        "name": "Sawyer Merritt",
-        "text": "Here's Tesla's new Roadster game. You can use your phone as the controller. A little notification pops up on your phone and the Tesla apps automatically pairs your phone.\n\nIt's actually really fun lol.",
-        "url": "https://x.com/SawyerMerritt/status/2132311885928132976",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 64,
-        "likes": 984,
-        "quotes": 7,
-        "replies": 47,
-        "retweets": 92,
-        "views": 58586
-      },
-      "url": "https://x.com/elonmusk/status/2132371253801697337",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2132311318891765760/img/Xx8dVy_oW1XGDCid.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132311318891765760/vid/avc1/1920x1080/Rkm1xKviRXCuNx4k.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2132311318891765760/pl/qDk3taaPV62OMf3l.m3u8?tag=29&v=cfc",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132311318891765760/img/Xx8dVy_oW1XGDCid.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 49.256
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4023,
+  "total": 4025,
   "total_pages": 41,
-  "updated_at_shanghai": "2026-12-19 01:24:38",
+  "updated_at_shanghai": "2026-12-19 02:26:53",
   "account": "elonmusk"
 }
