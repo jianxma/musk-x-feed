@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2134282479918006765",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-19T13:39:30.000Z",
+      "created_at_shanghai": "2026-12-19 21:39:30",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @SpaceX",
+      "quote": {
+        "author": "SpaceX",
+        "name": "SpaceX",
+        "text": "Falcon 9’s first stage has landed on the A Shortfall of Gravitas droneship",
+        "url": "https://x.com/SpaceX/status/2134249162304557263"
+      },
+      "retweet": {
+        "author": "SpaceX",
+        "avatar": "https://pbs.twimg.com/profile_images/1697749409851985920/HbrI04tM_200x200.jpg",
+        "created_at_shanghai": "2026-12-19 19:27:07",
+        "created_at_utc": "2026-12-19T11:27:07.000Z",
+        "id": "2134249162304557263",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2134249100769947648/img/auuUqiFjkOhOsqLy.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2134249100769947648/vid/avc1/3840x2160/0aeqbR7rUOi-XBu-.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2134249100769947648/pl/NMN1-iculGXWWYnD.m3u8?tag=29&v=3f4",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134249100769947648/img/auuUqiFjkOhOsqLy.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 19.83
+          }
+        ],
+        "name": "SpaceX",
+        "text": "Falcon 9’s first stage has landed on the A Shortfall of Gravitas droneship",
+        "url": "https://x.com/SpaceX/status/2134249162304557263",
+        "verified": true,
+        "verified_type": "organization"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 2552,
+        "retweets": 291,
+        "replies": 144,
+        "bookmarks": 54,
+        "quotes": 36,
+        "views": 259300
+      },
+      "url": "https://x.com/elonmusk/status/2134282479918006765",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2134249100769947648/img/auuUqiFjkOhOsqLy.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134249100769947648/vid/avc1/3840x2160/0aeqbR7rUOi-XBu-.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2134249100769947648/pl/NMN1-iculGXWWYnD.m3u8?tag=29&v=3f4",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134249100769947648/img/auuUqiFjkOhOsqLy.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 19.83
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2134186564762927603",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4305,45 +4375,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2133785827058896939",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T04:45:59.000Z",
-      "created_at_shanghai": "2026-12-18 12:45:59",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Elon said to treat Grok Bot like a really smart employee\n\nMost people hand it one task and never manage it\n\nA smart employee still needs a job, a method, keys, a budget and a review\n\nI broke down how to turn one GrokBot into a team that runs without you ↓ https://x.com/i/article/2129037711004614656",
-      "quote": {
-        "author": "akarixbt",
-        "name": "akari",
-        "text": "Elon said to treat Grok Bot like a really smart employee\n\nMost people hand it one task and never manage it\n\nA smart employee still needs a job, a method, keys, a budget and a review\n\nI broke down how to turn one GrokBot into a team that runs without you ↓ https://x.com/i/article/2129037711004614656",
-        "url": "https://x.com/akarixbt/status/2129199119444898208"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 1312,
-        "likes": 616,
-        "quotes": 27,
-        "replies": 102,
-        "retweets": 72,
-        "views": 1479615
-      },
-      "url": "https://x.com/elonmusk/status/2133785827058896939",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4084,
+  "total": 4085,
   "total_pages": 41,
-  "updated_at_shanghai": "2026-12-19 20:38:37",
+  "updated_at_shanghai": "2026-12-19 21:41:13",
   "account": "elonmusk"
 }
