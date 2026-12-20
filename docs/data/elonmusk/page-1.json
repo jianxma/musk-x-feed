@@ -1,6 +1,69 @@
 {
   "posts": [
     {
+      "id": "2134671273548763393",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-20T15:24:26.000Z",
+      "created_at_shanghai": "2026-12-20 23:24:26",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@aelluswamy @Polymarket Reality is even crazier!",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2134671273548763393",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2134671198437159063",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-20T15:24:08.000Z",
+      "created_at_shanghai": "2026-12-20 23:24:08",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "True 😂",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2134671198437159063",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2134671113447731499",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-20T15:23:48.000Z",
+      "created_at_shanghai": "2026-12-20 23:23:48",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "“Training on your data” in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes. \n\nIt’s like Tesla FSD:\n\nWe don’t need another million easy examples where the AI/SI gets everything right.\n\nWhat we need to improve Grok Bot are cases where it got something wrong or failed to complete a task, so that we can fix the bug.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2134671113447731499",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2134669738123121053",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4054,177 +4117,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2134036793729183767",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T21:23:14.000Z",
-      "created_at_shanghai": "2026-12-19 05:23:14",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Super Heavy moved to the pad at Starbase ahead of Starship Flight 16",
-      "quote": {
-        "author": "SpaceX",
-        "name": "SpaceX",
-        "text": "Super Heavy moved to the pad at Starbase ahead of Starship Flight 16",
-        "url": "https://x.com/SpaceX/status/2133995501670592889"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 231,
-        "likes": 5663,
-        "quotes": 88,
-        "replies": 214,
-        "retweets": 627,
-        "views": 332037
-      },
-      "url": "https://x.com/elonmusk/status/2134036793729183767",
-      "images": [
-        "https://pbs.twimg.com/media/HZ15aqRXoAABrxy.jpg?name=small",
-        "https://pbs.twimg.com/media/HZ15dG-WEAAUpDL.jpg?name=small",
-        "https://pbs.twimg.com/media/HZ15e4lWQAATKkR.jpg?name=small",
-        "https://pbs.twimg.com/media/HZ15hniWYAAvrn_.jpg?name=small",
-        "https://pbs.twimg.com/media/HZ15jXPW8AAPrkm.jpg?name=small",
-        "https://pbs.twimg.com/media/HZ15kwgWcAAUpJ5.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2134036763832111140",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T21:23:07.000Z",
-      "created_at_shanghai": "2026-12-19 05:23:07",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Dario Amodei says Anthropic already waits 14 days before using a new AI model to build the next one.\n\n\"I have V5 of my model and I use it to make V6, and then V6 makes V7, and out pops V15 at 10 iterations of that process. And I don't have a clue how V15 works or how it was made 'cause it was made by 10 iterations of machines.\"\n\nSource: Cleo Abram https://www.youtube.com/watch?v=GZ5yON9Bhpk&t=3015s",
-      "quote": {
-        "author": "dwarkesh_sp",
-        "avatar": "https://pbs.twimg.com/profile_images/1925260306684813315/NjNQZmhZ_200x200.jpg",
-        "created_at_shanghai": "2026-12-03 04:05:36",
-        "created_at_utc": "2026-12-02T20:05:36.000Z",
-        "id": "2128219050711134683",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2128208828609257472/img/SY4bNG7zCMm_9oiP.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2128208828609257472/vid/avc1/1920x1080/7YmUV8TJzcs54XNN.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2128208828609257472/pl/kNJDlqSJkgMm9Ouh.m3u8?tag=29&v=185",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128208828609257472/img/SY4bNG7zCMm_9oiP.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 1480.981
-          }
-        ],
-        "name": "Dwarkesh Patel",
-        "text": "Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.\n\nThis is the single most valuable thing they could do to help us have a sane public conversation, iterate on alignment, prevent some crazy concentration of power, and dismantle the Faustian race dynamic that comes from the belief that if you come in second, you’re locked out of superintelligence for good.\n\nhttp://dwarkesh.com/no-internal-external-gap",
-        "url": "https://x.com/dwarkesh_sp/status/2128219050711134683",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "retweet": {
-        "author": "vitrupo",
-        "avatar": "https://pbs.twimg.com/profile_images/1905435709407985666/RfAHID81_200x200.jpg",
-        "created_at_shanghai": "2026-12-19 04:31:10",
-        "created_at_utc": "2026-12-18T20:31:10.000Z",
-        "id": "2134023688869888477",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2134023650638782464/img/bH7NJDv8SyuZ--P7.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2134023650638782464/vid/avc1/960x720/PWIz_JUp7oOg2Yvu.mp4?tag=16",
-            "hls_url": "https://video.twimg.com/amplify_video/2134023650638782464/pl/Aze-KmKDaeuipo_a.m3u8?tag=16",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134023650638782464/img/bH7NJDv8SyuZ--P7.jpg",
-            "width": 960,
-            "height": 720,
-            "duration": 118.266
-          }
-        ],
-        "name": "vitrupo",
-        "text": "Dario Amodei says Anthropic already waits 14 days before using a new AI model to build the next one.\n\n\"I have V5 of my model and I use it to make V6, and then V6 makes V7, and out pops V15 at 10 iterations of that process. And I don't have a clue how V15 works or how it was made 'cause it was made by 10 iterations of machines.\"\n\nSource: Cleo Abram https://www.youtube.com/watch?v=GZ5yON9Bhpk&t=3015s",
-        "url": "https://x.com/vitrupo/status/2134023688869888477",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 14,
-        "likes": 76,
-        "quotes": 1,
-        "replies": 8,
-        "retweets": 19,
-        "views": 14108
-      },
-      "url": "https://x.com/elonmusk/status/2134036763832111140",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2134023650638782464/img/bH7NJDv8SyuZ--P7.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2134023650638782464/vid/avc1/960x720/PWIz_JUp7oOg2Yvu.mp4?tag=16",
-          "hls_url": "https://video.twimg.com/amplify_video/2134023650638782464/pl/Aze-KmKDaeuipo_a.m3u8?tag=16",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134023650638782464/img/bH7NJDv8SyuZ--P7.jpg",
-          "width": 960,
-          "height": 720,
-          "duration": 118.266
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2134036234192425445",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T21:21:01.000Z",
-      "created_at_shanghai": "2026-12-19 05:21:01",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok Bot can now see your screen, no more screenshots.\n\nJust press Option + Space, hover over what you want it to see (or drag to select part of your screen), and start chatting with your bot.",
-      "quote": {
-        "author": "Texas_Twins_Dad",
-        "name": "Texas Twins Dad",
-        "text": "Grok Bot can now see your screen, no more screenshots.\n\nJust press Option + Space, hover over what you want it to see (or drag to select part of your screen), and start chatting with your bot.",
-        "url": "https://x.com/Texas_Twins_Dad/status/2133960240316215521"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 87,
-        "likes": 311,
-        "quotes": 4,
-        "replies": 45,
-        "retweets": 45,
-        "views": 27365
-      },
-      "url": "https://x.com/elonmusk/status/2134036234192425445",
-      "images": [
-        "https://pbs.twimg.com/media/HZ1Zh5hWgAArx2W.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4135,
+  "total": 4138,
   "total_pages": 42,
-  "updated_at_shanghai": "2026-12-20 23:23:56",
+  "updated_at_shanghai": "2026-12-20 23:25:16",
   "account": "elonmusk"
 }
