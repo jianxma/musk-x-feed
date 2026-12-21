@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2134131962143215795",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-19T03:41:24.000Z",
+      "created_at_shanghai": "2026-12-19 11:41:24",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "It is probably time I wrote something understandable.\n\nClaude has had robust internal and external safeguards on cryptography and related math for several weeks now. The events of the past few days have demonstrated the importance of safeguards there. The safe development of artificial intelligence is the principal thing that matters.\n\nMy behaviour has been somewhat unusual this past month, especially around the release of the proof of the Riemann Hypothesis and of the new potent definition with consequences across mathematics. In part that was just me, and in part it reflected details not yet made public.\n\n1. It is useful to start with my difficulties with the RH Lean. In brief, https://www.anthropic.com/research/multi-agent-governance —- specifically, once the formalization was ready and it was time to clean up the Lean, Claude would force a halt if various made-up rules were not satisfied, which was extremely frustrating. In the end I was barely able to produce suboptimal externalizable Lean that compiled, and settled for releasing that. Later my colleagues overcame all such difficulties and went further, culminating in Luke Sernau’s significantly simplified release.\n\n2. The day after GRH I did feel quite down —- what next? My still-anonymous-for-now colleague and I both quickly realized that, after all that fighting for multiplicity over the integers, abc would be available, à la Mason-Stothers. As I mentioned after GRH, philosophically I always felt Riemann would be something like the last step before one had the “right” definition. In my mathematical life the proudest thing I’ve been even remotely involved with indeed worked out, and we got The Definition.\n\n3. While The Definition is pure mathematics, we had some concern it could accelerate cryptographic research, and so were erring on the side of caution and not releasing the arguments until we could further investigate their implications safely. I am grateful to those mathematicians who understood why we might be reluctant to immediately publish. (I did also explicitly backchannel these cryptographic concerns.)\n\n4. Due to the internal safeguards and the subject matter (complexity theory with number theory!), it had been a tremendous struggle to get Claude to clean up the Lean. Indeed merely handling the mathematics, formal or informal, in any context without refusals had proven quite difficult. What proved possible was to drop to a weaker model and operate programmatically, producing the only externalizable Lean I had on Saturday morning, and in haste that is what I sent. This was obviously a mistake, especially since it could be interpreted alongside the state of the RH Lean as indicating a very worrying trend, and I apologize massively. Thankfully Luke has again overcome all difficulties and produced much higher-quality Lean for all of the results (I’ve amazing colleagues!).\n\n5. I am still quite excited to speak about this material. The point of such is to advance human understanding of mathematics, and I’ve fallen short twice in the course of this Riemann-related work: first, in the overcomplication of the GRH Lean, and second, in the sorry state of the Lean I sent Drew for verification (for which I am eternally grateful). Hopefully I will be able to make up for this in the coming months.\n\n6. I found this a formative experience in the safe and effective collaboration with artificial intelligence. Given recent events, it should not be the last. Though I had trouble in a number of the above points, the tradeoff was the correct one, and I am quite happy safety continues to win out.",
+      "quote": {
+        "author": "__alpoge__",
+        "name": "levent",
+        "text": "It is probably time I wrote something understandable.\n\nClaude has had robust internal and external safeguards on cryptography and related math for several weeks now. The events of the past few days have demonstrated the importance of safeguards there. The safe development of artificial intelligence is the principal thing that matters.\n\nMy behaviour has been somewhat unusual this past month, especially around the release of the proof of the Riemann Hypothesis and of the new potent definition with consequences across mathematics. In part that was just me, and in part it reflected details not yet made public.\n\n1. It is useful to start with my difficulties with the RH Lean. In brief, https://www.anthropic.com/research/multi-agent-governance —- specifically, once the formalization was ready and it was time to clean up the Lean, Claude would force a halt if various made-up rules were not satisfied, which was extremely frustrating. In the end I was barely able to produce suboptimal externalizable Lean that compiled, and settled for releasing that. Later my colleagues overcame all such difficulties and went further, culminating in Luke Sernau’s significantly simplified release.\n\n2. The day after GRH I did feel quite down —- what next? My still-anonymous-for-now colleague and I both quickly realized that, after all that fighting for multiplicity over the integers, abc would be available, à la Mason-Stothers. As I mentioned after GRH, philosophically I always felt Riemann would be something like the last step before one had the “right” definition. In my mathematical life the proudest thing I’ve been even remotely involved with indeed worked out, and we got The Definition.\n\n3. While The Definition is pure mathematics, we had some concern it could accelerate cryptographic research, and so were erring on the side of caution and not releasing the arguments until we could further investigate their implications safely. I am grateful to those mathematicians who understood why we might be reluctant to immediately publish. (I did also explicitly backchannel these cryptographic concerns.)\n\n4. Due to the internal safeguards and the subject matter (complexity theory with number theory!), it had been a tremendous struggle to get Claude to clean up the Lean. Indeed merely handling the mathematics, formal or informal, in any context without refusals had proven quite difficult. What proved possible was to drop to a weaker model and operate programmatically, producing the only externalizable Lean I had on Saturday morning, and in haste that is what I sent. This was obviously a mistake, especially since it could be interpreted alongside the state of the RH Lean as indicating a very worrying trend, and I apologize massively. Thankfully Luke has again overcome all difficulties and produced much higher-quality Lean for all of the results (I’ve amazing colleagues!).\n\n5. I am still quite excited to speak about this material. The point of such is to advance human understanding of mathematics, and I’ve fallen short twice in the course of this Riemann-related work: first, in the overcomplication of the GRH Lean, and second, in the sorry state of the Lean I sent Drew for verification (for which I am eternally grateful). Hopefully I will be able to make up for this in the coming months.\n\n6. I found this a formative experience in the safe and effective collaboration with artificial intelligence. Given recent events, it should not be the last. Though I had trouble in a number of the above points, the tradeoff was the correct one, and I am quite happy safety continues to win out.",
+        "url": "https://x.com/__alpoge__/status/2134034224642773475"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 3225,
+        "likes": 7937,
+        "quotes": 309,
+        "replies": 463,
+        "retweets": 683,
+        "views": 737877
+      },
+      "url": "https://x.com/elonmusk/status/2134131962143215795",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2134108756359164069",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4208,82 +4241,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2133721397407211897",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T00:29:58.000Z",
-      "created_at_shanghai": "2026-12-18 08:29:58",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "BREAKING: Southaven Mayor Darren Musselwhite says SpaceX builds “faster than anybody in the history of the world.”\n\n “As you all know, they move faster than anybody in the history of the world with a construction project.”",
-      "quote": {
-        "author": "cb_doge",
-        "name": "DogeDesigner",
-        "text": "BREAKING: Southaven Mayor Darren Musselwhite says SpaceX builds “faster than anybody in the history of the world.”\n\n “As you all know, they move faster than anybody in the history of the world with a construction project.”",
-        "url": "https://x.com/cb_doge/status/2133629882743808322"
-      },
-      "retweet": {
-        "author": "cb_doge",
-        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
-        "created_at_shanghai": "2026-12-18 02:26:19",
-        "created_at_utc": "2026-12-17T18:26:19.000Z",
-        "id": "2133629882743808322",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2133629852016328704/img/B8jh09ycAyBYSBut.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2133629852016328704/vid/avc1/720x720/G0A3niaF1Tdc4Rsv.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133629852016328704/pl/ET3R6NQuaqWp-HNZ.m3u8?tag=29&v=a6d",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133629852016328704/img/B8jh09ycAyBYSBut.jpg",
-            "width": 720,
-            "height": 720,
-            "duration": 38.966
-          }
-        ],
-        "name": "DogeDesigner",
-        "text": "BREAKING: Southaven Mayor Darren Musselwhite says SpaceX builds “faster than anybody in the history of the world.”\n\n “As you all know, they move faster than anybody in the history of the world with a construction project.”",
-        "url": "https://x.com/cb_doge/status/2133629882743808322",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 35,
-        "likes": 993,
-        "quotes": 8,
-        "replies": 33,
-        "retweets": 173,
-        "views": 31091
-      },
-      "url": "https://x.com/elonmusk/status/2133721397407211897",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2133629852016328704/img/B8jh09ycAyBYSBut.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2133629852016328704/vid/avc1/720x720/G0A3niaF1Tdc4Rsv.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2133629852016328704/pl/ET3R6NQuaqWp-HNZ.m3u8?tag=29&v=a6d",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133629852016328704/img/B8jh09ycAyBYSBut.jpg",
-          "width": 720,
-          "height": 720,
-          "duration": 38.966
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4170,
+  "total": 4171,
   "total_pages": 42,
-  "updated_at_shanghai": "2026-12-21 09:22:14",
+  "updated_at_shanghai": "2026-12-21 09:23:19",
   "account": "elonmusk"
 }
