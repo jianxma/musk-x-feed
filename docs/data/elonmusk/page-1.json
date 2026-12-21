@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2134804424338092430",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-21T00:13:32.000Z",
+      "created_at_shanghai": "2026-12-21 08:13:32",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @sourceryy",
+      "quote": {
+        "author": "sourceryy",
+        "name": "Sourcery with Molly O'Shea",
+        "text": "\"@elonmusk is the only person that truly could be the CEO and CTO of a company like SpaceX.\"\n\n\" Nobody else exists like that.\"\n\n\" There's never been anybody like that in the history of business.\"\n\nFormer Founders Fund Partner Brian Singerman",
+        "url": "https://x.com/sourceryy/status/2134448698146898062"
+      },
+      "retweet": {
+        "author": "sourceryy",
+        "avatar": "https://pbs.twimg.com/profile_images/1983214024767553537/IenNgEX1_200x200.jpg",
+        "created_at_shanghai": "2026-12-20 08:40:00",
+        "created_at_utc": "2026-12-20T00:40:00.000Z",
+        "id": "2134448698146898062",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2065433316988469249/img/VBdnrHyhsvFdUicy.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2065433316988469249/vid/avc1/3840x2160/TwDqKo_YhTe2E8xL.mp4?tag=27",
+            "hls_url": "https://video.twimg.com/amplify_video/2065433316988469249/pl/bvyA_uhhdsSV9u30.m3u8?tag=27",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2065433316988469249/img/VBdnrHyhsvFdUicy.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 37
+          }
+        ],
+        "name": "Sourcery with Molly O'Shea",
+        "text": "\"@elonmusk is the only person that truly could be the CEO and CTO of a company like SpaceX.\"\n\n\" Nobody else exists like that.\"\n\n\" There's never been anybody like that in the history of business.\"\n\nFormer Founders Fund Partner Brian Singerman",
+        "url": "https://x.com/sourceryy/status/2134448698146898062",
+        "verified": true,
+        "verified_type": "organization"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 647,
+        "retweets": 101,
+        "replies": 54,
+        "bookmarks": 49,
+        "quotes": 6,
+        "views": 44129
+      },
+      "url": "https://x.com/elonmusk/status/2134804424338092430",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2065433316988469249/img/VBdnrHyhsvFdUicy.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2065433316988469249/vid/avc1/3840x2160/TwDqKo_YhTe2E8xL.mp4?tag=27",
+          "hls_url": "https://video.twimg.com/amplify_video/2065433316988469249/pl/bvyA_uhhdsSV9u30.m3u8?tag=27",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2065433316988469249/img/VBdnrHyhsvFdUicy.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 37
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2134802608585941027",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3522,45 +3592,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2134101691779686578",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-19T01:41:07.000Z",
-      "created_at_shanghai": "2026-12-19 09:41:07",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Taxpayer subsidies are not needed for Starlink",
-      "quote": {
-        "author": "SpaceX",
-        "name": "SpaceX",
-        "text": "Every American deserves access to affordable, reliable high-speed broadband.",
-        "url": "https://x.com/SpaceX/status/2134077146549158116"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 331,
-        "retweets": 51,
-        "replies": 56,
-        "bookmarks": 9,
-        "quotes": 6,
-        "views": 239333
-      },
-      "url": "https://x.com/elonmusk/status/2134101691779686578",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4165,
+  "total": 4166,
   "total_pages": 42,
-  "updated_at_shanghai": "2026-12-21 08:07:33",
+  "updated_at_shanghai": "2026-12-21 08:18:32",
   "account": "elonmusk"
 }
