@@ -11,25 +11,47 @@
       "created_at_shanghai": "2026-12-22 06:00:04",
       "type": "引用",
       "type_label": "引用",
-      "text": "Each Starlink V3 satellite has >10X the bandwidth of V2",
+      "text": "Each Starlink V3 satellite has &gt;10X the bandwidth of V2",
       "quote": {
         "author": "SpaceX",
+        "avatar": "https://pbs.twimg.com/profile_images/1697749409851985920/HbrI04tM_200x200.jpg",
+        "created_at_shanghai": "2026-12-22 05:59:00",
+        "created_at_utc": "2026-12-21T21:59:00.000Z",
+        "id": "2135132957543161906",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2135132872595980288/img/FYMWVN-5iBEANMRz.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135132872595980288/vid/avc1/3840x2160/04lNmJE5TfHJHhsP.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2135132872595980288/pl/MNH_GBBf8dumA8xF.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135132872595980288/img/FYMWVN-5iBEANMRz.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 18.65
+          }
+        ],
         "name": "SpaceX",
         "text": "Deployment of 24 @Starlink V3 satellites underway",
-        "url": "https://x.com/SpaceX/status/2135132957543161906"
+        "url": "https://x.com/SpaceX/status/2135132957543161906",
+        "verified": true,
+        "verified_type": "organization"
       },
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 293,
-        "retweets": 50,
-        "replies": 36,
-        "bookmarks": 14,
-        "quotes": 2,
-        "views": 184589
+        "likes": 728,
+        "retweets": 94,
+        "replies": 94,
+        "bookmarks": 22,
+        "quotes": 5,
+        "views": 253199
       },
       "url": "https://x.com/elonmusk/status/2135133225840472487",
-      "images": [],
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135132872595980288/img/FYMWVN-5iBEANMRz.jpg"
+      ],
       "media": [],
       "enriched": true
     },
@@ -3594,6 +3616,6 @@
   "page_size": 100,
   "total": 4218,
   "total_pages": 43,
-  "updated_at_shanghai": "2026-12-22 06:01:39",
+  "updated_at_shanghai": "2026-12-22 06:02:43",
   "account": "elonmusk"
 }
