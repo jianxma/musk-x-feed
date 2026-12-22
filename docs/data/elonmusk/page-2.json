@@ -1,6 +1,62 @@
 {
   "posts": [
     {
+      "id": "2134683432005652575",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-20T16:12:45.000Z",
+      "created_at_shanghai": "2026-12-21 00:12:45",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@teslaownersSV Just trying to be less dumb",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2134683432005652575",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2134683397276516747",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-20T16:12:37.000Z",
+      "created_at_shanghai": "2026-12-21 00:12:37",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Elon Musk clarifies how Grok Bot uses data for improvement: the focus is on reviewing failure cases to identify bugs, rather than broadly learning from every user interaction.\n\nHe compares the approach to Tesla FSD training, where rare mistakes provide more valuable learning examples than routine successful outcomes.\nBy analyzing errors and incomplete tasks, Grok Bot can identify weaknesses and make targeted improvements.\n\nThe goal is to improve Grok Bot’s reliability and performance through continuous learning from mistakes.",
+      "quote": {
+        "author": "teslaownersSV",
+        "name": "Tesla Owners Silicon Valley",
+        "text": "Elon Musk clarifies how Grok Bot uses data for improvement: the focus is on reviewing failure cases to identify bugs, rather than broadly learning from every user interaction.\n\nHe compares the approach to Tesla FSD training, where rare mistakes provide more valuable learning examples than routine successful outcomes.\nBy analyzing errors and incomplete tasks, Grok Bot can identify weaknesses and make targeted improvements.\n\nThe goal is to improve Grok Bot’s reliability and performance through continuous learning from mistakes.",
+        "url": "https://x.com/teslaownersSV/status/2134674438750896419"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 21,
+        "likes": 266,
+        "quotes": 2,
+        "replies": 22,
+        "retweets": 37,
+        "views": 45305
+      },
+      "url": "https://x.com/elonmusk/status/2134683397276516747",
+      "images": [
+        "https://pbs.twimg.com/media/HZ_jCshaMAArUik.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2134683259963351335",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3921,140 +3977,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2134037588881387553",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T21:26:24.000Z",
-      "created_at_shanghai": "2026-12-19 05:26:24",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "大骗子Sam Altman被自己的AI检测到98.7%的概率在说谎！😂\n\nScam Altman之前国会证词：“我的薪水只够支付医疗保险，我在OpenAI没有股权，我搞OpenAI是因为我热爱它”。\n\n这和马斯克采访的测试是鲜明对比啊！",
-      "quote": {
-        "author": "XieJackie",
-        "avatar": "https://pbs.twimg.com/profile_images/1785971853485633536/gkhIMqPp_200x200.jpg",
-        "created_at_shanghai": "2026-12-18 06:12:18",
-        "created_at_utc": "2026-12-17T22:12:18.000Z",
-        "id": "2133686754817483170",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2133590654252941312/img/QI1MeXKlLKn40zV3.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2133590654252941312/vid/avc1/1680x700/p7DkA3Sh-eo1olwU.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133590654252941312/pl/wN8TP-PX0ckq3o5y.m3u8?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133590654252941312/img/QI1MeXKlLKn40zV3.jpg",
-            "width": 1680,
-            "height": 700,
-            "duration": 14
-          }
-        ],
-        "name": "谢嘉琪 Jiaqi",
-        "text": "不愧是老马！\n\n现在好多人拿GPT-6.3 Astra测谎去看富豪采访，马斯克这次DealBook采访结果：欺骗率0.0%，心率58BPM。\n\n他确实经常画大饼，但那些是他发自内心相信的目标，是他当下真的认定能做成的事，和纯粹为了圈钱的完全不是一回事。不是像贾跃亭那样很明显的只是为了框钱",
-        "url": "https://x.com/XieJackie/status/2133686754817483170",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "retweet": {
-        "author": "XieJackie",
-        "avatar": "https://pbs.twimg.com/profile_images/1785971853485633536/gkhIMqPp_200x200.jpg",
-        "created_at_shanghai": "2026-12-18 09:47:58",
-        "created_at_utc": "2026-12-18T01:47:58.000Z",
-        "id": "2133741028733837392",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2133674100996349952/img/3bjeMTO_V433Uz9L.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2133674100996349952/vid/avc1/1920x1080/MZJ4pFqVXHWwFA0R.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133674100996349952/pl/it-o6MWz0HZeEH4F.m3u8?tag=29&v=0eb",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133674100996349952/img/3bjeMTO_V433Uz9L.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 13
-          }
-        ],
-        "name": "谢嘉琪 Jiaqi",
-        "text": "大骗子Sam Altman被自己的AI检测到98.7%的概率在说谎！😂\n\nScam Altman之前国会证词：“我的薪水只够支付医疗保险，我在OpenAI没有股权，我搞OpenAI是因为我热爱它”。\n\n这和马斯克采访的测试是鲜明对比啊！",
-        "url": "https://x.com/XieJackie/status/2133741028733837392",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 117,
-        "likes": 956,
-        "quotes": 14,
-        "replies": 62,
-        "retweets": 153,
-        "views": 77465
-      },
-      "url": "https://x.com/elonmusk/status/2134037588881387553",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2133674100996349952/img/3bjeMTO_V433Uz9L.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2133674100996349952/vid/avc1/1920x1080/MZJ4pFqVXHWwFA0R.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2133674100996349952/pl/it-o6MWz0HZeEH4F.m3u8?tag=29&v=0eb",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133674100996349952/img/3bjeMTO_V433Uz9L.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 13
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2134037402264154518",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T21:25:39.000Z",
-      "created_at_shanghai": "2026-12-19 05:25:39",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "G20 // Mar-a-Lago 2026\nBehind the Scenes",
-      "quote": {
-        "author": "FirstLadyOffice",
-        "name": "Office of the First Lady",
-        "text": "G20 // Mar-a-Lago 2026\nBehind the Scenes",
-        "url": "https://x.com/FirstLadyOffice/status/2133668480016888060"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 556,
-        "likes": 6137,
-        "quotes": 58,
-        "replies": 294,
-        "retweets": 728,
-        "views": 3366789
-      },
-      "url": "https://x.com/elonmusk/status/2134037402264154518",
-      "images": [
-        "https://pbs.twimg.com/media/HZxQLFGW4AAHvst.jpg?name=small",
-        "https://pbs.twimg.com/media/HZxQLFNWcAAiBt9.jpg?name=small",
-        "https://pbs.twimg.com/media/HZxQLE9WIAAIsVD.jpg?name=small",
-        "https://pbs.twimg.com/media/HZxQLFAW8AA4Zt_.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4241,
+  "total": 4243,
   "total_pages": 43,
-  "updated_at_shanghai": "2026-12-22 12:43:02",
+  "updated_at_shanghai": "2026-12-22 13:34:39",
   "account": "elonmusk"
 }
