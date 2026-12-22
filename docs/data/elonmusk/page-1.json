@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2135435113030894031",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-22T17:59:40.000Z",
+      "created_at_shanghai": "2026-12-23 01:59:40",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @KettlebellDan",
+      "quote": {
+        "author": "KettlebellDan",
+        "name": "Dan",
+        "text": "time to shut down the data centers",
+        "url": "https://x.com/KettlebellDan/status/2135160544705601980"
+      },
+      "retweet": {
+        "author": "KettlebellDan",
+        "avatar": "https://pbs.twimg.com/profile_images/2130272521882628096/yv9xYhKY_200x200.jpg",
+        "created_at_shanghai": "2026-12-22 07:48:37",
+        "created_at_utc": "2026-12-21T23:48:37.000Z",
+        "id": "2135160544705601980",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2135107570524139521/img/nnHxczl_XjZJ8rT_.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135107570524139521/vid/avc1/720x1160/HQRw-2kp0Db2v1tN.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2135107570524139521/pl/mE5Gpb0MRGb3jwA9.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135107570524139521/img/nnHxczl_XjZJ8rT_.jpg",
+            "width": 720,
+            "height": 1160,
+            "duration": 32.158
+          }
+        ],
+        "name": "Dan",
+        "text": "time to shut down the data centers",
+        "url": "https://x.com/KettlebellDan/status/2135160544705601980",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 1223,
+        "retweets": 99,
+        "replies": 79,
+        "bookmarks": 458,
+        "quotes": 22,
+        "views": 104006
+      },
+      "url": "https://x.com/elonmusk/status/2135435113030894031",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135107570524139521/img/nnHxczl_XjZJ8rT_.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135107570524139521/vid/avc1/720x1160/HQRw-2kp0Db2v1tN.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2135107570524139521/pl/mE5Gpb0MRGb3jwA9.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135107570524139521/img/nnHxczl_XjZJ8rT_.jpg",
+          "width": 720,
+          "height": 1160,
+          "duration": 32.158
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2135424435691663378",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -2403,7 +2473,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/3840x2160/brN0CdEOnyL9ppUK.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135128424544903168/img/6qh306v0zu2tI4NN.jpg",
             "width": 3840,
             "height": 2160,
@@ -2726,7 +2796,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/3840x2160/VLcjviHLcwQ2yVYZ.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135123462402326528/img/YFjq7OPNe6S2KwnQ.jpg",
             "width": 3840,
             "height": 2160,
@@ -2794,7 +2864,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135132872595980288/vid/avc1/3840x2160/04lNmJE5TfHJHhsP.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135132872595980288/pl/MNH_GBBf8dumA8xF.m3u8?tag=29&v=cfc&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2135132872595980288/pl/MNH_GBBf8dumA8xF.m3u8?tag=29&v=cfc",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135132872595980288/img/FYMWVN-5iBEANMRz.jpg",
             "width": 3840,
             "height": 2160,
@@ -2849,7 +2919,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/3840x2160/brN0CdEOnyL9ppUK.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135128424544903168/img/6qh306v0zu2tI4NN.jpg",
             "width": 3840,
             "height": 2160,
@@ -3499,7 +3569,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/3840x2160/VLcjviHLcwQ2yVYZ.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135123462402326528/img/YFjq7OPNe6S2KwnQ.jpg",
             "width": 3840,
             "height": 2160,
@@ -4065,52 +4135,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2135048811869503497",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-21T16:24:38.000Z",
-      "created_at_shanghai": "2026-12-22 00:24:38",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Have you checked your kids Trump account today? 👀",
-      "quote": {
-        "author": "KatieMiller",
-        "name": "Katie Miller",
-        "text": "Have you checked your kids Trump account today? 👀",
-        "url": "https://x.com/KatieMiller/status/2135043274549391407",
-        "quoted": {
-          "author": "charliespiering",
-          "text": "My kids are getting a message from @elonmusk in their Trump accounts",
-          "url": "https://x.com/charliespiering/status/2135041256367546454"
-        }
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 1102,
-        "retweets": 146,
-        "replies": 92,
-        "bookmarks": 33,
-        "quotes": 9,
-        "views": 43964
-      },
-      "url": "https://x.com/elonmusk/status/2135048811869503497",
-      "images": [
-        "https://pbs.twimg.com/media/HaEwmYlWgAAoEvI.jpg"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4288,
+  "total": 4289,
   "total_pages": 43,
-  "updated_at_shanghai": "2026-12-23 01:21:15",
+  "updated_at_shanghai": "2026-12-23 02:02:07",
   "account": "elonmusk"
 }
