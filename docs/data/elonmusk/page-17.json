@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2124033377208865278",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-21T06:53:14.000Z",
+      "created_at_shanghai": "2026-11-21 14:53:14",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "This is not accurate: \"one report erases 468 likes.\" That's not what the code is doing. The weights are a multiple on your own predicted probability of Liking, Reporting, etc, which is substantially driven by your own behavior. And the baseline probability of a Report is more than 1000x lower. \n\nAlso: https://x.com/nikitabier/status/2087992223648682249",
+      "quote": {
+        "author": "kcoleman",
+        "name": "Keith Coleman 🌱😀🙌",
+        "text": "This is not accurate: \"one report erases 468 likes.\" That's not what the code is doing. The weights are a multiple on your own predicted probability of Liking, Reporting, etc, which is substantially driven by your own behavior. And the baseline probability of a Report is more than 1000x lower. \n\nAlso: https://x.com/nikitabier/status/2087992223648682249",
+        "url": "https://x.com/kcoleman/status/2088005608415133767"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 16,
+        "likes": 113,
+        "quotes": 1,
+        "replies": 10,
+        "retweets": 27,
+        "views": 56918
+      },
+      "url": "https://x.com/elonmusk/status/2124033377208865278",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2124029554570272948",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4283,82 +4316,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2123014381483229289",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-18T11:24:06.000Z",
-      "created_at_shanghai": "2026-11-18 19:24:06",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "I’m sorry but how can you watch this and not be obsessed",
-      "quote": {
-        "author": "HalcyonHypnotic",
-        "name": "Hypnotic",
-        "text": "I’m sorry but how can you watch this and not be obsessed",
-        "url": "https://x.com/HalcyonHypnotic/status/2122914742100517144"
-      },
-      "retweet": {
-        "author": "HalcyonHypnotic",
-        "avatar": "https://pbs.twimg.com/profile_images/2078357979112304640/VZWjkJAn_200x200.jpg",
-        "created_at_shanghai": "2026-11-18 12:48:11",
-        "created_at_utc": "2026-11-18T04:48:11.000Z",
-        "id": "2122914742100517144",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2122914711876317184/img/yvQFN9wGEGeDepH9.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2122914711876317184/vid/avc1/720x1280/Y2Ve6Wiyvsm-0792.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2122914711876317184/pl/m7gvfdW7MbJQE-4y.m3u8?tag=29&v=cfc",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2122914711876317184/img/yvQFN9wGEGeDepH9.jpg",
-            "width": 720,
-            "height": 1280,
-            "duration": 55.766
-          }
-        ],
-        "name": "Hypnotic",
-        "text": "I’m sorry but how can you watch this and not be obsessed",
-        "url": "https://x.com/HalcyonHypnotic/status/2122914742100517144",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 270,
-        "likes": 3136,
-        "quotes": 15,
-        "replies": 96,
-        "retweets": 284,
-        "views": 119856
-      },
-      "url": "https://x.com/elonmusk/status/2123014381483229289",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2122914711876317184/img/yvQFN9wGEGeDepH9.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2122914711876317184/vid/avc1/720x1280/Y2Ve6Wiyvsm-0792.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2122914711876317184/pl/m7gvfdW7MbJQE-4y.m3u8?tag=29&v=cfc",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2122914711876317184/img/yvQFN9wGEGeDepH9.jpg",
-          "width": 720,
-          "height": 1280,
-          "duration": 55.766
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 17,
   "page_size": 100,
-  "total": 4259,
+  "total": 4260,
   "total_pages": 43,
-  "updated_at_shanghai": "2026-12-22 14:11:37",
+  "updated_at_shanghai": "2026-12-22 14:15:19",
   "account": "elonmusk"
 }
