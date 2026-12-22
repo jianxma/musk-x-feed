@@ -1,6 +1,97 @@
 {
   "posts": [
     {
+      "id": "2134520549023871275",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-20T05:25:31.000Z",
+      "created_at_shanghai": "2026-12-20 13:25:31",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@NVIDIAAI Good point",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2134520549023871275",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2134516665199002090",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-20T05:10:05.000Z",
+      "created_at_shanghai": "2026-12-20 13:10:05",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok Bot phone calls has changed my life",
+      "quote": {
+        "author": "dinkin_flickaa",
+        "name": "Jonah Katz",
+        "text": "Grok Bot phone calls has changed my life",
+        "url": "https://x.com/dinkin_flickaa/status/2134449071297347626"
+      },
+      "retweet": {
+        "author": "dinkin_flickaa",
+        "avatar": "https://pbs.twimg.com/profile_images/1679872386634481671/CTmTaIi5_200x200.jpg",
+        "created_at_shanghai": "2026-12-20 08:41:29",
+        "created_at_utc": "2026-12-20T00:41:29.000Z",
+        "id": "2134449071297347626",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2134448978124996608/img/ZQmoz9IcWUaqVXYH.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2134448978124996608/vid/avc1/1206x2478/uEnPvC4s17BJwq9x.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2134448978124996608/pl/zO3FlBGnopCcLOqL.m3u8?tag=29&v=c9d",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134448978124996608/img/ZQmoz9IcWUaqVXYH.jpg",
+            "width": 1206,
+            "height": 2478,
+            "duration": 101.356
+          }
+        ],
+        "name": "Jonah Katz",
+        "text": "Grok Bot phone calls has changed my life",
+        "url": "https://x.com/dinkin_flickaa/status/2134449071297347626",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 152,
+        "likes": 534,
+        "quotes": 6,
+        "replies": 68,
+        "retweets": 31,
+        "views": 129074
+      },
+      "url": "https://x.com/elonmusk/status/2134516665199002090",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2134448978124996608/img/ZQmoz9IcWUaqVXYH.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134448978124996608/vid/avc1/1206x2478/uEnPvC4s17BJwq9x.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2134448978124996608/pl/zO3FlBGnopCcLOqL.m3u8?tag=29&v=c9d",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134448978124996608/img/ZQmoz9IcWUaqVXYH.jpg",
+          "width": 1206,
+          "height": 2478,
+          "duration": 101.356
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2134491374867337245",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4160,95 +4251,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2134022440145560008",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T20:26:12.000Z",
-      "created_at_shanghai": "2026-12-19 04:26:12",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Cool",
-      "quote": {
-        "author": "altcap",
-        "avatar": "https://pbs.twimg.com/profile_images/2062920101762838529/UbUmfkvG_200x200.jpg",
-        "created_at_shanghai": "2026-12-18 05:08:05",
-        "created_at_utc": "2026-12-17T21:08:05.000Z",
-        "id": "2133670592440418416",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2133670562874765312/img/_C7dc1c0V8hTT3cA.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2133670562874765312/vid/avc1/480x480/WXaNCx-Ro10tUDWF.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133670562874765312/pl/9urw-mL3r2OduIUV.m3u8?tag=29&v=cfc",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133670562874765312/img/_C7dc1c0V8hTT3cA.jpg",
-            "width": 480,
-            "height": 480,
-            "duration": 48.4
-          }
-        ],
-        "name": "Brad Gerstner",
-        "text": "In 48 hrs, thousands of parents made their first $50 deposit into over 10k kids 530A | Trump Accts & I matched their $50 with an AI assist from @bot!  And all this $$ is already compounding in the S&P 500. Start now! 💰🇺🇸",
-        "url": "https://x.com/altcap/status/2133670592440418416",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 769,
-        "retweets": 122,
-        "replies": 180,
-        "views": 331785,
-        "bookmarks": 25,
-        "quotes": 8
-      },
-      "url": "https://x.com/elonmusk/status/2134022440145560008",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2133670562874765312/img/_C7dc1c0V8hTT3cA.jpg"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2134021929879413054",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T20:24:10.000Z",
-      "created_at_shanghai": "2026-12-19 04:24:10",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@JessePeltan Yes",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 282,
-        "retweets": 23,
-        "replies": 47,
-        "views": 18386,
-        "bookmarks": 5,
-        "quotes": 1
-      },
-      "url": "https://x.com/elonmusk/status/2134021929879413054",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4230,
+  "total": 4232,
   "total_pages": 43,
-  "updated_at_shanghai": "2026-12-22 09:22:28",
+  "updated_at_shanghai": "2026-12-22 09:23:47",
   "account": "elonmusk"
 }
