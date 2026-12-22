@@ -1,6 +1,176 @@
 {
   "posts": [
     {
+      "id": "2133743338071212488",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T01:57:09.000Z",
+      "created_at_shanghai": "2026-12-18 09:57:09",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.\n\nGrok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9. All signs suggest it will be strong. \n\nGrok 3.6T (looped) starts training on Christmas Eve. I would be surprised if it is not frontier competitive.\n\nOur C++ stack is driving the model production line well.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 868,
+        "retweets": 137,
+        "replies": 200,
+        "bookmarks": 62,
+        "quotes": 37,
+        "views": 283376
+      },
+      "url": "https://x.com/elonmusk/status/2133743338071212488",
+      "images": [
+        "https://pbs.twimg.com/media/HZyUQc_XcAAIKno.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2133721397407211897",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T00:29:58.000Z",
+      "created_at_shanghai": "2026-12-18 08:29:58",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "BREAKING: Southaven Mayor Darren Musselwhite says SpaceX builds “faster than anybody in the history of the world.”\n\n “As you all know, they move faster than anybody in the history of the world with a construction project.”",
+      "quote": {
+        "author": "cb_doge",
+        "name": "DogeDesigner",
+        "text": "BREAKING: Southaven Mayor Darren Musselwhite says SpaceX builds “faster than anybody in the history of the world.”\n\n “As you all know, they move faster than anybody in the history of the world with a construction project.”",
+        "url": "https://x.com/cb_doge/status/2133629882743808322"
+      },
+      "retweet": {
+        "author": "cb_doge",
+        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
+        "created_at_shanghai": "2026-12-18 02:26:19",
+        "created_at_utc": "2026-12-17T18:26:19.000Z",
+        "id": "2133629882743808322",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2133629852016328704/img/B8jh09ycAyBYSBut.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2133629852016328704/vid/avc1/720x720/G0A3niaF1Tdc4Rsv.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2133629852016328704/pl/ET3R6NQuaqWp-HNZ.m3u8?tag=29&v=a6d",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133629852016328704/img/B8jh09ycAyBYSBut.jpg",
+            "width": 720,
+            "height": 720,
+            "duration": 38.966
+          }
+        ],
+        "name": "DogeDesigner",
+        "text": "BREAKING: Southaven Mayor Darren Musselwhite says SpaceX builds “faster than anybody in the history of the world.”\n\n “As you all know, they move faster than anybody in the history of the world with a construction project.”",
+        "url": "https://x.com/cb_doge/status/2133629882743808322",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 35,
+        "likes": 993,
+        "quotes": 8,
+        "replies": 33,
+        "retweets": 173,
+        "views": 31091
+      },
+      "url": "https://x.com/elonmusk/status/2133721397407211897",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133629852016328704/img/B8jh09ycAyBYSBut.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133629852016328704/vid/avc1/720x720/G0A3niaF1Tdc4Rsv.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2133629852016328704/pl/ET3R6NQuaqWp-HNZ.m3u8?tag=29&v=a6d",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133629852016328704/img/B8jh09ycAyBYSBut.jpg",
+          "width": 720,
+          "height": 720,
+          "duration": 38.966
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2133721359217729977",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T00:29:49.000Z",
+      "created_at_shanghai": "2026-12-18 08:29:49",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Another survivor of Muslim rape gangs told the panel that she was gang raped at taxi offices and takeaways at 14yrs old and \"authorities\" ignored it.\n\nMake no bones about it, this is mirrored in every town and city and still ongoing.",
+      "quote": {
+        "author": "TRobinsonNewEra",
+        "name": "Tommy Robinson 🇬🇧",
+        "text": "Another survivor of Muslim rape gangs told the panel that she was gang raped at taxi offices and takeaways at 14yrs old and \"authorities\" ignored it.\n\nMake no bones about it, this is mirrored in every town and city and still ongoing.",
+        "url": "https://x.com/TRobinsonNewEra/status/2133702809589538830"
+      },
+      "retweet": {
+        "author": "TRobinsonNewEra",
+        "avatar": "https://pbs.twimg.com/profile_images/2132579641600684032/8t2ulxn9_200x200.jpg",
+        "created_at_shanghai": "2026-12-18 07:16:06",
+        "created_at_utc": "2026-12-17T23:16:06.000Z",
+        "id": "2133702809589538830",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2133686504673136640/img/NPRsdiuoqk6lwnep.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2133686504673136640/vid/avc1/1920x1080/F958qZ9iQssQzYll.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2133686504673136640/pl/j9Uz1ouJOLtlLzDR.m3u8?tag=29&v=0d0",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133686504673136640/img/NPRsdiuoqk6lwnep.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 43.209
+          }
+        ],
+        "name": "Tommy Robinson 🇬🇧",
+        "text": "Another survivor of Muslim rape gangs told the panel that she was gang raped at taxi offices and takeaways at 14yrs old and \"authorities\" ignored it.\n\nMake no bones about it, this is mirrored in every town and city and still ongoing.",
+        "url": "https://x.com/TRobinsonNewEra/status/2133702809589538830",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 25,
+        "likes": 1340,
+        "quotes": 11,
+        "replies": 30,
+        "retweets": 388,
+        "views": 25251
+      },
+      "url": "https://x.com/elonmusk/status/2133721359217729977",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133686504673136640/img/NPRsdiuoqk6lwnep.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133686504673136640/vid/avc1/1920x1080/F958qZ9iQssQzYll.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2133686504673136640/pl/j9Uz1ouJOLtlLzDR.m3u8?tag=29&v=0d0",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133686504673136640/img/NPRsdiuoqk6lwnep.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 43.209
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2133721241567572368",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -202,7 +372,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133612376008114176/pl/7bLNSTj1SCilAjmj.m3u8?tag=29&v=cfc&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2133612376008114176/pl/7bLNSTj1SCilAjmj.m3u8?tag=29&v=cfc",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg",
             "width": 1920,
             "height": 1080,
@@ -3876,112 +4046,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2132887295749722169",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-15T17:15:33.000Z",
-      "created_at_shanghai": "2026-12-16 01:15:33",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 3153,
-        "retweets": 347,
-        "replies": 585,
-        "bookmarks": 102,
-        "quotes": 55,
-        "views": 428180
-      },
-      "url": "https://x.com/elonmusk/status/2132887295749722169",
-      "images": [
-        "https://pbs.twimg.com/media/HZmJsDiXEAArRZ3.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2132887165486895280",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-15T17:15:02.000Z",
-      "created_at_shanghai": "2026-12-16 01:15:02",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "This is how important Elon Musk is to America.\n\nThese photos show the respect he’s earned, seated alongside presidents and world leaders at every major event.\n\nHis work is helping shape the future of entire nations.\n\nOne of the greatest national assets of our time. 🇺🇸",
-      "quote": {
-        "author": "cb_doge",
-        "name": "DogeDesigner",
-        "text": "This is how important Elon Musk is to America.\n\nThese photos show the respect he’s earned, seated alongside presidents and world leaders at every major event.\n\nHis work is helping shape the future of entire nations.\n\nOne of the greatest national assets of our time. 🇺🇸",
-        "url": "https://x.com/cb_doge/status/2132886774011814042"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 22,
-        "likes": 538,
-        "quotes": 11,
-        "replies": 66,
-        "retweets": 97,
-        "views": 43999
-      },
-      "url": "https://x.com/elonmusk/status/2132887165486895280",
-      "images": [
-        "https://pbs.twimg.com/media/HZmJN5abkAA6FVO.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2132886409170313272",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-15T17:12:01.000Z",
-      "created_at_shanghai": "2026-12-16 01:12:01",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "For the first time ever, Tesla has announced that it has brought online two new private Superchargers exclusively for their Robotaxis.\n\nBoth are in Austin, Texas:\n• First one: 24 stalls\n• Second one: 96 stalls (pictured below) https://x.com/TeslaCharging/status/2132411685591716351/photo/1",
-      "quote": {
-        "author": "SawyerMerritt",
-        "name": "Sawyer Merritt",
-        "text": "For the first time ever, Tesla has announced that it has brought online two new private Superchargers exclusively for their Robotaxis.\n\nBoth are in Austin, Texas:\n• First one: 24 stalls\n• Second one: 96 stalls (pictured below) https://x.com/TeslaCharging/status/2132411685591716351/photo/1",
-        "url": "https://x.com/SawyerMerritt/status/2132458819938590819"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 95,
-        "likes": 3181,
-        "quotes": 26,
-        "replies": 149,
-        "retweets": 255,
-        "views": 195294
-      },
-      "url": "https://x.com/elonmusk/status/2132886409170313272",
-      "images": [
-        "https://pbs.twimg.com/media/HZdStpdaUAA2bAj.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 4,
   "page_size": 100,
-  "total": 4269,
+  "total": 4272,
   "total_pages": 43,
-  "updated_at_shanghai": "2026-12-23 00:19:20",
+  "updated_at_shanghai": "2026-12-23 00:30:24",
   "account": "elonmusk"
 }
