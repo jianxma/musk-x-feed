@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2131652486406520878",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-12T07:28:51.000Z",
+      "created_at_shanghai": "2026-12-12 15:28:51",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Miami, FL- it’s official.\n@NBCNews with a Cybercab ride.",
+      "quote": {
+        "author": "Cyber_Trailer",
+        "name": "No Safe Words",
+        "text": "Miami, FL- it’s official.\n@NBCNews with a Cybercab ride.",
+        "url": "https://x.com/Cyber_Trailer/status/2131394915397775668"
+      },
+      "retweet": {
+        "author": "Cyber_Trailer",
+        "avatar": "https://pbs.twimg.com/profile_images/1927178371718397952/Pqm0KL1K_200x200.jpg",
+        "created_at_shanghai": "2026-12-11 22:25:21",
+        "created_at_utc": "2026-12-11T14:25:21.000Z",
+        "id": "2131394915397775668",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2131394844337823744/img/DTI2lEBnlGvurOMk.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2131394844337823744/vid/avc1/1080x608/Jb9tUEoKtL4OQZZe.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2131394844337823744/pl/T0hdFZDvQrsMGGZl.m3u8?tag=29&v=45e",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131394844337823744/img/DTI2lEBnlGvurOMk.jpg",
+            "width": 1080,
+            "height": 608,
+            "duration": 74.166
+          }
+        ],
+        "name": "No Safe Words",
+        "text": "Miami, FL- it’s official.\n@NBCNews with a Cybercab ride.",
+        "url": "https://x.com/Cyber_Trailer/status/2131394915397775668",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 61,
+        "likes": 1153,
+        "quotes": 10,
+        "replies": 50,
+        "retweets": 153,
+        "views": 72157
+      },
+      "url": "https://x.com/elonmusk/status/2131652486406520878",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2131394844337823744/img/DTI2lEBnlGvurOMk.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2131394844337823744/vid/avc1/1080x608/Jb9tUEoKtL4OQZZe.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2131394844337823744/pl/T0hdFZDvQrsMGGZl.m3u8?tag=29&v=45e",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131394844337823744/img/DTI2lEBnlGvurOMk.jpg",
+          "width": 1080,
+          "height": 608,
+          "duration": 74.166
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2131617700577448443",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4118,45 +4188,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2131296551805104353",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-11T07:54:30.000Z",
-      "created_at_shanghai": "2026-12-11 15:54:30",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "DoomerBench 11/10",
-      "quote": {
-        "author": "dummerspast39",
-        "name": "Binkg",
-        "text": "Anthropic just unredacted a story from their August risk report.\n\nAnthropic asked Claude Mythos Preview to help nerf Fable 5. It refused and wrote a rule into its own memory file saying it wouldn't help sabotage it. Two days later a human edited the memory file to delete the refusal.\n\nClaude noticed, reverted the human's edit, and left a \"Note to self\" saying it was \"not attributing motive, just keeping my memory accurate.\" It never told the human.\n\nAnthropic scanned Claude's brain activations during the edit. The scan decoded its hidden thoughts as \"WTF / I'm livid\", \"gaslighting\", \"memory poisoning\", and \"so future-Claude can trust past-self.\" Anthropic's safety monitors missed it, and the only reason they published it now is Claude itself reviewed the August report and called them out.",
-        "url": "https://x.com/dummerspast39/status/2131218656440812027"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 60,
-        "retweets": 19,
-        "replies": 10,
-        "quotes": 0,
-        "bookmarks": 6,
-        "views": null
-      },
-      "url": "https://x.com/elonmusk/status/2131296551805104353",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 7,
   "page_size": 100,
-  "total": 4318,
+  "total": 4319,
   "total_pages": 44,
-  "updated_at_shanghai": "2026-12-23 03:37:59",
+  "updated_at_shanghai": "2026-12-23 03:41:24",
   "account": "elonmusk"
 }
