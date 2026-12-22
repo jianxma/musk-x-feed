@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2135423945838858249",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-22T17:15:17.000Z",
+      "created_at_shanghai": "2026-12-23 01:15:17",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @_sholtodouglas",
+      "quote": {
+        "author": "_sholtodouglas",
+        "name": "Sholto Douglas",
+        "text": "This is bad policy - it won't help anything.\n\nYour focus should be on the guardrails around AI development and what the safe rate of AI progress is - and thinking of policies that directly target that (RSI deployment lags and model testing gates, for example) - both of which make the frontier labs (my!) life harder, but that is a good thing.\n\nIf NVIDIA were to buy up TSMC/Samsung/SK - sure, that would be concentration of power and I would advocate against that (their governments would never let it happen regardless) - Hugging face is a model distribution layer on top, it doesn't give them any additional control over the marketplace. Stopping this deal hurts the startup ecosystem for no reason.",
+        "url": "https://x.com/_sholtodouglas/status/2135182264212631947"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 3010,
+        "retweets": 191,
+        "replies": 96,
+        "bookmarks": 212,
+        "quotes": 22,
+        "views": 208583
+      },
+      "url": "https://x.com/elonmusk/status/2135423945838858249",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2135422058850816395",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -2108,7 +2141,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135137032624099328/vid/avc1/3840x2160/DxO5k-qK-2KSKd7n.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135137032624099328/pl/7FSRkagYJdkUFPp1.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2135137032624099328/pl/7FSRkagYJdkUFPp1.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135137032624099328/img/ovzMVCnMh4oHjEmu.jpg",
             "width": 3840,
             "height": 2160,
@@ -2243,7 +2276,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/3840x2160/brN0CdEOnyL9ppUK.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2",
+            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135128424544903168/img/6qh306v0zu2tI4NN.jpg",
             "width": 3840,
             "height": 2160,
@@ -2566,7 +2599,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/3840x2160/VLcjviHLcwQ2yVYZ.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8",
+            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135123462402326528/img/YFjq7OPNe6S2KwnQ.jpg",
             "width": 3840,
             "height": 2160,
@@ -2689,7 +2722,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/3840x2160/brN0CdEOnyL9ppUK.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2",
+            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135128424544903168/img/6qh306v0zu2tI4NN.jpg",
             "width": 3840,
             "height": 2160,
@@ -3041,7 +3074,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135118975721742336/vid/avc1/3840x2160/yubO32I38cu3p76F.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135118975721742336/pl/N5lIXemy_a7-P1BQ.m3u8?tag=29&v=532",
+            "hls_url": "https://video.twimg.com/amplify_video/2135118975721742336/pl/N5lIXemy_a7-P1BQ.m3u8?tag=29&v=532&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135118975721742336/img/WVH3y-7v_cRQmEa6.jpg",
             "width": 3840,
             "height": 2160,
@@ -3339,7 +3372,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/3840x2160/VLcjviHLcwQ2yVYZ.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8",
+            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135123462402326528/img/YFjq7OPNe6S2KwnQ.jpg",
             "width": 3840,
             "height": 2160,
@@ -4104,82 +4137,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2134928790505566562",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-21T08:27:43.000Z",
-      "created_at_shanghai": "2026-12-21 16:27:43",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "This is just such an unbelievable moment. A youtuber asks why the Starship isn't designed differently. You can actually see the precise moment Elon realises he could radically simplify/improve the ship's thruster system. Seven months later the same youtuber interviewed him again and SpaceX had implemented the change",
-      "quote": {
-        "author": "edleonklinger",
-        "name": "Ed Leon Klinger",
-        "text": "This is just such an unbelievable moment. A youtuber asks why the Starship isn't designed differently. You can actually see the precise moment Elon realises he could radically simplify/improve the ship's thruster system. Seven months later the same youtuber interviewed him again and SpaceX had implemented the change",
-        "url": "https://x.com/edleonklinger/status/2134696997474951560"
-      },
-      "retweet": {
-        "author": "edleonklinger",
-        "avatar": "https://pbs.twimg.com/profile_images/2123721178455965696/O7lVsPG1_200x200.jpg",
-        "created_at_shanghai": "2026-12-21 01:06:39",
-        "created_at_utc": "2026-12-20T17:06:39.000Z",
-        "id": "2134696997474951560",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2134696975236780032/img/UJd2z38JgLdk_u0o.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2134696975236780032/vid/avc1/1280x720/cFzAvUBWR5BjCegE.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2134696975236780032/pl/g-JOfpqV07yrWKwb.m3u8?tag=29&v=21e",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134696975236780032/img/UJd2z38JgLdk_u0o.jpg",
-            "width": 1280,
-            "height": 720,
-            "duration": 25.664
-          }
-        ],
-        "name": "Ed Leon Klinger",
-        "text": "This is just such an unbelievable moment. A youtuber asks why the Starship isn't designed differently. You can actually see the precise moment Elon realises he could radically simplify/improve the ship's thruster system. Seven months later the same youtuber interviewed him again and SpaceX had implemented the change",
-        "url": "https://x.com/edleonklinger/status/2134696997474951560",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 174,
-        "likes": 818,
-        "quotes": 11,
-        "replies": 41,
-        "retweets": 113,
-        "views": 81125
-      },
-      "url": "https://x.com/elonmusk/status/2134928790505566562",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2134696975236780032/img/UJd2z38JgLdk_u0o.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2134696975236780032/vid/avc1/1280x720/cFzAvUBWR5BjCegE.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2134696975236780032/pl/g-JOfpqV07yrWKwb.m3u8?tag=29&v=21e",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134696975236780032/img/UJd2z38JgLdk_u0o.jpg",
-          "width": 1280,
-          "height": 720,
-          "duration": 25.664
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4283,
+  "total": 4284,
   "total_pages": 43,
-  "updated_at_shanghai": "2026-12-23 01:08:49",
+  "updated_at_shanghai": "2026-12-23 01:19:49",
   "account": "elonmusk"
 }
