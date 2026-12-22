@@ -1,6 +1,72 @@
 {
   "posts": [
     {
+      "id": "2133228421266522448",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-16T15:51:03.000Z",
+      "created_at_shanghai": "2026-12-16 23:51:03",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Cool",
+      "quote": {
+        "id": "2132936613068239355",
+        "author": "shubgaur",
+        "text": "PSA: If you really need a specific model for a Grok Bot task, you can ask your Bot to use that model in Grok Build. \n\nYou can even get your Bots to orchestrate swarms of agents in end-to-end Grok Build Projects that get better as you use them- all you have to do is ask!"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 978,
+        "retweets": 100,
+        "replies": 223,
+        "quotes": 13,
+        "views": 390287
+      },
+      "url": "https://x.com/elonmusk/status/2133228421266522448",
+      "images": [
+        "media/shubgaur_thumb.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2133228211089866975",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-16T15:50:13.000Z",
+      "created_at_shanghai": "2026-12-16 23:50:13",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @parkersmith: That's 30% more usage for more tasks!",
+      "quote": {
+        "id": "2132945446033133958",
+        "author": "bot",
+        "text": "Your Grok Bot usage now goes much further.\n\nUsing code mode, we transform routines into repeatable scripts. Routines now run twice as fast and uses 30% fewer tokens on complex tasks."
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 248,
+        "retweets": 25,
+        "replies": 16,
+        "quotes": 0,
+        "views": 26884
+      },
+      "url": "https://x.com/elonmusk/status/2133228211089866975",
+      "images": [
+        "media/HZm-SWmXUAEh2ov.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2133227361999213027",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3890,80 +3956,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2132362592261976539",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-14T06:30:34.000Z",
-      "created_at_shanghai": "2026-12-14 14:30:34",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "5 GW of solar can power 1 million Cybercabs, saving &gt;2 billion gallons of fuel per year.\n\nsolar + EVs + autonomy will crater oil demand",
-      "quote": {
-        "author": "JessePeltan",
-        "name": "Jesse Peltan",
-        "text": "5 GW of solar can power 1 million Cybercabs, saving >2 billion gallons of fuel per year.\n\nsolar + EVs + autonomy will crater oil demand",
-        "url": "https://x.com/JessePeltan/status/2132299135676289183"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 9,
-        "likes": 211,
-        "quotes": 0,
-        "replies": 8,
-        "retweets": 20,
-        "views": 6919
-      },
-      "url": "https://x.com/elonmusk/status/2132362592261976539",
-      "images": [
-        "https://pbs.twimg.com/media/HZdxC-0XIAAAlZG.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2132360079894528453",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-14T06:20:35.000Z",
-      "created_at_shanghai": "2026-12-14 14:20:35",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "We are in the Singularity",
-      "quote": {
-        "author": "PeterDiamandis",
-        "name": "Peter H. Diamandis, MD",
-        "text": "The world hasn't fully yet understood the magnitude of things happening in the backend. WOW.",
-        "url": "https://x.com/PeterDiamandis/status/2132170874426118260"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 223,
-        "retweets": 46,
-        "replies": 64,
-        "bookmarks": 13,
-        "quotes": 3,
-        "views": 66669
-      },
-      "url": "https://x.com/elonmusk/status/2132360079894528453",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 4316,
+  "total": 4318,
   "total_pages": 44,
-  "updated_at_shanghai": "2026-12-23 03:16:06",
+  "updated_at_shanghai": "2026-12-23 03:37:59",
   "account": "elonmusk"
 }
