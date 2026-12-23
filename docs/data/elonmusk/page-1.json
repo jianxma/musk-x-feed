@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2135784277367533998",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-23T17:07:07.000Z",
+      "created_at_shanghai": "2026-12-24 01:07:07",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "First Cybercab delivery to an external customer",
+      "quote": {
+        "author": "MattHolm3",
+        "name": "Matt Holm",
+        "text": "Arrived!",
+        "url": "https://x.com/MattHolm3/status/2135781925860110636"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1875,
+        "retweets": 250,
+        "replies": 332,
+        "bookmarks": 71,
+        "quotes": 36,
+        "views": 369841
+      },
+      "url": "https://x.com/elonmusk/status/2135784277367533998",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2135779173285454338",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3637,44 +3670,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2135444358967218394",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-22T18:36:24.000Z",
-      "created_at_shanghai": "2026-12-23 02:36:24",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Christmas is the perfect time to share Grok @Bot with your family. \n\nNo download required, just add Bot to any group chat",
-      "quote": {
-        "author": "bot",
-        "text": "Grok Bot is now in iMessage.\n\nText your Bot directly or have it join group chats with your friends."
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 11,
-        "likes": 135,
-        "replies": 23,
-        "retweets": 17,
-        "views": 37551
-      },
-      "url": "https://x.com/elonmusk/status/2135444358967218394",
-      "images": [
-        "/workspace/musk-feed/notify/2135444358967218394/1.jpg"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4396,
+  "total": 4397,
   "total_pages": 44,
-  "updated_at_shanghai": "2026-12-24 00:57:07",
+  "updated_at_shanghai": "2026-12-24 01:13:31",
   "account": "elonmusk"
 }
