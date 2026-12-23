@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2133807898425700759",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T06:13:41.000Z",
+      "created_at_shanghai": "2026-12-18 14:13:41",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Prompt: “Let it snow”",
+      "quote": {
+        "author": "aelluswamy",
+        "name": "Ashok Elluswamy",
+        "text": "Prompt: “Let it snow”",
+        "url": "https://x.com/aelluswamy/status/2133800750971330887"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 17,
+        "likes": 554,
+        "quotes": 5,
+        "replies": 35,
+        "retweets": 45,
+        "views": 22224
+      },
+      "url": "https://x.com/elonmusk/status/2133807898425700759",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2133805106453770650",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -1144,7 +1177,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133612376008114176/pl/7bLNSTj1SCilAjmj.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2133612376008114176/pl/7bLNSTj1SCilAjmj.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg",
             "width": 1920,
             "height": 1080,
@@ -1506,7 +1539,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133597668152631296/vid/avc1/1056x832/x3HM7uuP1zcr-aSb.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133597668152631296/pl/Xp35ZQLBZF382aYB.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2133597668152631296/pl/Xp35ZQLBZF382aYB.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133597668152631296/img/aSxTfja32xLh-saK.jpg",
             "width": 1056,
             "height": 832,
@@ -3992,43 +4025,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2132974736019964273",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-15T23:03:00.000Z",
-      "created_at_shanghai": "2026-12-16 07:03:00",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "Important to give kids a stake in the future",
-      "quote": {
-        "id": "2132973758302548014",
-        "author": "elonmusk",
-        "text": "Hoping to start distributing @SpaceX shares to kids in America this week. \n\nMake sure to sign up your child as soon as possible!\n\nhttps://apps.apple.com/us/app/trump-accounts-official-app/id6767364919"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 697,
-        "retweets": 48,
-        "replies": 124,
-        "quotes": 7,
-        "views": 38210
-      },
-      "url": "https://x.com/elonmusk/status/2132974736019964273",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 4392,
+  "total": 4393,
   "total_pages": 44,
-  "updated_at_shanghai": "2026-12-24 00:12:20",
+  "updated_at_shanghai": "2026-12-24 00:31:41",
   "account": "elonmusk"
 }

@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2135774321775960291",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-23T16:27:33.000Z",
+      "created_at_shanghai": "2026-12-24 00:27:33",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Yup",
+      "quote": {
+        "author": "JessePeltan",
+        "name": "Jesse Peltan",
+        "text": "China is replacing oil with solar.",
+        "url": "https://x.com/JessePeltan/status/2135763660312023501"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 615,
+        "retweets": 78,
+        "replies": 169,
+        "bookmarks": 20,
+        "quotes": 4,
+        "views": 328163
+      },
+      "url": "https://x.com/elonmusk/status/2135774321775960291",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2135769855626531288",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3628,44 +3661,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2135436235976143086",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-22T18:04:07.000Z",
-      "created_at_shanghai": "2026-12-23 02:04:07",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Starship is about to reentry the atmosphere and attempt to be caught by the tower!",
-      "quote": {
-        "author": "SpaceX",
-        "text": "Watch Starship Flight 16"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 237,
-        "retweets": 51,
-        "replies": 13,
-        "views": 2327,
-        "bookmarks": 8
-      },
-      "url": "https://x.com/elonmusk/status/2135436235976143086",
-      "images": [
-        "/workspace/musk-feed/notify/2135436235976143086/1.jpg"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4392,
+  "total": 4393,
   "total_pages": 44,
-  "updated_at_shanghai": "2026-12-24 00:12:20",
+  "updated_at_shanghai": "2026-12-24 00:31:41",
   "account": "elonmusk"
 }
