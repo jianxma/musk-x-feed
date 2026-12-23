@@ -15,9 +15,19 @@
       "quote": null,
       "retweet": null,
       "reply_to": "",
-      "engagement": {},
+      "engagement": {
+        "likes": 178,
+        "retweets": 18,
+        "replies": 3,
+        "bookmarks": 4,
+        "quotes": 2,
+        "views": 7844
+      },
       "url": "https://x.com/RocketLab/status/2135626660804460656",
-      "images": [],
+      "images": [
+        "https://pbs.twimg.com/media/HaNEg8RaUAAFTNo.jpg?name=small",
+        "https://pbs.twimg.com/media/HaNEg8aaEAAIeHj.jpg?name=small"
+      ],
       "media": [],
       "enriched": true
     },
@@ -36,9 +46,18 @@
       "quote": null,
       "retweet": null,
       "reply_to": "",
-      "engagement": {},
+      "engagement": {
+        "likes": 176,
+        "retweets": 18,
+        "replies": 6,
+        "bookmarks": 4,
+        "quotes": 2,
+        "views": 6827
+      },
       "url": "https://x.com/RocketLab/status/2135625492443394103",
-      "images": [],
+      "images": [
+        "https://pbs.twimg.com/media/HaNECNoboAAdbCn.jpg?name=small"
+      ],
       "media": [],
       "enriched": true
     },
@@ -3457,6 +3476,6 @@
   "page_size": 100,
   "total": 276,
   "total_pages": 3,
-  "updated_at_shanghai": "2026-12-23 14:45:09",
+  "updated_at_shanghai": "2026-12-23 15:17:08",
   "account": "rocketlab"
 }
