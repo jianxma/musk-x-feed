@@ -15,10 +15,29 @@
       "quote": null,
       "retweet": null,
       "reply_to": "",
-      "engagement": {},
+      "engagement": {
+        "likes": 1229,
+        "retweets": 155,
+        "replies": 28,
+        "bookmarks": 47,
+        "quotes": 30,
+        "views": 56285
+      },
       "url": "https://x.com/RocketLab/status/2135830768090075570",
-      "images": [],
-      "media": [],
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135828934432546816/img/1cbU1KOwoOV9x2kl.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135828934432546816/vid/avc1/1920x1080/TIZU1Ie2vannSY05.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2135828934432546816/pl/oUzMpFDoq2_wzb9W.m3u8?tag=29&v=656",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135828934432546816/img/1cbU1KOwoOV9x2kl.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 92.842
+        }
+      ],
       "enriched": true
     },
     {
@@ -36,10 +55,29 @@
       "quote": null,
       "retweet": null,
       "reply_to": "",
-      "engagement": {},
+      "engagement": {
+        "likes": 628,
+        "retweets": 61,
+        "replies": 15,
+        "bookmarks": 14,
+        "quotes": 4,
+        "views": 19274
+      },
       "url": "https://x.com/RocketLab/status/2135817853068808573",
-      "images": [],
-      "media": [],
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135817565083676672/img/GlyKfVF3djDQCRR2.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135817565083676672/vid/avc1/1920x1080/k_VNOfWLeZUiZjmf.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2135817565083676672/pl/7gg2dYGU_WOn9vEO.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135817565083676672/img/GlyKfVF3djDQCRR2.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 14.52
+        }
+      ],
       "enriched": true
     },
     {
@@ -3451,6 +3489,6 @@
   "page_size": 100,
   "total": 278,
   "total_pages": 3,
-  "updated_at_shanghai": "2026-12-24 04:14:32",
+  "updated_at_shanghai": "2026-12-24 07:17:36",
   "account": "rocketlab"
 }
