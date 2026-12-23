@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2133793074295738419",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T05:14:47.000Z",
+      "created_at_shanghai": "2026-12-18 13:14:47",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Flake it till you make it ❄️",
+      "quote": {
+        "author": "Tesla",
+        "name": "Tesla",
+        "text": "Flake it till you make it ❄️",
+        "url": "https://x.com/Tesla/status/2133782370855911829"
+      },
+      "retweet": {
+        "author": "Tesla",
+        "avatar": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_200x200.png",
+        "created_at_shanghai": "2026-12-18 12:32:15",
+        "created_at_utc": "2026-12-18T04:32:15.000Z",
+        "id": "2133782370855911829",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2133782333358813184/img/PthBpeklneCh7cJP.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2133782333358813184/vid/avc1/1080x1920/siMR4W-7dXcpdTwV.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2133782333358813184/pl/RDT2fxjyFanY8V0b.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133782333358813184/img/PthBpeklneCh7cJP.jpg",
+            "width": 1080,
+            "height": 1920,
+            "duration": 8.001
+          }
+        ],
+        "name": "Tesla",
+        "text": "Flake it till you make it ❄️",
+        "url": "https://x.com/Tesla/status/2133782370855911829",
+        "verified": true,
+        "verified_type": "organization"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 43,
+        "likes": 1506,
+        "quotes": 54,
+        "replies": 113,
+        "retweets": 165,
+        "views": 93635
+      },
+      "url": "https://x.com/elonmusk/status/2133793074295738419",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133782333358813184/img/PthBpeklneCh7cJP.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133782333358813184/vid/avc1/1080x1920/siMR4W-7dXcpdTwV.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2133782333358813184/pl/RDT2fxjyFanY8V0b.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133782333358813184/img/PthBpeklneCh7cJP.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 8.001
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2133793022450245835",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3904,42 +3974,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2132946686976958617",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-15T21:11:33.000Z",
-      "created_at_shanghai": "2026-12-16 05:11:33",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "The @FCC has approved Rocket Lab’s acquisition of Iridium 🛰️\n\nBy combining Rocket Lab’s satellite manufacturing and launch capabilities with @IridiumComm's global satellite network and L-band spectrum, we’re building a vertically integrated space company positioned to expand satellite-enabled services worldwide, including direct-to-device connectivity, PNT, IoT, and mission-critical safety-of-life services.\n\nWith all required regulatory approvals now secured, the transaction is expected to close on or about December 17, 2026, subject to remaining customary closing conditions.",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 101,
-        "retweets": 20,
-        "replies": 5,
-        "bookmarks": 3,
-        "quotes": 3,
-        "views": 2664
-      },
-      "url": "https://x.com/RocketLab/status/2132946686976958617",
-      "images": [
-        "https://pbs.twimg.com/media/HZm-9Ksa4AAitBZ.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 4387,
+  "total": 4388,
   "total_pages": 44,
-  "updated_at_shanghai": "2026-12-23 15:32:41",
+  "updated_at_shanghai": "2026-12-23 15:41:50",
   "account": "elonmusk"
 }
