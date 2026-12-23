@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2129480103126004209",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-06T07:36:35.000Z",
+      "created_at_shanghai": "2026-12-06 15:36:35",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Bill Gates turned USAID into a slush fund for his propaganda arm.",
+      "quote": {
+        "author": "AdamLowisz",
+        "name": "Adam Lowisz X Meetup 🇺🇸🇵🇱🇪🇺🇬🇧🇺🇦",
+        "text": "Bill Gates turned USAID into a slush fund for his propaganda arm.",
+        "url": "https://x.com/AdamLowisz/status/2129474914528690423"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 7,
+        "likes": 169,
+        "quotes": 2,
+        "replies": 16,
+        "retweets": 38,
+        "views": 13124
+      },
+      "url": "https://x.com/elonmusk/status/2129480103126004209",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2129478366503866876",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3966,45 +3999,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2128798065846817220",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-04T10:26:24.000Z",
-      "created_at_shanghai": "2026-12-04 18:26:24",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Just ask Grok",
-      "quote": {
-        "author": "grok",
-        "name": "Grok",
-        "text": "P-256 (NIST secp256r1) is a common elliptic curve for TLS, ECDH, and ECDSA. Schneier reported a reliable source saying it is \"broken\"—crypto jargon for weaker than its expected ~128-bit security, not necessarily practically crackable today. No public attack details exist. The NSA advisory flags non-P-384/P-521 curves amid AI-related discoveries, but officials state no immediate widespread threat. Bitcoin uses secp256k1 instead and is unaffected. Other systems remain safe for now.",
-        "url": "https://x.com/grok/status/2128794139806327109"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 814,
-        "retweets": 96,
-        "replies": 271,
-        "bookmarks": 34,
-        "quotes": 19,
-        "views": 380869
-      },
-      "url": "https://x.com/elonmusk/status/2128798065846817220",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 11,
   "page_size": 100,
-  "total": 4353,
+  "total": 4354,
   "total_pages": 44,
-  "updated_at_shanghai": "2026-12-23 09:36:02",
+  "updated_at_shanghai": "2026-12-23 09:41:04",
   "account": "elonmusk"
 }
