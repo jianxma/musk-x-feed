@@ -1,6 +1,67 @@
 {
   "posts": [
     {
+      "id": "2134417915395055924",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-19T22:37:41.000Z",
+      "created_at_shanghai": "2026-12-20 06:37:41",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Neuralink",
+      "quote": {
+        "author": "ashleevance",
+        "name": "Ashlee Vance",
+        "text": "When @elonmusk popped by to see @ModdedQuad after the first ever @neuralink surgery. \n\nFull movie here - https://www.youtube.com/watch?v=1v21azjM9Gg",
+        "url": "https://x.com/ashleevance/status/2134324783848517843"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 112,
+        "retweets": 19,
+        "replies": 11,
+        "bookmarks": 5,
+        "quotes": 1,
+        "views": 0
+      },
+      "url": "https://x.com/elonmusk/status/2134417915395055924",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2134417843672285512",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-19T22:37:24.000Z",
+      "created_at_shanghai": "2026-12-20 06:37:24",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@ns123abc Yes",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 39,
+        "retweets": 5,
+        "replies": 4,
+        "bookmarks": 0,
+        "quotes": 0,
+        "views": 10099
+      },
+      "url": "https://x.com/elonmusk/status/2134417843672285512",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2134417802224423218",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3278,7 +3339,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133670562874765312/vid/avc1/480x480/WXaNCx-Ro10tUDWF.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133670562874765312/pl/9urw-mL3r2OduIUV.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2133670562874765312/pl/9urw-mL3r2OduIUV.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133670562874765312/img/_C7dc1c0V8hTT3cA.jpg",
             "width": 480,
             "height": 480,
@@ -3361,7 +3422,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133429174413168640/vid/avc1/1080x1920/Rsr6cyFRgril787t.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133429174413168640/pl/Aa-v5svsz9qaBuTM.m3u8?tag=29&v=6d7",
+            "hls_url": "https://video.twimg.com/amplify_video/2133429174413168640/pl/Aa-v5svsz9qaBuTM.m3u8?tag=29&v=6d7&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133429174413168640/img/3q_9as6V-UXKeX7Q.jpg",
             "width": 1080,
             "height": 1920,
@@ -3736,7 +3797,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133974061097046016/vid/avc1/1920x1080/zIFNFmX5k01OWAsd.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133974061097046016/pl/oi9PYDsfO3N8THq-.m3u8?tag=29&v=59a",
+            "hls_url": "https://video.twimg.com/amplify_video/2133974061097046016/pl/oi9PYDsfO3N8THq-.m3u8?tag=29&v=59a&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133974061097046016/img/KE4AjY5EMSeXNj5V.jpg",
             "width": 1920,
             "height": 1080,
@@ -3791,7 +3852,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133806620886876160/vid/avc1/1280x720/I1acCQy3rSAgiM8E.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133806620886876160/pl/3mh2NvXI84zWZwXs.m3u8?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2133806620886876160/pl/3mh2NvXI84zWZwXs.m3u8?tag=29&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133806620886876160/img/BzAF6A-arjO3JT4v.jpg",
             "width": 1280,
             "height": 720,
@@ -4280,75 +4341,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2133966020683727236",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T16:42:01.000Z",
-      "created_at_shanghai": "2026-12-19 00:42:01",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "That makes me one of the most right-wing British citizens in decades\n\nEither that, or it makes the Guardian the most hysterically self-righteous bunch of wokers in decades\n\nA begging bowl publication whose Editor earns 600,000\npounds a year\n\nSo give generously, and keep woke politics alive",
-      "quote": {
-        "author": "JohnCleese",
-        "name": "John Cleese",
-        "text": "That makes me one of the most right-wing British citizens in decades\n\nEither that, or it makes the Guardian the most hysterically self-righteous bunch of wokers in decades\n\nA begging bowl publication whose Editor earns 600,000\npounds a year\n\nSo give generously, and keep woke politics alive",
-        "url": "https://x.com/JohnCleese/status/2133928092758401369"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 901,
-        "retweets": 133,
-        "replies": 42,
-        "views": 26082,
-        "bookmarks": 20,
-        "quotes": 1
-      },
-      "url": "https://x.com/elonmusk/status/2133966020683727236",
-      "images": [
-        "https://pbs.twimg.com/media/HZzmEWqWgAAqgJX.jpg"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2133965891423666519",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T16:41:30.000Z",
-      "created_at_shanghai": "2026-12-19 00:41:30",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@enggirlfriend Injustice",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 203,
-        "retweets": 14,
-        "replies": 35,
-        "views": 14299,
-        "bookmarks": 2,
-        "quotes": 3
-      },
-      "url": "https://x.com/elonmusk/status/2133965891423666519",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 4,
   "page_size": 100,
-  "total": 4407,
+  "total": 4409,
   "total_pages": 45,
-  "updated_at_shanghai": "2026-12-24 02:14:44",
+  "updated_at_shanghai": "2026-12-24 02:16:21",
   "account": "elonmusk"
 }
