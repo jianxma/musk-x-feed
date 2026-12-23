@@ -1,6 +1,45 @@
 {
   "posts": [
     {
+      "id": "2121467119686877394",
+      "author": "rocketlab",
+      "author_name": "Rocket Lab",
+      "author_avatar": "https://pbs.twimg.com/profile_images/1494443717452709900/Y7Lg2mm__200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "organization",
+      "created_at_utc": "2026-11-14T04:55:50.000Z",
+      "created_at_shanghai": "2026-11-14 12:55:50",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "Black, white and GOLD. LOx fueling is underway on our 100th Electron rocket, which got a special paint job for this golden milestone. \n\nWe are T-35 minutes away from lift-off.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 0,
+        "likes": 79,
+        "quotes": 0,
+        "replies": 1,
+        "retweets": 12,
+        "views": 3488
+      },
+      "url": "https://x.com/rocketlab/status/2121467119686877394",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2121466615833251840/img/enruO7iHhRL9FRv1.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2121466615833251840/vid/avc1/1920x1080/C4oaTe-514vn92cC.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2121466615833251840/img/enruO7iHhRL9FRv1.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 20.78
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2121463807688237499",
       "author": "rocketlab",
       "author_name": "Rocket Lab",
@@ -3865,76 +3904,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2110880832055546043",
-      "author": "rocketlab",
-      "author_name": "Rocket Lab",
-      "author_avatar": "https://pbs.twimg.com/profile_images/1494443717452709900/Y7Lg2mm__200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "organization",
-      "created_at_utc": "2026-10-15T23:49:43.000Z",
-      "created_at_shanghai": "2026-10-16 07:49:43",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Great to have you through our Long Beach production complex, @CAgovernor! Proud to be building on California's extensive aerospace heritage and creating the future.",
-      "quote": {
-        "author": "CAgovernor",
-        "avatar": "https://pbs.twimg.com/profile_images/2048630030297960448/elxm5LA2_200x200.jpg",
-        "created_at_shanghai": "2026-10-16 05:56:26",
-        "created_at_utc": "2026-10-15T21:56:26.000Z",
-        "id": "2110852325929873655",
-        "images": [
-          "https://pbs.twimg.com/media/HUtAZAtbMAAREwY.jpg?name=small",
-          "https://pbs.twimg.com/media/HUtAZAia8AA_c5F.jpg?name=small",
-          "https://pbs.twimg.com/media/HUtAZAibkAA2SjQ.jpg?name=small"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HUtAZAtbMAAREwY.jpg?name=small",
-            "width": 4096,
-            "height": 2731
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HUtAZAia8AA_c5F.jpg?name=small",
-            "width": 1600,
-            "height": 1067
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HUtAZAibkAA2SjQ.jpg?name=small",
-            "width": 4096,
-            "height": 2731
-          }
-        ],
-        "name": "Governor Gavin Newsom",
-        "text": "Had a fantastic time visiting @RocketLab's headquarters in Long Beach.\n\nCalifornia isn't just imagining the future of science and space exploration – we're engineering, manufacturing, and launching it right here in the Golden State.",
-        "url": "https://x.com/CAgovernor/status/2110852325929873655",
-        "verified": true,
-        "verified_type": "government"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 5,
-        "likes": 300,
-        "quotes": 2,
-        "replies": 23,
-        "retweets": 27,
-        "views": 15827
-      },
-      "url": "https://x.com/rocketlab/status/2110880832055546043",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 266,
+  "total": 267,
   "total_pages": 3,
-  "updated_at_shanghai": "2026-12-23 04:28:17",
+  "updated_at_shanghai": "2026-12-23 11:17:07",
   "account": "rocketlab"
 }
