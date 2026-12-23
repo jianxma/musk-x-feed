@@ -1,6 +1,46 @@
 {
   "posts": [
     {
+      "id": "2133804453341868472",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T06:00:00.000Z",
+      "created_at_shanghai": "2026-12-18 14:00:00",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "Winter wonderland mode in the Christmas release",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 484,
+        "retweets": 74,
+        "replies": 123,
+        "bookmarks": 21,
+        "quotes": 8,
+        "views": 284121
+      },
+      "url": "https://x.com/elonmusk/status/2133804453341868472",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133782333358813184/img/PthBpeklneCh7cJP.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133782333358813184/vid/avc1/1080x1920/siMR4W-7dXcpdTwV.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2133782333358813184/pl/RDT2fxjyFanY8V0b.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133782333358813184/img/PthBpeklneCh7cJP.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 8.001
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2133804051833729190",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3983,45 +4023,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2132973934429810833",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-15T22:59:49.000Z",
-      "created_at_shanghai": "2026-12-16 06:59:49",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "RT @poteto: enjoy more efficient bots!",
-      "quote": {
-        "id": "2132945446033133958",
-        "author": "bot",
-        "text": "Your Grok Bot usage now goes much further.\n\nUsing code mode, we transform routines into repeatable scripts. Routines now run twice as fast and uses 30% fewer tokens on complex tasks."
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 2272,
-        "retweets": 81,
-        "replies": 177,
-        "quotes": 10,
-        "views": 84562
-      },
-      "url": "https://x.com/elonmusk/status/2132973934429810833",
-      "images": [
-        "media/HZm-SWmXUAEh2ov.jpg"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 4390,
+  "total": 4391,
   "total_pages": 44,
-  "updated_at_shanghai": "2026-12-23 23:29:18",
+  "updated_at_shanghai": "2026-12-23 23:56:46",
   "account": "elonmusk"
 }

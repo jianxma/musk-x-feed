@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2135766137745137863",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-23T15:55:02.000Z",
+      "created_at_shanghai": "2026-12-23 23:55:02",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "True",
+      "quote": {
+        "author": "fermatslibrary",
+        "name": "Fermat's Library",
+        "text": "Yesterday, for the first time in human history, SpaceX recovered an orbital rocket in its entirety.\n\nFull reusability opens a new era of space exploration by dramatically reducing the cost of reaching orbit.\n\nBut how cheap can it get? Here's the theoretical minimum cost per kg and how close Starship could get to it.",
+        "url": "https://x.com/fermatslibrary/status/2135695040622039084"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 256,
+        "retweets": 44,
+        "replies": 65,
+        "bookmarks": 10,
+        "quotes": 3,
+        "views": 278863
+      },
+      "url": "https://x.com/elonmusk/status/2135766137745137863",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2135758690804437309",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3626,41 +3659,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2135435830412063015",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-22T18:02:31.000Z",
-      "created_at_shanghai": "2026-12-23 02:02:31",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "SpaceX just confirmed we're go for a tower catch:",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 927,
-        "retweets": 77,
-        "replies": 36,
-        "views": 22034,
-        "bookmarks": 15
-      },
-      "url": "https://x.com/elonmusk/status/2135435830412063015",
-      "images": [
-        "/workspace/musk-feed/notify/2135435830412063015/1.jpg"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4390,
+  "total": 4391,
   "total_pages": 44,
-  "updated_at_shanghai": "2026-12-23 23:29:18",
+  "updated_at_shanghai": "2026-12-23 23:56:46",
   "account": "elonmusk"
 }
