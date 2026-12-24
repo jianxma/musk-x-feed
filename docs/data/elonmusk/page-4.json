@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "id": "2134671113447731499",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-20T15:23:48.000Z",
+      "created_at_shanghai": "2026-12-20 23:23:48",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "“Training on your data” in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes. \n\nIt’s like Tesla FSD:\n\nWe don’t need another million easy examples where the AI/SI gets everything right.\n\nWhat we need to improve Grok Bot are cases where it got something wrong or failed to complete a task, so that we can fix the bug.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2134671113447731499",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2134669738123121053",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4184,47 +4205,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2134036234192425445",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T21:21:01.000Z",
-      "created_at_shanghai": "2026-12-19 05:21:01",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok Bot can now see your screen, no more screenshots.\n\nJust press Option + Space, hover over what you want it to see (or drag to select part of your screen), and start chatting with your bot.",
-      "quote": {
-        "author": "Texas_Twins_Dad",
-        "name": "Texas Twins Dad",
-        "text": "Grok Bot can now see your screen, no more screenshots.\n\nJust press Option + Space, hover over what you want it to see (or drag to select part of your screen), and start chatting with your bot.",
-        "url": "https://x.com/Texas_Twins_Dad/status/2133960240316215521"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 87,
-        "likes": 311,
-        "quotes": 4,
-        "replies": 45,
-        "retweets": 45,
-        "views": 27365
-      },
-      "url": "https://x.com/elonmusk/status/2134036234192425445",
-      "images": [
-        "https://pbs.twimg.com/media/HZ1Zh5hWgAArx2W.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 4,
   "page_size": 100,
-  "total": 4435,
+  "total": 4436,
   "total_pages": 45,
-  "updated_at_shanghai": "2026-12-24 14:51:39",
+  "updated_at_shanghai": "2026-12-24 14:52:36",
   "account": "elonmusk"
 }
