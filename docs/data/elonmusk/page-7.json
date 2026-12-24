@@ -1,6 +1,250 @@
 {
   "posts": [
     {
+      "id": "2132867403466113027",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-15T15:56:30.000Z",
+      "created_at_shanghai": "2026-12-15 23:56:30",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Skeptics love to say a Tesla on a gas-heavy grid just burns fuel at the power plant.\n\nElon Musk says the basic math flips that, and it does: even on an all-gas grid, the average new gas car burns 2.9 times as much fuel energy as a Cybercab.\n\nHere's the math, in plain English 👇\n\n⛽ The basic math, step by step: 1,316 vs 460 Wh per mile\n\nThe only fair way to compare gas and electricity is by energy. The unit here is the watt-hour (Wh), and a gallon of gasoline packs about 33,700 of them, the same number the EPA uses for its MPGe ratings.\n\nThe gas car goes first. New 2024 vehicles that don't plug in, from hybrids to full-size pickups, averaged about 25.6 mpg, so each gallon's 33,700 Wh has to cover 25.6 miles.\n\nThat's 1,316 Wh of gasoline burned for every mile.\n\nNow it's the Cybercab's turn. Tesla's EPA filing rates the 2027 model at 176 MPGe, a number measured at the wall outlet, so charging losses are already baked in. Turned back into watt-hours, that's about 191.5 Wh per mile (33,700 ÷ 176).\n\nAbout 5% of electricity disappears between the plant and the plug, so the plant has to make about 201.6 Wh for each mile (191.5 ÷ 0.95).\n\nIn 2025, the average US gas plant burned about 7,781 Btu of fuel for every kilowatt-hour it sent out, while a kilowatt-hour holds only 3,412 Btu. That makes the plant about 43.9% efficient (3,412 ÷ 7,781).\n\nOne Cybercab mile ends up burning about 460 Wh of natural gas (201.6 ÷ 0.439).\n\nPut side by side, the gas car burns 2.9 times as much fuel energy on the very same mile (1,316 ÷ 460).\n\nTo match the Cybercab, a gas car would need about 73 mpg (33,700 ÷ 460).\n\nNewer combined-cycle plants stretch the gap to about 3.2x, and a frugal 35 mpg compact still burns about twice as much. Part of that 2.9x comes from the Cybercab itself. Its label lists 176 MPGe as the best rating of any vehicle, so bigger EVs would land lower.\n\nThe post Elon quoted puts the ratio at about 8 to 1. Ratios like that compare the electricity going into one car with the gasoline going into another, and on that basis the Cybercab lands around 7x. Once the power plant and the grid get counted, it settles at 2.9x, which is still a blowout.\n\n⚡️ How a power plant gets paid twice for the same gas\n\nElon's follow-up post gets at a big reason for that gap: waste heat.\n\nOnly 12% to 30% of the fuel energy in a gas car ever goes into moving it down the road. Most of the rest simply escapes as heat.\n\nBig combined-cycle gas plants put that kind of heat back to work. They burn gas in a turbine, then use its scorching exhaust to boil water and spin a second, steam turbine. That's the \"secondary extraction\" from his post, and it squeezes extra electricity out of fuel that's already been burned once.\n\nPhysics also caps how much work any engine can pull out of heat. That ceiling, called the Carnot limit, depends on how hot the fire is compared with its surroundings, which is why exhaust leaving a turbine still has plenty of work left in it. A giant plant with two turbines collects far more of that work than a car engine ever could.\n\nA car can't haul around a power plant's worth of hardware, since every pound and every inch under the hood counts. BMW has experimented with a small steam add-on for engines, but it never reached a production car.\n\nStaying put helps too. A car engine has to handle cold starts, idling at red lights, and flooring it onto the highway, so it spends much of its time away from its most efficient speed. A power plant can run for hours near its sweet spot, and with the grid and the car's battery in between, it never has to follow a single stoplight.\n\nOnce the electricity reaches the car, very little goes to waste. An EV turns about 87% to 91% of its battery energy into motion, partly because its motor works as a generator when the car slows down, sending energy back into the battery.\n\n🪨 Coal can't rescue the gas car either\n\nGas plants make most of America's fossil power, so the classic stress test is coal. Coal plants needed about 10,647 Btu for every kilowatt-hour in 2025, which leaves them only about 32% efficient, against roughly 44% for gas.\n\nOn an all-coal grid, that same Cybercab mile would eat about 630 Wh of coal (201.6 ÷ 0.32), and the average new gas car would still burn about twice as much.\n\nIn that coal-only case, a gas car would need about 54 mpg to tie, so only the most frugal hybrids keep up. Real grids look nothing like that: in 2025, gas made about 41% of US electricity and coal about 17%. If that mix powered everything, the plants would average about 40% efficiency, and the gas car would burn about 2.6 times as much fuel energy.\n\n🚖 Elon is right, and a car with no driver needs it most\n\nFrom newer gas plants all the way down to pure coal, the EV beats the average new gas car in every scenario here. That's why the skeptics' gotcha has it backward: moving the fire out from under the hood is a big part of the EV's edge.\n\nThat win matters most in a car that never clocks out. A robotaxi earns money by driving all day, so using about a third of the fuel energy on each mile adds up fast across a whole fleet.\n\nWith nobody on board to pump gas, a robotaxi needs refueling that runs itself, and electricity makes that far easier. An EV can be built to top up with no human involved, and Tesla is working on wireless charging pads that let a Cybercab charge just by parking over them.\n\nA driverless fleet lives on cheap miles and no hands at the pump, and that's why the robotaxi future runs on electricity.",
+      "quote": {
+        "author": "tslaming",
+        "name": "Ming",
+        "text": "Skeptics love to say a Tesla on a gas-heavy grid just burns fuel at the power plant.\n\nElon Musk says the basic math flips that, and it does: even on an all-gas grid, the average new gas car burns 2.9 times as much fuel energy as a Cybercab.\n\nHere's the math, in plain English 👇\n\n⛽ The basic math, step by step: 1,316 vs 460 Wh per mile\n\nThe only fair way to compare gas and electricity is by energy. The unit here is the watt-hour (Wh), and a gallon of gasoline packs about 33,700 of them, the same number the EPA uses for its MPGe ratings.\n\nThe gas car goes first. New 2024 vehicles that don't plug in, from hybrids to full-size pickups, averaged about 25.6 mpg, so each gallon's 33,700 Wh has to cover 25.6 miles.\n\nThat's 1,316 Wh of gasoline burned for every mile.\n\nNow it's the Cybercab's turn. Tesla's EPA filing rates the 2027 model at 176 MPGe, a number measured at the wall outlet, so charging losses are already baked in. Turned back into watt-hours, that's about 191.5 Wh per mile (33,700 ÷ 176).\n\nAbout 5% of electricity disappears between the plant and the plug, so the plant has to make about 201.6 Wh for each mile (191.5 ÷ 0.95).\n\nIn 2025, the average US gas plant burned about 7,781 Btu of fuel for every kilowatt-hour it sent out, while a kilowatt-hour holds only 3,412 Btu. That makes the plant about 43.9% efficient (3,412 ÷ 7,781).\n\nOne Cybercab mile ends up burning about 460 Wh of natural gas (201.6 ÷ 0.439).\n\nPut side by side, the gas car burns 2.9 times as much fuel energy on the very same mile (1,316 ÷ 460).\n\nTo match the Cybercab, a gas car would need about 73 mpg (33,700 ÷ 460).\n\nNewer combined-cycle plants stretch the gap to about 3.2x, and a frugal 35 mpg compact still burns about twice as much. Part of that 2.9x comes from the Cybercab itself. Its label lists 176 MPGe as the best rating of any vehicle, so bigger EVs would land lower.\n\nThe post Elon quoted puts the ratio at about 8 to 1. Ratios like that compare the electricity going into one car with the gasoline going into another, and on that basis the Cybercab lands around 7x. Once the power plant and the grid get counted, it settles at 2.9x, which is still a blowout.\n\n⚡️ How a power plant gets paid twice for the same gas\n\nElon's follow-up post gets at a big reason for that gap: waste heat.\n\nOnly 12% to 30% of the fuel energy in a gas car ever goes into moving it down the road. Most of the rest simply escapes as heat.\n\nBig combined-cycle gas plants put that kind of heat back to work. They burn gas in a turbine, then use its scorching exhaust to boil water and spin a second, steam turbine. That's the \"secondary extraction\" from his post, and it squeezes extra electricity out of fuel that's already been burned once.\n\nPhysics also caps how much work any engine can pull out of heat. That ceiling, called the Carnot limit, depends on how hot the fire is compared with its surroundings, which is why exhaust leaving a turbine still has plenty of work left in it. A giant plant with two turbines collects far more of that work than a car engine ever could.\n\nA car can't haul around a power plant's worth of hardware, since every pound and every inch under the hood counts. BMW has experimented with a small steam add-on for engines, but it never reached a production car.\n\nStaying put helps too. A car engine has to handle cold starts, idling at red lights, and flooring it onto the highway, so it spends much of its time away from its most efficient speed. A power plant can run for hours near its sweet spot, and with the grid and the car's battery in between, it never has to follow a single stoplight.\n\nOnce the electricity reaches the car, very little goes to waste. An EV turns about 87% to 91% of its battery energy into motion, partly because its motor works as a generator when the car slows down, sending energy back into the battery.\n\n🪨 Coal can't rescue the gas car either\n\nGas plants make most of America's fossil power, so the classic stress test is coal. Coal plants needed about 10,647 Btu for every kilowatt-hour in 2025, which leaves them only about 32% efficient, against roughly 44% for gas.\n\nOn an all-coal grid, that same Cybercab mile would eat about 630 Wh of coal (201.6 ÷ 0.32), and the average new gas car would still burn about twice as much.\n\nIn that coal-only case, a gas car would need about 54 mpg to tie, so only the most frugal hybrids keep up. Real grids look nothing like that: in 2025, gas made about 41% of US electricity and coal about 17%. If that mix powered everything, the plants would average about 40% efficiency, and the gas car would burn about 2.6 times as much fuel energy.\n\n🚖 Elon is right, and a car with no driver needs it most\n\nFrom newer gas plants all the way down to pure coal, the EV beats the average new gas car in every scenario here. That's why the skeptics' gotcha has it backward: moving the fire out from under the hood is a big part of the EV's edge.\n\nThat win matters most in a car that never clocks out. A robotaxi earns money by driving all day, so using about a third of the fuel energy on each mile adds up fast across a whole fleet.\n\nWith nobody on board to pump gas, a robotaxi needs refueling that runs itself, and electricity makes that far easier. An EV can be built to top up with no human involved, and Tesla is working on wireless charging pads that let a Cybercab charge just by parking over them.\n\nA driverless fleet lives on cheap miles and no hands at the pump, and that's why the robotaxi future runs on electricity.",
+        "url": "https://x.com/tslaming/status/2132649926555570249"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 39,
+        "likes": 311,
+        "quotes": 4,
+        "replies": 28,
+        "retweets": 49,
+        "views": 38204
+      },
+      "url": "https://x.com/elonmusk/status/2132867403466113027",
+      "images": [
+        "https://pbs.twimg.com/media/HZixd6paYAEHApI.jpg?name=small",
+        "https://pbs.twimg.com/media/HZixfXsa8AANftu.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2132862348041859243",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-15T15:36:25.000Z",
+      "created_at_shanghai": "2026-12-15 23:36:25",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "This chart documents one of the most surprising things I know about history: average incomes in the United States — a country at the technological frontier for the last 150 years — have grown at a remarkably steady rate.\n\nI have plotted incomes on a logarithmic axis, on which a constant growth rate appears as a straight line. As you can see, US GDP per capita has rarely been far from it.\n\nThink about some of the changes during these 150 years:\n\n— In 1870, half of US workers were still employed in agriculture. Since then, the share has declined to less than 2%.\n— Thomas Edison had not yet invented his light bulb. The decades that followed saw the rise of electricity, the car industry, antibiotics, radio, television, air travel, computers, and the Internet.\n— Working hours declined from 3,100 to about 1,800 hours per worker each year.\n— The average years of schooling tripled, from 4 to 13 years.\n— Life expectancy doubled, from 40 to almost 80 years, and the median age rose from 20 to almost 39 years.\n— Social spending increased from less than 1% of GDP to about 20%.\n— The Civil War and slavery had ended just five years earlier. In the time since, there were two world wars, the Great Depression, and several pandemics.\n\nAnd through all of this, average incomes kept growing at a steady rate of about 1.7% per year.\n\nThings are different in countries that catch up economically. In 1960, the average income in South Korea was just one-twelfth of the US. Since then, it has grown by 5.4% per year on average. Catch-up growth is faster because a country that is behind can adopt technologies that already exist elsewhere. The US could not do this: at the frontier, it had to invent new technologies to grow.\n\nOlder US data suggested that the average growth rate was close to 2% per year. But the latest revision of the historical data indicates that the US was already richer in the past than previously thought, which implies slower growth since then. My chart is based on this latest data.\n\nA growth rate of 1.7% sounds small, but over 150 years it adds up: the average American is now 13 times richer than in 1870.\n\n[This is my latest Data Insight from @OurWorldInData]",
+      "quote": {
+        "author": "MaxCRoser",
+        "name": "Max Roser",
+        "text": "This chart documents one of the most surprising things I know about history: average incomes in the United States — a country at the technological frontier for the last 150 years — have grown at a remarkably steady rate.\n\nI have plotted incomes on a logarithmic axis, on which a constant growth rate appears as a straight line. As you can see, US GDP per capita has rarely been far from it.\n\nThink about some of the changes during these 150 years:\n\n— In 1870, half of US workers were still employed in agriculture. Since then, the share has declined to less than 2%.\n— Thomas Edison had not yet invented his light bulb. The decades that followed saw the rise of electricity, the car industry, antibiotics, radio, television, air travel, computers, and the Internet.\n— Working hours declined from 3,100 to about 1,800 hours per worker each year.\n— The average years of schooling tripled, from 4 to 13 years.\n— Life expectancy doubled, from 40 to almost 80 years, and the median age rose from 20 to almost 39 years.\n— Social spending increased from less than 1% of GDP to about 20%.\n— The Civil War and slavery had ended just five years earlier. In the time since, there were two world wars, the Great Depression, and several pandemics.\n\nAnd through all of this, average incomes kept growing at a steady rate of about 1.7% per year.\n\nThings are different in countries that catch up economically. In 1960, the average income in South Korea was just one-twelfth of the US. Since then, it has grown by 5.4% per year on average. Catch-up growth is faster because a country that is behind can adopt technologies that already exist elsewhere. The US could not do this: at the frontier, it had to invent new technologies to grow.\n\nOlder US data suggested that the average growth rate was close to 2% per year. But the latest revision of the historical data indicates that the US was already richer in the past than previously thought, which implies slower growth since then. My chart is based on this latest data.\n\nA growth rate of 1.7% sounds small, but over 150 years it adds up: the average American is now 13 times richer than in 1870.\n\n[This is my latest Data Insight from @OurWorldInData]",
+        "url": "https://x.com/MaxCRoser/status/2132857853736087671"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 58,
+        "likes": 306,
+        "quotes": 6,
+        "replies": 42,
+        "retweets": 57,
+        "views": 44576
+      },
+      "url": "https://x.com/elonmusk/status/2132862348041859243",
+      "images": [
+        "https://pbs.twimg.com/media/HZluzPhXwAA6dgm.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2132862173076709765",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-15T15:35:43.000Z",
+      "created_at_shanghai": "2026-12-15 23:35:43",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "BREAKING: Elon Musk was seated next to First Lady Melania Trump, President Donald Trump and Chinese President Xi Jinping at tonight’s G20 dinner at Mar-a-Lago.",
+      "quote": {
+        "author": "cb_doge",
+        "name": "DogeDesigner",
+        "text": "BREAKING: Elon Musk was seated next to First Lady Melania Trump, President Donald Trump and Chinese President Xi Jinping at tonight’s G20 dinner at Mar-a-Lago.",
+        "url": "https://x.com/cb_doge/status/2132742180116807824"
+      },
+      "retweet": {
+        "author": "cb_doge",
+        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
+        "created_at_shanghai": "2026-12-15 15:38:54",
+        "created_at_utc": "2026-12-15T07:38:54.000Z",
+        "id": "2132742180116807824",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2132733180088111104/img/QGgowQCCJGw7TfIv.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2132733180088111104/vid/avc1/720x1280/dQK-LivG2owewpzQ.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2132733180088111104/pl/1BqrP0-kDRbHiJhk.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132733180088111104/img/QGgowQCCJGw7TfIv.jpg",
+            "width": 720,
+            "height": 1280,
+            "duration": 14.166
+          }
+        ],
+        "name": "DogeDesigner",
+        "text": "BREAKING: Elon Musk was seated next to First Lady Melania Trump, President Donald Trump and Chinese President Xi Jinping at tonight’s G20 dinner at Mar-a-Lago.",
+        "url": "https://x.com/cb_doge/status/2132742180116807824",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 541,
+        "likes": 7642,
+        "quotes": 73,
+        "replies": 322,
+        "retweets": 1260,
+        "views": 330231
+      },
+      "url": "https://x.com/elonmusk/status/2132862173076709765",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2132733180088111104/img/QGgowQCCJGw7TfIv.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2132733180088111104/vid/avc1/720x1280/dQK-LivG2owewpzQ.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2132733180088111104/pl/1BqrP0-kDRbHiJhk.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132733180088111104/img/QGgowQCCJGw7TfIv.jpg",
+          "width": 720,
+          "height": 1280,
+          "duration": 14.166
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2132862090352247122",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-15T15:35:23.000Z",
+      "created_at_shanghai": "2026-12-15 23:35:23",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "The simulation is especially fond of certain numbers 😂",
+      "quote": {
+        "author": "fermatslibrary",
+        "name": "Fermat's Library",
+        "text": "One of the questions that puzzled Wolfgang Pauli throughout his life was why the fine-structure constant is almost exactly 1/137. In December 1958 he was hospitalized in Zurich and asked his visiting assistant: \"Did you see the room number?\" It was 137. Pauli died in that room on December 15, 1958.",
+        "url": "https://x.com/fermatslibrary/status/2132785291685437921"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 330,
+        "retweets": 53,
+        "replies": 110,
+        "bookmarks": 33,
+        "quotes": 8,
+        "views": 279728
+      },
+      "url": "https://x.com/elonmusk/status/2132862090352247122",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2132858537365893407",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-15T15:21:16.000Z",
+      "created_at_shanghai": "2026-12-15 23:21:16",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Mac mini is now being assembled in Houston!",
+      "quote": {
+        "author": "johnternus",
+        "name": "John Ternus",
+        "text": "Mac mini is now being assembled in Houston!",
+        "url": "https://x.com/johnternus/status/2132809326272323693"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 590,
+        "likes": 22254,
+        "quotes": 173,
+        "replies": 478,
+        "retweets": 1014,
+        "views": 673620
+      },
+      "url": "https://x.com/elonmusk/status/2132858537365893407",
+      "images": [
+        "https://pbs.twimg.com/media/HZlCEyeXQAA0zxX.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2132858486782349534",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-15T15:21:04.000Z",
+      "created_at_shanghai": "2026-12-15 23:21:04",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "A grooming gang victim tells her story on LBC\n\n\"The only man the Police arrested was my Dad\"\n\nThe Police literally arrested Dad's for trying to stop their daughters being raped\n\nI have no words",
+      "quote": {
+        "author": "BasilTheGreat",
+        "name": "Basil the Great",
+        "text": "A grooming gang victim tells her story on LBC\n\n\"The only man the Police arrested was my Dad\"\n\nThe Police literally arrested Dad's for trying to stop their daughters being raped\n\nI have no words",
+        "url": "https://x.com/BasilTheGreat/status/2132785520728002811"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 256,
+        "likes": 4815,
+        "quotes": 42,
+        "replies": 104,
+        "retweets": 1486,
+        "views": 69341
+      },
+      "url": "https://x.com/elonmusk/status/2132858486782349534",
+      "images": [
+        "https://pbs.twimg.com/media/HZkohPDW0AAzKxG.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2132729718835425443",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4121,288 +4365,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2131864277266874424",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-12T21:30:26.000Z",
-      "created_at_shanghai": "2026-12-13 05:30:26",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "How many doors is AI going to find?",
-      "quote": {
-        "author": "SwiftOnSecurity",
-        "name": "SwiftOnSecurity",
-        "text": "How many doors is AI going to find?",
-        "url": "https://x.com/SwiftOnSecurity/status/2131788958728335839"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 264,
-        "likes": 2064,
-        "quotes": 8,
-        "replies": 56,
-        "retweets": 94,
-        "views": 107765
-      },
-      "url": "https://x.com/elonmusk/status/2131864277266874424",
-      "images": [
-        "https://pbs.twimg.com/media/HZWiwfmWkAA4frP.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2131863081869607057",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-12T21:25:41.000Z",
-      "created_at_shanghai": "2026-12-13 05:25:41",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Tesla FSD V15 is next level. Next. Level.",
-      "quote": {
-        "author": "kimbal",
-        "name": "𝙺𝚒𝚖𝚋𝚊𝚕 𝙼𝚞𝚜𝚔 🤠",
-        "text": "Tesla FSD V15 is next level. Next. Level.",
-        "url": "https://x.com/kimbal/status/2131845944253743297"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 19,
-        "likes": 982,
-        "quotes": 4,
-        "replies": 68,
-        "retweets": 103,
-        "views": 58465
-      },
-      "url": "https://x.com/elonmusk/status/2131863081869607057",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2131861375504777265",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-12T21:18:54.000Z",
-      "created_at_shanghai": "2026-12-13 05:18:54",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "The Brooklyn Family Court judge just REFUSED to place the 13 year old who killed Jacky Liang in locked juvenile detention. Which is an insane decision, no matter how you look at it. #StopAsianHate #jackyliang #JusticeForJacky #JusticeForJackyLiang",
-      "quote": {
-        "author": "JayChengSF",
-        "name": "Jay Cheng",
-        "text": "The Brooklyn Family Court judge just REFUSED to place the 13 year old who killed Jacky Liang in locked juvenile detention. Which is an insane decision, no matter how you look at it. #StopAsianHate #jackyliang #JusticeForJacky #JusticeForJackyLiang",
-        "url": "https://x.com/JayChengSF/status/2131291670323015783"
-      },
-      "retweet": {
-        "author": "JayChengSF",
-        "avatar": "https://pbs.twimg.com/profile_images/2125742791804534784/7mCPvSGM_200x200.jpg",
-        "created_at_shanghai": "2026-12-11 15:35:06",
-        "created_at_utc": "2026-12-11T07:35:06.000Z",
-        "id": "2131291670323015783",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2131291570003705856/img/iDNPlUpvQ74Jzupb.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131291570003705856/vid/avc1/1080x1920/Sqzoeg6KJxQksy8K.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2131291570003705856/pl/-V7MBxfxdy-pNUzO.m3u8?tag=29&v=e57",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131291570003705856/img/iDNPlUpvQ74Jzupb.jpg",
-            "width": 1080,
-            "height": 1920,
-            "duration": 131.933
-          }
-        ],
-        "name": "Jay Cheng",
-        "text": "The Brooklyn Family Court judge just REFUSED to place the 13 year old who killed Jacky Liang in locked juvenile detention. Which is an insane decision, no matter how you look at it. #StopAsianHate #jackyliang #JusticeForJacky #JusticeForJackyLiang",
-        "url": "https://x.com/JayChengSF/status/2131291670323015783",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 595,
-        "likes": 7479,
-        "quotes": 153,
-        "replies": 1418,
-        "retweets": 2231,
-        "views": 203686
-      },
-      "url": "https://x.com/elonmusk/status/2131861375504777265",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2131291570003705856/img/iDNPlUpvQ74Jzupb.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131291570003705856/vid/avc1/1080x1920/Sqzoeg6KJxQksy8K.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2131291570003705856/pl/-V7MBxfxdy-pNUzO.m3u8?tag=29&v=e57",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131291570003705856/img/iDNPlUpvQ74Jzupb.jpg",
-          "width": 1080,
-          "height": 1920,
-          "duration": 131.933
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2131858120293142711",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-12T21:05:58.000Z",
-      "created_at_shanghai": "2026-12-13 05:05:58",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Kids today struggle to read.\n\nIf only we knew how to teach reading...\n\nBut we do! Says reading app designer @NeilsHoven. \"It's not rocket science.\"\n\nWhat's his secret?",
-      "quote": {
-        "author": "JohnStossel",
-        "name": "John Stossel",
-        "text": "Kids today struggle to read.\n\nIf only we knew how to teach reading...\n\nBut we do! Says reading app designer @NeilsHoven. \"It's not rocket science.\"\n\nWhat's his secret?",
-        "url": "https://x.com/JohnStossel/status/2131512097410269200"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 161,
-        "likes": 1210,
-        "quotes": 16,
-        "replies": 75,
-        "retweets": 325,
-        "views": 59731
-      },
-      "url": "https://x.com/elonmusk/status/2131858120293142711",
-      "images": [
-        "https://pbs.twimg.com/media/G6NibaZXsAEC1w1.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2131857958380151148",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-12T21:05:19.000Z",
-      "created_at_shanghai": "2026-12-13 05:05:19",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "hi everyone, this video is my experience in the Tesla cyber cab. I am totally blind and this is truly life-changing. I have my mobility back. Thank you, Elon and everyone at Tesla for this amazing technology. You are truly making a difference.",
-      "quote": {
-        "author": "mindfullmoods24",
-        "name": "jess rodriguez",
-        "text": "hi everyone, this video is my experience in the Tesla cyber cab. I am totally blind and this is truly life-changing. I have my mobility back. Thank you, Elon and everyone at Tesla for this amazing technology. You are truly making a difference.",
-        "url": "https://x.com/mindfullmoods24/status/2131851801020236236"
-      },
-      "retweet": {
-        "author": "mindfullmoods24",
-        "avatar": "https://pbs.twimg.com/profile_images/1760860362679750656/zSH2a2iT_200x200.png",
-        "created_at_shanghai": "2026-12-13 04:40:51",
-        "created_at_utc": "2026-12-12T20:40:51.000Z",
-        "id": "2131851801020236236",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2131851737652699137/img/hY5KJXrmVKjioWh3.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131851737652699137/vid/avc1/720x1280/nn_qlq9p8YgCSpW-.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2131851737652699137/pl/iaLFnR-UTGh0zQut.m3u8?tag=29&v=1ef",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131851737652699137/img/hY5KJXrmVKjioWh3.jpg",
-            "width": 720,
-            "height": 1280,
-            "duration": 107.079
-          }
-        ],
-        "name": "jess rodriguez",
-        "text": "hi everyone, this video is my experience in the Tesla cyber cab. I am totally blind and this is truly life-changing. I have my mobility back. Thank you, Elon and everyone at Tesla for this amazing technology. You are truly making a difference.",
-        "url": "https://x.com/mindfullmoods24/status/2131851801020236236",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 26,
-        "likes": 479,
-        "quotes": 6,
-        "replies": 39,
-        "retweets": 80,
-        "views": 34276
-      },
-      "url": "https://x.com/elonmusk/status/2131857958380151148",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2131851737652699137/img/hY5KJXrmVKjioWh3.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2131851737652699137/vid/avc1/720x1280/nn_qlq9p8YgCSpW-.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2131851737652699137/pl/iaLFnR-UTGh0zQut.m3u8?tag=29&v=1ef",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131851737652699137/img/hY5KJXrmVKjioWh3.jpg",
-          "width": 720,
-          "height": 1280,
-          "duration": 107.079
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2131853004311511065",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-12T20:45:38.000Z",
-      "created_at_shanghai": "2026-12-13 04:45:38",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "If Bill Gates is so devastated about USAID cuts, why hasn't he named a single person who died, or written a single check of his own to replace the money?",
-      "quote": {
-        "author": "cb_doge",
-        "name": "DogeDesigner",
-        "text": "If Bill Gates is so devastated about USAID cuts, why hasn't he named a single person who died, or written a single check of his own to replace the money?",
-        "url": "https://x.com/cb_doge/status/2131841817910079980"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 34,
-        "likes": 1909,
-        "quotes": 10,
-        "replies": 137,
-        "retweets": 299,
-        "views": 80435
-      },
-      "url": "https://x.com/elonmusk/status/2131853004311511065",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 7,
   "page_size": 100,
-  "total": 4458,
+  "total": 4464,
   "total_pages": 45,
-  "updated_at_shanghai": "2026-12-25 00:34:04",
+  "updated_at_shanghai": "2026-12-25 00:35:39",
   "account": "elonmusk"
 }
