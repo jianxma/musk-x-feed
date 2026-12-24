@@ -1,6 +1,40 @@
 {
   "posts": [
     {
+      "id": "2135422058850816395",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-22T17:07:47.000Z",
+      "created_at_shanghai": "2026-12-23 01:07:47",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Tesla self-driving is awesome",
+      "quote": {
+        "author": "blueskykites",
+        "name": "Gary Mark",
+        "text": "Instagram parenting podcast: Tesla FSD is the future \n\n📹:IG twoparentsandapod",
+        "url": "https://x.com/blueskykites/status/2135272972210606195"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 106,
+        "retweets": 21,
+        "replies": 14,
+        "views": 163705,
+        "bookmarks": 3
+      },
+      "url": "https://x.com/elonmusk/status/2135422058850816395",
+      "images": [
+        "/workspace/musk-feed/notify/2135422058850816395/1.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2135421267972915544",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -2074,7 +2108,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135137032624099328/vid/avc1/3840x2160/DxO5k-qK-2KSKd7n.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135137032624099328/pl/7FSRkagYJdkUFPp1.m3u8?tag=29&v=cfc&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2135137032624099328/pl/7FSRkagYJdkUFPp1.m3u8?tag=29&v=cfc",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135137032624099328/img/ovzMVCnMh4oHjEmu.jpg",
             "width": 3840,
             "height": 2160,
@@ -4140,33 +4174,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2134918540687749493",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-21T07:46:59.000Z",
-      "created_at_shanghai": "2026-12-21 15:46:59",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@0xgaut 😂",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2134918540687749493",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 4482,
+  "total": 4483,
   "total_pages": 45,
-  "updated_at_shanghai": "2026-12-25 05:36:16",
+  "updated_at_shanghai": "2026-12-25 05:37:28",
   "account": "elonmusk"
 }
