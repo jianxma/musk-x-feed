@@ -1,6 +1,67 @@
 {
   "posts": [
     {
+      "id": "2133751013802668205",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T02:27:39.000Z",
+      "created_at_shanghai": "2026-12-18 10:27:39",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "The 3.6T will train from the beginning with double the context length of the 1.8T and hopefully almost double the unique tokens",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 63,
+        "retweets": 2,
+        "replies": 7,
+        "bookmarks": 2,
+        "quotes": 0,
+        "views": 7270
+      },
+      "url": "https://x.com/elonmusk/status/2133751013802668205",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2133749787044540649",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T02:22:47.000Z",
+      "created_at_shanghai": "2026-12-18 10:22:47",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts",
+      "quote": {
+        "author": "davelee",
+        "name": "Dave Lee",
+        "text": "Hey @grok do parents need to activate their kids' Trump accounts before next week in order to receive the upcoming free SpaceX share?  And if they don't activate them in time, then does that mean they won't receive the SpaceX share?",
+        "url": "https://x.com/davelee/status/2133748698698141928"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1910,
+        "retweets": 227,
+        "replies": 304,
+        "bookmarks": 49,
+        "quotes": 33,
+        "views": 343653
+      },
+      "url": "https://x.com/elonmusk/status/2133749787044540649",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2133749068631326925",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3915,138 +3976,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2132900867829608708",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-15T18:09:28.000Z",
-      "created_at_shanghai": "2026-12-16 02:09:28",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "How do engineers learn how to run TBMs?  Lots of training!  While Prufrock is mostly autonomous, engineers need to be able to intervene at any point. \n\nLet’s look at Ring Build, which is constructing a tunnel ring by manipulating six concrete segments totaling 22,000+ pounds. \n\nIf manual intervention is required, engineers operate from the point-of-view of the TBM itself, which can be disorienting.  So they train on a Ring Build Simulator (effectively a video game), building hundreds of simulated rings. From the simulator to the test stand, and from the test stand to a real machine. \n\nThe video shows the simulator (top) and a real-life San Antonio build (bottom).",
-      "quote": {
-        "author": "boringcompany",
-        "avatar": "https://pbs.twimg.com/profile_images/2039567764172820480/XfrLCXpv_200x200.png",
-        "created_at_shanghai": "2026-12-14 04:32:15",
-        "created_at_utc": "2026-12-13T20:32:15.000Z",
-        "id": "2132212022893015459",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2131986643422998528/img/kJDVo-ezjS8PBL9V.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2131986643422998528/vid/avc1/1280x720/8G4rinvbYFmYKylr.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2131986643422998528/pl/4AanWG92qJV-miWL.m3u8?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2131986643422998528/img/kJDVo-ezjS8PBL9V.jpg",
-            "width": 1280,
-            "height": 720,
-            "duration": 9.535
-          }
-        ],
-        "name": "The Boring Company",
-        "text": "One TBC engineer simultaneously mining with Prufrock-5 in San Antonio (left) and Prufrock-3 in Las Vegas (right). \n\nVideo taken in the Global Operations Control Center in Bastrop, TX.",
-        "url": "https://x.com/boringcompany/status/2132212022893015459",
-        "verified": true,
-        "verified_type": "organization"
-      },
-      "retweet": {
-        "author": "boringcompany",
-        "avatar": "https://pbs.twimg.com/profile_images/2039567764172820480/XfrLCXpv_200x200.png",
-        "created_at_shanghai": "2026-12-16 00:27:33",
-        "created_at_utc": "2026-12-15T16:27:33.000Z",
-        "id": "2132875216045125987",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2132874452551819264/img/7HAkM7zaBfP6dFwR.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2132874452551819264/vid/avc1/608x1082/G_j_ialYZVCAPGAw.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2132874452551819264/pl/VTigAA3PEEp9hKGE.m3u8?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132874452551819264/img/7HAkM7zaBfP6dFwR.jpg",
-            "width": 608,
-            "height": 1082,
-            "duration": 59.866
-          }
-        ],
-        "name": "The Boring Company",
-        "text": "How do engineers learn how to run TBMs?  Lots of training!  While Prufrock is mostly autonomous, engineers need to be able to intervene at any point. \n\nLet’s look at Ring Build, which is constructing a tunnel ring by manipulating six concrete segments totaling 22,000+ pounds. \n\nIf manual intervention is required, engineers operate from the point-of-view of the TBM itself, which can be disorienting.  So they train on a Ring Build Simulator (effectively a video game), building hundreds of simulated rings. From the simulator to the test stand, and from the test stand to a real machine. \n\nThe video shows the simulator (top) and a real-life San Antonio build (bottom).",
-        "url": "https://x.com/boringcompany/status/2132875216045125987",
-        "verified": true,
-        "verified_type": "organization"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 51,
-        "likes": 663,
-        "quotes": 10,
-        "replies": 35,
-        "retweets": 91,
-        "views": 36301
-      },
-      "url": "https://x.com/elonmusk/status/2132900867829608708",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2132874452551819264/img/7HAkM7zaBfP6dFwR.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2132874452551819264/vid/avc1/608x1082/G_j_ialYZVCAPGAw.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2132874452551819264/pl/VTigAA3PEEp9hKGE.m3u8?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2132874452551819264/img/7HAkM7zaBfP6dFwR.jpg",
-          "width": 608,
-          "height": 1082,
-          "duration": 59.866
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2132897558586355895",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-15T17:56:19.000Z",
-      "created_at_shanghai": "2026-12-16 01:56:19",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "i am at 99% FSD and that is only 86th percentile",
-      "quote": {
-        "author": "sampullara",
-        "name": "Sam Pullara",
-        "text": "i am at 99% FSD and that is only 86th percentile",
-        "url": "https://x.com/sampullara/status/2132878534289088719"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 17,
-        "likes": 361,
-        "quotes": 4,
-        "replies": 51,
-        "retweets": 48,
-        "views": 41086
-      },
-      "url": "https://x.com/elonmusk/status/2132897558586355895",
-      "images": [
-        "https://pbs.twimg.com/media/HZmBuRxbYAI381q.jpg?name=small",
-        "https://pbs.twimg.com/media/HZmBuR2a0AAbUf7.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 6,
   "page_size": 100,
-  "total": 4476,
+  "total": 4478,
   "total_pages": 45,
-  "updated_at_shanghai": "2026-12-25 05:12:57",
+  "updated_at_shanghai": "2026-12-25 05:22:38",
   "account": "elonmusk"
 }
