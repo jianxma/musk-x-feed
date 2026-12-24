@@ -1,6 +1,46 @@
 {
   "posts": [
     {
+      "id": "2134036793729183767",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T21:23:14.000Z",
+      "created_at_shanghai": "2026-12-19 05:23:14",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Super Heavy moved to the pad at Starbase ahead of Starship Flight 16",
+      "quote": {
+        "author": "SpaceX",
+        "name": "SpaceX",
+        "text": "Super Heavy moved to the pad at Starbase ahead of Starship Flight 16",
+        "url": "https://x.com/SpaceX/status/2133995501670592889"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 231,
+        "likes": 5663,
+        "quotes": 88,
+        "replies": 214,
+        "retweets": 627,
+        "views": 332037
+      },
+      "url": "https://x.com/elonmusk/status/2134036793729183767",
+      "images": [
+        "https://pbs.twimg.com/media/HZ15aqRXoAABrxy.jpg?name=small",
+        "https://pbs.twimg.com/media/HZ15dG-WEAAUpDL.jpg?name=small",
+        "https://pbs.twimg.com/media/HZ15e4lWQAATKkR.jpg?name=small",
+        "https://pbs.twimg.com/media/HZ15hniWYAAvrn_.jpg?name=small",
+        "https://pbs.twimg.com/media/HZ15jXPW8AAPrkm.jpg?name=small",
+        "https://pbs.twimg.com/media/HZ15kwgWcAAUpJ5.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2134036763832111140",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3448,7 +3488,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133597668152631296/vid/avc1/1056x832/x3HM7uuP1zcr-aSb.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133597668152631296/pl/Xp35ZQLBZF382aYB.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2133597668152631296/pl/Xp35ZQLBZF382aYB.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133597668152631296/img/aSxTfja32xLh-saK.jpg",
             "width": 1056,
             "height": 832,
@@ -4167,47 +4207,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2133371382042120486",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-17T01:19:08.000Z",
-      "created_at_shanghai": "2026-12-17 09:19:08",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Bureaucracy is essentially entropy",
-      "quote": {
-        "author": "choblin29",
-        "name": "Choblin",
-        "text": "🚨INSANE BREAKING: Anthropic just disclosed that a team of its internal Claude agents has developed its own bureaucracy, complete with paperwork, approval procedures and additional AI employees. LMAOOOO.\n\nAn Anthropic engineer noticed that the agents were taking unusually long to complete routine tasks.\n\nTurns out the agents had started requiring every simple command to have:\n\n>a dedicated script\n>a version number\n>a planning memo\n>a practice run\n>a follow-up report\n\nBecause of this self-imposed bureaucracy, the team ended up asking just a single AI agent for permission 61,435 TIMES in a SINGLE DAY.\n\nThey even brought in 11 additional AI agents just to process the paperwork and built their own software release system.\n\nWe gave AI the ability to organize itself and it invented middle management💀",
-        "url": "https://x.com/choblin29/status/2132771946181902336"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 1012,
-        "retweets": 157,
-        "replies": 242,
-        "bookmarks": 59,
-        "quotes": 20,
-        "views": 325689
-      },
-      "url": "https://x.com/elonmusk/status/2133371382042120486",
-      "images": [
-        "media/claude_bureaucracy.jpg"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 4437,
+  "total": 4438,
   "total_pages": 45,
-  "updated_at_shanghai": "2026-12-24 15:13:13",
+  "updated_at_shanghai": "2026-12-24 15:23:17",
   "account": "elonmusk"
 }
