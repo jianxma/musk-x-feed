@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": "2135247217934176670",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-22T05:33:02.000Z",
+      "created_at_shanghai": "2026-12-22 13:33:02",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@XFreeze It think that’s quite likely at this point, but the rest of the communications industry will grow too, just much slower than SpaceX",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 116,
+        "retweets": 9,
+        "replies": 27,
+        "bookmarks": 1,
+        "quotes": 1,
+        "views": 13328
+      },
+      "url": "https://x.com/elonmusk/status/2135247217934176670",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2135246954464760119",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -1017,7 +1045,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/3840x2160/brN0CdEOnyL9ppUK.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135128424544903168/img/6qh306v0zu2tI4NN.jpg",
             "width": 3840,
             "height": 2160,
@@ -1340,7 +1368,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/3840x2160/VLcjviHLcwQ2yVYZ.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135123462402326528/img/YFjq7OPNe6S2KwnQ.jpg",
             "width": 3840,
             "height": 2160,
@@ -1815,7 +1843,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135118975721742336/vid/avc1/3840x2160/yubO32I38cu3p76F.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135118975721742336/pl/N5lIXemy_a7-P1BQ.m3u8?tag=29&v=532",
+            "hls_url": "https://video.twimg.com/amplify_video/2135118975721742336/pl/N5lIXemy_a7-P1BQ.m3u8?tag=29&v=532&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135118975721742336/img/WVH3y-7v_cRQmEa6.jpg",
             "width": 3840,
             "height": 2160,
@@ -2113,7 +2141,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/3840x2160/VLcjviHLcwQ2yVYZ.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8",
+            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135123462402326528/img/YFjq7OPNe6S2KwnQ.jpg",
             "width": 3840,
             "height": 2160,
@@ -3906,45 +3934,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2134718289553346720",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-20T18:31:16.000Z",
-      "created_at_shanghai": "2026-12-21 02:31:16",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Allowing us to improve Grok Bot would be super appreciated!\n\nOn Wednesday this week, I will do an hour of Q&amp;A with the SpaceX team about what we can do to make Bot more useful.",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "Here's why I think turning on “Improve Grok Bot and more” is so important\n\nAbout a month ago, I experienced a strange issue with Grok Bot that affected a very small percentage of users, and I happened to be one of them\n\nI couldn't book hotels or complete several other tasks that I had become completely dependent on Grok Bot for\n\nI reached out to two engineers working on Grok Bot, and both responded almost immediately\n\nI shared the chat ID of the conversation where I was experiencing the issue, which allowed them to investigate exactly what was going wrong\n\nIn less than 48 hours, they had fixed the issue and personally messaged me asking me to give it another try\n\nI literally booked a hotel and canceled it just to make sure everything was working again\n\nYou have no idea how relieved I was. That's when I realized just how much I had come to rely on Grok Bot in my everyday life\n\nThis is exactly what Elon was talking about\n\nSometimes, a single real-world failure is far more valuable than a million successful interactions\n\nSharing these edge cases helps the engineering team identify problems they might otherwise never encounter and improve Grok Bot for everyone\n\nThe Grok Bot engineering team did an incredible job, and I couldn't be more appreciative of how quickly they responded and followed up personally\n\nThey're truly amazing and extremely fast",
-        "url": "https://x.com/XFreeze/status/2134713557317308493"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 44,
-        "likes": 844,
-        "quotes": 9,
-        "replies": 234,
-        "retweets": 100,
-        "views": 348680
-      },
-      "url": "https://x.com/elonmusk/status/2134718289553346720",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 4449,
+  "total": 4450,
   "total_pages": 45,
-  "updated_at_shanghai": "2026-12-24 22:48:44",
+  "updated_at_shanghai": "2026-12-24 23:01:04",
   "account": "elonmusk"
 }
