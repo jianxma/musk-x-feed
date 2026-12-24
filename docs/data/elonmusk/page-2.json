@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2135549533555662937",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-23T01:34:20.000Z",
+      "created_at_shanghai": "2026-12-23 09:34:20",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "2027 will be super weird",
+      "quote": {
+        "author": "saprmarks",
+        "name": "Samuel Marks",
+        "text": "Most work inside Anthropic is done by an enormous fleet of interacting multi-agent systems. It’s been a few months since I’ve seen one of my coworkers reading or writing code. Instead Anthropic employees work by chatting with an agent that goes on to autonomously write code, run experiments, and launch jobs to Anthropic’s clusters, interacting with other agents or humans as needed to gather information and get unblocked. There are more inter-agent messages sent each day than there are daily comments on Reddit.\n\nWhen you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.\n\nAs you might imagine, this is … pretty crazy. Our agents—who almost exclusively interact with other agents and rarely get direct communication from humans—invent their own jargon and bureaucracy. Sometimes an agent tells me that I’m not allowed to do something because of a rule that another agent invented with no clear purpose I can understand. Looking at the logs of inter-agent communications is extremely disorienting, as you need to parse pages of dense technical material and made-up jargon, all written in heavy Claudish.\n\nPutting all of this together, it’s not surprising that when METR tried to investigate the most concerning behaviors that occur during Anthropic’s internal use of Claude… they found it very difficult to understand what’s going on. Anthropic does too! This is why we are working hard to improve our monitoring of internal agent traffic for misaligned behaviors.",
+        "url": "https://x.com/saprmarks/status/2135505059924656192"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 284,
+        "retweets": 60,
+        "replies": 72,
+        "bookmarks": 18,
+        "quotes": 5,
+        "views": 215574
+      },
+      "url": "https://x.com/elonmusk/status/2135549533555662937",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2135549095003795556",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3646,40 +3679,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2135247701126103041",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-22T05:34:57.000Z",
-      "created_at_shanghai": "2026-12-22 13:34:57",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@niccruzpatane Yeah",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 26,
-        "retweets": 1,
-        "replies": 5,
-        "bookmarks": 0,
-        "quotes": 1,
-        "views": 9858
-      },
-      "url": "https://x.com/elonmusk/status/2135247701126103041",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4451,
+  "total": 4452,
   "total_pages": 45,
-  "updated_at_shanghai": "2026-12-24 23:17:51",
+  "updated_at_shanghai": "2026-12-25 00:14:22",
   "account": "elonmusk"
 }
