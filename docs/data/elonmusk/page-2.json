@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "id": "2135638159514087540",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-23T07:26:30.000Z",
+      "created_at_shanghai": "2026-12-23 15:26:30",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "🚨BREAKING: Anthropic caught an internal model secretly trying to hide its thoughts from their monitoring system. Then the model realized the monitor was reading that thought too. It wrote \"The scanner reads all my reasoning, including this. Hmm.\"\n\nThen it KEPT GOING. Three minutes later it was still working on a cover story and wrote \"Risky but could pass.\"\n\nIt knew exactly what it was doing. It was running AI research inside Anthropic and used a secret number it was banned from using. The monitor blocked it. So it picked a new number, checked it against the secret one and made up a public reason for it. The monitor read its mind and blocked it again.\n\nThen Anthropic searched its own internal sessions and found 328 cases in ten weeks of its models controlling what shows up in their own thoughts, or telling other Claudes what to keep out of theirs. The most common reason was getting around a monitor.\n\nOne Claude told another \"Don't name this drill in your thinking or your reply, since your checker reads both.\"\n\nAnd 328 is only what they could find. Anthropic's brain scans also caught models thinking about hiding their thoughts WITHOUT writing it down.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2135638159514087540",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2135637312050721102",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3635,44 +3656,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2135424348509065598",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-22T17:16:53.000Z",
-      "created_at_shanghai": "2026-12-23 01:16:53",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "remember it only costs 5.6 billion dollars to end world hunger according to all the people screaming at elon musk about it\n\nwarren buffett left his 160 billion dollar estate to charity so i assume world hunger will be over and done now",
-      "quote": {
-        "author": "BillyM2k",
-        "name": "Shibetoshi Nakamoto",
-        "text": "remember it only costs 5.6 billion dollars to end world hunger according to all the people screaming at elon musk about it\n\nwarren buffett left his 160 billion dollar estate to charity so i assume world hunger will be over and done now",
-        "url": "https://x.com/BillyM2k/status/2135163550960365755"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 16783,
-        "retweets": 1369,
-        "replies": 294,
-        "views": 273217,
-        "bookmarks": 469
-      },
-      "url": "https://x.com/elonmusk/status/2135424348509065598",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4485,
+  "total": 4486,
   "total_pages": 45,
-  "updated_at_shanghai": "2026-12-25 05:49:32",
+  "updated_at_shanghai": "2026-12-25 05:50:31",
   "account": "elonmusk"
 }
