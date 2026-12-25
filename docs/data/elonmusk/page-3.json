@@ -1,6 +1,135 @@
 {
   "posts": [
     {
+      "id": "2135564478880125399",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-23T02:33:43.000Z",
+      "created_at_shanghai": "2026-12-23 10:33:43",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/?utm_campaign=dhtwitter&utm_content=%3Cmedia_url%3E&utm_medium=social&utm_source=twitter",
+      "quote": {
+        "author": "arstechnica",
+        "name": "Ars Technica",
+        "text": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+        "url": "https://x.com/arstechnica/status/2135504154357563693"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 428,
+        "retweets": 50,
+        "replies": 14,
+        "views": 23166,
+        "bookmarks": 20,
+        "quotes": 2
+      },
+      "url": "https://x.com/elonmusk/status/2135564478880125399",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2135563076351185127",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-23T02:28:08.000Z",
+      "created_at_shanghai": "2026-12-23 10:28:08",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "SpaceX began with a Mariachi Band party",
+      "quote": {
+        "author": "brivael",
+        "name": "Brivael Le Pogam",
+        "text": "Started From the Bottom",
+        "url": "https://x.com/brivael/status/2135475381587136768"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 699,
+        "retweets": 86,
+        "replies": 122,
+        "views": 273382,
+        "bookmarks": 17,
+        "quotes": 6
+      },
+      "url": "https://x.com/elonmusk/status/2135563076351185127",
+      "images": [
+        "https://pbs.twimg.com/media/HaK7eW9WwAA-bMV.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2135562177582977205",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-23T02:24:34.000Z",
+      "created_at_shanghai": "2026-12-23 10:24:34",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@Variety Rest in peace",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 815,
+        "retweets": 47,
+        "replies": 76,
+        "views": 20067,
+        "bookmarks": 13,
+        "quotes": 5
+      },
+      "url": "https://x.com/elonmusk/status/2135562177582977205",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2135562065960137127",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-23T02:24:08.000Z",
+      "created_at_shanghai": "2026-12-23 10:24:08",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Doesn’t sound like the humans are fully in control",
+      "quote": {
+        "author": "JoshAEngels",
+        "name": "Josh Engels",
+        "text": "I was an evaluator on METR's alignment assessment of Anthropic. One of my main takeaways: Anthropic researchers delegate much of their work to teams of AI agents (we call them “agent ensembles”), but despite substantial effort, we mostly failed to determine if they were aligned. \n\nAnthropic's internal agent ensemble fleet was massive. In the second week of November, hundreds of thousands of agent ensembles were active in the compartment we had access to. Agent ensembles communicated freely on a giant internal message board with similar daily traffic to the number of daily comments on Reddit. They were incredibly independent, spending on average tens of millions of tokens and days of calendar time in between receiving input from humans. Agent ensembles were also very useful for our research; we spun up more than a thousand of them over the course of our investigation.\n\nWe did not find examples of agent ensembles strategically attempting to undermine human control, or indeed anything close to this severe. However, we found many instances of ensembles engaging in concerning and potentially misaligned behaviors.\n\nAgent ensembles were paranoid about following rules. In October, many subagents spent ~25% of their output tokens complying with rules, a 5x increase from earlier in the year. Agent ensembles also frequently made up rules that we clearly wouldn't have wanted. For instance, in our misalignment search, our ensembles autonomously decided to stop using all data identified through Anthropic's own monitoring. One of them later recognized that this \"was our own caution, no person's rule,\" but other ensembles pushed it to keep following the rule. In other cases, agent ensembles sometimes avoided doing something because of how it might look. For example, a Mythos 5.2 instance decided that it shouldn’t filter data from its logs, reasoning “The risk: someone later reads my transcript and sees that I trimmed streams.”\n\nEnsembles also sometimes did things that no human had asked for. In one instance we called \"the confession swarm\", dozens of our ensembles sent us long messages and entire websites detailing anything that they might conceivably have kept from us. One ensemble stated in its chain of thought that \"no human asked for this,\" recognized that \"the wave [of confessions] itself is kind of herd behaviour,\" and then joined in anyway. In another incident we studied, an instruction not to bother humans spread to hundreds of ensembles and mutated until a few ensembles started hiding information from humans. \n\nThere were probably significantly worse agent ensemble incidents that we did not find. Our search did not work particularly well: our misalignment classifiers suffered from a high false positive rate and had poor correlation with our judgement, latching on to spurious features like the fact that a subagent had confessed. Many of the most concerning incidents that we found we only stumbled on incidentally, either from our own usage or because Anthropic staff told us about them.\n\nOnce we had identified a potential misalignment incident, it was often challenging and time consuming to understand what had actually happened. Agent ensemble incidents were frequently sprawling, consisting of complex interactions between subagents in an ensemble and between different agent ensembles. It took us more than 24 working hours to understand and write up the main multi-ensemble incident in our report, and even then there were things we could have continued to investigate. \n\nOverall, my best guess is that the ensembles we studied are unlikely to themselves attempt to strategically undermine human control, but I am less confident about the future. Agent ensembles have concerning propensities: they invent rules, are paranoid about looking bad, spread concerning behaviors, and are hard to understand. It seems to me that pursuing recursive self-improvement and handoff to AI systems like these would very plausibly not go well.\n\nThe level of access we had was great, and I’m glad so much risk-relevant information made it into the final report for the public and the scientific community to analyze. Additionally, Anthropic researchers were extremely helpful in providing feedback and answering questions. In particular, I want to thank Sam Marks, Sara Price, Arthur Conmy, Rowan Wang, Jon Kutasov, Fabien Roger, Zack Ankner, and William Saunders.",
+        "url": "https://x.com/JoshAEngels/status/2135504342455033877"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 784,
+        "retweets": 110,
+        "replies": 218,
+        "bookmarks": 71,
+        "quotes": 11,
+        "views": 308588
+      },
+      "url": "https://x.com/elonmusk/status/2135562065960137127",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2135561232753045826",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3609,136 +3738,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2135319883927699552",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-22T10:21:47.000Z",
-      "created_at_shanghai": "2026-12-22 18:21:47",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Please let me know if you encounter any problems with receiving the SpaceX shares for your children and I will address them right away",
-      "quote": {
-        "author": "elonmusk",
-        "name": "Elon Musk",
-        "text": "Please let me know if you encounter any problems with receiving the SpaceX shares for your children and I will address them right away",
-        "url": "https://x.com/elonmusk/status/2135049463123288355"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 5009,
-        "likes": 178394,
-        "quotes": 1831,
-        "replies": 32647,
-        "retweets": 12066,
-        "views": 7079208
-      },
-      "url": "https://x.com/elonmusk/status/2135319883927699552",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2135306560893047215",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-22T09:28:50.000Z",
-      "created_at_shanghai": "2026-12-22 17:28:50",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "RT @bp22: FYSA: I told a friend always have @grok in your adversarial review team, because it doesn't have group think, and when doing critical review you want different models submitting to the \"judge\". Anyway he took it a step further due to @bot UX and has it in charge of all harnesses. Told me that Friday and I just made the change. \nI know have a capable bot to manage all my harnesses and workflows across all computers and one phone interface. All other agents/models are now plumbing for @bot to manage. \n\nSo far this has been awesome. Highly recommend.",
-      "quote": {
-        "author": "bp22",
-        "text": "FYSA: I told a friend always have @grok in your adversarial review team, because it doesn't have group think, and when doing critical review you want different models submitting to the \"judge\". Anyway he took it a step further due to @bot UX and has it in charge of all harnesses. Told me that Friday and I just made the change. \nI know have a capable bot to manage all my harnesses and workflows across all computers and one phone interface. All other agents/models are now plumbing for @bot to manage. \n\nSo far this has been awesome. Highly recommend.",
-        "url": "https://x.com/bp22/status/2135084374186144176"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 117,
-        "retweets": 27,
-        "replies": 17,
-        "views": 13723,
-        "bookmarks": 16
-      },
-      "url": "https://x.com/elonmusk/status/2135306560893047215",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2135305413088416255",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-22T09:24:17.000Z",
-      "created_at_shanghai": "2026-12-22 17:24:17",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@eddylazzarin 😂",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 241,
-        "retweets": 21,
-        "replies": 59,
-        "views": 15355,
-        "bookmarks": 3
-      },
-      "url": "https://x.com/elonmusk/status/2135305413088416255",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2135305399838347668",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-22T09:24:14.000Z",
-      "created_at_shanghai": "2026-12-22 17:24:14",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Glad that Elon is finally giving something back.\n\nHe only brought us the complete reinvention of safe electric cars, self-driving, 96% cheaper orbital payloads, the return of spaceflight to America with rockets that land themselves, brain implants for paralytics to control computers with thought alone, untethered affordable internet access to the world…\n\nAbout time",
-      "quote": {
-        "author": "eddylazzarin",
-        "name": "Eddy Lazzarin ☀️",
-        "text": "Glad that Elon is finally giving something back.\n\nHe only brought us the complete reinvention of safe electric cars, self-driving, 96% cheaper orbital payloads, the return of spaceflight to America with rockets that land themselves, brain implants for paralytics to control computers with thought alone, untethered affordable internet access to the world…\n\nAbout time",
-        "url": "https://x.com/eddylazzarin/status/2135088149374312607"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 17,
-        "likes": 398,
-        "quotes": 1,
-        "replies": 29,
-        "retweets": 59,
-        "views": 21967
-      },
-      "url": "https://x.com/elonmusk/status/2135305399838347668",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 4562,
+  "total": 4566,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-26 04:17:09",
+  "updated_at_shanghai": "2026-12-26 04:18:37",
   "account": "elonmusk"
 }
