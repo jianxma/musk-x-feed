@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2134060384978186638",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T22:56:59.000Z",
+      "created_at_shanghai": "2026-12-19 06:56:59",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Neuralink is helping people who have lost the connection from their mind to their body",
+      "quote": {
+        "author": "neuralink",
+        "name": "Neuralink",
+        "text": "Alex, a Neuralink clinical trial participant, shares how he uses his implant to design and build things with his mind.",
+        "url": "https://x.com/neuralink/status/2134004912187171196"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1016,
+        "retweets": 150,
+        "replies": 217,
+        "bookmarks": 34,
+        "quotes": 12,
+        "views": 310893
+      },
+      "url": "https://x.com/elonmusk/status/2134060384978186638",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2134060215356346729",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -128,7 +161,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133594796811845632/vid/avc1/1920x1080/JrR3n64JWrNu19Z6.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133594796811845632/pl/Q8X712a2BUfPJEbE.m3u8?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2133594796811845632/pl/Q8X712a2BUfPJEbE.m3u8?tag=29&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133594796811845632/img/MHggXaWDXBBrP0b7.jpg",
             "width": 1920,
             "height": 1080,
@@ -1192,7 +1225,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133670562874765312/vid/avc1/480x480/WXaNCx-Ro10tUDWF.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133670562874765312/pl/9urw-mL3r2OduIUV.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2133670562874765312/pl/9urw-mL3r2OduIUV.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133670562874765312/img/_C7dc1c0V8hTT3cA.jpg",
             "width": 480,
             "height": 480,
@@ -1275,7 +1308,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133429174413168640/vid/avc1/1080x1920/Rsr6cyFRgril787t.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133429174413168640/pl/Aa-v5svsz9qaBuTM.m3u8?tag=29&v=6d7",
+            "hls_url": "https://video.twimg.com/amplify_video/2133429174413168640/pl/Aa-v5svsz9qaBuTM.m3u8?tag=29&v=6d7&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133429174413168640/img/3q_9as6V-UXKeX7Q.jpg",
             "width": 1080,
             "height": 1920,
@@ -1650,7 +1683,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133974061097046016/vid/avc1/1920x1080/zIFNFmX5k01OWAsd.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133974061097046016/pl/oi9PYDsfO3N8THq-.m3u8?tag=29&v=59a",
+            "hls_url": "https://video.twimg.com/amplify_video/2133974061097046016/pl/oi9PYDsfO3N8THq-.m3u8?tag=29&v=59a&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133974061097046016/img/KE4AjY5EMSeXNj5V.jpg",
             "width": 1920,
             "height": 1080,
@@ -1705,7 +1738,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133806620886876160/vid/avc1/1280x720/I1acCQy3rSAgiM8E.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133806620886876160/pl/3mh2NvXI84zWZwXs.m3u8?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2133806620886876160/pl/3mh2NvXI84zWZwXs.m3u8?tag=29&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133806620886876160/img/BzAF6A-arjO3JT4v.jpg",
             "width": 1280,
             "height": 720,
@@ -2440,7 +2473,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133702424707915776/vid/avc1/1280x720/rivxjNfJzfsAAjOr.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133702424707915776/pl/ZNPSNmRzofZ8zeeg.m3u8?tag=29&v=e3c",
+            "hls_url": "https://video.twimg.com/amplify_video/2133702424707915776/pl/ZNPSNmRzofZ8zeeg.m3u8?tag=29&v=e3c&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133702424707915776/img/eO2PXIsEGBCH-c5i.jpg",
             "width": 1280,
             "height": 720,
@@ -3997,7 +4030,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133612376008114176/pl/7bLNSTj1SCilAjmj.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2133612376008114176/pl/7bLNSTj1SCilAjmj.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg",
             "width": 1920,
             "height": 1080,
@@ -4359,7 +4392,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133597668152631296/vid/avc1/1056x832/x3HM7uuP1zcr-aSb.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133597668152631296/pl/Xp35ZQLBZF382aYB.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2133597668152631296/pl/Xp35ZQLBZF382aYB.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133597668152631296/img/aSxTfja32xLh-saK.jpg",
             "width": 1056,
             "height": 832,
@@ -4388,82 +4421,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2133653205502562457",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-17T19:59:00.000Z",
-      "created_at_shanghai": "2026-12-18 03:59:00",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "A migrant boy named Omar Badreddin was part of a gang who tortured, repeatedly raped and threatened to murder a 13-year-old girl\n\nThe BBC produced a completely biased documentary which painted the girl as a racist and the migrant gang rapists as potential victims\n\nThe BBC editor didn't challenge any of the smears the gang made up about the girl, they simply published them\n\nA member of parliament described the documentary as \"Fawning\" over the migrant gang\n\nShe was just 13 years old\n\nNot only did she endure this brutality, she then had to watch as the BBC claimed she was more \"Sexually Experienced\" than the boys who raped her live on national television\n\nThis is just one more example of how evil the BBC are\n\nI cannot wait for the day they are defunded entirely",
-      "quote": {
-        "author": "BasilTheGreat",
-        "name": "Basil the Great",
-        "text": "A migrant boy named Omar Badreddin was part of a gang who tortured, repeatedly raped and threatened to murder a 13-year-old girl\n\nThe BBC produced a completely biased documentary which painted the girl as a racist and the migrant gang rapists as potential victims\n\nThe BBC editor didn't challenge any of the smears the gang made up about the girl, they simply published them\n\nA member of parliament described the documentary as \"Fawning\" over the migrant gang\n\nShe was just 13 years old\n\nNot only did she endure this brutality, she then had to watch as the BBC claimed she was more \"Sexually Experienced\" than the boys who raped her live on national television\n\nThis is just one more example of how evil the BBC are\n\nI cannot wait for the day they are defunded entirely",
-        "url": "https://x.com/BasilTheGreat/status/2133533305861500929"
-      },
-      "retweet": {
-        "author": "BasilTheGreat",
-        "avatar": "https://pbs.twimg.com/profile_images/2133082748126474241/sj7cPiMB_200x200.jpg",
-        "created_at_shanghai": "2026-12-17 20:02:33",
-        "created_at_utc": "2026-12-17T12:02:33.000Z",
-        "id": "2133533305861500929",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2133531464264208384/img/vDvKLB2JYnbQQ_B8.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2133531464264208384/vid/avc1/1920x1080/Ji4t6-UBLlgDuzGt.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133531464264208384/pl/CgWVvrz_EabLtMuq.m3u8?tag=29&v=e05",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133531464264208384/img/vDvKLB2JYnbQQ_B8.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 111.688
-          }
-        ],
-        "name": "Basil the Great",
-        "text": "A migrant boy named Omar Badreddin was part of a gang who tortured, repeatedly raped and threatened to murder a 13-year-old girl\n\nThe BBC produced a completely biased documentary which painted the girl as a racist and the migrant gang rapists as potential victims\n\nThe BBC editor didn't challenge any of the smears the gang made up about the girl, they simply published them\n\nA member of parliament described the documentary as \"Fawning\" over the migrant gang\n\nShe was just 13 years old\n\nNot only did she endure this brutality, she then had to watch as the BBC claimed she was more \"Sexually Experienced\" than the boys who raped her live on national television\n\nThis is just one more example of how evil the BBC are\n\nI cannot wait for the day they are defunded entirely",
-        "url": "https://x.com/BasilTheGreat/status/2133533305861500929",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 769,
-        "likes": 8601,
-        "quotes": 177,
-        "replies": 368,
-        "retweets": 2742,
-        "views": 106957
-      },
-      "url": "https://x.com/elonmusk/status/2133653205502562457",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2133531464264208384/img/vDvKLB2JYnbQQ_B8.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2133531464264208384/vid/avc1/1920x1080/Ji4t6-UBLlgDuzGt.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2133531464264208384/pl/CgWVvrz_EabLtMuq.m3u8?tag=29&v=e05",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133531464264208384/img/vDvKLB2JYnbQQ_B8.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 111.688
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 6,
   "page_size": 100,
-  "total": 4555,
+  "total": 4556,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-26 02:22:29",
+  "updated_at_shanghai": "2026-12-26 02:23:37",
   "account": "elonmusk"
 }
