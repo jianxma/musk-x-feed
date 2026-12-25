@@ -1,6 +1,84 @@
 {
   "posts": [
     {
+      "id": "2134073803386818702",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T23:50:18.000Z",
+      "created_at_shanghai": "2026-12-19 07:50:18",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Elad Gil (@eladgil) says every year in AI is now 3 to 5 years in a normal cycle & most of the impact hasn’t even hit yet:\n\n“We’ve just gone through 1 of the most accelerated runs from a technology adoption perspective in human history.”\n\n“We’re seeing acceleration into agentic swarms & cyber. All these things that we’re talking about day to day now didn’t exist in reality a year ago, & 5 years ago, there was nothing, because literally 1 of the main companies didn’t exist.”\n\n“Multiple companies that didn’t exist are suddenly massive. We still haven’t seen most of that impact & most of the adoption & most of the change. That’s all coming in the future.”\n\n“Even in the last year, we’ve probably seen a decade of what normally would be normal technology progress. Every year in AI is 3 to 5 years in a normal cycle. It’s just so accelerated.”",
+      "quote": {
+        "author": "eladgil",
+        "avatar": "https://pbs.twimg.com/profile_images/1151122652/dragonball-tenkaichi-daibouken_200x200.jpg",
+        "created_at_shanghai": "2026-12-18 04:46:29",
+        "created_at_utc": "2026-12-17T20:46:29.000Z",
+        "id": "2133665154470683001",
+        "images": [],
+        "media": [],
+        "name": "Elad Gil",
+        "text": "So much is happening in AI. Some random musings, many probably wrong https://x.com/i/article/2133660391771426816",
+        "url": "https://x.com/eladgil/status/2133665154470683001",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": {
+        "author": "MollySOShea",
+        "avatar": "https://pbs.twimg.com/profile_images/1673061505351450624/2A8YvQ2N_200x200.jpg",
+        "created_at_shanghai": "2026-12-18 10:38:00",
+        "created_at_utc": "2026-12-18T02:38:00.000Z",
+        "id": "2133753617429807239",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2133740480232071168/img/rbmHajVNxNYasonK.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2133740480232071168/vid/avc1/3840x2160/2rEhkfagU-I1mbi_.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2133740480232071168/pl/BKlTuKtwdcmqrWag.m3u8?tag=29&v=6a4",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133740480232071168/img/rbmHajVNxNYasonK.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 183.422
+          }
+        ],
+        "name": "Molly O’Shea",
+        "text": "Elad Gil (@eladgil) says every year in AI is now 3 to 5 years in a normal cycle & most of the impact hasn’t even hit yet:\n\n“We’ve just gone through 1 of the most accelerated runs from a technology adoption perspective in human history.”\n\n“We’re seeing acceleration into agentic swarms & cyber. All these things that we’re talking about day to day now didn’t exist in reality a year ago, & 5 years ago, there was nothing, because literally 1 of the main companies didn’t exist.”\n\n“Multiple companies that didn’t exist are suddenly massive. We still haven’t seen most of that impact & most of the adoption & most of the change. That’s all coming in the future.”\n\n“Even in the last year, we’ve probably seen a decade of what normally would be normal technology progress. Every year in AI is 3 to 5 years in a normal cycle. It’s just so accelerated.”",
+        "url": "https://x.com/MollySOShea/status/2133753617429807239",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 89,
+        "likes": 293,
+        "quotes": 3,
+        "replies": 20,
+        "retweets": 59,
+        "views": 52084
+      },
+      "url": "https://x.com/elonmusk/status/2134073803386818702",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133740480232071168/img/rbmHajVNxNYasonK.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2133740480232071168/vid/avc1/3840x2160/2rEhkfagU-I1mbi_.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2133740480232071168/pl/BKlTuKtwdcmqrWag.m3u8?tag=29&v=6a4",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133740480232071168/img/rbmHajVNxNYasonK.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 183.422
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2134063191009141108",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -259,7 +337,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133594796811845632/vid/avc1/1920x1080/JrR3n64JWrNu19Z6.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133594796811845632/pl/Q8X712a2BUfPJEbE.m3u8?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2133594796811845632/pl/Q8X712a2BUfPJEbE.m3u8?tag=29&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133594796811845632/img/MHggXaWDXBBrP0b7.jpg",
             "width": 1920,
             "height": 1080,
@@ -1323,7 +1401,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133670562874765312/vid/avc1/480x480/WXaNCx-Ro10tUDWF.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133670562874765312/pl/9urw-mL3r2OduIUV.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2133670562874765312/pl/9urw-mL3r2OduIUV.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133670562874765312/img/_C7dc1c0V8hTT3cA.jpg",
             "width": 480,
             "height": 480,
@@ -1406,7 +1484,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133429174413168640/vid/avc1/1080x1920/Rsr6cyFRgril787t.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133429174413168640/pl/Aa-v5svsz9qaBuTM.m3u8?tag=29&v=6d7",
+            "hls_url": "https://video.twimg.com/amplify_video/2133429174413168640/pl/Aa-v5svsz9qaBuTM.m3u8?tag=29&v=6d7&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133429174413168640/img/3q_9as6V-UXKeX7Q.jpg",
             "width": 1080,
             "height": 1920,
@@ -1781,7 +1859,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133974061097046016/vid/avc1/1920x1080/zIFNFmX5k01OWAsd.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133974061097046016/pl/oi9PYDsfO3N8THq-.m3u8?tag=29&v=59a",
+            "hls_url": "https://video.twimg.com/amplify_video/2133974061097046016/pl/oi9PYDsfO3N8THq-.m3u8?tag=29&v=59a&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133974061097046016/img/KE4AjY5EMSeXNj5V.jpg",
             "width": 1920,
             "height": 1080,
@@ -1836,7 +1914,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133806620886876160/vid/avc1/1280x720/I1acCQy3rSAgiM8E.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133806620886876160/pl/3mh2NvXI84zWZwXs.m3u8?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2133806620886876160/pl/3mh2NvXI84zWZwXs.m3u8?tag=29&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133806620886876160/img/BzAF6A-arjO3JT4v.jpg",
             "width": 1280,
             "height": 720,
@@ -2571,7 +2649,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133702424707915776/vid/avc1/1280x720/rivxjNfJzfsAAjOr.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133702424707915776/pl/ZNPSNmRzofZ8zeeg.m3u8?tag=29&v=e3c",
+            "hls_url": "https://video.twimg.com/amplify_video/2133702424707915776/pl/ZNPSNmRzofZ8zeeg.m3u8?tag=29&v=e3c&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133702424707915776/img/eO2PXIsEGBCH-c5i.jpg",
             "width": 1280,
             "height": 720,
@@ -4128,7 +4206,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133612376008114176/vid/avc1/1920x1080/JtIn_pRk6AWb3EMK.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133612376008114176/pl/7bLNSTj1SCilAjmj.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2133612376008114176/pl/7bLNSTj1SCilAjmj.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133612376008114176/img/TVucP6WTlZYO3-2l.jpg",
             "width": 1920,
             "height": 1080,
@@ -4361,45 +4439,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2133655272992411816",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-17T20:07:13.000Z",
-      "created_at_shanghai": "2026-12-18 04:07:13",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "How many of them are going up in flames, compared with churches ?",
-      "quote": {
-        "author": "JohnCleese",
-        "name": "John Cleese",
-        "text": "How many of them are going up in flames, compared with churches ?",
-        "url": "https://x.com/JohnCleese/status/2133623503815426529"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 26,
-        "likes": 2817,
-        "quotes": 11,
-        "replies": 87,
-        "retweets": 355,
-        "views": 77610
-      },
-      "url": "https://x.com/elonmusk/status/2133655272992411816",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 6,
   "page_size": 100,
-  "total": 4558,
+  "total": 4559,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-26 02:51:52",
+  "updated_at_shanghai": "2026-12-26 02:53:18",
   "account": "elonmusk"
 }
