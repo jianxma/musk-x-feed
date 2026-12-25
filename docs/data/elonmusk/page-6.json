@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2134184809169829960",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-19T07:11:24.000Z",
+      "created_at_shanghai": "2026-12-19 15:11:24",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Yes, this is the way",
+      "quote": {
+        "author": "Aura_Explora",
+        "name": "Aura",
+        "text": "Started treating Grok Bot like an actual person instead of a search bar and the answers got ten times better",
+        "url": "https://x.com/Aura_Explora/status/2134166847956148369"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 748,
+        "retweets": 111,
+        "replies": 233,
+        "bookmarks": 25,
+        "quotes": 28,
+        "views": 337991
+      },
+      "url": "https://x.com/elonmusk/status/2134184809169829960",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2134178951312609679",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3375,7 +3408,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133702424707915776/vid/avc1/1280x720/rivxjNfJzfsAAjOr.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133702424707915776/pl/ZNPSNmRzofZ8zeeg.m3u8?tag=29&v=e3c&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2133702424707915776/pl/ZNPSNmRzofZ8zeeg.m3u8?tag=29&v=e3c",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133702424707915776/img/eO2PXIsEGBCH-c5i.jpg",
             "width": 1280,
             "height": 720,
@@ -4268,42 +4301,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2133763730282536970",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T03:18:11.000Z",
-      "created_at_shanghai": "2026-12-18 11:18:11",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 746,
-        "retweets": 63,
-        "replies": 147,
-        "bookmarks": 26,
-        "quotes": 11,
-        "views": 265549
-      },
-      "url": "https://x.com/elonmusk/status/2133763730282536970",
-      "images": [
-        "https://pbs.twimg.com/media/HZyQpIIbsAAqCJU.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 6,
   "page_size": 100,
-  "total": 4580,
+  "total": 4581,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-26 06:23:19",
+  "updated_at_shanghai": "2026-12-26 07:58:42",
   "account": "elonmusk"
 }
