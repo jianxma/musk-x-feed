@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2136504676409287031",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T16:49:43.000Z",
+      "created_at_shanghai": "2026-12-26 00:49:43",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @naval",
+      "quote": {
+        "author": "naval",
+        "name": "Naval",
+        "text": "AI is the death of IP.",
+        "url": "https://x.com/naval/status/2135858307579646294"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 22703,
+        "retweets": 1588,
+        "replies": 1172,
+        "bookmarks": 2591,
+        "quotes": 551,
+        "views": 1349753
+      },
+      "url": "https://x.com/elonmusk/status/2136504676409287031",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136496895295881605",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -130,7 +163,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
             "width": 1320,
             "height": 2304,
@@ -3481,33 +3514,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2135991060447064519",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T06:48:48.000Z",
-      "created_at_shanghai": "2026-12-24 14:48:48",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@AsFoundX Yeah",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2135991060447064519",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4535,
+  "total": 4536,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-26 00:20:48",
+  "updated_at_shanghai": "2026-12-26 00:51:59",
   "account": "elonmusk"
 }
