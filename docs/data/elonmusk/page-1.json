@@ -1,6 +1,60 @@
 {
   "posts": [
     {
+      "id": "2136487893002559619",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T15:43:02.000Z",
+      "created_at_shanghai": "2026-12-25 23:43:02",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. \n\nHe continued his studies and I dropped out to start an Internet company (like so many others have done).",
+      "quote": {
+        "author": "ray4tesla",
+        "avatar": "https://pbs.twimg.com/profile_images/1855653697495416832/SU4rxbVy_200x200.jpg",
+        "created_at_shanghai": "2026-12-25 13:05:29",
+        "created_at_utc": "2026-12-25T05:05:29.000Z",
+        "id": "2136327448094728407",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a&tp=1",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
+            "width": 1320,
+            "height": 2304,
+            "duration": 24.765
+          }
+        ],
+        "name": "Ray",
+        "text": "In this interview, Robin Ren, Elon Musk’s college friend and former Tesla executive, explains why Elon founded his internet startup, Zip2, in 1995 before turning his attention to rockets with the founding of SpaceX in 2002.\n\n“His logic was very clear. From the very beginning, he already knew exactly what he ultimately wanted. He ultimately wanted to build rockets and go to Mars. But he said, ‘I have no money, and no one is going to invest in this thing for me.’ So he said he needed to figure out how to make his first fortune. \n\nIn 1995 he told me, ‘Robin, I can’t wait any longer, because there’s this new thing called the internet. Right now in California, the internet is going to be a hot spot — it’s going to become a new gold rush. So I’m going to run over there, make some money on the internet, and after I’ve made money, I’ll come back and build rockets.’”",
+        "url": "https://x.com/ray4tesla/status/2136327448094728407",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 333,
+        "retweets": 45,
+        "replies": 69,
+        "views": 288061,
+        "bookmarks": 17
+      },
+      "url": "https://x.com/elonmusk/status/2136487893002559619",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136486906045030598",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3483,75 +3537,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2135986405922984023",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T06:30:18.000Z",
-      "created_at_shanghai": "2026-12-24 14:30:18",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Great essay on how oursourcing intellectual work will lead to human disempowerment\n\n> doing the work is how we figure out and revise what we are trying to achieve\"\n\n> We should refuse to delegate when engaging in the deliberative process is likely to change or at least more deeply inform what we want\"\n\nRead alongside Engel's account of Anthropic's internal AI society, and Levent's account of trying to get work done in it (releasing a proof in human-understandable form)\nhttps://x.com/JoshAEngels/status/2135504342455033877\nand https://x.com/__alpoge__/status/2134034224642773475\n\nImagine a country of petty bureaucrat geniuses in a datacenter, creating vast edifices of knowledge without human involvement, enforcing arcane rules whose rationale we don't understand",
-      "quote": {
-        "author": "ben_golub",
-        "avatar": "https://pbs.twimg.com/profile_images/1677074123619483648/xjOYUqdk_200x200.jpg",
-        "created_at_shanghai": "2026-12-23 06:40:12",
-        "created_at_utc": "2026-12-22T22:40:12.000Z",
-        "id": "2135505714529575191",
-        "images": [
-          "https://pbs.twimg.com/media/HaLWzdsXcAArMZ1.jpg?name=small"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HaLWzdsXcAArMZ1.jpg?name=small",
-            "width": 1826,
-            "height": 740
-          }
-        ],
-        "name": "Ben Golub",
-        "text": "We must sacrifice growth to keep the sand of human cognition in the wheels.\n\n13/ \n\nhttps://eigenthoughts.substack.com/p/capabilities-replacement-and-power",
-        "url": "https://x.com/ben_golub/status/2135505714529575191",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "retweet": {
-        "author": "johnschulman2",
-        "avatar": "https://pbs.twimg.com/profile_images/1389000537195040770/DzWPljT-_200x200.jpg",
-        "created_at_shanghai": "2026-12-24 03:43:59",
-        "created_at_utc": "2026-12-23T19:43:59.000Z",
-        "id": "2135823753384988810",
-        "images": [],
-        "media": [],
-        "name": "John Schulman",
-        "text": "Great essay on how oursourcing intellectual work will lead to human disempowerment\n\n> doing the work is how we figure out and revise what we are trying to achieve\"\n\n> We should refuse to delegate when engaging in the deliberative process is likely to change or at least more deeply inform what we want\"\n\nRead alongside Engel's account of Anthropic's internal AI society, and Levent's account of trying to get work done in it (releasing a proof in human-understandable form)\nhttps://x.com/JoshAEngels/status/2135504342455033877\nand https://x.com/__alpoge__/status/2134034224642773475\n\nImagine a country of petty bureaucrat geniuses in a datacenter, creating vast edifices of knowledge without human involvement, enforcing arcane rules whose rationale we don't understand",
-        "url": "https://x.com/johnschulman2/status/2135823753384988810",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 464,
-        "likes": 723,
-        "quotes": 3,
-        "replies": 16,
-        "retweets": 108,
-        "views": 37055
-      },
-      "url": "https://x.com/elonmusk/status/2135986405922984023",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4532,
+  "total": 4533,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-25 23:43:58",
+  "updated_at_shanghai": "2026-12-25 23:45:19",
   "account": "elonmusk"
 }
