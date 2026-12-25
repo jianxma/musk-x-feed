@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2136528437107929531",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T18:24:08.000Z",
+      "created_at_shanghai": "2026-12-26 02:24:08",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @elonmusk",
+      "quote": {
+        "author": "elonmusk",
+        "name": "Elon Musk",
+        "text": "@ValentinMoshuk I read this first as “merkin” 🤭",
+        "url": "https://x.com/elonmusk/status/2136527152493346926"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 125,
+        "retweets": 16,
+        "replies": 43,
+        "bookmarks": 6,
+        "quotes": 4,
+        "views": 27885
+      },
+      "url": "https://x.com/elonmusk/status/2136528437107929531",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136527152493346926",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -953,7 +986,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
             "width": 1320,
             "height": 2304,
@@ -3483,33 +3516,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136135761451987411",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T16:23:47.000Z",
-      "created_at_shanghai": "2026-12-25 00:23:47",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@costofglory Exactly",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136135761451987411",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4556,
+  "total": 4557,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-26 02:23:37",
+  "updated_at_shanghai": "2026-12-26 02:26:34",
   "account": "elonmusk"
 }
