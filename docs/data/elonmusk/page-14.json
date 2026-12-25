@@ -1,6 +1,41 @@
 {
   "posts": [
     {
+      "id": "2128704705467449550",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-04T04:15:25.000Z",
+      "created_at_shanghai": "2026-12-04 12:15:25",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Tesla's solar fab is going to make 100 GW of solar *EVERY YEAR*\n\nThat's 2x as much as the current U.S. install rate, and it will all be made in America.",
+      "quote": {
+        "author": "JessePeltan",
+        "name": "Jesse Peltan",
+        "text": "Tesla's solar fab is going to make 100 GW of solar *EVERY YEAR*\n\nThat's 2x as much as the current U.S. install rate, and it will all be made in America.",
+        "url": "https://x.com/JessePeltan/status/2128643156484764035"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 25,
+        "likes": 529,
+        "quotes": 5,
+        "replies": 34,
+        "retweets": 57,
+        "views": 35521
+      },
+      "url": "https://x.com/elonmusk/status/2128704705467449550",
+      "images": [
+        "https://pbs.twimg.com/media/HYpz7tFX0AAmG5k.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2128704682671345705",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -2030,7 +2065,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2128235335960473600/vid/avc1/1072x640/o4ZWKPMJWq4WMTwB.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2128235335960473600/pl/djL_oWNUdQ23BH19.m3u8?tag=29&v=8af&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2128235335960473600/pl/djL_oWNUdQ23BH19.m3u8?tag=29&v=8af",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128235335960473600/img/270I0JH98GkWImK_.jpg",
             "width": 1072,
             "height": 640,
@@ -2303,7 +2338,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2128184990110543872/vid/avc1/1080x1080/eNCQ_2NKEVaai73i.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2128184990110543872/pl/TphTNk7gvulmN-5A.m3u8?tag=29&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2128184990110543872/pl/TphTNk7gvulmN-5A.m3u8?tag=29",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2128184990110543872/img/DU09b0SGjEEaHNNs.jpg",
             "width": 1080,
             "height": 1080,
@@ -4524,45 +4559,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2127925169654317259",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-01T18:57:15.000Z",
-      "created_at_shanghai": "2026-12-02 02:57:15",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "RT @TeslaSI",
-      "quote": {
-        "author": "TeslaSI",
-        "name": "Tesla Super Intelligence",
-        "text": "Groktimus is a real-time computer use model jointly developed by the SpaceXSI <> Tesla SI teams. \n\nThis model takes in real-time video pixels as input and produces raw mouse and keyboard actions as output end-to-end. \n\nIn this livestream, it's playing the new season of Diablo IV (alongside its human friends). \n\nAll actions you see are produced by the model using the same interface as humans",
-        "url": "https://x.com/TeslaSI/status/2127839462671720813"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 9525,
-        "retweets": 937,
-        "replies": 406,
-        "bookmarks": 1217,
-        "quotes": 236,
-        "views": 917576
-      },
-      "url": "https://x.com/elonmusk/status/2127925169654317259",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 14,
   "page_size": 100,
-  "total": 4531,
+  "total": 4532,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-25 23:20:44",
+  "updated_at_shanghai": "2026-12-25 23:43:58",
   "account": "elonmusk"
 }

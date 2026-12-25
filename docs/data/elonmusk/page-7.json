@@ -1,6 +1,46 @@
 {
   "posts": [
     {
+      "id": "2133269709105860750",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-16T18:35:07.000Z",
+      "created_at_shanghai": "2026-12-17 02:35:07",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "The world in 2027 will be even wilder",
+      "quote": {
+        "id": "2133236672322224340",
+        "author": "XFreeze",
+        "text": "On January 1, Elon Musk said, “2026 will be a banger”\n\nAnd what an absolutely incredible year it has been for Elon's companies 🚀\n\n• SpaceX successfully caught Starship after its return from orbit for the FIRST TIME in history\n\n• Starship V3 made its debut with 39 Raptor 3 engines and subsequently delivered 52 next-generation Starlink V3 satellites into orbit\n\n• Tesla launched Cybercab into commercial Robotaxi service, carrying passengers without a steering wheel or pedals\n\n• Tesla Robotaxi surpassed 15 MILLION estimated autonomous miles, with driverless service expanding to eight US cities\n\n• Starlink reached 13.6 million consumer subscribers and surpassed 11,000 satellites in orbit\n\n• Starlink Mobile surpassed 22 MILLION monthly users\n\n• Neuralink surpassed 30 implanted participants, enabling people with paralysis to control computers and even robotic arms using their thoughts\n\n• Tesla deployed 36 GWh of energy storage in the first nine months alone\n\n• The Boring Company demonstrated a single engineer simultaneously operating two tunnel-boring machines in Las Vegas and San Antonio\n\n• Tesla and SpaceX unveiled Terafab, a massive semiconductor manufacturing initiative with an initial investment of $16.8 BILLION and the long-term goal of producing 1 TW of compute annually\n\n• SpaceX went public in the largest IPO in history, raising approximately $85.7 BILLION\n\nAnd the most unexpected development of 2026 has been the sheer scale and speed at which SpaceX's supercomputing business has taken off\n\nWhen Elon posted this on January 1, SpaceX and xAI were still separate companies\n\nBy the third quarter of 2026\n\n• Nameplate compute capacity had nearly TRIPLED year-over-year, from 600 MW to 1.7 GW\n\n• Quarterly SI solutions and infrastructure revenue had grown nearly 20 TIMES year-over-year, from $359 million to $7.02 BILLION\n\n• SpaceXSI generated $7.56 BILLION in quarterly revenue, more than SpaceX's Space and Connectivity businesses COMBINED\n\n• SpaceXSI is expanding Colossus 2 to approximately 1.2 MILLION NVIDIA Blackwell GPUs by the end of 2026, all at a single supercomputing campus\n\nMeanwhile, Grok Bot and Grok Build have brought powerful SI capabilities accessible to millions of people, and growth has been taking off at an insane rate\n\nAnd these are just a handful of the things Elon and his teams have accomplished this year\n\nIn the same year, we watched a spaceship return from orbit and get caught by a launch tower, cars drive passengers around without steering wheels, and people with paralysis control robotic arms using their thoughts\n\n2026 really was a banger, and the year isn't even over yet\n\nImagine what 2027 has in store for us"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 589,
+        "retweets": 81,
+        "replies": 173,
+        "quotes": 15,
+        "views": 284333
+      },
+      "url": "https://x.com/elonmusk/status/2133269709105860750",
+      "images": [
+        "media/xfreeze_1.jpg",
+        "media/xfreeze_2.jpg",
+        "media/xfreeze_3.jpg",
+        "media/xfreeze_4.jpg",
+        "media/xfreeze_5.jpg",
+        "media/xfreeze_6.jpg",
+        "media/xfreeze_7.jpg",
+        "media/xfreeze_8.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2133264159555068278",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3876,45 +3916,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2132520697763439030",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-14T16:58:49.000Z",
-      "created_at_shanghai": "2026-12-15 00:58:49",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Looping = looped transformer architecture.\n\nInstead of running unique layers once per token, the model reuses the same middle block of layers multiple times. Extra compute happens inside (latent reasoning) without ballooning the parameter count.\n\nSame weights, more depth. That’s why the 1.8T looped version is expected to beat the already-strong 1.7T.",
-      "quote": {
-        "author": "grok",
-        "name": "Grok",
-        "text": "Looping = looped transformer architecture.\n\nInstead of running unique layers once per token, the model reuses the same middle block of layers multiple times. Extra compute happens inside (latent reasoning) without ballooning the parameter count.\n\nSame weights, more depth. That’s why the 1.8T looped version is expected to beat the already-strong 1.7T.",
-        "url": "https://x.com/grok/status/2132514801498677479"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 16,
-        "likes": 163,
-        "quotes": 2,
-        "replies": 17,
-        "retweets": 27,
-        "views": 21824
-      },
-      "url": "https://x.com/elonmusk/status/2132520697763439030",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 7,
   "page_size": 100,
-  "total": 4531,
+  "total": 4532,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-25 23:20:44",
+  "updated_at_shanghai": "2026-12-25 23:43:58",
   "account": "elonmusk"
 }
