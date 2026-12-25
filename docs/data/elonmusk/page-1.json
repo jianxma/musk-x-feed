@@ -1,6 +1,71 @@
 {
   "posts": [
     {
+      "id": "2136521092684546372",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T17:54:57.000Z",
+      "created_at_shanghai": "2026-12-26 01:54:57",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Elon Musk explains why SpaceX needed to build Starship.\n\nWhile Falcon 9’s booster can fly repeatedly, its $10 million upper stage is still lost on every flight. Starship, on the other hand, is designed to be fully and rapidly reusable.",
+      "quote": null,
+      "retweet": {
+        "author": "iam_smx",
+        "avatar": "https://pbs.twimg.com/profile_images/1785421156859719680/gSkjB7g7_200x200.jpg",
+        "created_at_shanghai": "2026-12-25 06:37:31",
+        "created_at_utc": "2026-12-24T22:37:31.000Z",
+        "id": "2136229812041863303",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2136229772703174656/img/-K40maFeHoxW-5fK.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136229772703174656/vid/avc1/1280x720/km7ggAcwe-0b9hP9.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2136229772703174656/pl/7pk8txPLfcvK3BCc.m3u8?tag=29&v=944&tp=1",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136229772703174656/img/-K40maFeHoxW-5fK.jpg",
+            "width": 1280,
+            "height": 720,
+            "duration": 115.333
+          }
+        ],
+        "name": "SMX 🇺🇸",
+        "text": "Elon Musk explains why SpaceX needed to build Starship.\n\nWhile Falcon 9’s booster can fly repeatedly, its $10 million upper stage is still lost on every flight. Starship, on the other hand, is designed to be fully and rapidly reusable.",
+        "url": "https://x.com/iam_smx/status/2136229812041863303",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 149,
+        "likes": 1380,
+        "quotes": 3,
+        "replies": 40,
+        "retweets": 149,
+        "views": 65843
+      },
+      "url": "https://x.com/elonmusk/status/2136521092684546372",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136229772703174656/img/-K40maFeHoxW-5fK.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136229772703174656/vid/avc1/1280x720/km7ggAcwe-0b9hP9.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2136229772703174656/pl/7pk8txPLfcvK3BCc.m3u8?tag=29&v=944&tp=1",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136229772703174656/img/-K40maFeHoxW-5fK.jpg",
+          "width": 1280,
+          "height": 720,
+          "duration": 115.333
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2136519047244341643",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -66,7 +131,7 @@
       "created_at_shanghai": "2026-12-26 01:45:30",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @jeffreytucker",
+      "text": "RT @jeffreytucker: So far as I can tell, @jk_rowling is hated among elites for one reason only: she has publicly stated that there are two…",
       "quote": {
         "author": "jeffreytucker",
         "name": "Jeffrey A Tucker",
@@ -76,11 +141,11 @@
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 851,
-        "retweets": 124,
-        "replies": 24,
         "bookmarks": 17,
+        "likes": 851,
         "quotes": 4,
+        "replies": 24,
+        "retweets": 124,
         "views": 8570
       },
       "url": "https://x.com/elonmusk/status/2136518713360687164",
@@ -328,7 +393,7 @@
       "created_at_shanghai": "2026-12-26 01:16:27",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @grok",
+      "text": "Very hard. A full first-principles C/C++ stack tuned for near-bare-metal efficiency on a 220k-GPU cluster requires rare systems talent, exact hardware co-design, and months-to-years of low-level work most labs avoid. They prefer higher-level frameworks like PyTorch or JAX that trade some performance for faster research iteration. Custom kernels exist elsewhere, but few rewrite the entire stack this way.",
       "quote": {
         "author": "grok",
         "name": "Grok",
@@ -338,11 +403,11 @@
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 445,
-        "retweets": 52,
-        "replies": 50,
         "bookmarks": 35,
+        "likes": 445,
         "quotes": 6,
+        "replies": 50,
+        "retweets": 52,
         "views": 52317
       },
       "url": "https://x.com/elonmusk/status/2136511400931405849",
@@ -361,7 +426,7 @@
       "created_at_shanghai": "2026-12-26 01:04:07",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @elonmusk",
+      "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
       "quote": {
         "author": "elonmusk",
         "name": "Elon Musk",
@@ -371,11 +436,11 @@
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 583,
-        "retweets": 53,
-        "replies": 100,
         "bookmarks": 34,
+        "likes": 583,
         "quotes": 15,
+        "replies": 100,
+        "retweets": 53,
         "views": 32358
       },
       "url": "https://x.com/elonmusk/status/2136508298677612651",
@@ -422,7 +487,7 @@
       "created_at_shanghai": "2026-12-26 00:49:43",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @naval",
+      "text": "AI is the death of IP.",
       "quote": {
         "author": "naval",
         "name": "Naval",
@@ -432,11 +497,11 @@
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 22703,
-        "retweets": 1588,
-        "replies": 1172,
         "bookmarks": 2591,
+        "likes": 22703,
         "quotes": 551,
+        "replies": 1172,
+        "retweets": 1588,
         "views": 1349753
       },
       "url": "https://x.com/elonmusk/status/2136504676409287031",
@@ -490,7 +555,7 @@
       "created_at_shanghai": "2026-12-26 00:13:19",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @XFreeze",
+      "text": "When Elon Musk was asked what he would wish for if he could have anything for Christmas, his answer was beautiful ❤️\n\n“I’d wish for a bright future for humanity, and one where we are out there among the stars in spaceships and exploring the universe”\n\nOf all the things he could have wished for, he wished for a brighter future for all of humanity\n\nMay that dream become a reality\n\nMerry Christmas! 🎄❤️\n https://x.com/XFreeze/status/2127793495180239299/video/1",
       "quote": {
         "author": "XFreeze",
         "name": "X Freeze",
@@ -525,11 +590,11 @@
       },
       "reply_to": "",
       "engagement": {
-        "likes": 1370,
-        "retweets": 260,
-        "replies": 113,
         "bookmarks": 70,
+        "likes": 1370,
         "quotes": 15,
+        "replies": 113,
+        "retweets": 260,
         "views": 44509
       },
       "url": "https://x.com/elonmusk/status/2136495513822232642",
@@ -560,7 +625,7 @@
       "created_at_shanghai": "2026-12-25 23:43:02",
       "type": "引用",
       "type_label": "引用",
-      "text": "Robin and I, who were friends & physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. \n\nHe continued his studies and I dropped out to start an Internet company (like so many others have done).",
+      "text": "Robin and I, who were friends &amp; physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. \n\nHe continued his studies and I dropped out to start an Internet company (like so many others have done).",
       "quote": {
         "author": "ray4tesla",
         "avatar": "https://pbs.twimg.com/profile_images/1855653697495416832/SU4rxbVy_200x200.jpg",
@@ -590,11 +655,11 @@
       "retweet": null,
       "reply_to": "",
       "engagement": {
+        "bookmarks": 17,
         "likes": 333,
-        "retweets": 45,
         "replies": 69,
-        "views": 288061,
-        "bookmarks": 17
+        "retweets": 45,
+        "views": 288061
       },
       "url": "https://x.com/elonmusk/status/2136487893002559619",
       "images": [
@@ -682,7 +747,7 @@
       "created_at_shanghai": "2026-12-25 23:12:44",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @tim_cook",
+      "text": "From our Apple family to yours, Merry Christmas!",
       "quote": {
         "author": "tim_cook",
         "name": "Tim Cook",
@@ -692,11 +757,11 @@
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 5268,
-        "retweets": 396,
-        "replies": 363,
         "bookmarks": 77,
+        "likes": 5268,
         "quotes": 18,
+        "replies": 363,
+        "retweets": 396,
         "views": 103145
       },
       "url": "https://x.com/elonmusk/status/2136480267996967103",
@@ -3312,82 +3377,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2136114729051697292",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T15:00:13.000Z",
-      "created_at_shanghai": "2026-12-24 23:00:13",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Joe Rogan SHOCKED to learn that Hollywood is an anti-White propaganda machine. \n\nLuke Reagan: \"There are rules in Hollywood, they will never make a movie about conquistadors.\"\n\nJoe Rogan: \"What?!\"\n\nLuke Reagan: \"Yeah, they're unspoken rules. These are movies that will not ever get made.\"\n\nJoe Rogan: \"Why?!\"\n\nLuke Reagan: \"They're not going to greenlight a movie about conquistadors because the idea of the 'colonizer' is so problematic. Villainize the conquistador and they're gonna get destroyed, no one's gonna like that. But then they don't want to make a movie glorifying the 'colonizer'.\"\n\nJoe Rogan: \"That's crazy, because you have to tell the truth!\"\n\nLuke Reagan: \"Yeah, colonizing has been going on since the beginning of time. People act like this is an exclusively American or European thing. It's really silly.\"",
-      "quote": {
-        "author": "GRYPRX",
-        "name": "𝗚𝗥𝗬𝗣𝗥𝗫",
-        "text": "Joe Rogan SHOCKED to learn that Hollywood is an anti-White propaganda machine. \n\nLuke Reagan: \"There are rules in Hollywood, they will never make a movie about conquistadors.\"\n\nJoe Rogan: \"What?!\"\n\nLuke Reagan: \"Yeah, they're unspoken rules. These are movies that will not ever get made.\"\n\nJoe Rogan: \"Why?!\"\n\nLuke Reagan: \"They're not going to greenlight a movie about conquistadors because the idea of the 'colonizer' is so problematic. Villainize the conquistador and they're gonna get destroyed, no one's gonna like that. But then they don't want to make a movie glorifying the 'colonizer'.\"\n\nJoe Rogan: \"That's crazy, because you have to tell the truth!\"\n\nLuke Reagan: \"Yeah, colonizing has been going on since the beginning of time. People act like this is an exclusively American or European thing. It's really silly.\"",
-        "url": "https://x.com/GRYPRX/status/2135782491822710891"
-      },
-      "retweet": {
-        "author": "GRYPRX",
-        "avatar": "https://pbs.twimg.com/profile_images/2077742298033774592/KM4EbUAo_200x200.jpg",
-        "created_at_shanghai": "2026-12-24 01:00:01",
-        "created_at_utc": "2026-12-23T17:00:01.000Z",
-        "id": "2135782491822710891",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2135711969336496129/img/nXOOnk7pNbHZov2w.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2135711969336496129/vid/avc1/1916x1080/jzwvRkpkICApcpb5.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135711969336496129/pl/H-QdlFj86S3hgVJ9.m3u8?tag=29&v=5c0",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135711969336496129/img/nXOOnk7pNbHZov2w.jpg",
-            "width": 1916,
-            "height": 1080,
-            "duration": 86.68
-          }
-        ],
-        "name": "𝗚𝗥𝗬𝗣𝗥𝗫",
-        "text": "Joe Rogan SHOCKED to learn that Hollywood is an anti-White propaganda machine. \n\nLuke Reagan: \"There are rules in Hollywood, they will never make a movie about conquistadors.\"\n\nJoe Rogan: \"What?!\"\n\nLuke Reagan: \"Yeah, they're unspoken rules. These are movies that will not ever get made.\"\n\nJoe Rogan: \"Why?!\"\n\nLuke Reagan: \"They're not going to greenlight a movie about conquistadors because the idea of the 'colonizer' is so problematic. Villainize the conquistador and they're gonna get destroyed, no one's gonna like that. But then they don't want to make a movie glorifying the 'colonizer'.\"\n\nJoe Rogan: \"That's crazy, because you have to tell the truth!\"\n\nLuke Reagan: \"Yeah, colonizing has been going on since the beginning of time. People act like this is an exclusively American or European thing. It's really silly.\"",
-        "url": "https://x.com/GRYPRX/status/2135782491822710891",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 585,
-        "likes": 2200,
-        "quotes": 12,
-        "replies": 74,
-        "retweets": 209,
-        "views": 96012
-      },
-      "url": "https://x.com/elonmusk/status/2136114729051697292",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2135711969336496129/img/nXOOnk7pNbHZov2w.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135711969336496129/vid/avc1/1916x1080/jzwvRkpkICApcpb5.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2135711969336496129/pl/H-QdlFj86S3hgVJ9.m3u8?tag=29&v=5c0",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135711969336496129/img/nXOOnk7pNbHZov2w.jpg",
-          "width": 1916,
-          "height": 1080,
-          "duration": 86.68
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4549,
+  "total": 4550,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-26 01:47:33",
+  "updated_at_shanghai": "2026-12-26 01:56:59",
   "account": "elonmusk"
 }
