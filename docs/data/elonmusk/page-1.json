@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2136576021604552998",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T21:33:13.000Z",
+      "created_at_shanghai": "2026-12-26 05:33:13",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @sourceryy",
+      "quote": {
+        "author": "sourceryy",
+        "name": "Sourcery with Molly O'Shea",
+        "text": "Dylan Patel says all of @elonmusk's data centers use less water than 3 In-N-Outs\n\n“If done improperly, data centers can use a lot of water, but if done properly, they use very little water.”\n\n“All of Elon Musk’s data centers use less water than 3 In-N-Outs.”\n\n“I mean, you have to count the supply chain of cows, but, yes.”",
+        "url": "https://x.com/sourceryy/status/2136493923912892680"
+      },
+      "retweet": {
+        "author": "sourceryy",
+        "avatar": "https://pbs.twimg.com/profile_images/1983214024767553537/IenNgEX1_200x200.jpg",
+        "created_at_shanghai": "2026-12-26 00:07:00",
+        "created_at_utc": "2026-12-25T16:07:00.000Z",
+        "id": "2136493923912892680",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2135874901450031104/img/UPBb54-Q1aNT4Xuc.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135874901450031104/vid/avc1/3840x2160/WCyM_yynpuKX0t3x.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2135874901450031104/pl/jokHkbFfbjw7eO3b.m3u8?tag=29&v=a25&tp=1",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135874901450031104/img/UPBb54-Q1aNT4Xuc.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 72.83
+          }
+        ],
+        "name": "Sourcery with Molly O'Shea",
+        "text": "Dylan Patel says all of @elonmusk's data centers use less water than 3 In-N-Outs\n\n“If done improperly, data centers can use a lot of water, but if done properly, they use very little water.”\n\n“All of Elon Musk’s data centers use less water than 3 In-N-Outs.”\n\n“I mean, you have to count the supply chain of cows, but, yes.”",
+        "url": "https://x.com/sourceryy/status/2136493923912892680",
+        "verified": true,
+        "verified_type": "organization"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 326,
+        "retweets": 58,
+        "replies": 33,
+        "bookmarks": 33,
+        "quotes": 2,
+        "views": 37120
+      },
+      "url": "https://x.com/elonmusk/status/2136576021604552998",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135874901450031104/img/UPBb54-Q1aNT4Xuc.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135874901450031104/vid/avc1/3840x2160/WCyM_yynpuKX0t3x.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2135874901450031104/pl/jokHkbFfbjw7eO3b.m3u8?tag=29&v=a25&tp=1",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135874901450031104/img/UPBb54-Q1aNT4Xuc.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 72.83
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2136573696277975253",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -1667,7 +1737,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a",
+            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
             "width": 1320,
             "height": 2304,
@@ -3477,33 +3547,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136210550552162694",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T21:20:58.000Z",
-      "created_at_shanghai": "2026-12-25 05:20:58",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Why I bought a Tesla…",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136210550552162694",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4578,
+  "total": 4579,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-26 05:28:29",
+  "updated_at_shanghai": "2026-12-26 05:40:02",
   "account": "elonmusk"
 }
