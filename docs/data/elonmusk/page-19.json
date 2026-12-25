@@ -1,6 +1,42 @@
 {
   "posts": [
     {
+      "id": "2124634239945540061",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-11-22T22:40:51.000Z",
+      "created_at_shanghai": "2026-11-23 06:40:51",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "I love that he doesn’t appear to know the internet exists lol",
+      "quote": {
+        "author": "ScottJenningsKY",
+        "name": "Scott Jennings",
+        "text": "I love that he doesn’t appear to know the internet exists lol",
+        "url": "https://x.com/ScottJenningsKY/status/2124125122277572981"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 1036,
+        "likes": 22505,
+        "quotes": 133,
+        "replies": 786,
+        "retweets": 3622,
+        "views": 1210873
+      },
+      "url": "https://x.com/elonmusk/status/2124634239945540061",
+      "images": [
+        "https://pbs.twimg.com/media/HXpoimZW4AADqU1.jpg?name=small",
+        "https://pbs.twimg.com/media/HXpoimaWYAArB_u.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2124630343017718022",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3930,90 +3966,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2124069224855285835",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-11-20T18:40:58.000Z",
-      "created_at_shanghai": "2026-11-21 02:40:58",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "RT @mattyp",
-      "quote": {
-        "author": "mattyp",
-        "avatar": "https://pbs.twimg.com/profile_images/2111918243460030464/aVMpxoAo_200x200.jpg",
-        "created_at_shanghai": "2026-11-14 11:06:43",
-        "created_at_utc": "2026-11-14T03:06:43.000Z",
-        "id": "2121439659179848108",
-        "images": [],
-        "media": [],
-        "name": "matt palmer",
-        "text": "Grok Bot Q&A - FRIDAY THE 13TH https://x.com/i/broadcasts/2POrLVeJllEPdZ",
-        "url": "https://x.com/mattyp/status/2121439659179848108",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "retweet": {
-        "author": "mattyp",
-        "avatar": "https://pbs.twimg.com/profile_images/2111918243460030464/aVMpxoAo_200x200.jpg",
-        "created_at_shanghai": "2026-11-21 02:40:58",
-        "created_at_utc": "2026-11-20T18:40:58.000Z",
-        "id": "2123849095865585754",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2123849055415803904/img/6ztfwPqxbDSLKcCV.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2123849055415803904/vid/avc1/1080x1920/AR4qYli_mohIDXz2.mp4?tag=16",
-            "hls_url": "https://video.twimg.com/amplify_video/2123849055415803904/pl/gU7M8eDVBZ1eveUx.m3u8?tag=16&v=f9d",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2123849055415803904/img/6ztfwPqxbDSLKcCV.jpg",
-            "width": 1080,
-            "height": 1920,
-            "duration": 61.418
-          }
-        ],
-        "name": "matt palmer",
-        "text": "Grok Bot can do cool stuff on your home network:\n\n- Use @bot to optimize your wi-fi\n- Use @Tailscale in Grok Bot to access your media server",
-        "url": "https://x.com/mattyp/status/2123849095865585754",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "likes": 2558,
-        "retweets": 196,
-        "replies": 234,
-        "bookmarks": 1886,
-        "quotes": 22,
-        "views": 498175
-      },
-      "url": "https://x.com/elonmusk/status/2124069224855285835",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2123849055415803904/img/6ztfwPqxbDSLKcCV.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2123849055415803904/vid/avc1/1080x1920/AR4qYli_mohIDXz2.mp4?tag=16",
-          "hls_url": "https://video.twimg.com/amplify_video/2123849055415803904/pl/gU7M8eDVBZ1eveUx.m3u8?tag=16&v=f9d",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2123849055415803904/img/6ztfwPqxbDSLKcCV.jpg",
-          "width": 1080,
-          "height": 1920,
-          "duration": 61.418
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 19,
   "page_size": 100,
-  "total": 4554,
+  "total": 4555,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-26 02:13:48",
+  "updated_at_shanghai": "2026-12-26 02:22:29",
   "account": "elonmusk"
 }
