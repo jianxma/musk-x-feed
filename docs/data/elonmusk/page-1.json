@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2136259534305866187",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T00:35:37.000Z",
+      "created_at_shanghai": "2026-12-25 08:35:37",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @shawnwows",
+      "quote": {
+        "author": "shawnwows",
+        "name": "Shawn",
+        "text": "Women love the safety and security of riding in a driverless Tesla Robotaxi",
+        "url": "https://x.com/shawnwows/status/2136182874269442409"
+      },
+      "retweet": {
+        "author": "shawnwows",
+        "avatar": "https://pbs.twimg.com/profile_images/2008331059453181952/QQRI9Hu7_200x200.jpg",
+        "created_at_shanghai": "2026-12-25 03:31:00",
+        "created_at_utc": "2026-12-24T19:31:00.000Z",
+        "id": "2136182874269442409",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2136138424457580544/img/yArALlqb9-oIVfNR.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136138424457580544/vid/avc1/944x1812/yZU0ee32nXkbd1KP.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2136138424457580544/pl/gsDPY1K45DlVtnAo.m3u8?tag=29&v=a34&tp=1",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136138424457580544/img/yArALlqb9-oIVfNR.jpg",
+            "width": 944,
+            "height": 1812,
+            "duration": 79.373
+          }
+        ],
+        "name": "Shawn",
+        "text": "Women love the safety and security of riding in a driverless Tesla Robotaxi",
+        "url": "https://x.com/shawnwows/status/2136182874269442409",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 416,
+        "retweets": 53,
+        "replies": 26,
+        "bookmarks": 38,
+        "quotes": 6,
+        "views": 23960
+      },
+      "url": "https://x.com/elonmusk/status/2136259534305866187",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136138424457580544/img/yArALlqb9-oIVfNR.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136138424457580544/vid/avc1/944x1812/yZU0ee32nXkbd1KP.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2136138424457580544/pl/gsDPY1K45DlVtnAo.m3u8?tag=29&v=a34&tp=1",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136138424457580544/img/yArALlqb9-oIVfNR.jpg",
+          "width": 944,
+          "height": 1812,
+          "duration": 79.373
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2136256812634808480",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3518,47 +3588,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2135800130087583786",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-23T18:10:06.000Z",
-      "created_at_shanghai": "2026-12-24 02:10:06",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Important to clarify 4 years ago this tweet saved the world and no one noticed",
-      "quote": {
-        "author": "OPteemyst",
-        "name": "Oukham",
-        "text": "Important to clarify 4 years ago this tweet saved the world and no one noticed",
-        "url": "https://x.com/OPteemyst/status/2135770241154097272"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 36,
-        "likes": 569,
-        "quotes": 2,
-        "replies": 22,
-        "retweets": 83,
-        "views": 27125
-      },
-      "url": "https://x.com/elonmusk/status/2135800130087583786",
-      "images": [
-        "https://pbs.twimg.com/media/HaPHtnHXAAAo_WI.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4508,
+  "total": 4509,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-25 08:29:01",
+  "updated_at_shanghai": "2026-12-25 08:39:28",
   "account": "elonmusk"
 }
