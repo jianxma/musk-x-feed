@@ -1,6 +1,112 @@
 {
   "posts": [
     {
+      "id": "2136555886956982672",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T20:13:13.000Z",
+      "created_at_shanghai": "2026-12-26 04:13:13",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @CollinsOmo30163",
+      "quote": {
+        "author": "CollinsOmo30163",
+        "name": "Collins o.",
+        "text": "Did you know Vienna almost became an Ottoman city? 🇦🇹\nIn 1683, Vienna was surrounded. The emperor had run away, the walls were falling apart, and people were eating cats. The city had maybe five days left. Then one night, fires appeared on the hills behind the Ottoman camp.",
+        "url": "https://x.com/CollinsOmo30163/status/2136510785023017295"
+      },
+      "retweet": {
+        "author": "CollinsOmo30163",
+        "avatar": "https://pbs.twimg.com/profile_images/2011881379605438464/QhLxGIei_200x200.jpg",
+        "created_at_shanghai": "2026-12-26 01:14:00",
+        "created_at_utc": "2026-12-25T17:14:00.000Z",
+        "id": "2136510785023017295",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2135408283531780096/img/kNqg-i9uyR4080FH.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135408283531780096/vid/avc1/720x1280/nF4IysV8rld9Xqeb.mp4?tag=14",
+            "hls_url": "https://video.twimg.com/amplify_video/2135408283531780096/pl/e88qqrn0c9-PGeJU.m3u8?tag=14&v=50e&tp=1",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135408283531780096/img/kNqg-i9uyR4080FH.jpg",
+            "width": 1080,
+            "height": 1920,
+            "duration": 92.879
+          }
+        ],
+        "name": "Collins o.",
+        "text": "Did you know Vienna almost became an Ottoman city? 🇦🇹\nIn 1683, Vienna was surrounded. The emperor had run away, the walls were falling apart, and people were eating cats. The city had maybe five days left. Then one night, fires appeared on the hills behind the Ottoman camp.",
+        "url": "https://x.com/CollinsOmo30163/status/2136510785023017295",
+        "verified": false,
+        "verified_type": ""
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 242,
+        "retweets": 48,
+        "replies": 19,
+        "bookmarks": 50,
+        "quotes": 2,
+        "views": 29601
+      },
+      "url": "https://x.com/elonmusk/status/2136555886956982672",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135408283531780096/img/kNqg-i9uyR4080FH.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135408283531780096/vid/avc1/720x1280/nF4IysV8rld9Xqeb.mp4?tag=14",
+          "hls_url": "https://video.twimg.com/amplify_video/2135408283531780096/pl/e88qqrn0c9-PGeJU.m3u8?tag=14&v=50e&tp=1",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135408283531780096/img/kNqg-i9uyR4080FH.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 92.879
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2136554261697757694",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T20:06:45.000Z",
+      "created_at_shanghai": "2026-12-26 04:06:45",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @_sholtodouglas",
+      "quote": {
+        "author": "_sholtodouglas",
+        "name": "Sholto Douglas",
+        "text": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher (see pic 1)\n\nWhat you're seeing is bad generalisation from the model. Is it a consequence of pretraining data, or bad interactions with alignment training? We don't know yet. @ArthurConmy has built an eval to track it, is working to figure out what the root cause is, and then fixing it.\n\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.",
+        "url": "https://x.com/_sholtodouglas/status/2136543791209455758"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 642,
+        "retweets": 88,
+        "replies": 88,
+        "bookmarks": 198,
+        "quotes": 37,
+        "views": 85260
+      },
+      "url": "https://x.com/elonmusk/status/2136554261697757694",
+      "images": [
+        "https://pbs.twimg.com/media/HaaDOPWaYAER7TY.jpg?name=small",
+        "https://pbs.twimg.com/media/HaaGj20acAACRTQ.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136536496119349347",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3511,68 +3617,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136138076024140104",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T16:32:59.000Z",
-      "created_at_shanghai": "2026-12-25 00:32:59",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "200 Miles per gallon equivalent might be possible for Cybercab",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136138076024140104",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136137425844118014",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T16:30:24.000Z",
-      "created_at_shanghai": "2026-12-25 00:30:24",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "SpaceX’s Starship reached orbit just THREE times this year and already ranks #2 in the world for total payload mass delivered to orbit\n\nThe only rocket ahead of it is SpaceX’s own Falcon 9, with 132 successful launches\n\nAnd Starship did it carrying roughly HALF its designed payload capacity\n\nTop rockets by estimated payload delivered to orbit in 2026 so far\n\n• Falcon 9 — 1,816 tonnes\n• Starship — 156 tonnes \n• Soyuz-2 — 86 tonnes\n• Ariane 6 — 76 tonnes\n• Atlas V — 68 tonnes\n• Long March 8A — 48 tonnes\n• Long March 6A — 38 tonnes\n\nAcross Flights 14, 15 and 16, Starship deployed 76 next-generation Starlink V3 satellites, averaging an estimated 52 tonnes per orbital flight\n\nStarship is designed to carry more than 100 tonnes to orbit in its fully reusable configuration\n\nSpaceX already holds the #1 and #2 spots globally, and Starship is still in early development\n\nNow imagine what happens when Starship starts flying every week",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "SpaceX’s Starship reached orbit just THREE times this year and already ranks #2 in the world for total payload mass delivered to orbit\n\nThe only rocket ahead of it is SpaceX’s own Falcon 9, with 132 successful launches\n\nAnd Starship did it carrying roughly HALF its designed payload capacity\n\nTop rockets by estimated payload delivered to orbit in 2026 so far\n\n• Falcon 9 — 1,816 tonnes\n• Starship — 156 tonnes \n• Soyuz-2 — 86 tonnes\n• Ariane 6 — 76 tonnes\n• Atlas V — 68 tonnes\n• Long March 8A — 48 tonnes\n• Long March 6A — 38 tonnes\n\nAcross Flights 14, 15 and 16, Starship deployed 76 next-generation Starlink V3 satellites, averaging an estimated 52 tonnes per orbital flight\n\nStarship is designed to carry more than 100 tonnes to orbit in its fully reusable configuration\n\nSpaceX already holds the #1 and #2 spots globally, and Starship is still in early development\n\nNow imagine what happens when Starship starts flying every week",
-        "url": "https://x.com/XFreeze/status/2135980620589510731"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 32,
-        "likes": 411,
-        "quotes": 4,
-        "replies": 28,
-        "retweets": 85,
-        "views": 28866
-      },
-      "url": "https://x.com/elonmusk/status/2136137425844118014",
-      "images": [
-        "https://pbs.twimg.com/media/HaSG_aZbUAAyvCF.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4560,
+  "total": 4562,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-26 03:03:24",
+  "updated_at_shanghai": "2026-12-26 04:17:09",
   "account": "elonmusk"
 }
