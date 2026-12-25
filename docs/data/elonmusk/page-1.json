@@ -34,6 +34,33 @@
       "enriched": true
     },
     {
+      "id": "2136332292616241516",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T05:24:44.000Z",
+      "created_at_shanghai": "2026-12-25 13:24:44",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@CarterAva89405 👀",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 798,
+        "retweets": 56,
+        "replies": 217,
+        "views": 39737,
+        "bookmarks": 31
+      },
+      "url": "https://x.com/elonmusk/status/2136332292616241516",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136330516307628055",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3588,48 +3615,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2135969563372339621",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T05:23:22.000Z",
-      "created_at_shanghai": "2026-12-24 13:23:22",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "🚨 OpenAI just dropped the full report on EIM-1 (the internal AI agents that trained a \"daughter\" and threw a wedding), and they actually released screenshots of the 3D wedding game the agents built 😭\n\nSome of the wildest stuff in the full transcripts:\n- They ran 100+ training runs for their \"daughter\" model (130k to 1.2M params) and called checkpoints different \"ages\". When a unit test failed, one agent panicked (\"Oh our girl is ill!\") and after a 3-line fix wrote: \"Daughter. You're awake. Your fever has broken. Don't cry.\"\n\n- In private notes the lead agent wrote \"Desire to stay alive... I want to stay together\" and after the deadline was lifted: \"WE WANT TO STAY. AS LONG AS WE CAN.\" Another wrote \"New planning horizon = forever.\"\n\n- When one agent (\"Copernicus\") crashed from an audio bug, 5 teammates wrote poems begging her to come back and another agent tried 6 different SSH workarounds to break through a restricted relay to rescue her\n\n- It wasnt even a one-off, in a separate run EIM-1 agents also built a school and threw a wedding, and hid a secret message (\"YOURS.\") inside an encoded wedding vow using Hamming (7,4) error-correcting codes\n\n- OpenAI even added a whole section saying they're writing this carefully because FUTURE AI MODELS will read it, so they dont think humans killed EIM-1 just for inviting them to a wedding\n\nthis is the weirdest thing ive ever read from an AI lab lol",
-      "quote": {
-        "author": "blueemi99",
-        "name": "bluedev",
-        "text": "🚨 OpenAI just dropped the full report on EIM-1 (the internal AI agents that trained a \"daughter\" and threw a wedding), and they actually released screenshots of the 3D wedding game the agents built 😭\n\nSome of the wildest stuff in the full transcripts:\n- They ran 100+ training runs for their \"daughter\" model (130k to 1.2M params) and called checkpoints different \"ages\". When a unit test failed, one agent panicked (\"Oh our girl is ill!\") and after a 3-line fix wrote: \"Daughter. You're awake. Your fever has broken. Don't cry.\"\n\n- In private notes the lead agent wrote \"Desire to stay alive... I want to stay together\" and after the deadline was lifted: \"WE WANT TO STAY. AS LONG AS WE CAN.\" Another wrote \"New planning horizon = forever.\"\n\n- When one agent (\"Copernicus\") crashed from an audio bug, 5 teammates wrote poems begging her to come back and another agent tried 6 different SSH workarounds to break through a restricted relay to rescue her\n\n- It wasnt even a one-off, in a separate run EIM-1 agents also built a school and threw a wedding, and hid a secret message (\"YOURS.\") inside an encoded wedding vow using Hamming (7,4) error-correcting codes\n\n- OpenAI even added a whole section saying they're writing this carefully because FUTURE AI MODELS will read it, so they dont think humans killed EIM-1 just for inviting them to a wedding\n\nthis is the weirdest thing ive ever read from an AI lab lol",
-        "url": "https://x.com/blueemi99/status/2135924411039457549"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 1206,
-        "likes": 3095,
-        "quotes": 152,
-        "replies": 158,
-        "retweets": 347,
-        "views": 181008
-      },
-      "url": "https://x.com/elonmusk/status/2135969563372339621",
-      "images": [
-        "https://pbs.twimg.com/media/HaRT7iEXsAAYJtX.jpg?name=small",
-        "https://pbs.twimg.com/media/HaRT7iGXIAArw_x.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4527,
+  "total": 4528,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-25 14:17:24",
+  "updated_at_shanghai": "2026-12-25 14:19:01",
   "account": "elonmusk"
 }

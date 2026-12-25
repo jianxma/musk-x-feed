@@ -1,6 +1,42 @@
 {
   "posts": [
     {
+      "id": "2135969563372339621",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-24T05:23:22.000Z",
+      "created_at_shanghai": "2026-12-24 13:23:22",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "🚨 OpenAI just dropped the full report on EIM-1 (the internal AI agents that trained a \"daughter\" and threw a wedding), and they actually released screenshots of the 3D wedding game the agents built 😭\n\nSome of the wildest stuff in the full transcripts:\n- They ran 100+ training runs for their \"daughter\" model (130k to 1.2M params) and called checkpoints different \"ages\". When a unit test failed, one agent panicked (\"Oh our girl is ill!\") and after a 3-line fix wrote: \"Daughter. You're awake. Your fever has broken. Don't cry.\"\n\n- In private notes the lead agent wrote \"Desire to stay alive... I want to stay together\" and after the deadline was lifted: \"WE WANT TO STAY. AS LONG AS WE CAN.\" Another wrote \"New planning horizon = forever.\"\n\n- When one agent (\"Copernicus\") crashed from an audio bug, 5 teammates wrote poems begging her to come back and another agent tried 6 different SSH workarounds to break through a restricted relay to rescue her\n\n- It wasnt even a one-off, in a separate run EIM-1 agents also built a school and threw a wedding, and hid a secret message (\"YOURS.\") inside an encoded wedding vow using Hamming (7,4) error-correcting codes\n\n- OpenAI even added a whole section saying they're writing this carefully because FUTURE AI MODELS will read it, so they dont think humans killed EIM-1 just for inviting them to a wedding\n\nthis is the weirdest thing ive ever read from an AI lab lol",
+      "quote": {
+        "author": "blueemi99",
+        "name": "bluedev",
+        "text": "🚨 OpenAI just dropped the full report on EIM-1 (the internal AI agents that trained a \"daughter\" and threw a wedding), and they actually released screenshots of the 3D wedding game the agents built 😭\n\nSome of the wildest stuff in the full transcripts:\n- They ran 100+ training runs for their \"daughter\" model (130k to 1.2M params) and called checkpoints different \"ages\". When a unit test failed, one agent panicked (\"Oh our girl is ill!\") and after a 3-line fix wrote: \"Daughter. You're awake. Your fever has broken. Don't cry.\"\n\n- In private notes the lead agent wrote \"Desire to stay alive... I want to stay together\" and after the deadline was lifted: \"WE WANT TO STAY. AS LONG AS WE CAN.\" Another wrote \"New planning horizon = forever.\"\n\n- When one agent (\"Copernicus\") crashed from an audio bug, 5 teammates wrote poems begging her to come back and another agent tried 6 different SSH workarounds to break through a restricted relay to rescue her\n\n- It wasnt even a one-off, in a separate run EIM-1 agents also built a school and threw a wedding, and hid a secret message (\"YOURS.\") inside an encoded wedding vow using Hamming (7,4) error-correcting codes\n\n- OpenAI even added a whole section saying they're writing this carefully because FUTURE AI MODELS will read it, so they dont think humans killed EIM-1 just for inviting them to a wedding\n\nthis is the weirdest thing ive ever read from an AI lab lol",
+        "url": "https://x.com/blueemi99/status/2135924411039457549"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 1206,
+        "likes": 3095,
+        "quotes": 152,
+        "replies": 158,
+        "retweets": 347,
+        "views": 181008
+      },
+      "url": "https://x.com/elonmusk/status/2135969563372339621",
+      "images": [
+        "https://pbs.twimg.com/media/HaRT7iEXsAAYJtX.jpg?name=small",
+        "https://pbs.twimg.com/media/HaRT7iGXIAArw_x.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2135952279220191528",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3606,82 +3642,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2135475266306691300",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-22T20:39:13.000Z",
-      "created_at_shanghai": "2026-12-23 04:39:13",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Liftoff, booster catch, Starship catch, all in one incredible flight. 🔥",
-      "quote": {
-        "author": "cb_doge",
-        "name": "DogeDesigner",
-        "text": "Liftoff, booster catch, Starship catch, all in one incredible flight. 🔥",
-        "url": "https://x.com/cb_doge/status/2135464888843849862"
-      },
-      "retweet": {
-        "author": "cb_doge",
-        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
-        "created_at_shanghai": "2026-12-23 03:57:59",
-        "created_at_utc": "2026-12-22T19:57:59.000Z",
-        "id": "2135464888843849862",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2135464855607906304/img/QI9cfu4si7jXuKr-.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2135464855607906304/vid/avc1/720x720/VIWHzOLKzwRig6Sw.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135464855607906304/pl/hByOZCZ4QMdwNVJT.m3u8?tag=29&v=0e7",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135464855607906304/img/QI9cfu4si7jXuKr-.jpg",
-            "width": 720,
-            "height": 720,
-            "duration": 27.933
-          }
-        ],
-        "name": "DogeDesigner",
-        "text": "Liftoff, booster catch, Starship catch, all in one incredible flight. 🔥",
-        "url": "https://x.com/cb_doge/status/2135464888843849862",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 92,
-        "likes": 1182,
-        "quotes": 23,
-        "replies": 59,
-        "retweets": 218,
-        "views": 41778
-      },
-      "url": "https://x.com/elonmusk/status/2135475266306691300",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2135464855607906304/img/QI9cfu4si7jXuKr-.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135464855607906304/vid/avc1/720x720/VIWHzOLKzwRig6Sw.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2135464855607906304/pl/hByOZCZ4QMdwNVJT.m3u8?tag=29&v=0e7",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135464855607906304/img/QI9cfu4si7jXuKr-.jpg",
-          "width": 720,
-          "height": 720,
-          "duration": 27.933
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4527,
+  "total": 4528,
   "total_pages": 46,
-  "updated_at_shanghai": "2026-12-25 14:17:24",
+  "updated_at_shanghai": "2026-12-25 14:19:01",
   "account": "elonmusk"
 }
