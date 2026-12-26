@@ -71,6 +71,27 @@
       "enriched": true
     },
     {
+      "id": "2136755939231564066",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T09:28:09.000Z",
+      "created_at_shanghai": "2026-12-26 17:28:09",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@jack @jaredctate 🎯",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2136755939231564066",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136755722339905978",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3322,7 +3343,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
             "width": 1320,
             "height": 2304,
@@ -3451,39 +3472,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136479778613903643",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T15:10:47.000Z",
-      "created_at_shanghai": "2026-12-25 23:10:47",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@andrewgwils Yes, and the value of looping is non-linear with model size. Massive CE wins to be had. \n\nBtw, the C should really refer to calendar, not compute, as regards training. The iteration interval is what matters.",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 124,
-        "retweets": 13,
-        "replies": 40,
-        "views": 17821,
-        "bookmarks": 8
-      },
-      "url": "https://x.com/elonmusk/status/2136479778613903643",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4628,
+  "total": 4629,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-26 17:31:24",
+  "updated_at_shanghai": "2026-12-26 17:32:29",
   "account": "elonmusk"
 }

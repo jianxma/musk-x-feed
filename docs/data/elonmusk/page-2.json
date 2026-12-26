@@ -1,6 +1,33 @@
 {
   "posts": [
     {
+      "id": "2136479778613903643",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T15:10:47.000Z",
+      "created_at_shanghai": "2026-12-25 23:10:47",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@andrewgwils Yes, and the value of looping is non-linear with model size. Massive CE wins to be had. \n\nBtw, the C should really refer to calendar, not compute, as regards training. The iteration interval is what matters.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 124,
+        "retweets": 13,
+        "replies": 40,
+        "views": 17821,
+        "bookmarks": 8
+      },
+      "url": "https://x.com/elonmusk/status/2136479778613903643",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136342931346792528",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3579,48 +3606,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2135970090172760350",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T05:25:28.000Z",
-      "created_at_shanghai": "2026-12-24 13:25:28",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "The fall of the West captured in these two images.  The guy on the left is now viewed as toxic.  The lady on the right who cries when filling up gas because it is the rape of Mother Earth is our model of masculinity.",
-      "quote": {
-        "author": "GadSaad",
-        "name": "Gad Saad",
-        "text": "The fall of the West captured in these two images.  The guy on the left is now viewed as toxic.  The lady on the right who cries when filling up gas because it is the rape of Mother Earth is our model of masculinity.",
-        "url": "https://x.com/GadSaad/status/2135891161881411726"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 261,
-        "likes": 7994,
-        "quotes": 43,
-        "replies": 275,
-        "retweets": 1047,
-        "views": 136522
-      },
-      "url": "https://x.com/elonmusk/status/2135970090172760350",
-      "images": [
-        "https://pbs.twimg.com/media/HaQ1MVMW4AAI8pw.jpg?name=small",
-        "https://pbs.twimg.com/media/HaQ1M9aXwAA7SqK.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4628,
+  "total": 4629,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-26 17:31:24",
+  "updated_at_shanghai": "2026-12-26 17:32:29",
   "account": "elonmusk"
 }
