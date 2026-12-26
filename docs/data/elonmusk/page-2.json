@@ -1,6 +1,67 @@
 {
   "posts": [
     {
+      "id": "2136508265571721228",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T17:03:59.000Z",
+      "created_at_shanghai": "2026-12-26 01:03:59",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 462,
+        "retweets": 42,
+        "replies": 78,
+        "bookmarks": 23,
+        "quotes": 11,
+        "views": 24010
+      },
+      "url": "https://x.com/elonmusk/status/2136508265571721228",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2136504676409287031",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T16:49:43.000Z",
+      "created_at_shanghai": "2026-12-26 00:49:43",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "AI is the death of IP.",
+      "quote": {
+        "author": "naval",
+        "name": "Naval",
+        "text": "AI is the death of IP.",
+        "url": "https://x.com/naval/status/2135858307579646294"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 2591,
+        "likes": 22703,
+        "quotes": 551,
+        "replies": 1172,
+        "retweets": 1588,
+        "views": 1349753
+      },
+      "url": "https://x.com/elonmusk/status/2136504676409287031",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136496895295881605",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3448,66 +3509,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2135995089877123385",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T07:04:48.000Z",
-      "created_at_shanghai": "2026-12-24 15:04:48",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok Bot is genuinely life-changing once you see what it actually does.\nIt tracks breaking news, cuts and captions videos, schedules posts, clears my inbox, and knocks out everyday errands in the background while I focus on my family and my actual work.\nIt feels less like an app and more like getting hours of your life back every single day.",
-      "quote": {
-        "author": "teslaownersSV",
-        "name": "Tesla Owners Silicon Valley",
-        "text": "Grok Bot is genuinely life-changing once you see what it actually does.\nIt tracks breaking news, cuts and captions videos, schedules posts, clears my inbox, and knocks out everyday errands in the background while I focus on my family and my actual work.\nIt feels less like an app and more like getting hours of your life back every single day.",
-        "url": "https://x.com/teslaownersSV/status/2135990120558067988"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 26,
-        "likes": 259,
-        "quotes": 1,
-        "replies": 32,
-        "retweets": 47,
-        "views": 26975
-      },
-      "url": "https://x.com/elonmusk/status/2135995089877123385",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2135991060447064519",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T06:48:48.000Z",
-      "created_at_shanghai": "2026-12-24 14:48:48",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@AsFoundX Yeah",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2135991060447064519",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4635,
+  "total": 4637,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-27 01:05:57",
+  "updated_at_shanghai": "2026-12-27 01:07:15",
   "account": "elonmusk"
 }

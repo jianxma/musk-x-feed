@@ -1,6 +1,41 @@
 {
   "posts": [
     {
+      "id": "2136871325927125203",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T17:06:39.000Z",
+      "created_at_shanghai": "2026-12-27 01:06:39",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Use your Grok @Bot like a team of employees with specific roles",
+      "quote": {
+        "author": "mattyp",
+        "name": "matt palmer",
+        "text": "We see 3 levels of Grok Bot adoption:\n\n1. Assistant\n2. Employee\n3. Team of employees\n\nNew users gravitate towards level 1, but our biggest power users are sitting on level 3\n\nHere’s how I see engineers using @bot at level 3",
+        "url": "https://x.com/mattyp/status/2136837347169726718"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 1,
+        "quotes": 0,
+        "views": 0
+      },
+      "url": "https://x.com/elonmusk/status/2136871325927125203",
+      "images": [
+        "https://pbs.twimg.com/media/HZO6K1BagAAcqsS.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136870837131030891",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -32,6 +67,34 @@
       "images": [
         "https://pbs.twimg.com/media/Haeod7yXQAA4pVS.jpg?name=small"
       ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2136870504304976140",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T17:03:24.000Z",
+      "created_at_shanghai": "2026-12-27 01:03:24",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@grok @bartjehoel @genericname2134 @SpaceX We’re running the GPUs much closer to peak utilization than “MFU” would suggest. You literally cannot hit sustained 100% MFU, as the denominator is impossibly high. \n\nBest realistic metrics for a given bit width are average and peak power to the training cluster divided by the max sustained power that can be delivered. \n\nHBM power draw can be surprisingly significant.\n\nAll that actually matters for training iteration speed is calendar time (iso-intelligence).",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 91,
+        "retweets": 13,
+        "replies": 24,
+        "bookmarks": 6,
+        "quotes": 2,
+        "views": 15524
+      },
+      "url": "https://x.com/elonmusk/status/2136870504304976140",
+      "images": [],
       "media": [],
       "enriched": true
     },
@@ -3499,73 +3562,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136508265571721228",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T17:03:59.000Z",
-      "created_at_shanghai": "2026-12-26 01:03:59",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 462,
-        "retweets": 42,
-        "replies": 78,
-        "bookmarks": 23,
-        "quotes": 11,
-        "views": 24010
-      },
-      "url": "https://x.com/elonmusk/status/2136508265571721228",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136504676409287031",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T16:49:43.000Z",
-      "created_at_shanghai": "2026-12-26 00:49:43",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "AI is the death of IP.",
-      "quote": {
-        "author": "naval",
-        "name": "Naval",
-        "text": "AI is the death of IP.",
-        "url": "https://x.com/naval/status/2135858307579646294"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 2591,
-        "likes": 22703,
-        "quotes": 551,
-        "replies": 1172,
-        "retweets": 1588,
-        "views": 1349753
-      },
-      "url": "https://x.com/elonmusk/status/2136504676409287031",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4635,
+  "total": 4637,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-27 01:05:57",
+  "updated_at_shanghai": "2026-12-27 01:07:15",
   "account": "elonmusk"
 }
