@@ -1,6 +1,61 @@
 {
   "posts": [
     {
+      "id": "2135133225840472487",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-21T22:00:04.000Z",
+      "created_at_shanghai": "2026-12-22 06:00:04",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Each Starlink V3 satellite has &gt;10X the bandwidth of V2",
+      "quote": {
+        "author": "SpaceX",
+        "avatar": "https://pbs.twimg.com/profile_images/1697749409851985920/HbrI04tM_200x200.jpg",
+        "created_at_shanghai": "2026-12-22 05:59:00",
+        "created_at_utc": "2026-12-21T21:59:00.000Z",
+        "id": "2135132957543161906",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2135132872595980288/img/FYMWVN-5iBEANMRz.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135132872595980288/vid/avc1/3840x2160/04lNmJE5TfHJHhsP.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2135132872595980288/pl/MNH_GBBf8dumA8xF.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135132872595980288/img/FYMWVN-5iBEANMRz.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 18.65
+          }
+        ],
+        "name": "SpaceX",
+        "text": "Deployment of 24 @Starlink V3 satellites underway",
+        "url": "https://x.com/SpaceX/status/2135132957543161906",
+        "verified": true,
+        "verified_type": "organization"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 728,
+        "retweets": 94,
+        "replies": 94,
+        "bookmarks": 22,
+        "quotes": 5,
+        "views": 253199
+      },
+      "url": "https://x.com/elonmusk/status/2135133225840472487",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135132872595980288/img/FYMWVN-5iBEANMRz.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2135128828116611551",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3555,47 +3610,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2134439192419582238",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-20T00:02:14.000Z",
-      "created_at_shanghai": "2026-12-20 08:02:14",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "RT @djseo: Telepathy user interface.\n\nYou're in control.",
-      "quote": {
-        "author": "djseo",
-        "name": "DJ Seo",
-        "text": "Telepathy user interface.\n\nYou're in control.",
-        "url": "https://x.com/djseo/status/2134345773592760558"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 3878,
-        "retweets": 341,
-        "replies": 126,
-        "bookmarks": 998,
-        "quotes": 87,
-        "views": 174255
-      },
-      "url": "https://x.com/elonmusk/status/2134439192419582238",
-      "images": [
-        "/workspace/musk-feed/notify/2134439192419582238/0.jpg"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 4617,
+  "total": 4618,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-26 12:58:28",
+  "updated_at_shanghai": "2026-12-26 16:52:47",
   "account": "elonmusk"
 }

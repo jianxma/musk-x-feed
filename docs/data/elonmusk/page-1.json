@@ -1,6 +1,71 @@
 {
   "posts": [
     {
+      "id": "2136746059128766540",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T08:48:53.000Z",
+      "created_at_shanghai": "2026-12-26 16:48:53",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "With FSD v15.2 you can now say, “Hey Grok, turn right at the next light/exit” and it will change the navigation to do so.",
+      "quote": null,
+      "retweet": {
+        "author": "BLKMDL3",
+        "avatar": "https://pbs.twimg.com/profile_images/1840505155483295744/mIaga0o3_200x200.jpg",
+        "created_at_shanghai": "2026-12-26 11:53:16",
+        "created_at_utc": "2026-12-26T03:53:16.000Z",
+        "id": "2136671663030943865",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2136671535759085568/img/WJSqPeo1JAAgU0RI.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136671535759085568/vid/avc1/3840x2160/pnFhbQipP4WDz6cS.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2136671535759085568/pl/4G1WcLqK74vfw1tp.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136671535759085568/img/WJSqPeo1JAAgU0RI.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 8.768
+          }
+        ],
+        "name": "Zack",
+        "text": "With FSD v15.2 you can now say, “Hey Grok, turn right at the next light/exit” and it will change the navigation to do so.",
+        "url": "https://x.com/BLKMDL3/status/2136671663030943865",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 50,
+        "likes": 927,
+        "quotes": 19,
+        "replies": 36,
+        "retweets": 82,
+        "views": 48347
+      },
+      "url": "https://x.com/elonmusk/status/2136746059128766540",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136671535759085568/img/WJSqPeo1JAAgU0RI.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136671535759085568/vid/avc1/3840x2160/pnFhbQipP4WDz6cS.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2136671535759085568/pl/4G1WcLqK74vfw1tp.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136671535759085568/img/WJSqPeo1JAAgU0RI.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 8.768
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2136686372417384622",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -32,7 +97,7 @@
       "created_at_shanghai": "2026-12-26 12:49:38",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @aGim_asf",
+      "text": "translating elon's tweet into normal english:\n\n- \"3.6t looped (k=2)\" = a massive ai brain that runs thoughts through itself twice so it thinks deeper without needing twice the hardware\n- \"130t token horizon\" = the crazy amount of data it studies while training\n- \"c/c++ stack vs old jax\" = they threw out standard ai training software and rebuilt it from scratch to run 220,000 nvidia chips at once (old setup maxed out at 45,000)\n- \"~20 days vs 6+ months\" = what used to take half a year now takes 3 weeks\n\nthis is the exact same move google made before its breakout. if xai can train 18 giant models a year while rivals train 2 or 3, they won't stay behind for long",
       "quote": {
         "author": "aGim_asf",
         "name": "agim𓍯",
@@ -42,11 +107,11 @@
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 616,
-        "retweets": 56,
-        "replies": 35,
         "bookmarks": 72,
+        "likes": 616,
         "quotes": 8,
+        "replies": 35,
+        "retweets": 56,
         "views": 43513
       },
       "url": "https://x.com/elonmusk/status/2136685846657175600",
@@ -107,7 +172,7 @@
       "created_at_shanghai": "2026-12-26 12:33:20",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @Scobleizer",
+      "text": "I studied the American consumer for a long time about their attitudes towards buttons, argued with Mercedes-Benz engineers about buttons, and had many other arguments or discussions about buttons, including with Wassym Bensaid, who used to run software for Rivian. Actually, Phil Beisel @pbeisel told me he tried to get rid of buttons, but there is so much inertia in the auto industry to keep adding buttons. And I'm talking about physical buttons.\n\nWhen you get into a Cybercab, try to find the buttons. There are a few, but they're hidden well: a couple underneath the screen, and two more in the doors for the handles.\n\nI won't be shocked if Elon figures out how to get rid of every button in new vehicles from now on. He already got rid of the steering wheel. He's good at getting rid of things.\n\nThis will be a trend at the Consumer Electronics Show: products will have fewer and fewer buttons. \n\nWhy do you need a button? There's no reason for buttons in products anymore. As they get smarter, you all will figure that out.",
       "quote": {
         "author": "Scobleizer",
         "name": "Robert Scoble",
@@ -142,11 +207,11 @@
       },
       "reply_to": "",
       "engagement": {
-        "likes": 171,
-        "retweets": 28,
-        "replies": 22,
         "bookmarks": 9,
+        "likes": 171,
         "quotes": 1,
+        "replies": 22,
+        "retweets": 28,
         "views": 16033
       },
       "url": "https://x.com/elonmusk/status/2136681743839318389",
@@ -198,7 +263,7 @@
       "created_at_shanghai": "2026-12-26 11:52:37",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @BLKMDL3",
+      "text": "FSD v15.2 tap to park at a supercharger! You can now pick exactly which spot you want to park in",
       "quote": {
         "author": "BLKMDL3",
         "name": "Zack",
@@ -233,11 +298,11 @@
       },
       "reply_to": "",
       "engagement": {
-        "likes": 328,
-        "retweets": 33,
-        "replies": 24,
         "bookmarks": 8,
+        "likes": 328,
         "quotes": 8,
+        "replies": 24,
+        "retweets": 33,
         "views": 26757
       },
       "url": "https://x.com/elonmusk/status/2136671501071864005",
@@ -268,7 +333,7 @@
       "created_at_shanghai": "2026-12-26 11:31:57",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @AI_EmeraldApple",
+      "text": "This explains why Grok 4.8 is taking forever to come out, and 4.7 is so old now.\n\nThey have been spending time making a custom stack that can scale to an insane number of GPUs, which can allow Grok to catch up and leap ahead of the other AI competitors. But compared to things like PyTorch or JAX, which are much slower... a custom stack probably isn't as flexible. \n\nThe problem is that when changing the model's architecture, you have to rewrite a lot of the low-level C++ kernels to make it work, but then what you gain is maximum efficiency that leaves PyTorch in the dust.\n\nSo, they are betting on this specific model architecture because if a new model design breakthrough happens, they'll have to rewrite the stack to keep up.  \n\nBut... this also means that SpaceX has rare top-level talent because there really aren't that many people who can do this, while having a team that can keep up with the eventual bugs and crashes that will happen even from thermal throttling or cores inexplicably underperforming in that many GPUs. \n\nThe reason why other architectures like PyTorch, or JAX can't scale to so many GPUs is because of these straggler cores causing hiccups, thermal, logic, bit flips etc... At 20k or so, it can be tolerable, but at over 200k it becomes a massive problem... and routing all that data through a supercluster just isn't efficient with PyTorch.\n\nSo potentially, SpaceX can train a new massive model every month as they scale with even more GPUs. \n\nAnother thing I also wonder is if they are building this stack specifically for the data centers in space? Because things like JAX or PyTorch definitely won't work with these optical satellite links and compute synchronization lag.",
       "quote": null,
       "retweet": null,
       "reply_to": "",
@@ -289,7 +354,7 @@
       "created_at_shanghai": "2026-12-26 11:26:17",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @Teslarati",
+      "text": "🚨 Tesla Full Self-Driving v15.2 Tap to Go feature:\n\n-Use Reality View and Tap a Spot\n-Wait for Spot to be Confirmed\n-Tap Hologram to change orientation\n\nAwesome job @TeslaSI!!",
       "quote": null,
       "retweet": null,
       "reply_to": "",
@@ -408,7 +473,7 @@
       "created_at_shanghai": "2026-12-26 11:11:52",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @XFreeze",
+      "text": "Today Elon Musk revealed a ton of details about how SpaceX trains Grok, from the 220,000-GPU cluster to the Starlink software keeping it running\n\nHere's a clear breakdown of what Elon shared earlier today that anyone can understand:\n\nElon Musk explained that SpaceX is training a 3.6 trillion-parameter Grok model on 220,000 GPUs in ~20 days, and the real limit isn't computing power. It's the network between the chips\n\n1. What started this\n\nOn Dec 25, Elon shared that the 3.6T \"looped\" model had started training, with ~20 days to completion\n\nHe followed up with the specs: a ~130 trillion token training plan, 220,000 NVIDIA GB300 GPUs, and a new C/C++ software stack. Tokens are the small chunks of text a model learns from. The clunky old JAX stack couldn't scale beyond ~45k GPUs, had many other issues, and would have taken over 6 months\n\n2. The \"~2.5e26\" reply\n\nA researcher estimated the run at 1 to 2 × 10²⁶ FLOPs. Elon replied: \"~2.5e26\", higher than the estimate, without explaining why\n\nA FLOP is one basic math operation (a multiply or add). 2.5e26 is 2.5 × 10²⁶, or 250 septillion operations, which is the total math behind this run\n\n3. What \"looped\" means\n\nA looped model reuses some of its layers, passing data through them more than once\n\n\"k=2\" means two passes. As Elon noted, k can be set to 1, 2 or more, letting the model use more or less \"effort\" per answer\n\nOn Dec 22, Elon pointed out that 3.6T is \"too big to serve efficiently\", but will be \"a great teacher / RL evaluator\". RL is reinforcement learning, where a model improves through feedback on its answers\n\n4. BF16 vs NVFP4: the size of the numbers\n\nThis run uses BF16 as its \"smallest unit\"\n\n• BF16 is a 16-bit number format, a common and stable choice for training.\n• NVFP4 is NVIDIA's 4-bit format, where every 16 small values share a scaling factor to keep accuracy\n\nLike a rough delivery note taking a quarter of the space of a detailed one, fewer bits mean less data to store and move. An \"optimally quantized\" run using NVFP4 where possible \"would be much faster\". That's a future upgrade, not used here\n\n5. Why the network is the bottleneck\n\n220,000 GPUs must share results at every step\n\n• NVLink is NVIDIA's ultra-fast link between GPUs inside a rack\n• Ethernet connects racks across the data center\n\nNVLink and Ethernet are \"major limiting factors\", even with \"plenty of excess compute\". It's like fast chefs waiting on slow delivery trucks\n\nInside a GB300 rack, NVIDIA quotes ~1.8 TB/s of NVLink bandwidth per GPU, versus ~800 Gb/s (0.1 TB/s) out of each GPU over the network. Traffic leaving the rack moves much more slowly. Smaller numbers mean smaller messages, which is why Elon tied NVFP4 directly to network speed\n\n6. Straggler GPUs\n\nTraining is synchronized: the cluster moves to the next step only when every GPU finishes\n\nA \"straggler\" is a slower GPU that makes everyone wait. At 220,000 GPUs, finding and fixing or removing slow ones becomes, in Elon's words, \"very hard\"\n\n7. The surprise: Starlink software\n\nElon gave \"special acknowledgement\" to the Starlink software team. Their experience moving data between satellites helped \"solve flappy links and reduce packet overhead\"\n\n• A flappy link is a connection that keeps dropping and coming back.\n• Packet overhead is the extra data spent on labels and delivery info around the payload\n\nAs Elon emphasized, the run \"would not be possible without using Starlink software for the training networking layer\"\n\n8. Why it matters\n\nThe headline is 20 days. The deeper point is where the limits are: moving data between chips, keeping every GPU healthy, and writing networking software that survives unreliable links\n\nElon summed it up himself: \"Lot of room for improvement here\"",
       "quote": {
         "author": "XFreeze",
         "name": "X Freeze",
@@ -418,11 +483,11 @@
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 437,
-        "retweets": 78,
-        "replies": 56,
         "bookmarks": 98,
+        "likes": 437,
         "quotes": 7,
+        "replies": 56,
+        "retweets": 78,
         "views": 36865
       },
       "url": "https://x.com/elonmusk/status/2136661244069486822",
@@ -443,7 +508,7 @@
       "created_at_shanghai": "2026-12-26 11:11:32",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @kaipatragnoni1",
+      "text": "I love our cpp trainer",
       "quote": {
         "author": "kaipatragnoni1",
         "name": "Kai Patragnoni",
@@ -453,11 +518,11 @@
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 155,
-        "retweets": 32,
-        "replies": 16,
         "bookmarks": 13,
+        "likes": 155,
         "quotes": 1,
+        "replies": 16,
+        "retweets": 32,
         "views": 26531
       },
       "url": "https://x.com/elonmusk/status/2136661160862916633",
@@ -497,7 +562,7 @@
       "created_at_shanghai": "2026-12-26 10:58:16",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @agno_three",
+      "text": "the thing i appreciate most about elon is that unlike other CEOs, he remains an engineer at heart\n\nive witnessed many times in meetings how he expresses his interest to learn the core details of every issue, leaving no stone unturned",
       "quote": {
         "author": "agno_three",
         "name": "Vardhan Agnihotri",
@@ -507,11 +572,11 @@
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 351,
-        "retweets": 32,
-        "replies": 16,
         "bookmarks": 18,
+        "likes": 351,
         "quotes": 4,
+        "replies": 16,
+        "retweets": 32,
         "views": 24950
       },
       "url": "https://x.com/elonmusk/status/2136657821517181167",
@@ -551,7 +616,7 @@
       "created_at_shanghai": "2026-12-26 10:57:14",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @wholemars",
+      "text": "Start self-driving with Grok now rolling out in Tesla Self-Driving 15.2!!! This is too cool.",
       "quote": {
         "author": "wholemars",
         "name": "Whole Mars Catalog",
@@ -561,11 +626,11 @@
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 1003,
-        "retweets": 75,
-        "replies": 73,
         "bookmarks": 48,
+        "likes": 1003,
         "quotes": 18,
+        "replies": 73,
+        "retweets": 75,
         "views": 51153
       },
       "url": "https://x.com/elonmusk/status/2136657562309464071",
@@ -607,7 +672,7 @@
       "created_at_shanghai": "2026-12-26 10:40:28",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @elonmusk",
+      "text": "@maciekmikula The team vibe and execution has become excellent and you are one of the key reasons why. Much appreciated!\n\nTalent density of the core training team is great. We are locked in.",
       "quote": {
         "author": "elonmusk",
         "name": "Elon Musk",
@@ -617,11 +682,11 @@
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 4190,
-        "retweets": 191,
-        "replies": 151,
         "bookmarks": 103,
+        "likes": 4190,
         "quotes": 21,
+        "replies": 151,
+        "retweets": 191,
         "views": 136764
       },
       "url": "https://x.com/elonmusk/status/2136653342780834017",
@@ -3482,82 +3547,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2136300656885449176",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T03:19:01.000Z",
-      "created_at_shanghai": "2026-12-25 11:19:01",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "He went from his parents stick shift with no AC to saying \"take me home\" and letting his @Tesla drive him like the movie I, Robot.\n\nAnd people on here still try to tell me FSD is just glorified cruise control 🤷‍♂️",
-      "quote": {
-        "author": "SuperMariossss",
-        "name": "Super Mario 🇺🇸",
-        "text": "He went from his parents stick shift with no AC to saying \"take me home\" and letting his @Tesla drive him like the movie I, Robot.\n\nAnd people on here still try to tell me FSD is just glorified cruise control 🤷‍♂️",
-        "url": "https://x.com/SuperMariossss/status/2136104105789555012"
-      },
-      "retweet": {
-        "author": "SuperMariossss",
-        "avatar": "https://pbs.twimg.com/profile_images/2124725405206654976/pbanP3WB_200x200.jpg",
-        "created_at_shanghai": "2026-12-24 22:18:00",
-        "created_at_utc": "2026-12-24T14:18:00.000Z",
-        "id": "2136104105789555012",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2136043807657316353/img/Li07PtUvFXEYfGlw.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2136043807657316353/vid/avc1/1080x1920/JAVMQRLT9yoiIDA1.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136043807657316353/pl/bKXq6bof_rFvewo_.m3u8?tag=29&v=9ce",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136043807657316353/img/Li07PtUvFXEYfGlw.jpg",
-            "width": 1080,
-            "height": 1920,
-            "duration": 83.198
-          }
-        ],
-        "name": "Super Mario 🇺🇸",
-        "text": "He went from his parents stick shift with no AC to saying \"take me home\" and letting his @Tesla drive him like the movie I, Robot.\n\nAnd people on here still try to tell me FSD is just glorified cruise control 🤷‍♂️",
-        "url": "https://x.com/SuperMariossss/status/2136104105789555012",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 8,
-        "likes": 168,
-        "quotes": 0,
-        "replies": 10,
-        "retweets": 15,
-        "views": 9285
-      },
-      "url": "https://x.com/elonmusk/status/2136300656885449176",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2136043807657316353/img/Li07PtUvFXEYfGlw.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136043807657316353/vid/avc1/1080x1920/JAVMQRLT9yoiIDA1.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2136043807657316353/pl/bKXq6bof_rFvewo_.m3u8?tag=29&v=9ce",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136043807657316353/img/Li07PtUvFXEYfGlw.jpg",
-          "width": 1080,
-          "height": 1920,
-          "duration": 83.198
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4617,
+  "total": 4618,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-26 12:58:28",
+  "updated_at_shanghai": "2026-12-26 16:52:47",
   "account": "elonmusk"
 }
