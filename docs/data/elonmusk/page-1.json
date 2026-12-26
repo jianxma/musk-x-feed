@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2136779545843822695",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T11:01:57.000Z",
+      "created_at_shanghai": "2026-12-26 19:01:57",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @BLKMDL3",
+      "quote": {
+        "author": "BLKMDL3",
+        "name": "Zack",
+        "text": "I LOVE Grok integration with FSD v15.2!\n\nI said “Hey Grok, take Highway 90 instead of the Venice Blvd exit” and it instantly changed to the route that I prefer.",
+        "url": "https://x.com/BLKMDL3/status/2136675021699625146"
+      },
+      "retweet": {
+        "author": "BLKMDL3",
+        "avatar": "https://pbs.twimg.com/profile_images/1840505155483295744/mIaga0o3_200x200.jpg",
+        "created_at_shanghai": "2026-12-26 12:06:37",
+        "created_at_utc": "2026-12-26T04:06:37.000Z",
+        "id": "2136675021699625146",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2136674678639063040/img/6zrJFtwpCHdBvpoS.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136674678639063040/vid/avc1/3840x2160/8pwHWk7ogeQNAJDU.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2136674678639063040/pl/uBHfSn3J_JuLNboF.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136674678639063040/img/6zrJFtwpCHdBvpoS.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 8.491
+          }
+        ],
+        "name": "Zack",
+        "text": "I LOVE Grok integration with FSD v15.2!\n\nI said “Hey Grok, take Highway 90 instead of the Venice Blvd exit” and it instantly changed to the route that I prefer.",
+        "url": "https://x.com/BLKMDL3/status/2136675021699625146",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 323,
+        "retweets": 39,
+        "replies": 28,
+        "bookmarks": 22,
+        "quotes": 5,
+        "views": 24068
+      },
+      "url": "https://x.com/elonmusk/status/2136779545843822695",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136674678639063040/img/6zrJFtwpCHdBvpoS.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136674678639063040/vid/avc1/3840x2160/8pwHWk7ogeQNAJDU.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2136674678639063040/pl/uBHfSn3J_JuLNboF.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136674678639063040/img/6zrJFtwpCHdBvpoS.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 8.491
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2136768397257978193",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3511,52 +3581,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136486906045030598",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T15:39:07.000Z",
-      "created_at_shanghai": "2026-12-25 23:39:07",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 1804,
-        "retweets": 212,
-        "replies": 308,
-        "bookmarks": 89,
-        "quotes": 25,
-        "views": 346191
-      },
-      "url": "https://x.com/elonmusk/status/2136486906045030598",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2136471739798528000/img/pTS1ipWD-5hzPVMb.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136471739798528000/vid/avc1/1080x1920/cSCMUjRrb3-dbpi3.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2136471739798528000/pl/TB0UCvxSVpLr32g4.m3u8?tag=29&v=cfc",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136471739798528000/img/pTS1ipWD-5hzPVMb.jpg",
-          "width": 1080,
-          "height": 1920,
-          "duration": 30
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4631,
+  "total": 4632,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-26 18:23:35",
+  "updated_at_shanghai": "2026-12-26 19:06:27",
   "account": "elonmusk"
 }
