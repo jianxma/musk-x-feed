@@ -1,6 +1,101 @@
 {
   "posts": [
     {
+      "id": "2135246776789778925",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-22T05:31:17.000Z",
+      "created_at_shanghai": "2026-12-22 13:31:17",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@Rothmus ❤️",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 241,
+        "retweets": 15,
+        "replies": 55,
+        "bookmarks": 1,
+        "quotes": 1,
+        "views": 16037
+      },
+      "url": "https://x.com/elonmusk/status/2135246776789778925",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2135246762902433937",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-22T05:31:13.000Z",
+      "created_at_shanghai": "2026-12-22 13:31:13",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Social Security runs dry by 2032. \n\nElon just gave millions of kids SpaceX stock through Trump accounts.\n\nOne is a ponzi doomed to fail, the other is not.",
+      "quote": {
+        "author": "Rothmus",
+        "text": "Social Security runs dry by 2032. \n\nElon just gave millions of kids SpaceX stock through Trump accounts.\n\nOne is a ponzi doomed to fail, the other is not.",
+        "url": "https://x.com/Rothmus/status/2135178365162410037"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 18,
+        "likes": 424,
+        "quotes": 2,
+        "replies": 22,
+        "retweets": 51,
+        "views": 24646
+      },
+      "url": "https://x.com/elonmusk/status/2135246762902433937",
+      "images": [
+        "https://pbs.twimg.com/media/HaGqMjrWQAAumc3.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2135246554047135756",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-22T05:30:24.000Z",
+      "created_at_shanghai": "2026-12-22 13:30:24",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok is this true",
+      "quote": {
+        "author": "vladtenev",
+        "name": "Vlad Tenev",
+        "text": "Grok is this true",
+        "url": "https://x.com/vladtenev/status/2135191471078940818"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 50,
+        "likes": 750,
+        "quotes": 5,
+        "replies": 133,
+        "retweets": 52,
+        "views": 63241
+      },
+      "url": "https://x.com/elonmusk/status/2135246554047135756",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2135246523340554318",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -656,7 +751,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135137032624099328/vid/avc1/3840x2160/DxO5k-qK-2KSKd7n.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135137032624099328/pl/7FSRkagYJdkUFPp1.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2135137032624099328/pl/7FSRkagYJdkUFPp1.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135137032624099328/img/ovzMVCnMh4oHjEmu.jpg",
             "width": 3840,
             "height": 2160,
@@ -791,7 +886,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/3840x2160/brN0CdEOnyL9ppUK.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2",
+            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135128424544903168/img/6qh306v0zu2tI4NN.jpg",
             "width": 3840,
             "height": 2160,
@@ -1114,7 +1209,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/3840x2160/VLcjviHLcwQ2yVYZ.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8",
+            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135123462402326528/img/YFjq7OPNe6S2KwnQ.jpg",
             "width": 3840,
             "height": 2160,
@@ -1182,7 +1277,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135132872595980288/vid/avc1/3840x2160/04lNmJE5TfHJHhsP.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135132872595980288/pl/MNH_GBBf8dumA8xF.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2135132872595980288/pl/MNH_GBBf8dumA8xF.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135132872595980288/img/FYMWVN-5iBEANMRz.jpg",
             "width": 3840,
             "height": 2160,
@@ -1237,7 +1332,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135128424544903168/vid/avc1/3840x2160/brN0CdEOnyL9ppUK.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2",
+            "hls_url": "https://video.twimg.com/amplify_video/2135128424544903168/pl/60yAed1-gzlQ5ben.m3u8?tag=29&v=2a2&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135128424544903168/img/6qh306v0zu2tI4NN.jpg",
             "width": 3840,
             "height": 2160,
@@ -1431,7 +1526,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135126409840316416/vid/avc1/720x720/gjS54S57_4_jo3B9.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135126409840316416/pl/By1weIaoFwQyfPmi.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2135126409840316416/pl/By1weIaoFwQyfPmi.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135126409840316416/img/C9QBb-h_d6xfkdhB.jpg",
             "width": 720,
             "height": 720,
@@ -1589,7 +1684,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135118975721742336/vid/avc1/3840x2160/yubO32I38cu3p76F.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135118975721742336/pl/N5lIXemy_a7-P1BQ.m3u8?tag=29&v=532",
+            "hls_url": "https://video.twimg.com/amplify_video/2135118975721742336/pl/N5lIXemy_a7-P1BQ.m3u8?tag=29&v=532&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135118975721742336/img/WVH3y-7v_cRQmEa6.jpg",
             "width": 3840,
             "height": 2160,
@@ -1887,7 +1982,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2135123462402326528/vid/avc1/3840x2160/VLcjviHLcwQ2yVYZ.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8",
+            "hls_url": "https://video.twimg.com/amplify_video/2135123462402326528/pl/PcUUIzykjb39CC2F.m3u8?tag=29&v=7c8&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135123462402326528/img/YFjq7OPNe6S2KwnQ.jpg",
             "width": 3840,
             "height": 2160,
@@ -3776,113 +3871,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2134704626389708824",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-20T17:36:58.000Z",
-      "created_at_shanghai": "2026-12-21 01:36:58",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Interesting",
-      "quote": {
-        "author": "a16z",
-        "name": "a16z",
-        "text": "Same AI boom, different price points\n\nAverage monthly spend per paying household:\n- Grok: $54\n- Claude: $45\n- ChatGPT: $23\n- Google One/Gemini: $20\n\nChatGPT has kept spend per payer steady all year while adding the most paying households\n\nCharts of the Week: https://www.a16z.news/p/charts-of-the-break-peering-into",
-        "url": "https://x.com/a16z/status/2134687275862925564"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 777,
-        "retweets": 125,
-        "replies": 246,
-        "bookmarks": 46,
-        "quotes": 16,
-        "views": 376250
-      },
-      "url": "https://x.com/elonmusk/status/2134704626389708824",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2134683856402014637",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-20T16:14:26.000Z",
-      "created_at_shanghai": "2026-12-21 00:14:26",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Tesla plans to hire thousands of additional workers at its Giga Berlin factory as it expands production to include Cybercab in 2029, plant manager André Thierig said.\n\n\"I'm fairly certain that a substantial four-digit number of additional employees will be needed.\" The factory currently employs around 13,000 people.\n\nTesla previously said it plans to invest around €3 billion ($3.2 billion) in a new production building at the site, which could eventually manufacture up to 1 million Cybercabs. Construction is due to begin in Spring 2027. https://finance.yahoo.com/small-business/articles/tesla-plant-manager-expects-thousands-064832812.html",
-      "quote": {
-        "author": "SawyerMerritt",
-        "name": "Sawyer Merritt",
-        "text": "Tesla plans to hire thousands of additional workers at its Giga Berlin factory as it expands production to include Cybercab in 2029, plant manager André Thierig said.\n\n\"I'm fairly certain that a substantial four-digit number of additional employees will be needed.\" The factory currently employs around 13,000 people.\n\nTesla previously said it plans to invest around €3 billion ($3.2 billion) in a new production building at the site, which could eventually manufacture up to 1 million Cybercabs. Construction is due to begin in Spring 2027. https://finance.yahoo.com/small-business/articles/tesla-plant-manager-expects-thousands-064832812.html",
-        "url": "https://x.com/SawyerMerritt/status/2134679364352512475"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 24,
-        "likes": 706,
-        "quotes": 10,
-        "replies": 56,
-        "retweets": 78,
-        "views": 46194
-      },
-      "url": "https://x.com/elonmusk/status/2134683856402014637",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2134683479459905812",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-20T16:12:56.000Z",
-      "created_at_shanghai": "2026-12-21 00:12:56",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Tesla FSD (Supervised) recorded a 67% LOWER collision rate than manual driving across 12 EU countries 🇪🇺\n\nTesla’s European safety data covers 226.2 MILLION kilometers driven with FSD between April 10 and December 1, 2026\n\nThe results are remarkable\n\n• 67% lower overall collision rate\n• 79% lower collision rate on highways\n• 46% lower collision rate on non-highway roads\n\nAverage distance traveled per collision\n\n• FSD - 5.26 MILLION km\n• Manual driving - 1.75 MILLION km\n\nTesla also recorded\n\n• 13.3x fewer automatic emergency braking events\n• 9.2x less harsh acceleration\n• 8.8x less harsh braking\n• 8.4x fewer hard swerves\n\nOn December 15, EU member states voted in favor of Tesla Assisted Driving, formerly known as FSD (Supervised), bringing it a major step closer to availability across all 27 EU countries\n\nAs Tesla expands FSD across Europe, the potential to prevent accidents, reduce injuries and save lives is enormous",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "Tesla FSD (Supervised) recorded a 67% LOWER collision rate than manual driving across 12 EU countries 🇪🇺\n\nTesla’s European safety data covers 226.2 MILLION kilometers driven with FSD between April 10 and December 1, 2026\n\nThe results are remarkable\n\n• 67% lower overall collision rate\n• 79% lower collision rate on highways\n• 46% lower collision rate on non-highway roads\n\nAverage distance traveled per collision\n\n• FSD - 5.26 MILLION km\n• Manual driving - 1.75 MILLION km\n\nTesla also recorded\n\n• 13.3x fewer automatic emergency braking events\n• 9.2x less harsh acceleration\n• 8.8x less harsh braking\n• 8.4x fewer hard swerves\n\nOn December 15, EU member states voted in favor of Tesla Assisted Driving, formerly known as FSD (Supervised), bringing it a major step closer to availability across all 27 EU countries\n\nAs Tesla expands FSD across Europe, the potential to prevent accidents, reduce injuries and save lives is enormous",
-        "url": "https://x.com/XFreeze/status/2134638595629887727"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 18,
-        "likes": 366,
-        "quotes": 9,
-        "replies": 35,
-        "retweets": 68,
-        "views": 41464
-      },
-      "url": "https://x.com/elonmusk/status/2134683479459905812",
-      "images": [
-        "https://pbs.twimg.com/media/HZ_CfFRaQAEO9MK.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 4643,
+  "total": 4646,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-27 06:25:59",
+  "updated_at_shanghai": "2026-12-27 06:38:30",
   "account": "elonmusk"
 }
