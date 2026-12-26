@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2136671501071864005",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T03:52:37.000Z",
+      "created_at_shanghai": "2026-12-26 11:52:37",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @BLKMDL3",
+      "quote": {
+        "author": "BLKMDL3",
+        "name": "Zack",
+        "text": "FSD v15.2 tap to park at a supercharger! You can now pick exactly which spot you want to park in",
+        "url": "https://x.com/BLKMDL3/status/2136664270108795354"
+      },
+      "retweet": {
+        "author": "BLKMDL3",
+        "avatar": "https://pbs.twimg.com/profile_images/1840505155483295744/mIaga0o3_200x200.jpg",
+        "created_at_shanghai": "2026-12-26 11:23:53",
+        "created_at_utc": "2026-12-26T03:23:53.000Z",
+        "id": "2136664270108795354",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2136663893972066304/img/yTf1m5aF-_7efyGj.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136663893972066304/vid/avc1/3840x2160/xw7k0iw2dzfJ0GNT.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2136663893972066304/pl/aUBc3H7dUubpAH6-.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136663893972066304/img/yTf1m5aF-_7efyGj.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 32.44
+          }
+        ],
+        "name": "Zack",
+        "text": "FSD v15.2 tap to park at a supercharger! You can now pick exactly which spot you want to park in",
+        "url": "https://x.com/BLKMDL3/status/2136664270108795354",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 328,
+        "retweets": 33,
+        "replies": 24,
+        "bookmarks": 8,
+        "quotes": 8,
+        "views": 26757
+      },
+      "url": "https://x.com/elonmusk/status/2136671501071864005",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136663893972066304/img/yTf1m5aF-_7efyGj.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136663893972066304/vid/avc1/3840x2160/xw7k0iw2dzfJ0GNT.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2136663893972066304/pl/aUBc3H7dUubpAH6-.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136663893972066304/img/yTf1m5aF-_7efyGj.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 32.44
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2136666298096767311",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3506,33 +3576,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136259733174759473",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T00:36:24.000Z",
-      "created_at_shanghai": "2026-12-25 08:36:24",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@shawnwows ❤️",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136259733174759473",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4610,
+  "total": 4611,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-26 11:32:22",
+  "updated_at_shanghai": "2026-12-26 11:58:07",
   "account": "elonmusk"
 }
