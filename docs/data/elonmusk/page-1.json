@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2136899214068043887",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T18:57:28.000Z",
+      "created_at_shanghai": "2026-12-27 02:57:28",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @SawyerMerritt",
+      "quote": {
+        "author": "SawyerMerritt",
+        "name": "Sawyer Merritt",
+        "text": "Tesla FSD V15.2 eliminates many of the few remaining reasons people would disengage FSD, including choosing a specific parking spot, whether to back in or pull in forward, where and how to park in their garage, etc.\n\nAlso, look how quickly the car reacts to my input when flipping the parking orientation below.\n\nThis release is going to be a game changer for a lot of people. The driving overall on V15.2 has also been very smooth. No complaints so far.",
+        "url": "https://x.com/SawyerMerritt/status/2136888371507306681"
+      },
+      "retweet": {
+        "author": "SawyerMerritt",
+        "avatar": "https://pbs.twimg.com/profile_images/1837744842715082752/xH9vYixL_200x200.jpg",
+        "created_at_shanghai": "2026-12-27 02:14:23",
+        "created_at_utc": "2026-12-26T18:14:23.000Z",
+        "id": "2136888371507306681",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2136887482448752640/img/p8qIgKkuQAzaVs07.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136887482448752640/vid/avc1/3840x2160/ZUn9jerF-BKkjcDV.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2136887482448752640/pl/Zp5wrQFAPkOAkMcE.m3u8?tag=29&v=cfc&tp=1",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136887482448752640/img/p8qIgKkuQAzaVs07.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 20.688
+          }
+        ],
+        "name": "Sawyer Merritt",
+        "text": "Tesla FSD V15.2 eliminates many of the few remaining reasons people would disengage FSD, including choosing a specific parking spot, whether to back in or pull in forward, where and how to park in their garage, etc.\n\nAlso, look how quickly the car reacts to my input when flipping the parking orientation below.\n\nThis release is going to be a game changer for a lot of people. The driving overall on V15.2 has also been very smooth. No complaints so far.",
+        "url": "https://x.com/SawyerMerritt/status/2136888371507306681",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 680,
+        "retweets": 71,
+        "replies": 52,
+        "bookmarks": 32,
+        "quotes": 7,
+        "views": 42322
+      },
+      "url": "https://x.com/elonmusk/status/2136899214068043887",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136887482448752640/img/p8qIgKkuQAzaVs07.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136887482448752640/vid/avc1/3840x2160/ZUn9jerF-BKkjcDV.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2136887482448752640/pl/Zp5wrQFAPkOAkMcE.m3u8?tag=29&v=cfc&tp=1",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136887482448752640/img/p8qIgKkuQAzaVs07.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 20.688
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2136884042238775442",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3565,40 +3635,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136513023691079697",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T17:22:53.000Z",
-      "created_at_shanghai": "2026-12-26 01:22:53",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@WildVariable01 Fake",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 321,
-        "retweets": 20,
-        "replies": 62,
-        "bookmarks": 6,
-        "quotes": 4,
-        "views": 20384
-      },
-      "url": "https://x.com/elonmusk/status/2136513023691079697",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4640,
+  "total": 4641,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-27 02:05:41",
+  "updated_at_shanghai": "2026-12-27 03:02:06",
   "account": "elonmusk"
 }
