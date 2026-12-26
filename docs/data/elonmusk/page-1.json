@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2136872354425024760",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T17:10:45.000Z",
+      "created_at_shanghai": "2026-12-27 01:10:45",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Try the latest Tesla self-driving software!",
+      "quote": {
+        "author": "niccruzpatane",
+        "name": "Nic Cruz Patane",
+        "text": "Tesla FSD V15.2 is an absolute game changer. \n\nYou can now control Self-Driving with just your voice through Grok. You can tell it to speed up, slow down, take a turn, adjust your destination settings, and more. \n\nThis is the start of something magical.",
+        "url": "https://x.com/niccruzpatane/status/2136850748701065526"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 278,
+        "retweets": 47,
+        "replies": 80,
+        "bookmarks": 6,
+        "quotes": 5,
+        "views": 278237
+      },
+      "url": "https://x.com/elonmusk/status/2136872354425024760",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136871325927125203",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3529,45 +3562,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136508298677612651",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T17:04:07.000Z",
-      "created_at_shanghai": "2026-12-26 01:04:07",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
-      "quote": {
-        "author": "elonmusk",
-        "name": "Elon Musk",
-        "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
-        "url": "https://x.com/elonmusk/status/2136508265571721228"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 34,
-        "likes": 583,
-        "quotes": 15,
-        "replies": 100,
-        "retweets": 53,
-        "views": 32358
-      },
-      "url": "https://x.com/elonmusk/status/2136508298677612651",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4637,
+  "total": 4638,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-27 01:07:15",
+  "updated_at_shanghai": "2026-12-27 01:12:28",
   "account": "elonmusk"
 }

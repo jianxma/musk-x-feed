@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2136508298677612651",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T17:04:07.000Z",
+      "created_at_shanghai": "2026-12-26 01:04:07",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+      "quote": {
+        "author": "elonmusk",
+        "name": "Elon Musk",
+        "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+        "url": "https://x.com/elonmusk/status/2136508265571721228"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 34,
+        "likes": 583,
+        "quotes": 15,
+        "replies": 100,
+        "retweets": 53,
+        "views": 32358
+      },
+      "url": "https://x.com/elonmusk/status/2136508298677612651",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136508265571721228",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3439,82 +3472,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2135998635934666870",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T07:18:54.000Z",
-      "created_at_shanghai": "2026-12-24 15:18:54",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "🚀 冷知识！SpaceX的4号工程师是个德国人，他说自己的口音反而让大家更信他！\n\nHans Koenigsmann，2002年加入SpaceX，管过电子、软件、控制系统，最后管飞行可靠性——发射前说“能不能飞”的人。\n\n他说自己的德国口音反而是优势：当他说“This will work”，大家莫名就更信了。\n\n但他的工作一点不轻松。猎鹰9号回收、载人龙飞船送宇航员上天，每一次发射前最后点头的人里都有他。\n\n马斯克可以疯狂，Koenigsmann负责让疯狂不爆炸。SpaceX的狠人文化不是只有冲，还有一帮人在后面兜底。\n\n没有兜底的人，星舰炸一次就结束了。\n\n#SpaceX #马斯克 #ElonMusk",
-      "quote": {
-        "author": "JoeyStocks",
-        "name": "美股浪人",
-        "text": "🚀 冷知识！SpaceX的4号工程师是个德国人，他说自己的口音反而让大家更信他！\n\nHans Koenigsmann，2002年加入SpaceX，管过电子、软件、控制系统，最后管飞行可靠性——发射前说“能不能飞”的人。\n\n他说自己的德国口音反而是优势：当他说“This will work”，大家莫名就更信了。\n\n但他的工作一点不轻松。猎鹰9号回收、载人龙飞船送宇航员上天，每一次发射前最后点头的人里都有他。\n\n马斯克可以疯狂，Koenigsmann负责让疯狂不爆炸。SpaceX的狠人文化不是只有冲，还有一帮人在后面兜底。\n\n没有兜底的人，星舰炸一次就结束了。\n\n#SpaceX #马斯克 #ElonMusk",
-        "url": "https://x.com/JoeyStocks/status/2135791294404264163"
-      },
-      "retweet": {
-        "author": "JoeyStocks",
-        "avatar": "https://pbs.twimg.com/profile_images/2133204608294260737/2SH_V6CV_200x200.png",
-        "created_at_shanghai": "2026-12-24 01:35:00",
-        "created_at_utc": "2026-12-23T17:35:00.000Z",
-        "id": "2135791294404264163",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2135550418294083584/img/9w5Q9zpxGyu8PLWC.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2135550418294083584/vid/avc1/1280x720/SjxjWX4m14enAax2.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2135550418294083584/pl/I17sYH6N1emZiLCN.m3u8?tag=29&v=21f",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135550418294083584/img/9w5Q9zpxGyu8PLWC.jpg",
-            "width": 1280,
-            "height": 720,
-            "duration": 210.005
-          }
-        ],
-        "name": "美股浪人",
-        "text": "🚀 冷知识！SpaceX的4号工程师是个德国人，他说自己的口音反而让大家更信他！\n\nHans Koenigsmann，2002年加入SpaceX，管过电子、软件、控制系统，最后管飞行可靠性——发射前说“能不能飞”的人。\n\n他说自己的德国口音反而是优势：当他说“This will work”，大家莫名就更信了。\n\n但他的工作一点不轻松。猎鹰9号回收、载人龙飞船送宇航员上天，每一次发射前最后点头的人里都有他。\n\n马斯克可以疯狂，Koenigsmann负责让疯狂不爆炸。SpaceX的狠人文化不是只有冲，还有一帮人在后面兜底。\n\n没有兜底的人，星舰炸一次就结束了。\n\n#SpaceX #马斯克 #ElonMusk",
-        "url": "https://x.com/JoeyStocks/status/2135791294404264163",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 30,
-        "likes": 184,
-        "quotes": 0,
-        "replies": 17,
-        "retweets": 30,
-        "views": 18437
-      },
-      "url": "https://x.com/elonmusk/status/2135998635934666870",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2135550418294083584/img/9w5Q9zpxGyu8PLWC.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2135550418294083584/vid/avc1/1280x720/SjxjWX4m14enAax2.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2135550418294083584/pl/I17sYH6N1emZiLCN.m3u8?tag=29&v=21f",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135550418294083584/img/9w5Q9zpxGyu8PLWC.jpg",
-          "width": 1280,
-          "height": 720,
-          "duration": 210.005
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4637,
+  "total": 4638,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-27 01:07:15",
+  "updated_at_shanghai": "2026-12-27 01:12:28",
   "account": "elonmusk"
 }
