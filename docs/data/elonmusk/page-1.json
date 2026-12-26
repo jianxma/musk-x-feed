@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2136768397257978193",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T10:17:39.000Z",
+      "created_at_shanghai": "2026-12-26 18:17:39",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @SawyerMerritt",
+      "quote": {
+        "author": "SawyerMerritt",
+        "name": "Sawyer Merritt",
+        "text": "Here's my first 18-minute drive on @Tesla FSD V15.2 tonight. I go over some new features, including parking spot selection, new Grok FSD navigation control, and more.\n\nV15.2 is a big upgrade. For the first time ever, your Tesla can now self-drive and navigate through voice only. You don't have to touch anything.",
+        "url": "https://x.com/SawyerMerritt/status/2136759466611589575"
+      },
+      "retweet": {
+        "author": "SawyerMerritt",
+        "avatar": "https://pbs.twimg.com/profile_images/1837744842715082752/xH9vYixL_200x200.jpg",
+        "created_at_shanghai": "2026-12-26 17:42:10",
+        "created_at_utc": "2026-12-26T09:42:10.000Z",
+        "id": "2136759466611589575",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2136757323402022912/img/kbaH-Ea3dE3ZFgp0.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136757323402022912/vid/avc1/3840x2160/S1-hTj5UuqlUPUBy.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2136757323402022912/pl/EcGXLaVfohpd4ET5.m3u8?tag=29&v=5b6",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136757323402022912/img/kbaH-Ea3dE3ZFgp0.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 1086.016
+          }
+        ],
+        "name": "Sawyer Merritt",
+        "text": "Here's my first 18-minute drive on @Tesla FSD V15.2 tonight. I go over some new features, including parking spot selection, new Grok FSD navigation control, and more.\n\nV15.2 is a big upgrade. For the first time ever, your Tesla can now self-drive and navigate through voice only. You don't have to touch anything.",
+        "url": "https://x.com/SawyerMerritt/status/2136759466611589575",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 403,
+        "retweets": 48,
+        "replies": 34,
+        "bookmarks": 30,
+        "quotes": 5,
+        "views": 34180
+      },
+      "url": "https://x.com/elonmusk/status/2136768397257978193",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136757323402022912/img/kbaH-Ea3dE3ZFgp0.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136757323402022912/vid/avc1/3840x2160/S1-hTj5UuqlUPUBy.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2136757323402022912/pl/EcGXLaVfohpd4ET5.m3u8?tag=29&v=5b6",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136757323402022912/img/kbaH-Ea3dE3ZFgp0.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 1086.016
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2136757403014049814",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3481,40 +3551,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2136480770621358562",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T15:14:44.000Z",
-      "created_at_shanghai": "2026-12-25 23:14:44",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "⛄️🎁 🎄Merry Christmas!!! 🎄🎁⛄️",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 6637,
-        "retweets": 717,
-        "replies": 1711,
-        "bookmarks": 94,
-        "quotes": 70,
-        "views": 347709
-      },
-      "url": "https://x.com/elonmusk/status/2136480770621358562",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4630,
+  "total": 4631,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-26 17:37:34",
+  "updated_at_shanghai": "2026-12-26 18:23:35",
   "account": "elonmusk"
 }

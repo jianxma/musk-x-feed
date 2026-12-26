@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2134516665199002090",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-20T05:10:05.000Z",
+      "created_at_shanghai": "2026-12-20 13:10:05",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok Bot phone calls has changed my life",
+      "quote": {
+        "author": "dinkin_flickaa",
+        "name": "Jonah Katz",
+        "text": "Grok Bot phone calls has changed my life",
+        "url": "https://x.com/dinkin_flickaa/status/2134449071297347626"
+      },
+      "retweet": {
+        "author": "dinkin_flickaa",
+        "avatar": "https://pbs.twimg.com/profile_images/1679872386634481671/CTmTaIi5_200x200.jpg",
+        "created_at_shanghai": "2026-12-20 08:41:29",
+        "created_at_utc": "2026-12-20T00:41:29.000Z",
+        "id": "2134449071297347626",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2134448978124996608/img/ZQmoz9IcWUaqVXYH.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2134448978124996608/vid/avc1/1206x2478/uEnPvC4s17BJwq9x.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2134448978124996608/pl/zO3FlBGnopCcLOqL.m3u8?tag=29&v=c9d",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134448978124996608/img/ZQmoz9IcWUaqVXYH.jpg",
+            "width": 1206,
+            "height": 2478,
+            "duration": 101.356
+          }
+        ],
+        "name": "Jonah Katz",
+        "text": "Grok Bot phone calls has changed my life",
+        "url": "https://x.com/dinkin_flickaa/status/2134449071297347626",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 152,
+        "likes": 534,
+        "quotes": 6,
+        "replies": 68,
+        "retweets": 31,
+        "views": 129074
+      },
+      "url": "https://x.com/elonmusk/status/2134516665199002090",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2134448978124996608/img/ZQmoz9IcWUaqVXYH.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2134448978124996608/vid/avc1/1206x2478/uEnPvC4s17BJwq9x.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2134448978124996608/pl/zO3FlBGnopCcLOqL.m3u8?tag=29&v=c9d",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2134448978124996608/img/ZQmoz9IcWUaqVXYH.jpg",
+          "width": 1206,
+          "height": 2478,
+          "duration": 101.356
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2134491374867337245",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3122,7 +3192,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133594796811845632/vid/avc1/1920x1080/JrR3n64JWrNu19Z6.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133594796811845632/pl/Q8X712a2BUfPJEbE.m3u8?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2133594796811845632/pl/Q8X712a2BUfPJEbE.m3u8?tag=29&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133594796811845632/img/MHggXaWDXBBrP0b7.jpg",
             "width": 1920,
             "height": 1080,
@@ -4215,40 +4285,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2134021929879413054",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T20:24:10.000Z",
-      "created_at_shanghai": "2026-12-19 04:24:10",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@JessePeltan Yes",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 282,
-        "retweets": 23,
-        "replies": 47,
-        "views": 18386,
-        "bookmarks": 5,
-        "quotes": 1
-      },
-      "url": "https://x.com/elonmusk/status/2134021929879413054",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 6,
   "page_size": 100,
-  "total": 4630,
+  "total": 4631,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-26 17:37:34",
+  "updated_at_shanghai": "2026-12-26 18:23:35",
   "account": "elonmusk"
 }
