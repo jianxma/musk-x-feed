@@ -1,6 +1,74 @@
 {
   "posts": [
     {
+      "id": "2136661244069486822",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T03:11:52.000Z",
+      "created_at_shanghai": "2026-12-26 11:11:52",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @XFreeze",
+      "quote": {
+        "author": "XFreeze",
+        "name": "X Freeze",
+        "text": "Today Elon Musk revealed a ton of details about how SpaceX trains Grok, from the 220,000-GPU cluster to the Starlink software keeping it running\n\nHere's a clear breakdown of what Elon shared earlier today that anyone can understand:\n\nElon Musk explained that SpaceX is training a 3.6 trillion-parameter Grok model on 220,000 GPUs in ~20 days, and the real limit isn't computing power. It's the network between the chips\n\n1. What started this\n\nOn Dec 25, Elon shared that the 3.6T \"looped\" model had started training, with ~20 days to completion\n\nHe followed up with the specs: a ~130 trillion token training plan, 220,000 NVIDIA GB300 GPUs, and a new C/C++ software stack. Tokens are the small chunks of text a model learns from. The clunky old JAX stack couldn't scale beyond ~45k GPUs, had many other issues, and would have taken over 6 months\n\n2. The \"~2.5e26\" reply\n\nA researcher estimated the run at 1 to 2 × 10²⁶ FLOPs. Elon replied: \"~2.5e26\", higher than the estimate, without explaining why\n\nA FLOP is one basic math operation (a multiply or add). 2.5e26 is 2.5 × 10²⁶, or 250 septillion operations, which is the total math behind this run\n\n3. What \"looped\" means\n\nA looped model reuses some of its layers, passing data through them more than once\n\n\"k=2\" means two passes. As Elon noted, k can be set to 1, 2 or more, letting the model use more or less \"effort\" per answer\n\nOn Dec 22, Elon pointed out that 3.6T is \"too big to serve efficiently\", but will be \"a great teacher / RL evaluator\". RL is reinforcement learning, where a model improves through feedback on its answers\n\n4. BF16 vs NVFP4: the size of the numbers\n\nThis run uses BF16 as its \"smallest unit\"\n\n• BF16 is a 16-bit number format, a common and stable choice for training.\n• NVFP4 is NVIDIA's 4-bit format, where every 16 small values share a scaling factor to keep accuracy\n\nLike a rough delivery note taking a quarter of the space of a detailed one, fewer bits mean less data to store and move. An \"optimally quantized\" run using NVFP4 where possible \"would be much faster\". That's a future upgrade, not used here\n\n5. Why the network is the bottleneck\n\n220,000 GPUs must share results at every step\n\n• NVLink is NVIDIA's ultra-fast link between GPUs inside a rack\n• Ethernet connects racks across the data center\n\nNVLink and Ethernet are \"major limiting factors\", even with \"plenty of excess compute\". It's like fast chefs waiting on slow delivery trucks\n\nInside a GB300 rack, NVIDIA quotes ~1.8 TB/s of NVLink bandwidth per GPU, versus ~800 Gb/s (0.1 TB/s) out of each GPU over the network. Traffic leaving the rack moves much more slowly. Smaller numbers mean smaller messages, which is why Elon tied NVFP4 directly to network speed\n\n6. Straggler GPUs\n\nTraining is synchronized: the cluster moves to the next step only when every GPU finishes\n\nA \"straggler\" is a slower GPU that makes everyone wait. At 220,000 GPUs, finding and fixing or removing slow ones becomes, in Elon's words, \"very hard\"\n\n7. The surprise: Starlink software\n\nElon gave \"special acknowledgement\" to the Starlink software team. Their experience moving data between satellites helped \"solve flappy links and reduce packet overhead\"\n\n• A flappy link is a connection that keeps dropping and coming back.\n• Packet overhead is the extra data spent on labels and delivery info around the payload\n\nAs Elon emphasized, the run \"would not be possible without using Starlink software for the training networking layer\"\n\n8. Why it matters\n\nThe headline is 20 days. The deeper point is where the limits are: moving data between chips, keeping every GPU healthy, and writing networking software that survives unreliable links\n\nElon summed it up himself: \"Lot of room for improvement here\"",
+        "url": "https://x.com/XFreeze/status/2136636323280847113"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 437,
+        "retweets": 78,
+        "replies": 56,
+        "bookmarks": 98,
+        "quotes": 7,
+        "views": 36865
+      },
+      "url": "https://x.com/elonmusk/status/2136661244069486822",
+      "images": [
+        "https://pbs.twimg.com/media/HabbZ_AbgAAcHYG.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2136661160862916633",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T03:11:32.000Z",
+      "created_at_shanghai": "2026-12-26 11:11:32",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @kaipatragnoni1",
+      "quote": {
+        "author": "kaipatragnoni1",
+        "name": "Kai Patragnoni",
+        "text": "I love our cpp trainer",
+        "url": "https://x.com/kaipatragnoni1/status/2136633421699104933"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 155,
+        "retweets": 32,
+        "replies": 16,
+        "bookmarks": 13,
+        "quotes": 1,
+        "views": 26531
+      },
+      "url": "https://x.com/elonmusk/status/2136661160862916633",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136657894452122062",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3555,117 +3623,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136255256904270213",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T00:18:37.000Z",
-      "created_at_shanghai": "2026-12-25 08:18:37",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Wishing you a Merry Christmas from us 🛷🎄\n\nThank you to our owners, supporters &amp; employees 💫",
-      "quote": {
-        "author": "TeslaAUNZ",
-        "name": "Tesla Australia & New Zealand",
-        "text": "Wishing you a Merry Christmas from us 🛷🎄\n\nThank you to our owners, supporters & employees 💫",
-        "url": "https://x.com/TeslaAUNZ/status/2136212824724832760"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 32,
-        "likes": 2204,
-        "quotes": 5,
-        "replies": 70,
-        "retweets": 121,
-        "views": 39620
-      },
-      "url": "https://x.com/elonmusk/status/2136255256904270213",
-      "images": [
-        "https://pbs.twimg.com/media/HaQyl10a4AACJ9z.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136255171638264135",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T00:18:17.000Z",
-      "created_at_shanghai": "2026-12-25 08:18:17",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Dear Tesla, please stop.\n\nYou are shipping holographic tap to park updates in FSD v15.2 every few days while other automakers still need a dealership visit to fix a laggy Bluetooth menu.\n\nYou are genuinely making the entire auto industry look helpless. At least pretend to slow down so they can catch their breath. https://x.com/SawyerMerritt/status/2136177400849572074/video/1",
-      "quote": {
-        "author": "TheCaptainEli",
-        "name": "Captain Eli",
-        "text": "Dear Tesla, please stop.\n\nYou are shipping holographic tap to park updates in FSD v15.2 every few days while other automakers still need a dealership visit to fix a laggy Bluetooth menu.\n\nYou are genuinely making the entire auto industry look helpless. At least pretend to slow down so they can catch their breath. https://x.com/SawyerMerritt/status/2136177400849572074/video/1",
-        "url": "https://x.com/TheCaptainEli/status/2136178340167897513"
-      },
-      "retweet": {
-        "author": "TheCaptainEli",
-        "avatar": "https://pbs.twimg.com/profile_images/1997753138426613760/EZDpm91Z_200x200.jpg",
-        "created_at_shanghai": "2026-12-25 03:12:59",
-        "created_at_utc": "2026-12-24T19:12:59.000Z",
-        "id": "2136178340167897513",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2136176987131592704/img/9sK7CGzcSvqqA2x2.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2136176987131592704/vid/avc1/3840x2160/S7rU8KINHypBqg8U.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136176987131592704/pl/8SpD-hOH051HSIE8.m3u8?tag=29&tp=1",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136176987131592704/img/9sK7CGzcSvqqA2x2.jpg",
-            "width": 3840,
-            "height": 2160,
-            "duration": 3.816
-          }
-        ],
-        "name": "Captain Eli",
-        "text": "Dear Tesla, please stop.\n\nYou are shipping holographic tap to park updates in FSD v15.2 every few days while other automakers still need a dealership visit to fix a laggy Bluetooth menu.\n\nYou are genuinely making the entire auto industry look helpless. At least pretend to slow down so they can catch their breath. https://x.com/SawyerMerritt/status/2136177400849572074/video/1",
-        "url": "https://x.com/TheCaptainEli/status/2136178340167897513",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 33,
-        "likes": 876,
-        "quotes": 8,
-        "replies": 31,
-        "retweets": 70,
-        "views": 34493
-      },
-      "url": "https://x.com/elonmusk/status/2136255171638264135",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2136176987131592704/img/9sK7CGzcSvqqA2x2.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136176987131592704/vid/avc1/3840x2160/S7rU8KINHypBqg8U.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2136176987131592704/pl/8SpD-hOH051HSIE8.m3u8?tag=29&tp=1",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136176987131592704/img/9sK7CGzcSvqqA2x2.jpg",
-          "width": 3840,
-          "height": 2160,
-          "duration": 3.816
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4602,
+  "total": 4604,
   "total_pages": 47,
-  "updated_at_shanghai": "2026-12-26 11:04:27",
+  "updated_at_shanghai": "2026-12-26 11:18:58",
   "account": "elonmusk"
 }
