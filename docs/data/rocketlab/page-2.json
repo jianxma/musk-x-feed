@@ -1,6 +1,45 @@
 {
   "posts": [
     {
+      "id": "2121488840359862297",
+      "author": "rocketlab",
+      "author_name": "Rocket Lab",
+      "author_avatar": "https://pbs.twimg.com/profile_images/1494443717452709900/Y7Lg2mm__200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "organization",
+      "created_at_utc": "2026-11-14T06:22:09.000Z",
+      "created_at_shanghai": "2026-11-14 14:22:09",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "MISSION SUCCESS. Payload deployment from the Kick Stage confirmed. Welcome back to space @QPS_Inc.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 1,
+        "likes": 48,
+        "quotes": 1,
+        "replies": 1,
+        "retweets": 7,
+        "views": 2244
+      },
+      "url": "https://x.com/rocketlab/status/2121488840359862297",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2121488683601690624/img/duI9NSSe_h09tzJM.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2121488683601690624/vid/avc1/1920x1080/aLXJwoHz-hyh_lTG.mp4?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2121488683601690624/img/duI9NSSe_h09tzJM.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 34.03
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2121482585469804565",
       "author": "rocketlab",
       "author_name": "Rocket Lab",
@@ -3799,51 +3838,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2113464250895409265",
-      "author": "rocketlab",
-      "author_name": "Rocket Lab",
-      "author_avatar": "https://pbs.twimg.com/profile_images/1494443717452709900/Y7Lg2mm__200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "organization",
-      "created_at_utc": "2026-10-23T02:55:18.000Z",
-      "created_at_shanghai": "2026-10-23 10:55:18",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "Blue skies for launch. Electron is vertical on the pad and ready for our 98th launch with a mission for @hawkeye360.\n \n'We're Not Hawking Around' launch window opens:\n🚀8:00pm NZDT\n🚀07:00 UTC\n🚀3:00 am EDT \n🚀00:00 am PDT",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 8,
-        "likes": 566,
-        "quotes": 10,
-        "replies": 25,
-        "retweets": 68,
-        "views": 21377
-      },
-      "url": "https://x.com/rocketlab/status/2113464250895409265",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2113463168416841728/img/BZAa-Len7nbKrZ0M.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2113463168416841728/vid/avc1/1080x1920/mtIWdoyRz8dvHycR.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2113463168416841728/img/BZAa-Len7nbKrZ0M.jpg",
-          "width": 1080,
-          "height": 1920,
-          "duration": 15.266
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 279,
+  "total": 280,
   "total_pages": 3,
-  "updated_at_shanghai": "2026-12-27 23:13:06",
+  "updated_at_shanghai": "2026-12-28 03:25:25",
   "account": "rocketlab"
 }
