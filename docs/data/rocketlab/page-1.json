@@ -1,6 +1,46 @@
 {
   "posts": [
     {
+      "id": "2137203489872994586",
+      "author": "rocketlab",
+      "author_name": "Rocket Lab",
+      "author_avatar": "",
+      "author_verified": false,
+      "author_verified_type": "",
+      "created_at_utc": "2026-12-27T15:06:33.000Z",
+      "created_at_shanghai": "2026-12-27 23:06:33",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "MISSION SUCCESS for Electron! 🚀\"The Fast And The Curious” mission launched at 02:56 am NZDT today with a single Earth-imaging satellite for a confidential customer.\n\n🌏 Deployed to 470km LEO.\n🚀 Electron's 26th launch of the year, a new annual launch record.\n🏆 Our 105th launch overall.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 210,
+        "retweets": 32,
+        "replies": 13,
+        "bookmarks": 1,
+        "quotes": 9,
+        "views": 5387
+      },
+      "url": "https://x.com/RocketLab/status/2137203489872994586",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2137202457315086336/img/9qNASwUd3Ed12NFY.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137202457315086336/vid/avc1/3840x2160/3VCjQbuE06nxvS9_.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2137202457315086336/pl/jTZZSpbQeFcAFzs-.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137202457315086336/img/9qNASwUd3Ed12NFY.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 14.02
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2135830768090075570",
       "author": "rocketlab",
       "author_name": "Rocket Lab",
@@ -3455,40 +3495,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2121482585469804565",
-      "author": "rocketlab",
-      "author_name": "Rocket Lab",
-      "author_avatar": "https://pbs.twimg.com/profile_images/1494443717452709900/Y7Lg2mm__200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "organization",
-      "created_at_utc": "2026-11-14T05:57:18.000Z",
-      "created_at_shanghai": "2026-11-14 13:57:18",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "We'll be back LIVE with @Peter_J_Beck following payload deployment in T-20 minutes: https://x.com/i/broadcasts/2zkVqoRYKyojyK?s=20",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "RocketLab",
-      "engagement": {
-        "bookmarks": 0,
-        "likes": 12,
-        "quotes": 0,
-        "replies": 0,
-        "retweets": 0,
-        "views": 637
-      },
-      "url": "https://x.com/rocketlab/status/2121482585469804565",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 278,
+  "total": 279,
   "total_pages": 3,
-  "updated_at_shanghai": "2026-12-24 07:17:36",
+  "updated_at_shanghai": "2026-12-27 23:13:06",
   "account": "rocketlab"
 }
