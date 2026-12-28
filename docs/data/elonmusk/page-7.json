@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2134473734736220368",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-20T02:19:29.000Z",
+      "created_at_shanghai": "2026-12-20 10:19:29",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok Bot is ridiculously useful.",
+      "quote": {
+        "author": "cb_doge",
+        "name": "DogeDesigner",
+        "text": "Grok Bot is ridiculously useful.",
+        "url": "https://x.com/cb_doge/status/2134441902363533634"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 22,
+        "likes": 832,
+        "quotes": 11,
+        "replies": 130,
+        "retweets": 84,
+        "views": 54615
+      },
+      "url": "https://x.com/elonmusk/status/2134473734736220368",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2134439192419582238",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4126,7 +4159,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133974061097046016/vid/avc1/1920x1080/zIFNFmX5k01OWAsd.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133974061097046016/pl/oi9PYDsfO3N8THq-.m3u8?tag=29&v=59a",
+            "hls_url": "https://video.twimg.com/amplify_video/2133974061097046016/pl/oi9PYDsfO3N8THq-.m3u8?tag=29&v=59a&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133974061097046016/img/KE4AjY5EMSeXNj5V.jpg",
             "width": 1920,
             "height": 1080,
@@ -4313,40 +4346,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2133975411138641929",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T17:19:20.000Z",
-      "created_at_shanghai": "2026-12-19 01:19:20",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@TRobinsonNewEra Absolutely, they are traitors",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 229,
-        "retweets": 25,
-        "replies": 31,
-        "views": 16268,
-        "bookmarks": 7,
-        "quotes": 2
-      },
-      "url": "https://x.com/elonmusk/status/2133975411138641929",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 7,
   "page_size": 100,
-  "total": 4718,
+  "total": 4719,
   "total_pages": 48,
-  "updated_at_shanghai": "2026-12-28 19:15:06",
+  "updated_at_shanghai": "2026-12-28 20:39:01",
   "account": "elonmusk"
 }
