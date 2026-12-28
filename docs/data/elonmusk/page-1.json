@@ -1,32 +1,87 @@
 {
   "posts": [
     {
+      "id": "2137357090846916942",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-28T01:16:55.000Z",
+      "created_at_shanghai": "2026-12-28 09:16:55",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@TheAliceSmith 💯\n\nBtw, she still runs NPR, National Propaganda Radio",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "TheAliceSmith",
+      "engagement": {
+        "likes": 103,
+        "retweets": 17,
+        "replies": 22,
+        "bookmarks": 1,
+        "quotes": 0,
+        "views": 12001
+      },
+      "url": "https://x.com/elonmusk/status/2137357090846916942",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2137355964189650959",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2026-12-28T01:12:26.000Z",
       "created_at_shanghai": "2026-12-28 09:12:26",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @GadSaad",
+      "text": "This imbecile is covered in my book Suicidal Empathy.",
       "quote": {
+        "author": "JDHaltigan",
+        "name": "J.D. Haltigan, PhD 🏒👨‍💻",
+        "id": "2137319979145990549",
+        "text": "Katherine Maher is the face of radical progressive neo-Freudian feminism that is the heart of the New Left Dems & that is degrading all of our institutions. They want cultural revolution due to their perceived grievance of the 'original oppression'--the first--that of the sex binary.",
+        "url": "https://x.com/JDHaltigan/status/2137319979145990549",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/1828812148086079488/img/3hgVVOGFg857hHCP.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/1828812148086079488/vid/avc1/1274x720/bIKMtEZVprw9IJDI.mp4?tag=16",
+            "hls_url": "https://video.twimg.com/amplify_video/1828812148086079488/pl/rPqkdYp7p9eh4FeY.m3u8?tag=16&v=869",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/1828812148086079488/img/3hgVVOGFg857hHCP.jpg",
+            "width": 1274,
+            "height": 720,
+            "duration": 10.447
+          }
+        ]
+      },
+      "retweet": {
         "author": "GadSaad",
         "name": "Gad Saad",
+        "avatar": "https://pbs.twimg.com/profile_images/979192426660327424/4B9g75QR_200x200.jpg",
+        "created_at_utc": "2026-12-27T23:32:28.000Z",
+        "created_at_shanghai": "2026-12-28 07:32:28",
+        "id": "2137330805773144165",
+        "images": [],
         "text": "This imbecile is covered in my book Suicidal Empathy.",
-        "url": "https://x.com/GadSaad/status/2137330805773144165"
+        "url": "https://x.com/GadSaad/status/2137330805773144165",
+        "verified": true,
+        "verified_type": "individual"
       },
-      "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 2822,
-        "retweets": 389,
-        "replies": 88,
-        "bookmarks": 110,
-        "quotes": 4,
-        "views": 65032
+        "likes": 2891,
+        "retweets": 396,
+        "replies": 95,
+        "bookmarks": 117,
+        "quotes": 5,
+        "views": 73911
       },
       "url": "https://x.com/elonmusk/status/2137355964189650959",
       "images": [],
@@ -3674,47 +3729,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136661244069486822",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-26T03:11:52.000Z",
-      "created_at_shanghai": "2026-12-26 11:11:52",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Today Elon Musk revealed a ton of details about how SpaceX trains Grok, from the 220,000-GPU cluster to the Starlink software keeping it running\n\nHere's a clear breakdown of what Elon shared earlier today that anyone can understand:\n\nElon Musk explained that SpaceX is training a 3.6 trillion-parameter Grok model on 220,000 GPUs in ~20 days, and the real limit isn't computing power. It's the network between the chips\n\n1. What started this\n\nOn Dec 25, Elon shared that the 3.6T \"looped\" model had started training, with ~20 days to completion\n\nHe followed up with the specs: a ~130 trillion token training plan, 220,000 NVIDIA GB300 GPUs, and a new C/C++ software stack. Tokens are the small chunks of text a model learns from. The clunky old JAX stack couldn't scale beyond ~45k GPUs, had many other issues, and would have taken over 6 months\n\n2. The \"~2.5e26\" reply\n\nA researcher estimated the run at 1 to 2 × 10²⁶ FLOPs. Elon replied: \"~2.5e26\", higher than the estimate, without explaining why\n\nA FLOP is one basic math operation (a multiply or add). 2.5e26 is 2.5 × 10²⁶, or 250 septillion operations, which is the total math behind this run\n\n3. What \"looped\" means\n\nA looped model reuses some of its layers, passing data through them more than once\n\n\"k=2\" means two passes. As Elon noted, k can be set to 1, 2 or more, letting the model use more or less \"effort\" per answer\n\nOn Dec 22, Elon pointed out that 3.6T is \"too big to serve efficiently\", but will be \"a great teacher / RL evaluator\". RL is reinforcement learning, where a model improves through feedback on its answers\n\n4. BF16 vs NVFP4: the size of the numbers\n\nThis run uses BF16 as its \"smallest unit\"\n\n• BF16 is a 16-bit number format, a common and stable choice for training.\n• NVFP4 is NVIDIA's 4-bit format, where every 16 small values share a scaling factor to keep accuracy\n\nLike a rough delivery note taking a quarter of the space of a detailed one, fewer bits mean less data to store and move. An \"optimally quantized\" run using NVFP4 where possible \"would be much faster\". That's a future upgrade, not used here\n\n5. Why the network is the bottleneck\n\n220,000 GPUs must share results at every step\n\n• NVLink is NVIDIA's ultra-fast link between GPUs inside a rack\n• Ethernet connects racks across the data center\n\nNVLink and Ethernet are \"major limiting factors\", even with \"plenty of excess compute\". It's like fast chefs waiting on slow delivery trucks\n\nInside a GB300 rack, NVIDIA quotes ~1.8 TB/s of NVLink bandwidth per GPU, versus ~800 Gb/s (0.1 TB/s) out of each GPU over the network. Traffic leaving the rack moves much more slowly. Smaller numbers mean smaller messages, which is why Elon tied NVFP4 directly to network speed\n\n6. Straggler GPUs\n\nTraining is synchronized: the cluster moves to the next step only when every GPU finishes\n\nA \"straggler\" is a slower GPU that makes everyone wait. At 220,000 GPUs, finding and fixing or removing slow ones becomes, in Elon's words, \"very hard\"\n\n7. The surprise: Starlink software\n\nElon gave \"special acknowledgement\" to the Starlink software team. Their experience moving data between satellites helped \"solve flappy links and reduce packet overhead\"\n\n• A flappy link is a connection that keeps dropping and coming back.\n• Packet overhead is the extra data spent on labels and delivery info around the payload\n\nAs Elon emphasized, the run \"would not be possible without using Starlink software for the training networking layer\"\n\n8. Why it matters\n\nThe headline is 20 days. The deeper point is where the limits are: moving data between chips, keeping every GPU healthy, and writing networking software that survives unreliable links\n\nElon summed it up himself: \"Lot of room for improvement here\"",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "Today Elon Musk revealed a ton of details about how SpaceX trains Grok, from the 220,000-GPU cluster to the Starlink software keeping it running\n\nHere's a clear breakdown of what Elon shared earlier today that anyone can understand:\n\nElon Musk explained that SpaceX is training a 3.6 trillion-parameter Grok model on 220,000 GPUs in ~20 days, and the real limit isn't computing power. It's the network between the chips\n\n1. What started this\n\nOn Dec 25, Elon shared that the 3.6T \"looped\" model had started training, with ~20 days to completion\n\nHe followed up with the specs: a ~130 trillion token training plan, 220,000 NVIDIA GB300 GPUs, and a new C/C++ software stack. Tokens are the small chunks of text a model learns from. The clunky old JAX stack couldn't scale beyond ~45k GPUs, had many other issues, and would have taken over 6 months\n\n2. The \"~2.5e26\" reply\n\nA researcher estimated the run at 1 to 2 × 10²⁶ FLOPs. Elon replied: \"~2.5e26\", higher than the estimate, without explaining why\n\nA FLOP is one basic math operation (a multiply or add). 2.5e26 is 2.5 × 10²⁶, or 250 septillion operations, which is the total math behind this run\n\n3. What \"looped\" means\n\nA looped model reuses some of its layers, passing data through them more than once\n\n\"k=2\" means two passes. As Elon noted, k can be set to 1, 2 or more, letting the model use more or less \"effort\" per answer\n\nOn Dec 22, Elon pointed out that 3.6T is \"too big to serve efficiently\", but will be \"a great teacher / RL evaluator\". RL is reinforcement learning, where a model improves through feedback on its answers\n\n4. BF16 vs NVFP4: the size of the numbers\n\nThis run uses BF16 as its \"smallest unit\"\n\n• BF16 is a 16-bit number format, a common and stable choice for training.\n• NVFP4 is NVIDIA's 4-bit format, where every 16 small values share a scaling factor to keep accuracy\n\nLike a rough delivery note taking a quarter of the space of a detailed one, fewer bits mean less data to store and move. An \"optimally quantized\" run using NVFP4 where possible \"would be much faster\". That's a future upgrade, not used here\n\n5. Why the network is the bottleneck\n\n220,000 GPUs must share results at every step\n\n• NVLink is NVIDIA's ultra-fast link between GPUs inside a rack\n• Ethernet connects racks across the data center\n\nNVLink and Ethernet are \"major limiting factors\", even with \"plenty of excess compute\". It's like fast chefs waiting on slow delivery trucks\n\nInside a GB300 rack, NVIDIA quotes ~1.8 TB/s of NVLink bandwidth per GPU, versus ~800 Gb/s (0.1 TB/s) out of each GPU over the network. Traffic leaving the rack moves much more slowly. Smaller numbers mean smaller messages, which is why Elon tied NVFP4 directly to network speed\n\n6. Straggler GPUs\n\nTraining is synchronized: the cluster moves to the next step only when every GPU finishes\n\nA \"straggler\" is a slower GPU that makes everyone wait. At 220,000 GPUs, finding and fixing or removing slow ones becomes, in Elon's words, \"very hard\"\n\n7. The surprise: Starlink software\n\nElon gave \"special acknowledgement\" to the Starlink software team. Their experience moving data between satellites helped \"solve flappy links and reduce packet overhead\"\n\n• A flappy link is a connection that keeps dropping and coming back.\n• Packet overhead is the extra data spent on labels and delivery info around the payload\n\nAs Elon emphasized, the run \"would not be possible without using Starlink software for the training networking layer\"\n\n8. Why it matters\n\nThe headline is 20 days. The deeper point is where the limits are: moving data between chips, keeping every GPU healthy, and writing networking software that survives unreliable links\n\nElon summed it up himself: \"Lot of room for improvement here\"",
-        "url": "https://x.com/XFreeze/status/2136636323280847113"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 98,
-        "likes": 437,
-        "quotes": 7,
-        "replies": 56,
-        "retweets": 78,
-        "views": 36865
-      },
-      "url": "https://x.com/elonmusk/status/2136661244069486822",
-      "images": [
-        "https://pbs.twimg.com/media/HabbZ_AbgAAcHYG.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4703,
+  "total": 4704,
   "total_pages": 48,
-  "updated_at_shanghai": "2026-12-28 09:17:46",
+  "updated_at_shanghai": "2026-12-28 09:19:22",
   "account": "elonmusk"
 }
