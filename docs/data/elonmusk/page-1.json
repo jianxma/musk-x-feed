@@ -1,23 +1,46 @@
 {
   "posts": [
     {
+      "id": "2137582356592820279",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-28T16:12:02.000Z",
+      "created_at_shanghai": "2026-12-29 00:12:02",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@Rothmus Wow",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "Rothmus",
+      "engagement": {
+        "likes": 432,
+        "retweets": 30,
+        "replies": 81,
+        "bookmarks": 4,
+        "quotes": 4,
+        "views": 22581
+      },
+      "url": "https://x.com/elonmusk/status/2137582356592820279",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2137582333876212023",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2026-12-28T16:11:57.000Z",
       "created_at_shanghai": "2026-12-29 00:11:57",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @Rothmus",
-      "quote": {
-        "author": "Rothmus",
-        "name": "Rothmus 🏴",
-        "text": "Minnesota's Child Care Assistance Program payments rose 65% from 2019 to $412.8M in fiscal 2026\n\nthe number of children served fell 23%\n\nNick Shirley only scratched the surface",
-        "url": "https://x.com/Rothmus/status/2137366289869873211"
-      },
+      "text": "Minnesota's Child Care Assistance Program payments rose 65% from 2019 to $412.8M in fiscal 2026\n\nthe number of children served fell 23%\n\nNick Shirley only scratched the surface",
+      "quote": null,
       "retweet": {
         "author": "Rothmus",
         "avatar": "https://pbs.twimg.com/profile_images/1427434033290661891/hLTTZ5lt_200x200.jpg",
@@ -46,12 +69,12 @@
       },
       "reply_to": "",
       "engagement": {
-        "likes": 1500,
-        "retweets": 433,
-        "replies": 54,
-        "bookmarks": 85,
-        "quotes": 30,
-        "views": 77631
+        "likes": 1560,
+        "retweets": 440,
+        "replies": 55,
+        "bookmarks": 88,
+        "quotes": 31,
+        "views": 82682
       },
       "url": "https://x.com/elonmusk/status/2137582333876212023",
       "images": [
@@ -3470,7 +3493,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136871782611030016/vid/avc1/3840x2160/scZmoO-QJ5Z6ztS0.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136871782611030016/pl/ZvpOZGbmgWsFphLK.m3u8?tag=29&v=f16&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136871782611030016/pl/ZvpOZGbmgWsFphLK.m3u8?tag=29&v=f16",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136871782611030016/img/Px5MlxFXBe-wzpY6.jpg",
             "width": 3840,
             "height": 2160,
@@ -3930,47 +3953,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2136884042238775442",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-26T17:57:11.000Z",
-      "created_at_shanghai": "2026-12-27 01:57:11",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "4 drives in with FSD v15.2: \n\nTesla cooked. With grok integration you now don’t have to touch anything, you can just say Hey Grok, start self driving” and it handles the rest totally touchless.\n\nTap to go is awesome as well for picking EXACTLY which spot you want in a lot and which way you want the car to face. \n\nBANGER",
-      "quote": {
-        "author": "BLKMDL3",
-        "name": "Zack",
-        "text": "4 drives in with FSD v15.2: \n\nTesla cooked. With grok integration you now don’t have to touch anything, you can just say Hey Grok, start self driving” and it handles the rest totally touchless.\n\nTap to go is awesome as well for picking EXACTLY which spot you want in a lot and which way you want the car to face. \n\nBANGER",
-        "url": "https://x.com/BLKMDL3/status/2136680664762393012"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 14,
-        "likes": 527,
-        "quotes": 6,
-        "replies": 35,
-        "retweets": 57,
-        "views": 39606
-      },
-      "url": "https://x.com/elonmusk/status/2136884042238775442",
-      "images": [
-        "https://pbs.twimg.com/media/HacDu9Za8AAqEki.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4739,
+  "total": 4740,
   "total_pages": 48,
-  "updated_at_shanghai": "2026-12-29 00:21:14",
+  "updated_at_shanghai": "2026-12-29 00:22:51",
   "account": "elonmusk"
 }
