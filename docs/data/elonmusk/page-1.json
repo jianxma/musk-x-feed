@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2137415658962919822",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-28T05:09:39.000Z",
+      "created_at_shanghai": "2026-12-28 13:09:39",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @elonmusk",
+      "quote": {
+        "author": "elonmusk",
+        "name": "Elon Musk",
+        "text": "@naval The speed of light guarantees a vast number of super intelligences",
+        "url": "https://x.com/elonmusk/status/2137415621617082675"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 45,
+        "retweets": 7,
+        "replies": 4,
+        "bookmarks": 0,
+        "quotes": 0,
+        "views": 10925
+      },
+      "url": "https://x.com/elonmusk/status/2137415658962919822",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2137400792306913324",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -2270,7 +2303,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136874817773355008/vid/avc1/3840x2160/_yl4N20CA0Kdr76-.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e",
+            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136874817773355008/img/v_6OhHIDxv3-PrnA.jpg",
             "width": 3840,
             "height": 2160,
@@ -3772,33 +3805,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136664870364037503",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-26T03:26:17.000Z",
-      "created_at_shanghai": "2026-12-26 11:26:17",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "🚨 Tesla Full Self-Driving v15.2 Tap to Go feature:\n\n-Use Reality View and Tap a Spot\n-Wait for Spot to be Confirmed\n-Tap Hologram to change orientation\n\nAwesome job @TeslaSI!!",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136664870364037503",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4708,
+  "total": 4709,
   "total_pages": 48,
-  "updated_at_shanghai": "2026-12-28 12:18:01",
+  "updated_at_shanghai": "2026-12-28 13:11:40",
   "account": "elonmusk"
 }
