@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "id": "2136683301104451955",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T04:39:31.000Z",
+      "created_at_shanghai": "2026-12-26 12:39:31",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@h_korzeniewski Looping performs worse at small scale (too many layers for a small model), but excellent at large scale",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2136683301104451955",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136681743839318389",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -2890,7 +2911,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a",
+            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
             "width": 1320,
             "height": 2304,
@@ -3592,45 +3613,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136260792341102917",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T00:40:37.000Z",
-      "created_at_shanghai": "2026-12-25 08:40:37",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "You can enable your Tesla to make joyous sounds &amp; greetings",
-      "quote": {
-        "author": "GuntherEagleman",
-        "name": "Gunther Eagleman™",
-        "text": "BOOM! Teslas are out here wishing people MERRY CHRISTMAS, and the folks walking by can't believe their ears!\n\nYour car talks.\n\nOne Tesla calls out \"Merry Christmas,\" and the person filming asks, \"See, does the other one do it too?\"\n\nYep. The next one answers, \"Merry Christmas and a happy new year.\"\n\nIt's Tesla's new Santa Mode, which greets people who walk up to a parked car with holiday sounds.\n\nOnly Elon would make the parking lot get into the Christmas spirit. Merry Christmas!",
-        "url": "https://x.com/GuntherEagleman/status/2136085549702156619"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 25,
-        "likes": 929,
-        "quotes": 14,
-        "replies": 210,
-        "retweets": 115,
-        "views": 295720
-      },
-      "url": "https://x.com/elonmusk/status/2136260792341102917",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4713,
+  "total": 4714,
   "total_pages": 48,
-  "updated_at_shanghai": "2026-12-28 13:17:33",
+  "updated_at_shanghai": "2026-12-28 13:23:34",
   "account": "elonmusk"
 }
