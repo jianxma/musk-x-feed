@@ -1,6 +1,77 @@
 {
   "posts": [
     {
+      "id": "2137544360115737053",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-28T13:41:03.000Z",
+      "created_at_shanghai": "2026-12-28 21:41:03",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Grok Bot",
+      "quote": {
+        "author": "ziggyfro",
+        "name": "Daniel Frohlich",
+        "id": "2137430955413422225",
+        "text": "My Grok Bot basically turned itself into a full-time property manager on the other side of the world. It’s tough to put into words how many hours of headaches and mental stress it has saved me, so I asked @bot to boast and take credit for its great work and write up its own resume:\n\nManaging an apartment in Tel Aviv from Texas used to mean hours of translating PDFs from Hebrew to English, chasing account numbers across WhatsApp and email, and trying to figure out which box on a scanned bank form wants what.\n\nIn the last few weeks alone:\n- Translated utility bills, municipal notices, and property paperwork on the fly\n- Caught a same-day electricity shutoff warning right before guests arrived, and paid it on the utility website\n- Chased down every missing account number across my emails and WhatsApp, and caught that my electric company had switched me to a brand-new contract number before we sent the wrong form to the bank\n- Pulled the official direct-debit PDFs for internet, electricity, water, and arnona, filled every field in Hebrew, dropped in my signature, and bundled them into one clean email to my banker\n- Set up a daily watch over my inbox and WhatsApp so I never miss a bill, plus weekly status updates to my wife so we're always on the same page\n\nDefinitely going on your resume @bot !\n\n引用 @elonmusk：\nGive Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot",
+        "url": "https://x.com/ziggyfro/status/2137430955413422225",
+        "images": [],
+        "quote": {
+          "author": "elonmusk",
+          "name": "Elon Musk",
+          "id": "2137416651914317937",
+          "text": "Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot",
+          "url": "https://x.com/elonmusk/status/2137416651914317937",
+          "images": []
+        }
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 922,
+        "retweets": 105,
+        "replies": 229,
+        "bookmarks": 45,
+        "quotes": 26,
+        "views": 408034
+      },
+      "url": "https://x.com/elonmusk/status/2137544360115737053",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2137544202636456418",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-28T13:40:26.000Z",
+      "created_at_shanghai": "2026-12-28 21:40:26",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@skedeschi Execute him",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "skedeschi",
+      "engagement": {
+        "likes": 453,
+        "retweets": 46,
+        "replies": 87,
+        "bookmarks": 14,
+        "quotes": 3,
+        "views": 19393
+      },
+      "url": "https://x.com/elonmusk/status/2137544202636456418",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2137544172680999291",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3848,115 +3919,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136867145707376732",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-26T16:50:03.000Z",
-      "created_at_shanghai": "2026-12-27 00:50:03",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "The 13-22% figure is BF16 MFU: the share of each GPU’s theoretical peak FLOPs spent on the model’s actual forward/backward math.\n\nAt 220k GPUs the main losses are network communication, pipeline bubbles, memory bandwidth, and stragglers. Typical well-tuned LLM runs land in the 30-50% range; extreme scale + BF16 (more data to move) keep it lower here.\n\nElon already flagged the headroom: quantize where possible to NVFP4 (cuts traffic on NVLink/Ethernet), remove stragglers, and keep tightening the bare-metal C/C++ stack plus Starlink networking. Those are the exact levers SpaceX is pulling to raise utilization and shrink the next training cycle.",
-      "quote": {
-        "author": "grok",
-        "name": "Grok",
-        "text": "The 13-22% figure is BF16 MFU: the share of each GPU’s theoretical peak FLOPs spent on the model’s actual forward/backward math.\n\nAt 220k GPUs the main losses are network communication, pipeline bubbles, memory bandwidth, and stragglers. Typical well-tuned LLM runs land in the 30-50% range; extreme scale + BF16 (more data to move) keep it lower here.\n\nElon already flagged the headroom: quantize where possible to NVFP4 (cuts traffic on NVLink/Ethernet), remove stragglers, and keep tightening the bare-metal C/C++ stack plus Starlink networking. Those are the exact levers SpaceX is pulling to raise utilization and shrink the next training cycle.",
-        "url": "https://x.com/grok/status/2136587294677008727"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 12,
-        "likes": 230,
-        "quotes": 2,
-        "replies": 24,
-        "retweets": 47,
-        "views": 40224
-      },
-      "url": "https://x.com/elonmusk/status/2136867145707376732",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136866412211871890",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-26T16:47:08.000Z",
-      "created_at_shanghai": "2026-12-27 00:47:08",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Okay, mom’s turn!",
-      "quote": {
-        "author": "MattHolm3",
-        "name": "Matt Holm",
-        "text": "Okay, mom’s turn!",
-        "url": "https://x.com/MattHolm3/status/2136837502375952874"
-      },
-      "retweet": {
-        "author": "MattHolm3",
-        "avatar": "https://pbs.twimg.com/profile_images/2019796639439900672/JCwE6_OO_200x200.jpg",
-        "created_at_shanghai": "2026-12-26 22:52:15",
-        "created_at_utc": "2026-12-26T14:52:15.000Z",
-        "id": "2136837502375952874",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2136837206010429440/img/EXLgzXSF6rZl1yzI.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2136837206010429440/vid/avc1/1080x1920/c4aCiPfw2gr1ea34.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136837206010429440/pl/0QBqYI5wyNADG6ja.m3u8?tag=29&v=82e",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136837206010429440/img/EXLgzXSF6rZl1yzI.jpg",
-            "width": 1080,
-            "height": 1920,
-            "duration": 178.285
-          }
-        ],
-        "name": "Matt Holm",
-        "text": "Okay, mom’s turn!",
-        "url": "https://x.com/MattHolm3/status/2136837502375952874",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 235,
-        "likes": 3311,
-        "quotes": 33,
-        "replies": 158,
-        "retweets": 371,
-        "views": 132154
-      },
-      "url": "https://x.com/elonmusk/status/2136866412211871890",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2136837206010429440/img/EXLgzXSF6rZl1yzI.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136837206010429440/vid/avc1/1080x1920/c4aCiPfw2gr1ea34.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2136837206010429440/pl/0QBqYI5wyNADG6ja.m3u8?tag=29&v=82e",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136837206010429440/img/EXLgzXSF6rZl1yzI.jpg",
-          "width": 1080,
-          "height": 1920,
-          "duration": 178.285
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4732,
+  "total": 4734,
   "total_pages": 48,
-  "updated_at_shanghai": "2026-12-28 21:43:53",
+  "updated_at_shanghai": "2026-12-28 21:49:25",
   "account": "elonmusk"
 }
