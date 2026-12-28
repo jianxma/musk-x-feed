@@ -1,6 +1,71 @@
 {
   "posts": [
     {
+      "id": "2136746059128766540",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T08:48:53.000Z",
+      "created_at_shanghai": "2026-12-26 16:48:53",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "With FSD v15.2 you can now say, “Hey Grok, turn right at the next light/exit” and it will change the navigation to do so.",
+      "quote": null,
+      "retweet": {
+        "author": "BLKMDL3",
+        "avatar": "https://pbs.twimg.com/profile_images/1840505155483295744/mIaga0o3_200x200.jpg",
+        "created_at_shanghai": "2026-12-26 11:53:16",
+        "created_at_utc": "2026-12-26T03:53:16.000Z",
+        "id": "2136671663030943865",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2136671535759085568/img/WJSqPeo1JAAgU0RI.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136671535759085568/vid/avc1/3840x2160/pnFhbQipP4WDz6cS.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2136671535759085568/pl/4G1WcLqK74vfw1tp.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136671535759085568/img/WJSqPeo1JAAgU0RI.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 8.768
+          }
+        ],
+        "name": "Zack",
+        "text": "With FSD v15.2 you can now say, “Hey Grok, turn right at the next light/exit” and it will change the navigation to do so.",
+        "url": "https://x.com/BLKMDL3/status/2136671663030943865",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 50,
+        "likes": 927,
+        "quotes": 19,
+        "replies": 36,
+        "retweets": 82,
+        "views": 48347
+      },
+      "url": "https://x.com/elonmusk/status/2136746059128766540",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136671535759085568/img/WJSqPeo1JAAgU0RI.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136671535759085568/vid/avc1/3840x2160/pnFhbQipP4WDz6cS.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2136671535759085568/pl/4G1WcLqK74vfw1tp.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136671535759085568/img/WJSqPeo1JAAgU0RI.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 8.768
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2136743953839849542",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3028,7 +3093,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
             "width": 1320,
             "height": 2304,
@@ -3433,33 +3498,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2136309555680469361",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T03:54:23.000Z",
-      "created_at_shanghai": "2026-12-25 11:54:23",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@JoeyStocks True",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136309555680469361",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4719,
+  "total": 4720,
   "total_pages": 48,
-  "updated_at_shanghai": "2026-12-28 20:39:01",
+  "updated_at_shanghai": "2026-12-28 20:40:13",
   "account": "elonmusk"
 }
