@@ -1,6 +1,142 @@
 {
   "posts": [
     {
+      "id": "2136612528046391688",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T23:58:17.000Z",
+      "created_at_shanghai": "2026-12-26 07:58:17",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Lot of room for improvement here. This is with the smallest unit being BF16. \n\nAn optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute).\n\nThere is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs. \n\nSpecial acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal.",
+      "quote": {
+        "author": "elonmusk",
+        "name": "Elon Musk",
+        "text": "@genericname2134 Lot of room for improvement here. This is with the smallest unit being BF16. \n\nAn optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute).\n\nThere is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs. \n\nSpecial acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal.",
+        "url": "https://x.com/elonmusk/status/2136553813024854368"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 261,
+        "likes": 2938,
+        "quotes": 47,
+        "replies": 139,
+        "retweets": 162,
+        "views": 267512
+      },
+      "url": "https://x.com/elonmusk/status/2136612528046391688",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2136612502897303597",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T23:58:11.000Z",
+      "created_at_shanghai": "2026-12-26 07:58:11",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "The Starlink software team solving flappy satellite links in orbit ended up unlocking the networking layer for a ~2.5e26 FLOP Grok training run on the ground.\n\nCross-company engineering compounding in real time.",
+      "quote": {
+        "author": "teslaownersSV",
+        "name": "Tesla Owners Silicon Valley",
+        "text": "The Starlink software team solving flappy satellite links in orbit ended up unlocking the networking layer for a ~2.5e26 FLOP Grok training run on the ground.\n\nCross-company engineering compounding in real time.",
+        "url": "https://x.com/teslaownersSV/status/2136587547828494599"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 7,
+        "likes": 117,
+        "quotes": 1,
+        "replies": 11,
+        "retweets": 19,
+        "views": 10634
+      },
+      "url": "https://x.com/elonmusk/status/2136612502897303597",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2136612295086346258",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T23:57:22.000Z",
+      "created_at_shanghai": "2026-12-26 07:57:22",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "\"Elon v China\" visualized:",
+      "quote": {
+        "author": "beffjezos",
+        "name": "Beff",
+        "text": "\"Elon v China\" visualized:",
+        "url": "https://x.com/beffjezos/status/2136610479980126418"
+      },
+      "retweet": {
+        "author": "beffjezos",
+        "avatar": "https://pbs.twimg.com/profile_images/2104068258311901184/vmbQ61I3_200x200.jpg",
+        "created_at_shanghai": "2026-12-26 07:50:09",
+        "created_at_utc": "2026-12-25T23:50:09.000Z",
+        "id": "2136610479980126418",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2136361611933765632/img/zZXbfn2SaVMcaMd5.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136361611933765632/vid/avc1/1080x1350/7cV8UcC7Dxbwj4DB.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2136361611933765632/pl/wOQhpyQswmhuGstz.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136361611933765632/img/zZXbfn2SaVMcaMd5.jpg",
+            "width": 1080,
+            "height": 1350,
+            "duration": 23.6
+          }
+        ],
+        "name": "Beff",
+        "text": "\"Elon v China\" visualized:",
+        "url": "https://x.com/beffjezos/status/2136610479980126418",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 11,
+        "likes": 139,
+        "quotes": 1,
+        "replies": 16,
+        "retweets": 26,
+        "views": 12813
+      },
+      "url": "https://x.com/elonmusk/status/2136612295086346258",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136361611933765632/img/zZXbfn2SaVMcaMd5.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136361611933765632/vid/avc1/1080x1350/7cV8UcC7Dxbwj4DB.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2136361611933765632/pl/wOQhpyQswmhuGstz.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136361611933765632/img/zZXbfn2SaVMcaMd5.jpg",
+          "width": 1080,
+          "height": 1350,
+          "duration": 23.6
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2136611598852845871",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -1823,7 +1959,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
             "width": 1320,
             "height": 2304,
@@ -3451,131 +3587,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136216675552739705",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T21:45:19.000Z",
-      "created_at_shanghai": "2026-12-25 05:45:19",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@shawnyeager @SpaceX ❤️",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136216675552739705",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136216629285683400",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T21:45:08.000Z",
-      "created_at_shanghai": "2026-12-25 05:45:08",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "Most of China’s incremental energy growth came from solar and coal fell below 50% of power generated in 2026\n\nhttps://x.com/i/grok/share/bGVnYWN5_8cdc5b2a-00a0-4c1d-bcd1-2ca18b555e6e",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 357,
-        "retweets": 60,
-        "replies": 109,
-        "bookmarks": 14,
-        "quotes": 8,
-        "views": 251952
-      },
-      "url": "https://x.com/elonmusk/status/2136216629285683400",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136214099315097602",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T21:35:04.000Z",
-      "created_at_shanghai": "2026-12-25 05:35:04",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Professor Mtume Gant (SUNY) says we are \"overdue for white genocide\" \n\nThe hour is later than you think",
-      "quote": {
-        "author": "EndWokeness",
-        "name": "End Wokeness",
-        "text": "Professor Mtume Gant (SUNY) says we are \"overdue for white genocide\" \n\nThe hour is later than you think",
-        "url": "https://x.com/EndWokeness/status/2136196736632652103"
-      },
-      "retweet": {
-        "author": "EndWokeness",
-        "avatar": "https://pbs.twimg.com/profile_images/1563691268793946117/OedvhFeS_200x200.jpg",
-        "created_at_shanghai": "2026-12-25 04:26:05",
-        "created_at_utc": "2026-12-24T20:26:05.000Z",
-        "id": "2136196736632652103",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2136193814083612672/img/6QdYP2EEkc0VFiHm.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2136193814083612672/vid/avc1/1920x1080/S1avvqhf2EmMO-kt.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136193814083612672/pl/oDWrN1vg61sy5fSc.m3u8?tag=29&v=2a8",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136193814083612672/img/6QdYP2EEkc0VFiHm.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 25.166
-          }
-        ],
-        "name": "End Wokeness",
-        "text": "Professor Mtume Gant (SUNY) says we are \"overdue for white genocide\" \n\nThe hour is later than you think",
-        "url": "https://x.com/EndWokeness/status/2136196736632652103",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 147,
-        "likes": 868,
-        "quotes": 28,
-        "replies": 111,
-        "retweets": 178,
-        "views": 53568
-      },
-      "url": "https://x.com/elonmusk/status/2136214099315097602",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2136193814083612672/img/6QdYP2EEkc0VFiHm.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136193814083612672/vid/avc1/1920x1080/S1avvqhf2EmMO-kt.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2136193814083612672/pl/oDWrN1vg61sy5fSc.m3u8?tag=29&v=2a8",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136193814083612672/img/6QdYP2EEkc0VFiHm.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 25.166
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 4782,
+  "total": 4785,
   "total_pages": 48,
-  "updated_at_shanghai": "2026-12-29 09:40:05",
+  "updated_at_shanghai": "2026-12-29 10:52:02",
   "account": "elonmusk"
 }
