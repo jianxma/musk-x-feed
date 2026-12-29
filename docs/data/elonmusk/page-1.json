@@ -1,6 +1,72 @@
 {
   "posts": [
     {
+      "id": "2137951458255589472",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-29T16:38:43.000Z",
+      "created_at_shanghai": "2026-12-30 00:38:43",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @GergelyOrosz",
+      "quote": {
+        "author": "GergelyOrosz",
+        "name": "Gergely Orosz",
+        "text": "“We can ship faster than we can plan”\n\nEither speed up so you still plan faster than you ship or slow down shipping\n\nShipping without planning (aka without thinking much) is how you inevitably hurt your business\n\nLots of AI-native startups will find out soon. Some already are",
+        "url": "https://x.com/GergelyOrosz/status/2137592420065759511"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1695,
+        "retweets": 133,
+        "replies": 191,
+        "bookmarks": 282,
+        "quotes": 54,
+        "views": 276922
+      },
+      "url": "https://x.com/elonmusk/status/2137951458255589472",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2137951440077549711",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-29T16:38:39.000Z",
+      "created_at_shanghai": "2026-12-30 00:38:39",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @levie",
+      "quote": {
+        "author": "levie",
+        "name": "Aaron Levie",
+        "text": "Been in software for 25 years and in less than 1 year the entire thing has flipped. \n\nThe entirety of creating software since the beginning was that you were constrained on how hard it was to write code, so shipping could never outrun the design and planning process even if you tried your hardest. The long pole was generally always the time it took to build what you were imagining.\n\nNow it’s all inverted. Writing the code is going to become the fastest part of the whole exercise, and the planning and then delivery will be trying to keep up for dear life. 2 major bottlenecks are emerging: (1) knowing the right, coherent things to build for your customers a few steps ahead of the coding, and (2) getting product to customers in a safe, secure, and reliable way. \n\nThere will be a huge premium on the companies that can build systems that support the front and back end of delivering software into market at agent speed. And inevitably this is going to fundamentally change most of the practices of a tech company.\n\nProduct management (or equivalent) has to move about 10X quicker than before, somehow staying extremely close to customer problems and coming up with coherent approaches to how it all comes together. Design systems are going to be gold because you can’t be bottlenecked on UX. \n\nYour testing, code review, and security infra have to be wildly upgraded to ensure you’re not slowed down after the coding agents are done. And even product marketing and adoption is fundamentally different because the release planning cycles of the past no longer work.\n\nTech companies are going to look entirely different in the next year, basically time to rethink everything.",
+        "url": "https://x.com/levie/status/2137792466636152922"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 2721,
+        "retweets": 279,
+        "replies": 296,
+        "bookmarks": 2379,
+        "quotes": 130,
+        "views": 261313
+      },
+      "url": "https://x.com/elonmusk/status/2137951440077549711",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2137941335806246999",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4353,87 +4419,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2137424216785928336",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-28T05:43:39.000Z",
-      "created_at_shanghai": "2026-12-28 13:43:39",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@Mihonarium 😂",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "Mihonarium",
-      "engagement": {
-        "likes": 223,
-        "retweets": 16,
-        "replies": 61,
-        "bookmarks": 8,
-        "quotes": 4,
-        "views": 18200
-      },
-      "url": "https://x.com/elonmusk/status/2137424216785928336",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2137424191162921260",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-28T05:43:33.000Z",
-      "created_at_shanghai": "2026-12-28 13:43:33",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Here are eleven: https://yann.ml",
-      "quote": {
-        "author": "ylecun",
-        "id": "2129340287189418026",
-        "images": [],
-        "name": "Yann LeCun",
-        "text": "@sidereal111 @Noahpinion Give me one example where you think I was wrong.\nI'll tell you how you totally misunderstood what I said.",
-        "url": "https://x.com/ylecun/status/2129340287189418026"
-      },
-      "retweet": {
-        "author": "Mihonarium",
-        "avatar": "https://pbs.twimg.com/profile_images/1905074539962507264/C1LtY93Z_normal.jpg",
-        "created_at_shanghai": "2026-12-27 19:37:58",
-        "created_at_utc": "2026-12-27T11:37:58.000Z",
-        "id": "2137150997378269663",
-        "images": [],
-        "name": "Mikhail Samin",
-        "text": "Here are eleven: https://yann.ml",
-        "url": "https://x.com/Mihonarium/status/2137150997378269663",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 270,
-        "likes": 1053,
-        "quotes": 12,
-        "replies": 57,
-        "retweets": 67,
-        "views": 211411
-      },
-      "url": "https://x.com/elonmusk/status/2137424191162921260",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4816,
+  "total": 4818,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-30 00:08:10",
+  "updated_at_shanghai": "2026-12-30 00:48:35",
   "account": "elonmusk"
 }
