@@ -1,6 +1,80 @@
 {
   "posts": [
     {
+      "id": "2137334943327936983",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-27T23:48:54.000Z",
+      "created_at_shanghai": "2026-12-28 07:48:54",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Pretty bad ass. Full metal!",
+      "quote": null,
+      "retweet": {
+        "author": "dhh",
+        "name": "DHH",
+        "avatar": "https://pbs.twimg.com/profile_images/2093715898204884992/goERjC9G_normal.jpg",
+        "created_at_utc": "2026-12-27T15:30:32.000Z",
+        "created_at_shanghai": "2026-12-27 23:30:32",
+        "id": "2137209523710644518",
+        "images": [
+          "https://pbs.twimg.com/media/HajkuZRbUAA71Fr.jpg",
+          "https://pbs.twimg.com/media/Hajku62bEAA4NEB.jpg"
+        ],
+        "text": "Pretty bad ass. Full metal!",
+        "url": "https://x.com/dhh/status/2137209523710644518",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 4270,
+        "retweets": 103,
+        "replies": 169,
+        "bookmarks": 233,
+        "quotes": 23,
+        "views": 276180
+      },
+      "url": "https://x.com/elonmusk/status/2137334943327936983",
+      "images": [
+        "https://pbs.twimg.com/media/HajkuZRbUAA71Fr.jpg",
+        "https://pbs.twimg.com/media/Hajku62bEAA4NEB.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2137274228583875035",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-27T19:47:39.000Z",
+      "created_at_shanghai": "2026-12-28 03:47:39",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@amuse True",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 271,
+        "retweets": 26,
+        "replies": 76,
+        "bookmarks": 8,
+        "quotes": 5,
+        "views": 17161
+      },
+      "url": "https://x.com/elonmusk/status/2137274228583875035",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2137274216571347294",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -469,7 +543,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2137199444734918656/vid/avc1/1080x1920/3rBRE8WfA86mM-Uh.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2137199444734918656/pl/luk2UigOw_296qpS.m3u8?tag=29&v=40e",
+            "hls_url": "https://video.twimg.com/amplify_video/2137199444734918656/pl/luk2UigOw_296qpS.m3u8?tag=29&v=40e&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137199444734918656/img/ALR-RQJrngPw0FAo.jpg",
             "width": 1080,
             "height": 1920,
@@ -478,7 +552,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2137199444714024961/vid/avc1/1124x1682/gTQKOU3-rkVDqjcy.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2137199444714024961/pl/gtJFrBMvF9tS2rce.m3u8?tag=29&v=cfc",
+            "hls_url": "https://video.twimg.com/amplify_video/2137199444714024961/pl/gtJFrBMvF9tS2rce.m3u8?tag=29&v=cfc&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137199444714024961/img/g1GC7wMN8BK5PfBa.jpg",
             "width": 1124,
             "height": 1682,
@@ -1537,7 +1611,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136871782611030016/vid/avc1/3840x2160/scZmoO-QJ5Z6ztS0.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136871782611030016/pl/ZvpOZGbmgWsFphLK.m3u8?tag=29&v=f16",
+            "hls_url": "https://video.twimg.com/amplify_video/2136871782611030016/pl/ZvpOZGbmgWsFphLK.m3u8?tag=29&v=f16&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136871782611030016/img/Px5MlxFXBe-wzpY6.jpg",
             "width": 3840,
             "height": 2160,
@@ -1666,7 +1740,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136874817773355008/vid/avc1/3840x2160/_yl4N20CA0Kdr76-.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e",
+            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136874817773355008/img/v_6OhHIDxv3-PrnA.jpg",
             "width": 3840,
             "height": 2160,
@@ -1800,7 +1874,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136874817773355008/vid/avc1/3840x2160/_yl4N20CA0Kdr76-.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e",
+            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136874817773355008/img/v_6OhHIDxv3-PrnA.jpg",
             "width": 3840,
             "height": 2160,
@@ -2093,7 +2167,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136849973257924608/vid/avc1/3838x2160/xaErcqaHLZGF_klp.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136849973257924608/pl/NBMCSQSVTOOpVMMp.m3u8?tag=29&v=f70",
+            "hls_url": "https://video.twimg.com/amplify_video/2136849973257924608/pl/NBMCSQSVTOOpVMMp.m3u8?tag=29&v=f70&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136849973257924608/img/4fbu1VDrbfWOEwPR.jpg",
             "width": 3838,
             "height": 2160,
@@ -3540,61 +3614,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136622744225657059",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-26T00:38:53.000Z",
-      "created_at_shanghai": "2026-12-26 08:38:53",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@junyuan_shang @EquityDad The 1.8T, currently in RL, will hopefully be around those numbers. \n\nThe 3.6T, in addition to being double size, has a significantly improved data distribution. 60+ here will be tough, but not impossible.\n\nOur focus has been on training (includes base training, supplemental training & SFT), so still much work ahead to get RL stack as good as training. \n\nWe just call the two phases training and reinforcement. It’s cleaner.",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136622744225657059",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136620424402509860",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-26T00:29:40.000Z",
-      "created_at_shanghai": "2026-12-26 08:29:40",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@junyuan_shang ❤️",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 67,
-        "retweets": 6,
-        "replies": 20,
-        "bookmarks": 1,
-        "quotes": 0,
-        "views": 10828
-      },
-      "url": "https://x.com/elonmusk/status/2136620424402509860",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4793,
+  "total": 4795,
   "total_pages": 48,
-  "updated_at_shanghai": "2026-12-29 12:52:45",
+  "updated_at_shanghai": "2026-12-29 13:38:45",
   "account": "elonmusk"
 }
