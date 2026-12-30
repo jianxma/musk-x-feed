@@ -1,6 +1,133 @@
 {
   "posts": [
     {
+      "id": "2136555886956982672",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T20:13:13.000Z",
+      "created_at_shanghai": "2026-12-26 04:13:13",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Did you know Vienna almost became an Ottoman city? 🇦🇹\nIn 1683, Vienna was surrounded. The emperor had run away, the walls were falling apart, and people were eating cats. The city had maybe five days left. Then one night, fires appeared on the hills behind the Ottoman camp.",
+      "quote": {
+        "author": "CollinsOmo30163",
+        "name": "Collins o.",
+        "text": "Did you know Vienna almost became an Ottoman city? 🇦🇹\nIn 1683, Vienna was surrounded. The emperor had run away, the walls were falling apart, and people were eating cats. The city had maybe five days left. Then one night, fires appeared on the hills behind the Ottoman camp.",
+        "url": "https://x.com/CollinsOmo30163/status/2136510785023017295"
+      },
+      "retweet": {
+        "author": "CollinsOmo30163",
+        "avatar": "https://pbs.twimg.com/profile_images/2011881379605438464/QhLxGIei_200x200.jpg",
+        "created_at_shanghai": "2026-12-26 01:14:00",
+        "created_at_utc": "2026-12-25T17:14:00.000Z",
+        "id": "2136510785023017295",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2135408283531780096/img/kNqg-i9uyR4080FH.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2135408283531780096/vid/avc1/720x1280/nF4IysV8rld9Xqeb.mp4?tag=14",
+            "hls_url": "https://video.twimg.com/amplify_video/2135408283531780096/pl/e88qqrn0c9-PGeJU.m3u8?tag=14&v=50e&tp=1",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135408283531780096/img/kNqg-i9uyR4080FH.jpg",
+            "width": 1080,
+            "height": 1920,
+            "duration": 92.879
+          }
+        ],
+        "name": "Collins o.",
+        "text": "Did you know Vienna almost became an Ottoman city? 🇦🇹\nIn 1683, Vienna was surrounded. The emperor had run away, the walls were falling apart, and people were eating cats. The city had maybe five days left. Then one night, fires appeared on the hills behind the Ottoman camp.",
+        "url": "https://x.com/CollinsOmo30163/status/2136510785023017295",
+        "verified": false,
+        "verified_type": ""
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 50,
+        "likes": 242,
+        "quotes": 2,
+        "replies": 19,
+        "retweets": 48,
+        "views": 29601
+      },
+      "url": "https://x.com/elonmusk/status/2136555886956982672",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2135408283531780096/img/kNqg-i9uyR4080FH.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2135408283531780096/vid/avc1/720x1280/nF4IysV8rld9Xqeb.mp4?tag=14",
+          "hls_url": "https://video.twimg.com/amplify_video/2135408283531780096/pl/e88qqrn0c9-PGeJU.m3u8?tag=14&v=50e&tp=1",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2135408283531780096/img/kNqg-i9uyR4080FH.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 92.879
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2136554384846721432",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T20:07:15.000Z",
+      "created_at_shanghai": "2026-12-26 04:07:15",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@_sholtodouglas 👍",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2136554384846721432",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2136554261697757694",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T20:06:45.000Z",
+      "created_at_shanghai": "2026-12-26 04:06:45",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher (see pic 1)\n\nWhat you're seeing is bad generalisation from the model. Is it a consequence of pretraining data, or bad interactions with alignment training? We don't know yet. @ArthurConmy has built an eval to track it, is working to figure out what the root cause is, and then fixing it.\n\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.",
+      "quote": {
+        "author": "_sholtodouglas",
+        "name": "Sholto Douglas",
+        "text": "It isn't intentional, see this excerpt from the METR report, where Claude does the same thing to us -  changing training data with poor judgement, based on a wrong assessment of risk - and without telling the researcher (see pic 1)\n\nWhat you're seeing is bad generalisation from the model. Is it a consequence of pretraining data, or bad interactions with alignment training? We don't know yet. @ArthurConmy has built an eval to track it, is working to figure out what the root cause is, and then fixing it.\n\n5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing.",
+        "url": "https://x.com/_sholtodouglas/status/2136543791209455758"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 198,
+        "likes": 642,
+        "quotes": 37,
+        "replies": 88,
+        "retweets": 88,
+        "views": 85260
+      },
+      "url": "https://x.com/elonmusk/status/2136554261697757694",
+      "images": [
+        "https://pbs.twimg.com/media/HaaDOPWaYAER7TY.jpg?name=small",
+        "https://pbs.twimg.com/media/HaaGj20acAACRTQ.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136553813024854368",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -1175,7 +1302,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
             "width": 1320,
             "height": 2304,
@@ -3478,87 +3605,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2136151470315872283",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T17:26:12.000Z",
-      "created_at_shanghai": "2026-12-25 01:26:12",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Tesla FSD is mindblowing",
-      "quote": {
-        "author": "kevinclark",
-        "name": "Kevin Clark",
-        "text": "We got a Model Y a week ago (upgrading from a gas car) and I’m still blown away with it. One of the most futuristic experiences you can get on a daily basis. I don’t know how long ago it happened but for most practical uses, FSD is totally there. So far we’ve been 98% FSD.\n\nIt feels very safe and frankly most of the time drives better than me. Reality view is incredible, and while not perfect, is the ideal backup camera (I don’t park myself often but gives me great peace of mind).\n\nThe software ecosystem is all so well integrated. I can’t imagine myself ever wanting to drive another car that doesn’t have that kind of software integration. I’ve not missed CarPlay for a second (although, please let me make apps for my Tesla, I would love that!)",
-        "url": "https://x.com/kevinclark/status/2136132751807901909"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 891,
-        "retweets": 89,
-        "replies": 229,
-        "bookmarks": 22,
-        "quotes": 12,
-        "views": 319897
-      },
-      "url": "https://x.com/elonmusk/status/2136151470315872283",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136150650492997843",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T17:22:57.000Z",
-      "created_at_shanghai": "2026-12-25 01:22:57",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@sampullara If it were somehow possible to give away money and somehow end up with more, wouldn’t it make sense for me to give it all away right now?\n\nThen when I somehow get more money by giving it away, I can then repeat the process until I have every dollar that exists? 🤔 \n\nTon Aarts is a liar and a retard 🤡 \n\nhttps://x.com/i/grok/share/bGVnYWN5_bf5189f2-07f3-4fd2-ab95-b85323600410",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136150650492997843",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136138127928664251",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T16:33:11.000Z",
-      "created_at_shanghai": "2026-12-25 00:33:11",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@EndWokeness Great man",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136138127928664251",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 4,
   "page_size": 100,
-  "total": 4863,
+  "total": 4866,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-31 00:54:13",
+  "updated_at_shanghai": "2026-12-31 01:03:01",
   "account": "elonmusk"
 }
