@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "id": "2136553813024854368",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T20:04:58.000Z",
+      "created_at_shanghai": "2026-12-26 04:04:58",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@genericname2134 Lot of room for improvement here. This is with the smallest unit being BF16. \n\nAn optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute).\n\nThere is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs. \n\nSpecial acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2136553813024854368",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136549641315594365",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -1154,7 +1175,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a",
+            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
             "width": 1320,
             "height": 2304,
@@ -3532,33 +3553,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136138107795960042",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T16:33:07.000Z",
-      "created_at_shanghai": "2026-12-25 00:33:07",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Clint Eastwood was one of the last ones in Hollywood willing to reject wokeness and denounced the PC culture for 50 years\n\nRIP to an American legend",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136138107795960042",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 4,
   "page_size": 100,
-  "total": 4862,
+  "total": 4863,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-31 00:52:30",
+  "updated_at_shanghai": "2026-12-31 00:54:13",
   "account": "elonmusk"
 }
