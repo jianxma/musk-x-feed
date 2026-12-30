@@ -1,6 +1,71 @@
 {
   "posts": [
     {
+      "id": "2137053194534478130",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-27T05:09:20.000Z",
+      "created_at_shanghai": "2026-12-27 13:09:20",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Yes",
+      "quote": {
+        "author": "XFreeze",
+        "name": "X Freeze",
+        "text": "Starship is humanity’s modern-day Noah’s Ark and our greatest hope for a multiplanetary future\n\nIt’s also the coolest thing ever built",
+        "url": "https://x.com/XFreeze/status/2137047211519463465"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 543,
+        "retweets": 74,
+        "replies": 131,
+        "bookmarks": 14,
+        "quotes": 3,
+        "views": 277679
+      },
+      "url": "https://x.com/elonmusk/status/2137053194534478130",
+      "images": [
+        "https://pbs.twimg.com/media/HahRG5caYAARkoQ.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2137052839180681674",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-27T05:07:56.000Z",
+      "created_at_shanghai": "2026-12-27 13:07:56",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@TimSweeneyEpic These are the last AA benchmarks, but we’ve made many improvements since then",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 144,
+        "retweets": 15,
+        "replies": 37,
+        "bookmarks": 10,
+        "quotes": 4,
+        "views": 25640
+      },
+      "url": "https://x.com/elonmusk/status/2137052839180681674",
+      "images": [
+        "https://pbs.twimg.com/media/HahWOt3WYAAZrkc.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2137049498333384847",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -590,7 +655,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136871782611030016/vid/avc1/3840x2160/scZmoO-QJ5Z6ztS0.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136871782611030016/pl/ZvpOZGbmgWsFphLK.m3u8?tag=29&v=f16&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136871782611030016/pl/ZvpOZGbmgWsFphLK.m3u8?tag=29&v=f16",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136871782611030016/img/Px5MlxFXBe-wzpY6.jpg",
             "width": 3840,
             "height": 2160,
@@ -3571,68 +3636,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136565993875100110",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T20:53:23.000Z",
-      "created_at_shanghai": "2026-12-26 04:53:23",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@junyuan_shang Average GPU rack power utilization is well above 50% and peaks at ~90% of Nvidia’s MaxP rating. I watch the power fluctuations in real-time on my computer, along with the loss curve progress. \n\nTraining has massive power fluctuations.",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 191,
-        "retweets": 17,
-        "replies": 37,
-        "bookmarks": 9,
-        "quotes": 8,
-        "views": 38347
-      },
-      "url": "https://x.com/elonmusk/status/2136565993875100110",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136563910790533177",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T20:45:06.000Z",
-      "created_at_shanghai": "2026-12-26 04:45:06",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@junyuan_shang Looping from start",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 645,
-        "retweets": 38,
-        "replies": 91,
-        "bookmarks": 23,
-        "quotes": 9,
-        "views": 55022
-      },
-      "url": "https://x.com/elonmusk/status/2136563910790533177",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 4866,
+  "total": 4868,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-31 01:03:01",
+  "updated_at_shanghai": "2026-12-31 01:05:12",
   "account": "elonmusk"
 }
