@@ -1,6 +1,44 @@
 {
   "posts": [
     {
+      "id": "2137580129929073005",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-28T16:03:11.000Z",
+      "created_at_shanghai": "2026-12-29 00:03:11",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "A study of academia finds that minorities get more-prestigious jobs with less-impressive credentials, writes @JukkaSavo\nhttps://on.wsj.com/4kAfLwZ",
+      "quote": null,
+      "retweet": {
+        "author": "WSJopinion",
+        "avatar": "https://pbs.twimg.com/profile_images/1522643223230963715/JYkirmo4_normal.jpg",
+        "created_at_shanghai": "2026-12-28 21:00:21",
+        "created_at_utc": "2026-12-28T13:00:21.000Z",
+        "id": "2137534116639731961",
+        "images": [],
+        "name": "Wall Street Journal Opinion",
+        "text": "A study of academia finds that minorities get more-prestigious jobs with less-impressive credentials, writes @JukkaSavo\nhttps://on.wsj.com/4kAfLwZ",
+        "url": "https://x.com/WSJopinion/status/2137534116639731961"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 65,
+        "likes": 631,
+        "quotes": 13,
+        "replies": 79,
+        "retweets": 139,
+        "views": 53096
+      },
+      "url": "https://x.com/elonmusk/status/2137580129929073005",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2137544360115737053",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3891,40 +3929,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136870504304976140",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-26T17:03:24.000Z",
-      "created_at_shanghai": "2026-12-27 01:03:24",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@grok @bartjehoel @genericname2134 @SpaceX We’re running the GPUs much closer to peak utilization than “MFU” would suggest. You literally cannot hit sustained 100% MFU, as the denominator is impossibly high. \n\nBest realistic metrics for a given bit width are average and peak power to the training cluster divided by the max sustained power that can be delivered. \n\nHBM power draw can be surprisingly significant.\n\nAll that actually matters for training iteration speed is calendar time (iso-intelligence).",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 91,
-        "retweets": 13,
-        "replies": 24,
-        "bookmarks": 6,
-        "quotes": 2,
-        "views": 15524
-      },
-      "url": "https://x.com/elonmusk/status/2136870504304976140",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4834,
+  "total": 4835,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-30 15:14:25",
+  "updated_at_shanghai": "2026-12-30 16:06:58",
   "account": "elonmusk"
 }
