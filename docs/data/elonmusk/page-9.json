@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2134178649192698324",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-19T06:46:55.000Z",
+      "created_at_shanghai": "2026-12-19 14:46:55",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "@Dogetothemoon @Sam_McCandlish @TimSweeneyEpic Seriously. \n\nJust “training”, it’s cleaner. \n\nHow can you have pre-training and post-training, but never actually train 🤡",
+      "quote": {
+        "author": "elonmusk",
+        "name": "Elon Musk",
+        "text": "@Dogetothemoon @Sam_McCandlish @TimSweeneyEpic Seriously. \n\nJust “training”, it’s cleaner. \n\nHow can you have pre-training and post-training, but never actually train 🤡",
+        "url": "https://x.com/elonmusk/status/2134178619870396676"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 11,
+        "likes": 360,
+        "quotes": 8,
+        "replies": 84,
+        "retweets": 31,
+        "views": 37949
+      },
+      "url": "https://x.com/elonmusk/status/2134178649192698324",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2134178619870396676",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -1000,7 +1033,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133594796811845632/vid/avc1/1920x1080/JrR3n64JWrNu19Z6.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133594796811845632/pl/Q8X712a2BUfPJEbE.m3u8?tag=29&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2133594796811845632/pl/Q8X712a2BUfPJEbE.m3u8?tag=29",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133594796811845632/img/MHggXaWDXBBrP0b7.jpg",
             "width": 1920,
             "height": 1080,
@@ -2064,7 +2097,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133670562874765312/vid/avc1/480x480/WXaNCx-Ro10tUDWF.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133670562874765312/pl/9urw-mL3r2OduIUV.m3u8?tag=29&v=cfc&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2133670562874765312/pl/9urw-mL3r2OduIUV.m3u8?tag=29&v=cfc",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133670562874765312/img/_C7dc1c0V8hTT3cA.jpg",
             "width": 480,
             "height": 480,
@@ -2522,7 +2555,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133974061097046016/vid/avc1/1920x1080/zIFNFmX5k01OWAsd.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133974061097046016/pl/oi9PYDsfO3N8THq-.m3u8?tag=29&v=59a&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2133974061097046016/pl/oi9PYDsfO3N8THq-.m3u8?tag=29&v=59a",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133974061097046016/img/KE4AjY5EMSeXNj5V.jpg",
             "width": 1920,
             "height": 1080,
@@ -2577,7 +2610,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133806620886876160/vid/avc1/1280x720/I1acCQy3rSAgiM8E.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133806620886876160/pl/3mh2NvXI84zWZwXs.m3u8?tag=29&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2133806620886876160/pl/3mh2NvXI84zWZwXs.m3u8?tag=29",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133806620886876160/img/BzAF6A-arjO3JT4v.jpg",
             "width": 1280,
             "height": 720,
@@ -3312,7 +3345,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2133702424707915776/vid/avc1/1280x720/rivxjNfJzfsAAjOr.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2133702424707915776/pl/ZNPSNmRzofZ8zeeg.m3u8?tag=29&v=e3c&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2133702424707915776/pl/ZNPSNmRzofZ8zeeg.m3u8?tag=29&v=e3c",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133702424707915776/img/eO2PXIsEGBCH-c5i.jpg",
             "width": 1280,
             "height": 720,
@@ -4270,45 +4303,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2133763329210654819",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-18T03:16:35.000Z",
-      "created_at_shanghai": "2026-12-18 11:16:35",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "SO AWESOME.\n\nParents were worried that if they didn't activate their kid's Trump Account before next week, their child would miss out on the free SpaceX share.\n\nElon Musk just answered that. SpaceX and Elon will donate more shares EVERY MONTH as more parents activate their kids' accounts.\n\nMiss the first drop? Your kid can still get in.\n\nSo parents, claim that account. America's kids deserve a real stake in the company building the future.",
-      "quote": {
-        "author": "GuntherEagleman",
-        "name": "Gunther Eagleman™",
-        "text": "SO AWESOME.\n\nParents were worried that if they didn't activate their kid's Trump Account before next week, their child would miss out on the free SpaceX share.\n\nElon Musk just answered that. SpaceX and Elon will donate more shares EVERY MONTH as more parents activate their kids' accounts.\n\nMiss the first drop? Your kid can still get in.\n\nSo parents, claim that account. America's kids deserve a real stake in the company building the future.",
-        "url": "https://x.com/GuntherEagleman/status/2133752988091003363"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 23,
-        "likes": 476,
-        "quotes": 5,
-        "replies": 26,
-        "retweets": 97,
-        "views": 33211
-      },
-      "url": "https://x.com/elonmusk/status/2133763329210654819",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 9,
   "page_size": 100,
-  "total": 4878,
+  "total": 4879,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-31 01:39:20",
+  "updated_at_shanghai": "2026-12-31 01:43:11",
   "account": "elonmusk"
 }
