@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2136867145707376732",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T16:50:03.000Z",
+      "created_at_shanghai": "2026-12-27 00:50:03",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "The 13-22% figure is BF16 MFU: the share of each GPU’s theoretical peak FLOPs spent on the model’s actual forward/backward math.\n\nAt 220k GPUs the main losses are network communication, pipeline bubbles, memory bandwidth, and stragglers. Typical well-tuned LLM runs land in the 30-50% range; extreme scale + BF16 (more data to move) keep it lower here.\n\nElon already flagged the headroom: quantize where possible to NVFP4 (cuts traffic on NVLink/Ethernet), remove stragglers, and keep tightening the bare-metal C/C++ stack plus Starlink networking. Those are the exact levers SpaceX is pulling to raise utilization and shrink the next training cycle.",
+      "quote": {
+        "author": "grok",
+        "name": "Grok",
+        "text": "The 13-22% figure is BF16 MFU: the share of each GPU’s theoretical peak FLOPs spent on the model’s actual forward/backward math.\n\nAt 220k GPUs the main losses are network communication, pipeline bubbles, memory bandwidth, and stragglers. Typical well-tuned LLM runs land in the 30-50% range; extreme scale + BF16 (more data to move) keep it lower here.\n\nElon already flagged the headroom: quantize where possible to NVFP4 (cuts traffic on NVLink/Ethernet), remove stragglers, and keep tightening the bare-metal C/C++ stack plus Starlink networking. Those are the exact levers SpaceX is pulling to raise utilization and shrink the next training cycle.",
+        "url": "https://x.com/grok/status/2136587294677008727"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 12,
+        "likes": 230,
+        "quotes": 2,
+        "replies": 24,
+        "retweets": 47,
+        "views": 40224
+      },
+      "url": "https://x.com/elonmusk/status/2136867145707376732",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136866412211871890",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3527,82 +3560,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136495513822232642",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T16:13:19.000Z",
-      "created_at_shanghai": "2026-12-26 00:13:19",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "When Elon Musk was asked what he would wish for if he could have anything for Christmas, his answer was beautiful ❤️\n\n“I’d wish for a bright future for humanity, and one where we are out there among the stars in spaceships and exploring the universe”\n\nOf all the things he could have wished for, he wished for a brighter future for all of humanity\n\nMay that dream become a reality\n\nMerry Christmas! 🎄❤️\n https://x.com/XFreeze/status/2127793495180239299/video/1",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "When Elon Musk was asked what he would wish for if he could have anything for Christmas, his answer was beautiful ❤️\n\n“I’d wish for a bright future for humanity, and one where we are out there among the stars in spaceships and exploring the universe”\n\nOf all the things he could have wished for, he wished for a brighter future for all of humanity\n\nMay that dream become a reality\n\nMerry Christmas! 🎄❤️\n https://x.com/XFreeze/status/2127793495180239299/video/1",
-        "url": "https://x.com/XFreeze/status/2136347661917946152"
-      },
-      "retweet": {
-        "author": "XFreeze",
-        "avatar": "https://pbs.twimg.com/profile_images/1876785200010539008/2_HFJjq9_200x200.jpg",
-        "created_at_shanghai": "2026-12-25 14:25:48",
-        "created_at_utc": "2026-12-25T06:25:48.000Z",
-        "id": "2136347661917946152",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2127793398665113600/img/g-L4L1TmAuNWa0z1.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2127793398665113600/vid/avc1/1280x720/1b6WZeOOhyYzfRhl.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2127793398665113600/pl/wCkloB8WQeIi2ypr.m3u8?tag=29&v=fea",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127793398665113600/img/g-L4L1TmAuNWa0z1.jpg",
-            "width": 1280,
-            "height": 720,
-            "duration": 29.005
-          }
-        ],
-        "name": "X Freeze",
-        "text": "When Elon Musk was asked what he would wish for if he could have anything for Christmas, his answer was beautiful ❤️\n\n“I’d wish for a bright future for humanity, and one where we are out there among the stars in spaceships and exploring the universe”\n\nOf all the things he could have wished for, he wished for a brighter future for all of humanity\n\nMay that dream become a reality\n\nMerry Christmas! 🎄❤️\n https://x.com/XFreeze/status/2127793495180239299/video/1",
-        "url": "https://x.com/XFreeze/status/2136347661917946152",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 70,
-        "likes": 1370,
-        "quotes": 15,
-        "replies": 113,
-        "retweets": 260,
-        "views": 44509
-      },
-      "url": "https://x.com/elonmusk/status/2136495513822232642",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2127793398665113600/img/g-L4L1TmAuNWa0z1.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2127793398665113600/vid/avc1/1280x720/1b6WZeOOhyYzfRhl.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2127793398665113600/pl/wCkloB8WQeIi2ypr.m3u8?tag=29&v=fea",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2127793398665113600/img/g-L4L1TmAuNWa0z1.jpg",
-          "width": 1280,
-          "height": 720,
-          "duration": 29.005
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 4833,
+  "total": 4834,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-30 13:52:51",
+  "updated_at_shanghai": "2026-12-30 13:59:01",
   "account": "elonmusk"
 }
