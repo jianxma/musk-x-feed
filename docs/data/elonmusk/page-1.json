@@ -1,6 +1,242 @@
 {
   "posts": [
     {
+      "id": "2138279051252957429",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T14:20:27.000Z",
+      "created_at_shanghai": "2026-12-30 22:20:27",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @tesla_thailand",
+      "quote": {
+        "author": "tesla_thailand",
+        "name": "Tesla Thailand",
+        "text": "FSD(Supervised)* V14 เร็ว ๆ นี้ที่ประเทศไทย🇹🇭",
+        "url": "https://x.com/tesla_thailand/status/2138122907431923805"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 2349,
+        "retweets": 451,
+        "replies": 104,
+        "bookmarks": 92,
+        "quotes": 223,
+        "views": 264617
+      },
+      "url": "https://x.com/elonmusk/status/2138279051252957429",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138278599060812208",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T14:18:39.000Z",
+      "created_at_shanghai": "2026-12-30 22:18:39",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @EvaVlaar",
+      "quote": {
+        "author": "EvaVlaar",
+        "name": "Eva Vlaardingerbroek",
+        "text": "Ben (39), a Dutch father of five, was murdered last Sunday by three \"teenage boys\". On Saturday he had stood up for his daughter when the same boys harassed her.\n\nThe next day, they took revenge and stabbed Ben several times. He tried to escape in his car, but lost control and crashed into a house, dying from his stab wounds and blood loss.\n\nThe media are completely silent about the suspects' background. That tells us enough. Things like this, these types of retaliation killings, didn't used to happen here. \n\nA father who does what every father should do, standing up for his daughter, pays for it with his life in Europe 2026; because some pieces of shit think they have the right to rob five Dutch children and a wife of their beloved husband and father, just because he reprimanded them. \n\nHow many more times is all I can ask. \n\nRest in peace, Ben. You died a hero standing up for your child, but this should never have happened to you. We will fight for you with @SaveEuropeAct. \n\nHere’s the GoFundMe started by his friends to cover the funeral costs and to support his wife and children: \n\nhttps://www.gofundme.com/f/voor-ben-steun-zijn-vrouw-en-vijf-kinderen?cp_src=m",
+        "url": "https://x.com/EvaVlaar/status/2138220282833699299"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 13124,
+        "retweets": 3785,
+        "replies": 474,
+        "bookmarks": 517,
+        "quotes": 141,
+        "views": 226557
+      },
+      "url": "https://x.com/elonmusk/status/2138278599060812208",
+      "images": [
+        "https://pbs.twimg.com/media/Hax6k04XcAA7S-V.jpg?name=small",
+        "https://pbs.twimg.com/media/Hax6k03XgAAVdfp.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138278341236985977",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T14:17:38.000Z",
+      "created_at_shanghai": "2026-12-30 22:17:38",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Solid state transformers are the future",
+      "quote": {
+        "author": "XFreeze",
+        "id": "2138226140041134320",
+        "images": [
+          "https://pbs.twimg.com/media/HayBVsGbgAAuOSn.jpg"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HayBVsGbgAAuOSn.jpg",
+            "width": 2400,
+            "height": 1350
+          }
+        ],
+        "name": "X Freeze",
+        "text": "Tesla is replacing one of the oldest machines on the power grid, and now it can decide how fast SI data centers get built\n\nIt's called Powercore, and it does the work of three machines in one box: the transformer, the inverter and the breaker\n\nHere's why that matters. The grid runs on AC, but batteries, solar panels and SI chips all run on DC. So every big energy project needs heavy equipment in the middle to convert the power. The transformer in that chain is still mostly copper coils in a tank of oil, a design that is over 100 years old. Each one is made to order, and the wait for some of them now runs into years\n\nPowercore does the job with power electronics instead, the same kind of technology Tesla already builds into its cars, Superchargers and Megapacks:\n\n• 7.4 MW of continuous power from a single unit\n• 98.86% peak efficiency\n• Shuts off a fault up to 1,000x faster than a conventional breaker\n• No flammable oil, and parts can be swapped on site\n\nAt a battery site, power used to be converted twice. Powercore does it once, which cuts the losses in half. The same batteries deliver more energy\n\nIn a data center, it takes power from the grid line straight to the 800 volts DC that next-generation SI servers are moving to. Less power wasted on the way means more GPUs running on the same grid connection\n\nAnd it completes the set. Solar makes the power, Megapack stores it and Powercore delivers it. In many parts of the world, 500 MW of solar and 1.7 GWh of batteries can effectively run a 100 MW data center\n\nPowercore will be made in America, with the first units operating in 2027\n\nEveryone is racing to get more chips. Tesla is building the hardware that gets power to them",
+        "url": "https://x.com/XFreeze/status/2138226140041134320"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 277,
+        "retweets": 47,
+        "replies": 62,
+        "bookmarks": 21,
+        "quotes": 3,
+        "views": 272984
+      },
+      "url": "https://x.com/elonmusk/status/2138278341236985977",
+      "images": [
+        "https://pbs.twimg.com/media/HayBVsGbgAAuOSn.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138278199024861446",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T14:17:04.000Z",
+      "created_at_shanghai": "2026-12-30 22:17:04",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@Chesschick01 💯😂",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 63,
+        "retweets": 5,
+        "replies": 17,
+        "bookmarks": 3,
+        "quotes": 0,
+        "views": 13915
+      },
+      "url": "https://x.com/elonmusk/status/2138278199024861446",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138278117290430790",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T14:16:45.000Z",
+      "created_at_shanghai": "2026-12-30 22:16:45",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@TheCaptainEli Exactly",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 75,
+        "retweets": 9,
+        "replies": 15,
+        "bookmarks": 2,
+        "quotes": 0,
+        "views": 13476
+      },
+      "url": "https://x.com/elonmusk/status/2138278117290430790",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138278006237835643",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T14:16:18.000Z",
+      "created_at_shanghai": "2026-12-30 22:16:18",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Physics is simply discovering the compression/decompression formulas for the Universe",
+      "quote": {
+        "author": "beffjezos",
+        "id": "2138212650009890992",
+        "images": [],
+        "media": [],
+        "name": "Beff",
+        "text": "A natural consequence of trying to compress everything in the universe: finding the hidden latent conceptual structure behind all of mathematics and physics\n\nIf you try to minimize cross entropy enough with limited parameters you force these models to discover latent truths\n\n引用 @schizothreads：\nTurns out mathematics is actually cosmology and the universe is made of algebraic structures. Physical reality is constituted by mathematical relationships and operations, rather than by material objects occupying a preexisting space. The Big Bang was never matter expanding into space, but a primordial mathematical structure undergoing differentiation, with spacetime emerging as its geometric expression.",
+        "url": "https://x.com/beffjezos/status/2138212650009890992"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 418,
+        "retweets": 77,
+        "replies": 128,
+        "bookmarks": 27,
+        "quotes": 6,
+        "views": 297177
+      },
+      "url": "https://x.com/elonmusk/status/2138278006237835643",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138277535976931511",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T14:14:26.000Z",
+      "created_at_shanghai": "2026-12-30 22:14:26",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@XFreeze We will probably move that up to ~300kW of solar per satellite, maybe 400kW, for reasons that will become obvious in a few weeks",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 197,
+        "retweets": 18,
+        "replies": 31,
+        "bookmarks": 14,
+        "quotes": 7,
+        "views": 17404
+      },
+      "url": "https://x.com/elonmusk/status/2138277535976931511",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138276671379890615",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -14,21 +250,99 @@
       "text": "Will adjust terms of service, so people can travel with their pets, whether or not they’re service animals. \n\nPeople still own the outcome of leaving the Cybercab clean, but it’s important to be able to travel with your pets.",
       "quote": {
         "author": "TheCaptainEli",
+        "avatar": "https://pbs.twimg.com/profile_images/1997753138426613760/EZDpm91Z_200x200.jpg",
+        "created_at_shanghai": "2026-12-30 19:58:53",
+        "created_at_utc": "2026-12-30T11:58:53.000Z",
+        "id": "2138243424713089048",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2137969926459510784/img/L0Vu2yfxC0oda5dJ.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2137969926459510784/vid/avc1/1080x1920/IZcqDlCtkS_neouG.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2137969926459510784/pl/72pjDHiz_q0hcKvw.m3u8?tag=29&v=64c",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137969926459510784/img/L0Vu2yfxC0oda5dJ.jpg",
+            "width": 1080,
+            "height": 1920,
+            "duration": 35.8
+          }
+        ],
         "name": "Captain Eli",
         "text": "The trend of women filming their rides in the Tesla Cybercab says a lot about where this technology is headed.\n\nIn this one, she brings her service dog along. The car detects the dog, and before the ride even starts, Robotaxi support calls to confirm it's a service dog. Minutes later she's asking Grok for music and forgetting there's nobody driving.\n\nThe beauty of it is how normal it all looks. A private ride with no stranger behind the wheel, and a system that pays attention to who gets in. These videos reach people who would never watch a tech review, and Tesla couldn't buy better advertising than this. https://x.com/itsthatgigi/status/2137977374402548143/video/1",
-        "url": "https://x.com/TheCaptainEli/status/2138243424713089048"
+        "url": "https://x.com/TheCaptainEli/status/2138243424713089048",
+        "verified": true,
+        "verified_type": "individual"
       },
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 1182,
-        "retweets": 144,
-        "replies": 278,
-        "bookmarks": 39,
-        "quotes": 13,
-        "views": 387178
+        "likes": 1392,
+        "retweets": 169,
+        "replies": 311,
+        "bookmarks": 46,
+        "quotes": 16,
+        "views": 405914
       },
       "url": "https://x.com/elonmusk/status/2138276671379890615",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2137969926459510784/img/L0Vu2yfxC0oda5dJ.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138275142660972943",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T14:04:55.000Z",
+      "created_at_shanghai": "2026-12-30 22:04:55",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@DrKnowItAll16 People who are the real deal care only about advancing understanding in a field or developing technologies that make a difference in the world, not titles or pieces of paper",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1150,
+        "retweets": 152,
+        "replies": 206,
+        "bookmarks": 78,
+        "quotes": 19,
+        "views": 35428
+      },
+      "url": "https://x.com/elonmusk/status/2138275142660972943",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138273497876992208",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T13:58:23.000Z",
+      "created_at_shanghai": "2026-12-30 21:58:23",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@beffjezos 1. They are not labs, they are literally for-profit corporations. Where did this bullshit “lab” term come from? SpaceX and Tesla have actual labs, they do not. \n\n2. The first thing many people from those corporations do is tell you they’re a “researcher/scientist” to distinguish themselves from mere engineers, even when their so-called “research” simply consists of trying to copy an algorithm from a competitor. \n\nExtremely pretentious.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 2306,
+        "retweets": 207,
+        "replies": 194,
+        "bookmarks": 88,
+        "quotes": 28,
+        "views": 50599
+      },
+      "url": "https://x.com/elonmusk/status/2138273497876992208",
       "images": [],
       "media": [],
       "enriched": true
@@ -3901,384 +4215,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2137704724933874028",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-29T00:18:17.000Z",
-      "created_at_shanghai": "2026-12-29 08:18:17",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@IterIntellectus She’s right",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "IterIntellectus",
-      "engagement": {
-        "likes": 643,
-        "retweets": 36,
-        "replies": 73,
-        "bookmarks": 11,
-        "quotes": 7,
-        "views": 22697
-      },
-      "url": "https://x.com/elonmusk/status/2137704724933874028",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2137704620017512588",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-29T00:17:52.000Z",
-      "created_at_shanghai": "2026-12-29 08:17:52",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Motor Trend on Tesla FSD",
-      "quote": {
-        "author": "MotorTrend",
-        "id": "2137670197591085438",
-        "images": [
-          "https://pbs.twimg.com/ext_tw_video_thumb/2137669988702158848/pu/img/Rn3dbUaQBiMAg1Ah.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/ext_tw_video/2137669988702158848/pu/vid/avc1/1080x1920/bB8tahgzJankkdam.mp4",
-            "hls_url": "https://video.twimg.com/ext_tw_video/2137669988702158848/pu/pl/yLbSzODAZtXKtUIz.m3u8?tag=14&v=297",
-            "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2137669988702158848/pu/img/Rn3dbUaQBiMAg1Ah.jpg",
-            "width": 1080,
-            "height": 1920,
-            "duration": 208.682
-          }
-        ],
-        "name": "motortrend",
-        "text": "After 8,000 miles of Full Self-Driving (Supervised) in our long-term Model Y, we have many thoughts. #Tesla #ModelY #TeslaModelY #MotorTrend\n\nhttps://motortrend.visitlink.me/JhRSbR",
-        "url": "https://x.com/MotorTrend/status/2137670197591085438"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 65,
-        "likes": 942,
-        "quotes": 7,
-        "replies": 194,
-        "retweets": 137,
-        "views": 315533
-      },
-      "url": "https://x.com/elonmusk/status/2137704620017512588",
-      "images": [
-        "https://pbs.twimg.com/ext_tw_video_thumb/2137669988702158848/pu/img/Rn3dbUaQBiMAg1Ah.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/ext_tw_video/2137669988702158848/pu/vid/avc1/1080x1920/bB8tahgzJankkdam.mp4",
-          "hls_url": "https://video.twimg.com/ext_tw_video/2137669988702158848/pu/pl/yLbSzODAZtXKtUIz.m3u8?tag=14&v=297",
-          "thumbnail_url": "https://pbs.twimg.com/ext_tw_video_thumb/2137669988702158848/pu/img/Rn3dbUaQBiMAg1Ah.jpg",
-          "width": 1080,
-          "height": 1920,
-          "duration": 208.682
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2137702826818097519",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-29T00:10:45.000Z",
-      "created_at_shanghai": "2026-12-29 08:10:45",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@shivon No one else is trying to build a system that can make life multiplanetary, so their goals are simply too low",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "shivon",
-      "engagement": {
-        "likes": 512,
-        "retweets": 60,
-        "replies": 113,
-        "bookmarks": 22,
-        "quotes": 7,
-        "views": 20651
-      },
-      "url": "https://x.com/elonmusk/status/2137702826818097519",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2137702520017580543",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-29T00:09:32.000Z",
-      "created_at_shanghai": "2026-12-29 08:09:32",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "What an absolutely wild chart",
-      "quote": null,
-      "retweet": {
-        "author": "shivon",
-        "avatar": "https://pbs.twimg.com/profile_images/755006920314937344/PPQ8LKFs_normal.jpg",
-        "created_at_shanghai": "2026-12-29 07:13:33",
-        "created_at_utc": "2026-12-28T23:13:33.000Z",
-        "id": "2137688431518245133",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2137462801325080576/img/GxWhQmlEkyLnYoeP.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2137462801325080576/vid/avc1/1080x1352/dXPzTH1q8vWi5HJo.mp4",
-            "hls_url": "https://video.twimg.com/amplify_video/2137462801325080576/pl/jmtXzZ4V2iU41ZxC.m3u8?v=cfc",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137462801325080576/img/GxWhQmlEkyLnYoeP.jpg",
-            "width": 1080,
-            "height": 1352,
-            "duration": 32.577
-          }
-        ],
-        "name": "Shivon Zilis",
-        "text": "What an absolutely wild chart",
-        "url": "https://x.com/shivon/status/2137688431518245133"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 80,
-        "likes": 718,
-        "quotes": 6,
-        "replies": 53,
-        "retweets": 84,
-        "views": 19598
-      },
-      "url": "https://x.com/elonmusk/status/2137702520017580543",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2137462801325080576/img/GxWhQmlEkyLnYoeP.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2137462801325080576/vid/avc1/1080x1352/dXPzTH1q8vWi5HJo.mp4",
-          "hls_url": "https://video.twimg.com/amplify_video/2137462801325080576/pl/jmtXzZ4V2iU41ZxC.m3u8?v=cfc",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137462801325080576/img/GxWhQmlEkyLnYoeP.jpg",
-          "width": 1080,
-          "height": 1352,
-          "duration": 32.577
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2137700704445710645",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-29T00:02:19.000Z",
-      "created_at_shanghai": "2026-12-29 08:02:19",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Before my Model Y L, I drove a diesel truck.\n\nI no longer needed the heavy towing, and FSD was the number one reason I bought the Tesla.\n\nSaturday it drove us to see family and parked in their driveway. The closest comparison I have is flying first class.",
-      "quote": null,
-      "retweet": {
-        "author": "gregbailey",
-        "avatar": "https://pbs.twimg.com/profile_images/1975722973060349952/UDjj0ghV_normal.jpg",
-        "created_at_shanghai": "2026-12-29 05:30:01",
-        "created_at_utc": "2026-12-28T21:30:01.000Z",
-        "id": "2137662376979874010",
-        "images": [],
-        "name": "Greg Bailey",
-        "text": "Before my Model Y L, I drove a diesel truck.\n\nI no longer needed the heavy towing, and FSD was the number one reason I bought the Tesla.\n\nSaturday it drove us to see family and parked in their driveway. The closest comparison I have is flying first class.",
-        "url": "https://x.com/gregbailey/status/2137662376979874010"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 15,
-        "likes": 715,
-        "quotes": 5,
-        "replies": 50,
-        "retweets": 53,
-        "views": 86372
-      },
-      "url": "https://x.com/elonmusk/status/2137700704445710645",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2137700245710786834",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-29T00:00:29.000Z",
-      "created_at_shanghai": "2026-12-29 08:00:29",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@philjacobson @Muse 😂",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "philjacobson",
-      "engagement": {
-        "likes": 96,
-        "retweets": 7,
-        "replies": 31,
-        "bookmarks": 0,
-        "quotes": 0,
-        "views": 12103
-      },
-      "url": "https://x.com/elonmusk/status/2137700245710786834",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2137699559123918863",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-28T23:57:46.000Z",
-      "created_at_shanghai": "2026-12-29 07:57:46",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "It is that good",
-      "quote": {
-        "author": "SawyerMerritt",
-        "id": "2137578472427905377",
-        "images": [
-          "https://pbs.twimg.com/media/HaoySIhXUAA6TkX.jpg"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HaoySIhXUAA6TkX.jpg",
-            "width": 2290,
-            "height": 1822
-          }
-        ],
-        "name": "Sawyer Merritt",
-        "text": "MotorTrend's Ed Loh says he's addicted to @Tesla FSD after about 8,500 miles in a Model Y.\n\n• Loh had no serious incidents, no hard handoffs, no collisions, and no tickets. FSD handled fog, pouring sideways rain, a downtown Las Vegas construction zone, and dirt fire roads with no lane markings.\n\n• He calls it the only true point-to-point system on sale in North America, able to leave his driveway and park back in it. Ford, GM, Hyundai, and BMW systems are limited to mapped highways. He also likes how smooth it is, how it learns his routine and picks destinations like home, the office, or his surf spot, and the subtle in-lane moves it makes for motorcycles, drifting cars, pedestrians, and animals.\n\nFull review:\nhttps://www.motortrend.com/reviews/2023-tesla-model-y-long-range-yearlong-review-update-16-confessions-of-a-tesla-fsd-addict-part-1",
-        "url": "https://x.com/SawyerMerritt/status/2137578472427905377"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 22,
-        "likes": 760,
-        "quotes": 13,
-        "replies": 167,
-        "retweets": 89,
-        "views": 291273
-      },
-      "url": "https://x.com/elonmusk/status/2137699559123918863",
-      "images": [
-        "https://pbs.twimg.com/media/HaoySIhXUAA6TkX.jpg"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaoySIhXUAA6TkX.jpg",
-          "width": 2290,
-          "height": 1822
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2137694677285695489",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-28T23:38:22.000Z",
-      "created_at_shanghai": "2026-12-29 07:38:22",
-      "type": "转发",
-      "type_label": "转发",
-      "text": ".@elonmusk has an amazing gift for accelerating technological innovation for good. He also has demonstrated the same ability with his philanthropy to American children.  \n\nSince Elon and SpaceX pledged two shares of SpaceX stock to every claimed Trump Account,  the first round of shares were deposited into over nine million claimed @TrumpAccounts.\n\nAmerican families have responded with great enthusiasm and now an additional four million Trump Accounts have been claimed.  And so this Wednesday, Elon Musk and SpaceX will deposit two shares of SpaceX stock into those newly claimed accounts.\n\nWe are grateful for his commitment to our next generation.",
-      "quote": null,
-      "retweet": {
-        "author": "SecScottBessent",
-        "avatar": "https://pbs.twimg.com/profile_images/1889401757060444160/MDUd0e0g_normal.jpg",
-        "created_at_shanghai": "2026-12-29 07:02:44",
-        "created_at_utc": "2026-12-28T23:02:44.000Z",
-        "id": "2137685709834027024",
-        "images": [],
-        "name": "Treasury Secretary Scott Bessent",
-        "text": ".@elonmusk has an amazing gift for accelerating technological innovation for good. He also has demonstrated the same ability with his philanthropy to American children.\n\nSince Elon and SpaceX pledged two shares of SpaceX stock to every claimed Trump Account, the first round of shares were deposited into over nine million claimed @TrumpAccounts.\n\nAmerican families have responded with great enthusiasm and now an additional four million Trump Accounts have been claimed. And so this Wednesday, Elon Musk and SpaceX will deposit two shares of SpaceX stock into those newly claimed accounts.\n\nWe are grateful for his commitment to our next generation.",
-        "url": "https://x.com/SecScottBessent/status/2137685709834027024"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 66,
-        "likes": 2810,
-        "quotes": 26,
-        "replies": 154,
-        "retweets": 402,
-        "views": 130616
-      },
-      "url": "https://x.com/elonmusk/status/2137694677285695489",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2137694661947044157",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-28T23:38:18.000Z",
-      "created_at_shanghai": "2026-12-29 07:38:18",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Important to claim your child’s account by Wednesday and let your friends &amp; family know too",
-      "quote": {
-        "author": "SecScottBessent",
-        "id": "2137685709834027024",
-        "images": [],
-        "name": "Treasury Secretary Scott Bessent",
-        "text": ".@elonmusk has an amazing gift for accelerating technological innovation for good. He also has demonstrated the same ability with his philanthropy to American children.\n\nSince Elon and SpaceX pledged two shares of SpaceX stock to every claimed Trump Account, the first round of shares were deposited into over nine million claimed @TrumpAccounts.\n\nAmerican families have responded with great enthusiasm and now an additional four million Trump Accounts have been claimed. And so this Wednesday, Elon Musk and SpaceX will deposit two shares of SpaceX stock into those newly claimed accounts.\n\nWe are grateful for his commitment to our next generation.",
-        "url": "https://x.com/SecScottBessent/status/2137685709834027024"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 59,
-        "likes": 1626,
-        "quotes": 18,
-        "replies": 266,
-        "retweets": 279,
-        "views": 297562
-      },
-      "url": "https://x.com/elonmusk/status/2137694661947044157",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4848,
+  "total": 4857,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-30 22:17:57",
+  "updated_at_shanghai": "2026-12-30 22:27:28",
   "account": "elonmusk"
 }
