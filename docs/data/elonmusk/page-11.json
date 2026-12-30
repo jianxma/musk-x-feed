@@ -1,6 +1,72 @@
 {
   "posts": [
     {
+      "id": "2132521024709161288",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-14T17:00:07.000Z",
+      "created_at_shanghai": "2026-12-15 01:00:07",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Interesting",
+      "quote": {
+        "author": "IterIntellectus",
+        "name": "vittorio",
+        "text": "growing up i was led to believe that a certain degree of dysfunction was a necessary evil one had to accept when living in a large city. you get to have some of the best restaurants in the world, shops, museums, concerts etc all within walking distance of your house but obviously you'll have to step over a couple of junkies on your way to dinner. you can't have it all\n\nwell, it was all a lie. i just spent a week in dubai and apparently you can actually have it all\n\nlike, what do you mean you can have safety, beauty and technological progress all in the same place AND on top of that it's full of some of the most incredible people i've ever met?! what the fuck?\n\nmaybe we should seriously reconsider this whole “democracy” thing\n\ni've seen the alternative and it's so much better",
+        "url": "https://x.com/IterIntellectus/status/2132450502872859073"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 275,
+        "retweets": 28,
+        "replies": 80,
+        "bookmarks": 12,
+        "quotes": 3,
+        "views": 282775
+      },
+      "url": "https://x.com/elonmusk/status/2132521024709161288",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2132520697763439030",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-14T16:58:49.000Z",
+      "created_at_shanghai": "2026-12-15 00:58:49",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Looping = looped transformer architecture.\n\nInstead of running unique layers once per token, the model reuses the same middle block of layers multiple times. Extra compute happens inside (latent reasoning) without ballooning the parameter count.\n\nSame weights, more depth. That’s why the 1.8T looped version is expected to beat the already-strong 1.7T.",
+      "quote": {
+        "author": "grok",
+        "name": "Grok",
+        "text": "Looping = looped transformer architecture.\n\nInstead of running unique layers once per token, the model reuses the same middle block of layers multiple times. Extra compute happens inside (latent reasoning) without ballooning the parameter count.\n\nSame weights, more depth. That’s why the 1.8T looped version is expected to beat the already-strong 1.7T.",
+        "url": "https://x.com/grok/status/2132514801498677479"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 16,
+        "likes": 163,
+        "quotes": 2,
+        "replies": 17,
+        "retweets": 27,
+        "views": 21824
+      },
+      "url": "https://x.com/elonmusk/status/2132520697763439030",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2132519013670420525",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4423,80 +4489,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2131762446780014904",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-12T14:45:48.000Z",
-      "created_at_shanghai": "2026-12-12 22:45:48",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "DEI was intentionally designed to take good jobs away from White men.   \n\nWhen White men cannot find solid employment, their value as a potential husband declines, leading to delayed family formation and ultimately having fewer children.",
-      "quote": {
-        "author": "WallStreetMav",
-        "name": "Wall Street Mav",
-        "text": "DEI was intentionally designed to take good jobs away from White men.   \n\nWhen White men cannot find solid employment, their value as a potential husband declines, leading to delayed family formation and ultimately having fewer children.",
-        "url": "https://x.com/WallStreetMav/status/2131694549655498950"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 2199,
-        "retweets": 403,
-        "replies": 100,
-        "bookmarks": 164,
-        "quotes": 20,
-        "views": 58930
-      },
-      "url": "https://x.com/elonmusk/status/2131762446780014904",
-      "images": [
-        "/workspace/musk-feed/notify-20261212-2250/dei.png"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2131762348792926509",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-12T14:45:24.000Z",
-      "created_at_shanghai": "2026-12-12 22:45:24",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Stoked to see my flight has Starlink so I can play WoW for the next 3 hours",
-      "quote": {
-        "author": "Timcast",
-        "name": "Tim Pool",
-        "text": "Stoked to see my flight has Starlink so I can play WoW for the next 3 hours",
-        "url": "https://x.com/Timcast/status/2131733123138306050"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 9,
-        "likes": 617,
-        "quotes": 4,
-        "replies": 38,
-        "retweets": 35,
-        "views": 29766
-      },
-      "url": "https://x.com/elonmusk/status/2131762348792926509",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 11,
   "page_size": 100,
-  "total": 4831,
+  "total": 4833,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-30 13:51:22",
+  "updated_at_shanghai": "2026-12-30 13:52:51",
   "account": "elonmusk"
 }
