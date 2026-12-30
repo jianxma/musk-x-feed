@@ -1,6 +1,41 @@
 {
   "posts": [
     {
+      "id": "2138383700958064700",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T21:16:18.000Z",
+      "created_at_shanghai": "2026-12-31 05:16:18",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @GavinSBaker",
+      "quote": {
+        "author": "GavinSBaker",
+        "name": "Gavin Baker",
+        "text": "Important context for the @nytimes article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s training data.\n\nUtterly immaterial.\n\nAnd quite far from actually having “copied” Anthropic.",
+        "url": "https://x.com/GavinSBaker/status/2138356558606024761"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1055,
+        "retweets": 140,
+        "replies": 107,
+        "bookmarks": 76,
+        "quotes": 20,
+        "views": 85568
+      },
+      "url": "https://x.com/elonmusk/status/2138383700958064700",
+      "images": [
+        "https://pbs.twimg.com/media/Haz39OsWAAA45yn.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138377405211246993",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4225,82 +4260,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2137759598560100776",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-29T03:56:20.000Z",
-      "created_at_shanghai": "2026-12-29 11:56:20",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "But George Clooney explained to all of you simpletons that Jesus was an \"immigrant\": https://www.youtube.com/watch?v=KRfNNdN0kn4",
-      "quote": {
-        "author": "leonhill",
-        "id": "2137545796492959760",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2137545678632951809/img/QPvtPKBLIGftYvOS.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2137545678632951809/vid/avc1/1440x2560/b-s86-MeeGE4Wu7e.mp4",
-            "hls_url": "https://video.twimg.com/amplify_video/2137545678632951809/pl/kgwNDzar4nLyfXiy.m3u8?tag=29&v=3e1",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137545678632951809/img/QPvtPKBLIGftYvOS.jpg",
-            "width": 1440,
-            "height": 2560,
-            "duration": 33.9
-          }
-        ],
-        "name": "Leon Hill",
-        "text": "In Finland between 2019 and 2025, 100% of all taxi drivers who carried out rapes in Helsinki were foreigners.\n\nAll of them. Every single one.",
-        "url": "https://x.com/leonhill/status/2137545796492959760"
-      },
-      "retweet": {
-        "author": "GadSaad",
-        "avatar": "https://pbs.twimg.com/profile_images/979192426660327424/4B9g75QR_normal.jpg",
-        "created_at_shanghai": "2026-12-28 23:59:58",
-        "created_at_utc": "2026-12-28T15:59:58.000Z",
-        "id": "2137579319316591077",
-        "images": [],
-        "name": "Gad Saad",
-        "text": "But George Clooney explained to all of you simpletons that Jesus was an \"immigrant\": https://www.youtube.com/watch?v=KRfNNdN0kn4",
-        "url": "https://x.com/GadSaad/status/2137579319316591077"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 78,
-        "likes": 2680,
-        "quotes": 1,
-        "replies": 76,
-        "retweets": 530,
-        "views": 141131
-      },
-      "url": "https://x.com/elonmusk/status/2137759598560100776",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2137545678632951809/img/QPvtPKBLIGftYvOS.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2137545678632951809/vid/avc1/1440x2560/b-s86-MeeGE4Wu7e.mp4",
-          "hls_url": "https://video.twimg.com/amplify_video/2137545678632951809/pl/kgwNDzar4nLyfXiy.m3u8?tag=29&v=3e1",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137545678632951809/img/QPvtPKBLIGftYvOS.jpg",
-          "width": 1440,
-          "height": 2560,
-          "duration": 33.9
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4890,
+  "total": 4891,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-31 05:18:16",
+  "updated_at_shanghai": "2026-12-31 05:23:24",
   "account": "elonmusk"
 }
