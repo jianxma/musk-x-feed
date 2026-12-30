@@ -4,7 +4,7 @@
       "id": "2138088310027563104",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2026-12-30T01:42:31.000Z",
@@ -15,22 +15,43 @@
       "quote": {
         "author": "marklhspace",
         "name": "Mark Hill",
+        "id": "2138054420730663399",
+        "url": "https://x.com/marklhspace/status/2138054420730663399",
         "text": "I recently joined @SpaceXSI to work on the new C++ training stack. It’s been really exciting working across the stack, from CUDA kernels to cluster networking. My work directly impacts the shape and capability of future models, which then build things like future Starship and Starlink generations!\n\nThank you to everyone at Etched, it was great learning from you all and building inference hardware. Writing performant C++ for accelerator firmware prepared me well for optimizing the custom C++ training codebase\n\nIf you want to join the team, reach out!",
-        "url": "https://x.com/marklhspace/status/2138054420730663399"
+        "images": [
+          "https://pbs.twimg.com/media/HavjKa6aQAAYkMd.jpg"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HavjKa6aQAAYkMd.jpg",
+            "width": 900,
+            "height": 1200
+          }
+        ]
       },
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 796,
-        "retweets": 95,
-        "replies": 245,
-        "bookmarks": 43,
-        "quotes": 10,
-        "views": 287516
+        "likes": 938,
+        "retweets": 110,
+        "replies": 291,
+        "bookmarks": 54,
+        "quotes": 14,
+        "views": 304257
       },
       "url": "https://x.com/elonmusk/status/2138088310027563104",
-      "images": [],
-      "media": [],
+      "images": [
+        "https://pbs.twimg.com/media/HavjKa6aQAAYkMd.jpg"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HavjKa6aQAAYkMd.jpg",
+          "width": 900,
+          "height": 1200
+        }
+      ],
       "enriched": true
     },
     {
@@ -4335,6 +4356,6 @@
   "page_size": 100,
   "total": 4830,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-30 09:46:50",
+  "updated_at_shanghai": "2026-12-30 09:48:16",
   "account": "elonmusk"
 }
