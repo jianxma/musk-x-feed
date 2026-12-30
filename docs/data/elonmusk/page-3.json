@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": "2137238373488341373",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-27T17:25:10.000Z",
+      "created_at_shanghai": "2026-12-28 01:25:10",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@ProsectorPath @Reboticant @SaysSimulation @grok That account is posting a known-false, fake analysis, which has already been refuted https://www.teslarati.com/tesla-executive-responds-fatal-accident/",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 490,
+        "retweets": 74,
+        "replies": 84,
+        "bookmarks": 13,
+        "quotes": 9,
+        "views": 35905
+      },
+      "url": "https://x.com/elonmusk/status/2137238373488341373",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2137235552470712657",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -172,7 +200,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2137199444734918656/vid/avc1/1080x1920/3rBRE8WfA86mM-Uh.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2137199444734918656/pl/luk2UigOw_296qpS.m3u8?tag=29&v=40e&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2137199444734918656/pl/luk2UigOw_296qpS.m3u8?tag=29&v=40e",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137199444734918656/img/ALR-RQJrngPw0FAo.jpg",
             "width": 1080,
             "height": 1920,
@@ -181,7 +209,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2137199444714024961/vid/avc1/1124x1682/gTQKOU3-rkVDqjcy.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2137199444714024961/pl/gtJFrBMvF9tS2rce.m3u8?tag=29&v=cfc&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2137199444714024961/pl/gtJFrBMvF9tS2rce.m3u8?tag=29&v=cfc",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137199444714024961/img/g1GC7wMN8BK5PfBa.jpg",
             "width": 1124,
             "height": 1682,
@@ -1240,7 +1268,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136871782611030016/vid/avc1/3840x2160/scZmoO-QJ5Z6ztS0.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136871782611030016/pl/ZvpOZGbmgWsFphLK.m3u8?tag=29&v=f16&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136871782611030016/pl/ZvpOZGbmgWsFphLK.m3u8?tag=29&v=f16",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136871782611030016/img/Px5MlxFXBe-wzpY6.jpg",
             "width": 3840,
             "height": 2160,
@@ -1503,7 +1531,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136874817773355008/vid/avc1/3840x2160/_yl4N20CA0Kdr76-.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136874817773355008/img/v_6OhHIDxv3-PrnA.jpg",
             "width": 3840,
             "height": 2160,
@@ -3620,45 +3648,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136612528046391688",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T23:58:17.000Z",
-      "created_at_shanghai": "2026-12-26 07:58:17",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Lot of room for improvement here. This is with the smallest unit being BF16. \n\nAn optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute).\n\nThere is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs. \n\nSpecial acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal.",
-      "quote": {
-        "author": "elonmusk",
-        "name": "Elon Musk",
-        "text": "@genericname2134 Lot of room for improvement here. This is with the smallest unit being BF16. \n\nAn optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute).\n\nThere is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs. \n\nSpecial acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal.",
-        "url": "https://x.com/elonmusk/status/2136553813024854368"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 261,
-        "likes": 2938,
-        "quotes": 47,
-        "replies": 139,
-        "retweets": 162,
-        "views": 267512
-      },
-      "url": "https://x.com/elonmusk/status/2136612528046391688",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 4884,
+  "total": 4885,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-31 02:24:16",
+  "updated_at_shanghai": "2026-12-31 02:25:44",
   "account": "elonmusk"
 }
