@@ -1,10 +1,38 @@
 {
   "posts": [
     {
+      "id": "2138061152429170761",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-29T23:54:36.000Z",
+      "created_at_shanghai": "2026-12-30 07:54:36",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@kevinace @aelluswamy ❤️",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "kevinace",
+      "engagement": {
+        "likes": 102,
+        "retweets": 8,
+        "replies": 28,
+        "bookmarks": 4,
+        "quotes": 3,
+        "views": 13821
+      },
+      "url": "https://x.com/elonmusk/status/2138061152429170761",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138061014746997185",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2026-12-29T23:54:03.000Z",
@@ -15,22 +43,49 @@
       "quote": {
         "author": "RossDynamicsLab",
         "name": "Shane Ross",
+        "id": "2137981221972160686",
+        "url": "https://x.com/RossDynamicsLab/status/2137981221972160686",
         "text": "SpaceX has asked the FCC to license hundreds of satellites around the Moon and in high Earth orbit. It's called Lunarlink.\n\nI rebuilt the orbits from the filing to see what's being proposed. One surprise: the 48 \"cyclers\" aren't true cyclers.\n\nDetails and sources below.",
-        "url": "https://x.com/RossDynamicsLab/status/2137981221972160686"
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2137980453961302016/img/arnoYOA2H9RtIXYu.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2137980453961302016/vid/avc1/1080x1350/LvtHWco2ttIqm_hn.mp4",
+            "hls_url": "https://video.twimg.com/amplify_video/2137980453961302016/pl/ZPku2bnngTmNKeid.m3u8?tag=29&tp=1",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137980453961302016/img/arnoYOA2H9RtIXYu.jpg",
+            "width": 1080,
+            "height": 1350,
+            "duration": 55
+          }
+        ]
       },
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 1045,
-        "retweets": 152,
-        "replies": 256,
-        "bookmarks": 43,
-        "quotes": 20,
-        "views": 280834
+        "likes": 1314,
+        "retweets": 186,
+        "replies": 310,
+        "bookmarks": 54,
+        "quotes": 25,
+        "views": 305862
       },
       "url": "https://x.com/elonmusk/status/2138061014746997185",
-      "images": [],
-      "media": [],
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2137980453961302016/img/arnoYOA2H9RtIXYu.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137980453961302016/vid/avc1/1080x1350/LvtHWco2ttIqm_hn.mp4",
+          "hls_url": "https://video.twimg.com/amplify_video/2137980453961302016/pl/ZPku2bnngTmNKeid.m3u8?tag=29&tp=1",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137980453961302016/img/arnoYOA2H9RtIXYu.jpg",
+          "width": 1080,
+          "height": 1350,
+          "duration": 55
+        }
+      ],
       "enriched": true
     },
     {
@@ -4336,40 +4391,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2137541234704920682",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-28T13:28:38.000Z",
-      "created_at_shanghai": "2026-12-28 21:28:38",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@JohnCleese Can’t wait for “Shaka Zulu” to be played by a White guy. I’m sure that’s coming any minute 🤞😂\n\nOf course, they are hypocrites and that will never happen, because “diversity” only goes one way. Why is that?",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "JohnCleese",
-      "engagement": {
-        "likes": 435,
-        "retweets": 48,
-        "replies": 74,
-        "bookmarks": 9,
-        "quotes": 7,
-        "views": 21024
-      },
-      "url": "https://x.com/elonmusk/status/2137541234704920682",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4826,
+  "total": 4827,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-30 07:58:39",
+  "updated_at_shanghai": "2026-12-30 08:00:04",
   "account": "elonmusk"
 }
