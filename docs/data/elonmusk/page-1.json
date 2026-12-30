@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2138269371872985489",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T13:42:00.000Z",
+      "created_at_shanghai": "2026-12-30 21:42:00",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @XBusiness",
+      "quote": {
+        "author": "XBusiness",
+        "name": "Business",
+        "text": "Less clicking. More launching.  \n\nJust tell your agent what you want, X Ads MCP does the rest.",
+        "url": "https://x.com/XBusiness/status/2137595509032272310"
+      },
+      "retweet": {
+        "author": "XBusiness",
+        "avatar": "https://pbs.twimg.com/profile_images/1937148284465770496/C36iyzqg_200x200.jpg",
+        "created_at_shanghai": "2026-12-29 01:04:18",
+        "created_at_utc": "2026-12-28T17:04:18.000Z",
+        "id": "2137595509032272310",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2137592611947040768/img/pkMtPI4VZmarEck2.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video-s.twimg.com/amplify_video/2137592611947040768/vid/avc1/1920x1080/DV7o8DfpOAG1S0b3.mp4?tag=16",
+            "hls_url": "https://video-s.twimg.com/amplify_video/2137592611947040768/pl/vcRo77EJiD2woBPY.m3u8?tag=16&v=cfc&tp=1",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137592611947040768/img/pkMtPI4VZmarEck2.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 32.166
+          }
+        ],
+        "name": "Business",
+        "text": "Less clicking. More launching.  \n\nJust tell your agent what you want, X Ads MCP does the rest.",
+        "url": "https://x.com/XBusiness/status/2137595509032272310",
+        "verified": true,
+        "verified_type": "organization"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 3662,
+        "retweets": 337,
+        "replies": 253,
+        "bookmarks": 3144,
+        "quotes": 96,
+        "views": 6134250
+      },
+      "url": "https://x.com/elonmusk/status/2138269371872985489",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2137592611947040768/img/pkMtPI4VZmarEck2.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video-s.twimg.com/amplify_video/2137592611947040768/vid/avc1/1920x1080/DV7o8DfpOAG1S0b3.mp4?tag=16",
+          "hls_url": "https://video-s.twimg.com/amplify_video/2137592611947040768/pl/vcRo77EJiD2woBPY.m3u8?tag=16&v=cfc&tp=1",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137592611947040768/img/pkMtPI4VZmarEck2.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 32.166
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2138187251700122054",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4207,40 +4277,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2137634898349265197",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-28T19:40:49.000Z",
-      "created_at_shanghai": "2026-12-29 03:40:49",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@CaseyWilson256 ❤️",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "CaseyWilson256",
-      "engagement": {
-        "likes": 290,
-        "retweets": 24,
-        "replies": 83,
-        "bookmarks": 4,
-        "quotes": 7,
-        "views": 16875
-      },
-      "url": "https://x.com/elonmusk/status/2137634898349265197",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4846,
+  "total": 4847,
   "total_pages": 49,
-  "updated_at_shanghai": "2026-12-30 16:23:05",
+  "updated_at_shanghai": "2026-12-30 21:51:52",
   "account": "elonmusk"
 }
