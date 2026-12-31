@@ -1,32 +1,386 @@
 {
   "posts": [
     {
+      "id": "2138765033786196038",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T22:31:35.000Z",
+      "created_at_shanghai": "2027-01-01 06:31:35",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Cool",
+      "quote": {
+        "author": "SemiAnalysis_",
+        "id": "2138743163502162168",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5XkdSWsAAmouA.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5XkdSWsAAmouA.jpg?name=orig",
+            "width": 1024,
+            "height": 1280
+          }
+        ],
+        "name": "SemiAnalysis",
+        "text": "Grok 5 has the top score on our leaderboard in Recursive Self-Improvement (39.0%) and Finance (11.1%).\n\nIt beats GPT-Ada in software engineering (31.1% vs. 28.9%) and Opus 5.6 in quant trading (48.9% vs. 45.6%), ranking third in both. (4/6)",
+        "url": "https://x.com/SemiAnalysis_/status/2138743163502162168"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 25,
+        "retweets": 2,
+        "replies": 3,
+        "bookmarks": 0,
+        "quotes": 0,
+        "views": 0
+      },
+      "url": "https://x.com/elonmusk/status/2138765033786196038",
+      "images": [
+        "https://pbs.twimg.com/media/Ha5XkdSWsAAmouA.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5XkdSWsAAmouA.jpg?name=orig",
+          "width": 1024,
+          "height": 1280
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2138764894120153195",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T22:31:01.000Z",
+      "created_at_shanghai": "2027-01-01 06:31:01",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Introducing Grok 5, now available in beta",
+      "quote": {
+        "author": "SpaceXSI",
+        "id": "2138737888007487986",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
+            "width": 3200,
+            "height": 3200
+          }
+        ],
+        "name": "SpaceX Super Intelligence",
+        "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+        "url": "https://x.com/SpaceXSI/status/2138737888007487986"
+      },
+      "retweet": {
+        "author": "grok",
+        "name": "Grok",
+        "id": "2138742482674540769",
+        "url": "https://x.com/grok/status/2138742482674540769",
+        "text": "Introducing Grok 5, now available in beta",
+        "images": [],
+        "avatar": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_200x200.jpg",
+        "created_at_utc": "2026-12-31T21:01:58.000Z",
+        "created_at_shanghai": "2027-01-01 05:01:58",
+        "media": []
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 2205,
+        "retweets": 204,
+        "replies": 140,
+        "bookmarks": 117,
+        "quotes": 60,
+        "views": 120646
+      },
+      "url": "https://x.com/elonmusk/status/2138764894120153195",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138764618524770581",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T22:29:56.000Z",
+      "created_at_shanghai": "2027-01-01 06:29:56",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@aksheyd 💯",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "aksheyd",
+      "engagement": {
+        "likes": 57,
+        "retweets": 7,
+        "replies": 16,
+        "bookmarks": 2,
+        "quotes": 2,
+        "views": 10660
+      },
+      "url": "https://x.com/elonmusk/status/2138764618524770581",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138764444528496695",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T22:29:14.000Z",
+      "created_at_shanghai": "2027-01-01 06:29:14",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 is strongest in cybersecurity. It scores 59.3% on GDPx Cybersecurity at $2.71 per task, the highest score of any general-purpose model on our leaderboard. The next best, Muse Wonder Full, scores 35.2%.\n\nOnly GPT-6.2 Cyber, OpenAI's specialist cyber model, scores higher: 64.8% at $45.80 per task. GPT-6 Cyber scores 57.4% at $21.11. (2/6)",
+      "quote": null,
+      "retweet": {
+        "author": "SemiAnalysis_",
+        "name": "SemiAnalysis",
+        "id": "2138743160742289667",
+        "url": "https://x.com/SemiAnalysis_/status/2138743160742289667",
+        "text": "Grok 5 is strongest in cybersecurity. It scores 59.3% on GDPx Cybersecurity at $2.71 per task, the highest score of any general-purpose model on our leaderboard. The next best, Muse Wonder Full, scores 35.2%.\n\nOnly GPT-6.2 Cyber, OpenAI's specialist cyber model, scores higher: 64.8% at $45.80 per task. GPT-6 Cyber scores 57.4% at $21.11. (2/6)",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5XkdLWoAEBGB_.jpg?name=orig"
+        ],
+        "avatar": "https://pbs.twimg.com/profile_images/2062973370157694976/CdplNoi1_200x200.jpg",
+        "created_at_utc": "2026-12-31T21:04:40.000Z",
+        "created_at_shanghai": "2027-01-01 05:04:40",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5XkdLWoAEBGB_.jpg?name=orig",
+            "width": 1024,
+            "height": 1280
+          }
+        ]
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 226,
+        "retweets": 48,
+        "replies": 12,
+        "bookmarks": 22,
+        "quotes": 4,
+        "views": 21307
+      },
+      "url": "https://x.com/elonmusk/status/2138764444528496695",
+      "images": [
+        "https://pbs.twimg.com/media/Ha5XkdLWoAEBGB_.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5XkdLWoAEBGB_.jpg?name=orig",
+          "width": 1024,
+          "height": 1280
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2138764098443595859",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T22:27:52.000Z",
+      "created_at_shanghai": "2027-01-01 06:27:52",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Build with Grok 5! Here's my own game, Ultora. It's a card deckbuilder inspired by Diablo 2 and Slay the Spire, where you explore a dark world and fight with cards.\n\nI developed the story around a few ideas from Le Guin's Earthsea books. Magic has a price, and in Ultora someone has to pay for it every year. The game has three acts, and I'm currently developing Act 1.\n\nIn the first act, someone promised that no child would starve. But that came at a price (no spoilers!). You play a traveler who ends these broken promises. Much like the Old Speech in Earthsea, knowing something's history gives you power over it, so reading old stones unlocks new cards.\n\nAct 1 has hidden paths, and the map changes with every run, like in a roguelike. The more you play, the more places you unlock. Certain paths are blocked, and the only way to reach them is to finish all three acts.\n\nIt also has Diablo 2-style RPG mechanics, with a town, items and potions. There's a skill tree too, though I'm still working on balancing it.\n\nGrok built it in Godot and designed almost everything, including the soundtrack, the art and even the trailer. There's no AI image generation. All the art was made in Blender or with code. More than 30 agents worked in parallel, each on one part of the game, such as combat, lighting, cards, balance or music. Heck I even let it create our own font (still working on it)! \n\nThis isn't a one-shot game, and no there's no magic prompt. I've had to steer it with around 90 messages, and it's still not finished. I used @Build Projects, and of course Grok 5 works very well with our own harness.\n\nIt's still a work in progress, and I'm iterating on it, but I'll share more soon. But working on this just made me appreciate all the hard work people put in creating games. And for me, even if it doesn't turn into a playable game, I plan to share the prompts and everything else that went into it.",
+      "quote": null,
+      "retweet": {
+        "author": "fatih",
+        "name": "Fatih Arslan",
+        "id": "2138746436816666768",
+        "url": "https://x.com/fatih/status/2138746436816666768",
+        "text": "Build with Grok 5! Here's my own game, Ultora. It's a card deckbuilder inspired by Diablo 2 and Slay the Spire, where you explore a dark world and fight with cards.\n\nI developed the story around a few ideas from Le Guin's Earthsea books. Magic has a price, and in Ultora someone has to pay for it every year. The game has three acts, and I'm currently developing Act 1.\n\nIn the first act, someone promised that no child would starve. But that came at a price (no spoilers!). You play a traveler who ends these broken promises. Much like the Old Speech in Earthsea, knowing something's history gives you power over it, so reading old stones unlocks new cards.\n\nAct 1 has hidden paths, and the map changes with every run, like in a roguelike. The more you play, the more places you unlock. Certain paths are blocked, and the only way to reach them is to finish all three acts.\n\nIt also has Diablo 2-style RPG mechanics, with a town, items and potions. There's a skill tree too, though I'm still working on balancing it.\n\nGrok built it in Godot and designed almost everything, including the soundtrack, the art and even the trailer. There's no AI image generation. All the art was made in Blender or with code. More than 30 agents worked in parallel, each on one part of the game, such as combat, lighting, cards, balance or music. Heck I even let it create our own font (still working on it)! \n\nThis isn't a one-shot game, and no there's no magic prompt. I've had to steer it with around 90 messages, and it's still not finished. I used @Build Projects, and of course Grok 5 works very well with our own harness.\n\nIt's still a work in progress, and I'm iterating on it, but I'll share more soon. But working on this just made me appreciate all the hard work people put in creating games. And for me, even if it doesn't turn into a playable game, I plan to share the prompts and everything else that went into it.",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138741509427986432/img/mcVCTLC9zyKJ66Lm.jpg",
+          "https://pbs.twimg.com/media/Ha5WEj-WwAA6IxN.jpg?name=orig",
+          "https://pbs.twimg.com/media/Ha5WEj6XwAMBLyt.jpg?name=orig",
+          "https://pbs.twimg.com/media/Ha5WEj9WUAAVDPT.jpg?name=orig",
+          "https://pbs.twimg.com/media/Ha5WEj3XEAEHJ1p.jpg?name=orig",
+          "https://pbs.twimg.com/media/Ha5WEkAXUAEjFqN.jpg?name=orig"
+        ],
+        "avatar": "https://pbs.twimg.com/profile_images/1959273223733813248/_yJAiZV9_200x200.jpg",
+        "created_at_utc": "2026-12-31T21:17:41.000Z",
+        "created_at_shanghai": "2027-01-01 05:17:41",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138741509427986432/vid/avc1/2560x1440/sYwShHD5Fni_3s7F.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138741509427986432/pl/Bc39P8g0Xk6bJTDU.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138741509427986432/img/mcVCTLC9zyKJ66Lm.jpg",
+            "width": 2560,
+            "height": 1440,
+            "duration": 30.25
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5WEj-WwAA6IxN.jpg?name=orig",
+            "width": 2048,
+            "height": 1152
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5WEj6XwAMBLyt.jpg?name=orig",
+            "width": 2048,
+            "height": 1152
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5WEj9WUAAVDPT.jpg?name=orig",
+            "width": 2048,
+            "height": 1152
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5WEj3XEAEHJ1p.jpg?name=orig",
+            "width": 2048,
+            "height": 1152
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5WEkAXUAEjFqN.jpg?name=orig",
+            "width": 2048,
+            "height": 1152
+          }
+        ]
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 370,
+        "retweets": 40,
+        "replies": 46,
+        "bookmarks": 67,
+        "quotes": 14,
+        "views": 27558
+      },
+      "url": "https://x.com/elonmusk/status/2138764098443595859",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138741509427986432/img/mcVCTLC9zyKJ66Lm.jpg",
+        "https://pbs.twimg.com/media/Ha5WEj-WwAA6IxN.jpg?name=orig",
+        "https://pbs.twimg.com/media/Ha5WEj6XwAMBLyt.jpg?name=orig",
+        "https://pbs.twimg.com/media/Ha5WEj9WUAAVDPT.jpg?name=orig",
+        "https://pbs.twimg.com/media/Ha5WEj3XEAEHJ1p.jpg?name=orig",
+        "https://pbs.twimg.com/media/Ha5WEkAXUAEjFqN.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138741509427986432/vid/avc1/2560x1440/sYwShHD5Fni_3s7F.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2138741509427986432/pl/Bc39P8g0Xk6bJTDU.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138741509427986432/img/mcVCTLC9zyKJ66Lm.jpg",
+          "width": 2560,
+          "height": 1440,
+          "duration": 30.25
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5WEj-WwAA6IxN.jpg?name=orig",
+          "width": 2048,
+          "height": 1152
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5WEj6XwAMBLyt.jpg?name=orig",
+          "width": 2048,
+          "height": 1152
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5WEj9WUAAVDPT.jpg?name=orig",
+          "width": 2048,
+          "height": 1152
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5WEj3XEAEHJ1p.jpg?name=orig",
+          "width": 2048,
+          "height": 1152
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5WEkAXUAEjFqN.jpg?name=orig",
+          "width": 2048,
+          "height": 1152
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2138763675439968460",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T22:26:11.000Z",
+      "created_at_shanghai": "2027-01-01 06:26:11",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@billlee @grok Optimus will probably be able to play at FIFA elite level within a year or so",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "billlee",
+      "engagement": {
+        "likes": 455,
+        "retweets": 53,
+        "replies": 114,
+        "bookmarks": 18,
+        "quotes": 15,
+        "views": 18108
+      },
+      "url": "https://x.com/elonmusk/status/2138763675439968460",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138763340058894808",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2026-12-31T22:24:51.000Z",
       "created_at_shanghai": "2027-01-01 06:24:51",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @cb_doge",
-      "quote": {
-        "author": "cb_doge",
-        "name": "DogeDesigner",
-        "text": "Grok 5’s understanding of engineering is simply incredible.\n\nIt designed this entire rangefinder camera from scratch using just code.\n\nIt created 67 separate parts and 29 moving mechanisms, showing exactly how light travels through the lens to the film and how the camera works.",
-        "url": "https://x.com/cb_doge/status/2138746668728402144"
-      },
+      "text": "Grok 5’s understanding of engineering is simply incredible.\n\nIt designed this entire rangefinder camera from scratch using just code.\n\nIt created 67 separate parts and 29 moving mechanisms, showing exactly how light travels through the lens to the film and how the camera works.",
+      "quote": null,
       "retweet": {
         "author": "cb_doge",
-        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 05:18:36",
-        "created_at_utc": "2026-12-31T21:18:36.000Z",
+        "name": "DogeDesigner",
         "id": "2138746668728402144",
+        "url": "https://x.com/cb_doge/status/2138746668728402144",
+        "text": "Grok 5’s understanding of engineering is simply incredible.\n\nIt designed this entire rangefinder camera from scratch using just code.\n\nIt created 67 separate parts and 29 moving mechanisms, showing exactly how light travels through the lens to the film and how the camera works.",
         "images": [
           "https://pbs.twimg.com/amplify_video_thumb/2138746634137907200/img/_GB_rMKEFSsobsCY.jpg"
         ],
+        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
+        "created_at_utc": "2026-12-31T21:18:36.000Z",
+        "created_at_shanghai": "2027-01-01 05:18:36",
         "media": [
           {
             "type": "video",
@@ -37,21 +391,16 @@
             "height": 1080,
             "duration": 21
           }
-        ],
-        "name": "DogeDesigner",
-        "text": "Grok 5’s understanding of engineering is simply incredible.\n\nIt designed this entire rangefinder camera from scratch using just code.\n\nIt created 67 separate parts and 29 moving mechanisms, showing exactly how light travels through the lens to the film and how the camera works.",
-        "url": "https://x.com/cb_doge/status/2138746668728402144",
-        "verified": true,
-        "verified_type": "individual"
+        ]
       },
       "reply_to": "",
       "engagement": {
-        "likes": 358,
-        "retweets": 54,
-        "replies": 38,
-        "bookmarks": 38,
+        "likes": 381,
+        "retweets": 56,
+        "replies": 41,
+        "bookmarks": 39,
         "quotes": 5,
-        "views": 39213
+        "views": 42734
       },
       "url": "https://x.com/elonmusk/status/2138763340058894808",
       "images": [
@@ -74,7 +423,7 @@
       "id": "2138763069203353664",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2026-12-31T22:23:46.000Z",
@@ -84,48 +433,6 @@
       "text": "🚀🚀",
       "quote": {
         "author": "cb_doge",
-        "name": "DogeDesigner",
-        "text": "Grok 5 is incredible at 3D rendering.\n\nOn the left is a real SpaceX photo of Starship’s booster in flight. On the right is a render created entirely with code by Grok 5.\n\nIt wrote over 10,000 lines of Python to recreate the exhaust from all 33 Raptor engines into one giant plume.",
-        "url": "https://x.com/cb_doge/status/2138742011629015239"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 1104,
-        "retweets": 105,
-        "replies": 214,
-        "bookmarks": 47,
-        "quotes": 8,
-        "views": 279961
-      },
-      "url": "https://x.com/elonmusk/status/2138763069203353664",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138763025288946024",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T22:23:36.000Z",
-      "created_at_shanghai": "2027-01-01 06:23:36",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "RT @cb_doge",
-      "quote": {
-        "author": "cb_doge",
-        "name": "DogeDesigner",
-        "text": "Grok 5 is incredible at 3D rendering.\n\nOn the left is a real SpaceX photo of Starship’s booster in flight. On the right is a render created entirely with code by Grok 5.\n\nIt wrote over 10,000 lines of Python to recreate the exhaust from all 33 Raptor engines into one giant plume.",
-        "url": "https://x.com/cb_doge/status/2138742011629015239"
-      },
-      "retweet": {
-        "author": "cb_doge",
-        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 05:00:06",
-        "created_at_utc": "2026-12-31T21:00:06.000Z",
         "id": "2138742011629015239",
         "images": [
           "https://pbs.twimg.com/amplify_video_thumb/2138741991760601088/img/HgzzSuNWxEjnSTrO.jpg"
@@ -143,18 +450,80 @@
         ],
         "name": "DogeDesigner",
         "text": "Grok 5 is incredible at 3D rendering.\n\nOn the left is a real SpaceX photo of Starship’s booster in flight. On the right is a render created entirely with code by Grok 5.\n\nIt wrote over 10,000 lines of Python to recreate the exhaust from all 33 Raptor engines into one giant plume.",
+        "url": "https://x.com/cb_doge/status/2138742011629015239"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1314,
+        "retweets": 116,
+        "replies": 232,
+        "bookmarks": 55,
+        "quotes": 11,
+        "views": 295194
+      },
+      "url": "https://x.com/elonmusk/status/2138763069203353664",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138741991760601088/img/HgzzSuNWxEjnSTrO.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138741991760601088/vid/avc1/1018x584/0rNVH0yQhJ6kYwMf.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2138741991760601088/pl/4RnnvHX93tX1wA5T.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138741991760601088/img/HgzzSuNWxEjnSTrO.jpg",
+          "width": 1018,
+          "height": 584,
+          "duration": 8.466
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2138763025288946024",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T22:23:36.000Z",
+      "created_at_shanghai": "2027-01-01 06:23:36",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 is incredible at 3D rendering.\n\nOn the left is a real SpaceX photo of Starship’s booster in flight. On the right is a render created entirely with code by Grok 5.\n\nIt wrote over 10,000 lines of Python to recreate the exhaust from all 33 Raptor engines into one giant plume.",
+      "quote": null,
+      "retweet": {
+        "author": "cb_doge",
+        "name": "DogeDesigner",
+        "id": "2138742011629015239",
         "url": "https://x.com/cb_doge/status/2138742011629015239",
-        "verified": true,
-        "verified_type": "individual"
+        "text": "Grok 5 is incredible at 3D rendering.\n\nOn the left is a real SpaceX photo of Starship’s booster in flight. On the right is a render created entirely with code by Grok 5.\n\nIt wrote over 10,000 lines of Python to recreate the exhaust from all 33 Raptor engines into one giant plume.",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138741991760601088/img/HgzzSuNWxEjnSTrO.jpg"
+        ],
+        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
+        "created_at_utc": "2026-12-31T21:00:06.000Z",
+        "created_at_shanghai": "2027-01-01 05:00:06",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138741991760601088/vid/avc1/1018x584/0rNVH0yQhJ6kYwMf.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138741991760601088/pl/4RnnvHX93tX1wA5T.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138741991760601088/img/HgzzSuNWxEjnSTrO.jpg",
+            "width": 1018,
+            "height": 584,
+            "duration": 8.466
+          }
+        ]
       },
       "reply_to": "",
       "engagement": {
-        "likes": 445,
-        "retweets": 57,
-        "replies": 46,
-        "bookmarks": 24,
-        "quotes": 3,
-        "views": 90515
+        "likes": 468,
+        "retweets": 58,
+        "replies": 49,
+        "bookmarks": 27,
+        "quotes": 5,
+        "views": 100068
       },
       "url": "https://x.com/elonmusk/status/2138763025288946024",
       "images": [
@@ -4664,281 +5033,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138376216063123701",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T20:46:33.000Z",
-      "created_at_shanghai": "2026-12-31 04:46:33",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "",
-      "quote": null,
-      "retweet": {
-        "author": "cb_doge",
-        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
-        "created_at_shanghai": "2026-12-31 04:36:22",
-        "created_at_utc": "2026-12-30T20:36:22.000Z",
-        "id": "2138373654111248439",
-        "images": [
-          "https://pbs.twimg.com/media/Ha0HgEuaEAAXMvR.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha0HgEuaEAAXMvR.jpg?name=orig",
-            "width": 960,
-            "height": 1088
-          }
-        ],
-        "name": "DogeDesigner",
-        "text": "",
-        "url": "https://x.com/cb_doge/status/2138373654111248439"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 12,
-        "likes": 755,
-        "quotes": 3,
-        "replies": 76,
-        "retweets": 104,
-        "views": 37701
-      },
-      "url": "https://x.com/elonmusk/status/2138376216063123701",
-      "images": [
-        "https://pbs.twimg.com/media/Ha0HgEuaEAAXMvR.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha0HgEuaEAAXMvR.jpg?name=orig",
-          "width": 960,
-          "height": 1088
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138370332847153632",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T20:23:11.000Z",
-      "created_at_shanghai": "2026-12-31 04:23:11",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Open your eyes, New York Times lies.",
-      "quote": null,
-      "retweet": {
-        "author": "cb_doge",
-        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
-        "created_at_shanghai": "2026-12-31 04:07:27",
-        "created_at_utc": "2026-12-30T20:07:27.000Z",
-        "id": "2138366374875660335",
-        "images": [],
-        "media": [],
-        "name": "DogeDesigner",
-        "text": "Open your eyes, New York Times lies.",
-        "url": "https://x.com/cb_doge/status/2138366374875660335"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 9,
-        "likes": 772,
-        "quotes": 5,
-        "replies": 78,
-        "retweets": 97,
-        "views": 49596
-      },
-      "url": "https://x.com/elonmusk/status/2138370332847153632",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138370175477170401",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T20:22:33.000Z",
-      "created_at_shanghai": "2026-12-31 04:22:33",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "2023:\nThe New York Times said 𝕏 was unlikely to survive under Elon Musk.\n\n2026:\n• New all-time usage records • #1 news app in 150+ countries • World’s 6th most-visited website • Nearly 40% increase in time spent per user in the US this year • Record creator payouts • Empowering citizen journalism worldwide\n\n𝕏 didn’t just survive. It’s thriving.\n\nNY Times is truly the worst.",
-      "quote": null,
-      "retweet": {
-        "author": "cb_doge",
-        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
-        "created_at_shanghai": "2026-12-31 02:18:46",
-        "created_at_utc": "2026-12-30T18:18:46.000Z",
-        "id": "2138339024129667287",
-        "images": [
-          "https://pbs.twimg.com/media/HaznsJya4AA7Gn_.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HaznsJya4AA7Gn_.jpg?name=orig",
-            "width": 914,
-            "height": 706
-          }
-        ],
-        "name": "DogeDesigner",
-        "text": "2023:\nThe New York Times said 𝕏 was unlikely to survive under Elon Musk.\n\n2026:\n• New all-time usage records • #1 news app in 150+ countries • World’s 6th most-visited website • Nearly 40% increase in time spent per user in the US this year • Record creator payouts • Empowering citizen journalism worldwide\n\n𝕏 didn’t just survive. It’s thriving.\n\nNY Times is truly the worst.",
-        "url": "https://x.com/cb_doge/status/2138339024129667287"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 26,
-        "likes": 957,
-        "quotes": 19,
-        "replies": 94,
-        "retweets": 179,
-        "views": 58196
-      },
-      "url": "https://x.com/elonmusk/status/2138370175477170401",
-      "images": [
-        "https://pbs.twimg.com/media/HaznsJya4AA7Gn_.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HaznsJya4AA7Gn_.jpg?name=orig",
-          "width": 914,
-          "height": 706
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138338241606565984",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T18:15:39.000Z",
-      "created_at_shanghai": "2026-12-31 02:15:39",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Make sure to claim your child’s account!",
-      "quote": {
-        "author": "altcap",
-        "id": "2138333604245581974",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2138333579251720192/img/r27J25zaf9XJJkft.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2138333579251720192/vid/avc1/480x608/R7ptEp98L3wg8n2l.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2138333579251720192/pl/pbsg-nyKYe1TVot6.m3u8?tag=29&v=cfc",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138333579251720192/img/r27J25zaf9XJJkft.jpg",
-            "width": 480,
-            "height": 608,
-            "duration": 17.1
-          }
-        ],
-        "name": "Brad Gerstner",
-        "text": "70 million open. 15 million claimed!  A new birthright forevermore where every American is a shareholder.  America’s 250th bday 2026 - Capitalism 2.0.  🇺🇸🚀📈",
-        "url": "https://x.com/altcap/status/2138333604245581974"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 60,
-        "likes": 1998,
-        "quotes": 26,
-        "replies": 458,
-        "retweets": 287,
-        "views": 420056
-      },
-      "url": "https://x.com/elonmusk/status/2138338241606565984",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2138333579251720192/img/r27J25zaf9XJJkft.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2138333579251720192/vid/avc1/480x608/R7ptEp98L3wg8n2l.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2138333579251720192/pl/pbsg-nyKYe1TVot6.m3u8?tag=29&v=cfc",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138333579251720192/img/r27J25zaf9XJJkft.jpg",
-          "width": 480,
-          "height": 608,
-          "duration": 17.1
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138338069463912780",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T18:14:58.000Z",
-      "created_at_shanghai": "2026-12-31 02:14:58",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@SERobinsonJr The NY Times trades in half-truths and outright lies. In 2013, they published a completely fabricated story about Tesla running out of charge and having to be towed, which was proven false by the vehicle logs! Utter garbage publication.  \n\nRegarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant. \n\nI was the one who briefly cut Anthropic usage off at SpaceX and Tesla recently over a dispute regarding what I would call “tainted data”. To be clear, they did not cut us off, I cut them off. \n\nIt simply cannot be the case that any SpaceX/Tesla data that is touched by Anthropic, OpenAI or Google means that they now own that data in any way shape or form, anymore than using other software applications to do engineering work means that that company now owns your IP!\n\nThis is an impossible situation for EVERYONE, as eventually all data will be contaminated by multiple AI/SI programs and no one will be able to do anything with it. An obvious absurdity.\n\nThe dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days. Tesla signed a long-term usage agreement with Anthropic last week and the relationship with Anthropic is very positive.",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "SERobinsonJr",
-      "engagement": {
-        "likes": 2210,
-        "retweets": 314,
-        "replies": 169,
-        "bookmarks": 175,
-        "quotes": 74,
-        "views": 59455
-      },
-      "url": "https://x.com/elonmusk/status/2138338069463912780",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138331916348661985",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T17:50:31.000Z",
-      "created_at_shanghai": "2026-12-31 01:50:31",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "I kinda miss the mad ramblings of Dan O’Dowd. Is he still alive?",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 23,
-        "likes": 1103,
-        "quotes": 29,
-        "replies": 382,
-        "retweets": 121,
-        "views": 389412
-      },
-      "url": "https://x.com/elonmusk/status/2138331916348661985",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4982,
+  "total": 4988,
   "total_pages": 50,
-  "updated_at_shanghai": "2027-01-01 06:30:49",
+  "updated_at_shanghai": "2027-01-01 06:32:33",
   "account": "elonmusk"
 }
