@@ -1,6 +1,139 @@
 {
   "posts": [
     {
+      "id": "2137529482181333108",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-28T12:41:56.000Z",
+      "created_at_shanghai": "2026-12-28 20:41:56",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "JUST IN: We audited thousands of transgender and gender-studies papers from top U.S. universities and flagship journals.\n\nSix published studies — including the American Psychological Association's flagship journal — contain basic math errors and copy-pasted data tables that somehow passed peer review. None have been corrected.\n\nHere is what you are looking at in the video, in plain English:\n\n1. American Psychologist (UW, UIUC & Vanderbilt, Dec 2026)\nStudy: Social support networks of transgender and LGBTQ college students.\nWhat's broken: Table 2 of the public PsyArXiv accepted manuscript contains over a dozen conflicting numbers in one 21-row table. On one transgender row, the main result is negative (-0.54), yet its 95% confidence range is completely positive (+0.11 to +0.20) and its effect size is positive (+1.21). On another transgender row, b = -0.22 (SE = 0.03) calculates to p < 0.000000000001, yet the table prints p = 0.519 (\"not significant\").\nDOI: 10.1037/amp0001827 (PsyArXiv accepted manuscript: udxmy_v1)\n\n2. Harvard T.H. Chan + University of Michigan SPH (AJE Advances, 2026)\nStudy: How cis-sexism, heterosexism, and racism link to severe psychological distress (supported by multi-year NIH grant R01MD012793).\nWhat's broken: In Table 1 (N = 699), the entire 14-column average-score row was copy-pasted into the \"Severe psychological distress\" row, shifting all three distress breakdown rows off by one line.\nPMC13175132 | DOI: 10.1093/ajeadv/uuag007\n\n3. University of Michigan (Cancer Causes & Control, 2025)\nStudy: Women avoiding pelvic exams based on physician gender (supported by multi-year NCI center grant P30CA046592).\nWhat's broken: Table 3 prints 1-to-5 average scores for 8 \"Agree\" and 11 \"Disagree\" patients — yet 23 of the 28 averages are mathematically impossible for groups of 8 and 11 people (every single one fits 18 and 16 instead).\nPMC12630214 | DOI: 10.1007/s10552-025-02081-5\n\n4. Harvard Med / Boston Children's / Fenway (PLoS ONE, 2019 — 176 citations)\nStudy: Health outcomes in transgender women vs. transgender men (supported by NIH-funded Harvard CFAR P30AI060354).\nWhat's broken: Table 4 prints an odds ratio of 0.31 inside a 95% range of 0.98 to 1.76 — impossible, since the estimate must sit inside its own range (likely a typo for 1.31).\nPMC6711503 | DOI: 10.1371/journal.pone.0221583\n\n5. UCSF (BMC Public Health, 2021 — 53 citations)\nStudy: Anti-trans violence and police reporting among trans women (supported by multi-year NIH grants R01MD010678 & T32MH019105).\nWhat's broken: Table 4 prints an odds ratio of 0.55 outside its own 95% range of 0.15 to 0.35.\nPMC8173924 | DOI: 10.1186/s12889-021-11107-x\n\n6. Univ. of Melbourne / MCRI (Clinical Epigenetics, 2022 — 53 citations)\nStudy: DNA changes in trans men on gender-affirming hormone therapy (Australian NHMRC-funded).\nWhat's broken: In Supplementary Table S3, 568 data cells (71 rows x 8 columns) from Cluster 5 were copy-pasted verbatim into Cluster 6.\nPMC8851870 | DOI: 10.1186/s13148-022-01236-4\n\nPeer review didn't catch a single one of these. The authors and journals should release the raw data, confirm whether the paywalled American Psychologist copy fixed Table 2, and issue corrections.",
+      "quote": null,
+      "retweet": {
+        "author": "intrinsicvalyou",
+        "avatar": "https://pbs.twimg.com/profile_images/1341427875543715844/t8l7fe3w_normal.jpg",
+        "created_at_shanghai": "2026-12-28 13:08:58",
+        "created_at_utc": "2026-12-28T05:08:58.000Z",
+        "id": "2137415487558488236",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2137415454335422464/img/MnXYRjV6k_c5Bzvx.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2137415454335422464/vid/avc1/1280x720/5tJAyjloqE-W0YgF.mp4",
+            "hls_url": "https://video.twimg.com/amplify_video/2137415454335422464/pl/J1r4MHhgGmTL0k87.m3u8?v=b5c",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137415454335422464/img/MnXYRjV6k_c5Bzvx.jpg",
+            "width": 1280,
+            "height": 720,
+            "duration": 35.107
+          }
+        ],
+        "name": "Intrinsic",
+        "text": "JUST IN: We audited thousands of transgender and gender-studies papers from top U.S. universities and flagship journals.\n\nSix published studies — including the American Psychological Association's flagship journal — contain basic math errors and copy-pasted data tables that somehow passed peer review. None have been corrected.\n\nHere is what you are looking at in the video, in plain English:\n\n1. American Psychologist (UW, UIUC & Vanderbilt, Dec 2026)\nStudy: Social support networks of transgender and LGBTQ college students.\nWhat's broken: Table 2 of the public PsyArXiv accepted manuscript contains over a dozen conflicting numbers in one 21-row table. On one transgender row, the main result is negative (-0.54), yet its 95% confidence range is completely positive (+0.11 to +0.20) and its effect size is positive (+1.21). On another transgender row, b = -0.22 (SE = 0.03) calculates to p < 0.000000000001, yet the table prints p = 0.519 (\"not significant\").\nDOI: 10.1037/amp0001827 (PsyArXiv accepted manuscript: udxmy_v1)\n\n2. Harvard T.H. Chan + University of Michigan SPH (AJE Advances, 2026)\nStudy: How cis-sexism, heterosexism, and racism link to severe psychological distress (supported by multi-year NIH grant R01MD012793).\nWhat's broken: In Table 1 (N = 699), the entire 14-column average-score row was copy-pasted into the \"Severe psychological distress\" row, shifting all three distress breakdown rows off by one line.\nPMC13175132 | DOI: 10.1093/ajeadv/uuag007\n\n3. University of Michigan (Cancer Causes & Control, 2025)\nStudy: Women avoiding pelvic exams based on physician gender (supported by multi-year NCI center grant P30CA046592).\nWhat's broken: Table 3 prints 1-to-5 average scores for 8 \"Agree\" and 11 \"Disagree\" patients — yet 23 of the 28 averages are mathematically impossible for groups of 8 and 11 people (every single one fits 18 and 16 instead).\nPMC12630214 | DOI: 10.1007/s10552-025-02081-5\n\n4. Harvard Med / Boston Children's / Fenway (PLoS ONE, 2019 — 176 citations)\nStudy: Health outcomes in transgender women vs. transgender men (supported by NIH-funded Harvard CFAR P30AI060354).\nWhat's broken: Table 4 prints an odds ratio of 0.31 inside a 95% range of 0.98 to 1.76 — impossible, since the estimate must sit inside its own range (likely a typo for 1.31).\nPMC6711503 | DOI: 10.1371/journal.pone.0221583\n\n5. UCSF (BMC Public Health, 2021 — 53 citations)\nStudy: Anti-trans violence and police reporting among trans women (supported by multi-year NIH grants R01MD010678 & T32MH019105).\nWhat's broken: Table 4 prints an odds ratio of 0.55 outside its own 95% range of 0.15 to 0.35.\nPMC8173924 | DOI: 10.1186/s12889-021-11107-x\n\n6. Univ. of Melbourne / MCRI (Clinical Epigenetics, 2022 — 53 citations)\nStudy: DNA changes in trans men on gender-affirming hormone therapy (Australian NHMRC-funded).\nWhat's broken: In Supplementary Table S3, 568 data cells (71 rows x 8 columns) from Cluster 5 were copy-pasted verbatim into Cluster 6.\nPMC8851870 | DOI: 10.1186/s13148-022-01236-4\n\nPeer review didn't catch a single one of these. The authors and journals should release the raw data, confirm whether the paywalled American Psychologist copy fixed Table 2, and issue corrections.",
+        "url": "https://x.com/intrinsicvalyou/status/2137415487558488236",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 503,
+        "likes": 1987,
+        "quotes": 81,
+        "replies": 69,
+        "retweets": 635,
+        "views": 92231
+      },
+      "url": "https://x.com/elonmusk/status/2137529482181333108",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2137415454335422464/img/MnXYRjV6k_c5Bzvx.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2137415454335422464/vid/avc1/1280x720/5tJAyjloqE-W0YgF.mp4",
+          "hls_url": "https://video.twimg.com/amplify_video/2137415454335422464/pl/J1r4MHhgGmTL0k87.m3u8?v=b5c",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137415454335422464/img/MnXYRjV6k_c5Bzvx.jpg",
+          "width": 1280,
+          "height": 720,
+          "duration": 35.107
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2137529145970274526",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-28T12:40:36.000Z",
+      "created_at_shanghai": "2026-12-28 20:40:36",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "@beffjezos @naval Even “locally” there will be many. \n\nLight only travels ~300km per millisecond in air or vacuum or just over 200km in fiber. \n\nSuper intelligences separated by thousands of km will not be able to remain fully synchronized. I think those small differences will matter.",
+      "quote": null,
+      "retweet": {
+        "author": "elonmusk",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+        "created_at_shanghai": "2026-12-28 20:35:49",
+        "created_at_utc": "2026-12-28T12:35:49.000Z",
+        "id": "2137527943018508718",
+        "images": [],
+        "name": "Elon Musk",
+        "text": "@beffjezos @naval Even “locally” there will be many. \n\nLight only travels ~300km per millisecond in air or vacuum or just over 200km in fiber. \n\nSuper intelligences separated by thousands of km will not be able to remain fully synchronized. I think those small differences will matter.",
+        "url": "https://x.com/elonmusk/status/2137527943018508718",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 18,
+        "likes": 294,
+        "quotes": 10,
+        "replies": 68,
+        "retweets": 35,
+        "views": 34886
+      },
+      "url": "https://x.com/elonmusk/status/2137529145970274526",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2137527943018508718",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-28T12:35:49.000Z",
+      "created_at_shanghai": "2026-12-28 20:35:49",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@beffjezos @naval Even “locally” there will be many. \n\nLight only travels ~300km per millisecond in air or vacuum or just over 200km in fiber. \n\nSuper intelligences separated by thousands of km will not be able to remain fully synchronized. I think those small differences will matter.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "beffjezos",
+      "engagement": {
+        "likes": 101,
+        "retweets": 14,
+        "replies": 30,
+        "bookmarks": 5,
+        "quotes": 3,
+        "views": 14732
+      },
+      "url": "https://x.com/elonmusk/status/2137527943018508718",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2137526634517602760",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3771,131 +3904,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136754199035625669",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-26T09:21:14.000Z",
-      "created_at_shanghai": "2026-12-26 17:21:14",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "You can now talk to your Tesla as if you had a professional chauffeur",
-      "quote": {
-        "author": "DevinOlsenn",
-        "name": "Devin Olsen",
-        "text": "I just finished my first voice only drive on FSD V15.2 and it felt like the future. \n“Hey Grok, take me to the grocery store”\n\nGrok then started FSD, the car backed out of the driveway and then we parked at IGA a few minutes later without me having to do a thing. \n\nWe are living in the future and it’s incredible.",
-        "url": "https://x.com/DevinOlsenn/status/2136713710513381383"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 562,
-        "retweets": 95,
-        "replies": 176,
-        "bookmarks": 15,
-        "quotes": 5,
-        "views": 331084
-      },
-      "url": "https://x.com/elonmusk/status/2136754199035625669",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136753022617489667",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-26T09:16:34.000Z",
-      "created_at_shanghai": "2026-12-26 17:16:34",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@ohmartina @CERN The tools of physics can be applied to any arena",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136753022617489667",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136746059128766540",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-26T08:48:53.000Z",
-      "created_at_shanghai": "2026-12-26 16:48:53",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "With FSD v15.2 you can now say, “Hey Grok, turn right at the next light/exit” and it will change the navigation to do so.",
-      "quote": null,
-      "retweet": {
-        "author": "BLKMDL3",
-        "avatar": "https://pbs.twimg.com/profile_images/1840505155483295744/mIaga0o3_200x200.jpg",
-        "created_at_shanghai": "2026-12-26 11:53:16",
-        "created_at_utc": "2026-12-26T03:53:16.000Z",
-        "id": "2136671663030943865",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2136671535759085568/img/WJSqPeo1JAAgU0RI.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2136671535759085568/vid/avc1/3840x2160/pnFhbQipP4WDz6cS.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136671535759085568/pl/4G1WcLqK74vfw1tp.m3u8?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136671535759085568/img/WJSqPeo1JAAgU0RI.jpg",
-            "width": 3840,
-            "height": 2160,
-            "duration": 8.768
-          }
-        ],
-        "name": "Zack",
-        "text": "With FSD v15.2 you can now say, “Hey Grok, turn right at the next light/exit” and it will change the navigation to do so.",
-        "url": "https://x.com/BLKMDL3/status/2136671663030943865",
-        "verified": true,
-        "verified_type": "individual"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 50,
-        "likes": 927,
-        "quotes": 19,
-        "replies": 36,
-        "retweets": 82,
-        "views": 48347
-      },
-      "url": "https://x.com/elonmusk/status/2136746059128766540",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2136671535759085568/img/WJSqPeo1JAAgU0RI.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2136671535759085568/vid/avc1/3840x2160/pnFhbQipP4WDz6cS.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2136671535759085568/pl/4G1WcLqK74vfw1tp.m3u8?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136671535759085568/img/WJSqPeo1JAAgU0RI.jpg",
-          "width": 3840,
-          "height": 2160,
-          "duration": 8.768
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 4919,
+  "total": 4922,
   "total_pages": 50,
-  "updated_at_shanghai": "2026-12-31 13:12:10",
+  "updated_at_shanghai": "2026-12-31 13:13:59",
   "account": "elonmusk"
 }
