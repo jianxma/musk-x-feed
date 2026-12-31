@@ -1,6 +1,90 @@
 {
   "posts": [
     {
+      "id": "2138745050104299647",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:12:10.000Z",
+      "created_at_shanghai": "2027-01-01 05:12:10",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "@theinformation 6 hours later…",
+      "quote": {
+        "author": "SpaceXSI",
+        "id": "2138737888007487986",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
+            "width": 3200,
+            "height": 3200
+          }
+        ],
+        "name": "SpaceX Super Intelligence",
+        "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+        "url": "https://x.com/SpaceXSI/status/2138737888007487986"
+      },
+      "retweet": {
+        "author": "pduan",
+        "name": "Phil Duan",
+        "id": "2138743036469555202",
+        "url": "https://x.com/pduan/status/2138743036469555202",
+        "text": "@theinformation 6 hours later…",
+        "images": [],
+        "avatar": "https://pbs.twimg.com/profile_images/1518641980649066496/WLsqZfOg_200x200.jpg",
+        "created_at_utc": "2026-12-31T21:04:10.000Z",
+        "created_at_shanghai": "2027-01-01 05:04:10",
+        "media": []
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 208,
+        "retweets": 30,
+        "replies": 12,
+        "bookmarks": 4,
+        "quotes": 1,
+        "views": 8195
+      },
+      "url": "https://x.com/elonmusk/status/2138745050104299647",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138745024376443005",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:12:04.000Z",
+      "created_at_shanghai": "2027-01-01 05:12:04",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@pduan @theinformation 🔥😂",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "pduan",
+      "engagement": {
+        "likes": 92,
+        "retweets": 7,
+        "replies": 25,
+        "bookmarks": 1,
+        "quotes": 2,
+        "views": 10773
+      },
+      "url": "https://x.com/elonmusk/status/2138745024376443005",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138743852102287767",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4604,76 +4688,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138278117290430790",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T14:16:45.000Z",
-      "created_at_shanghai": "2026-12-30 22:16:45",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@TheCaptainEli Exactly",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "TheCaptainEli",
-      "engagement": {
-        "likes": 75,
-        "retweets": 9,
-        "replies": 15,
-        "bookmarks": 2,
-        "quotes": 0,
-        "views": 13476
-      },
-      "url": "https://x.com/elonmusk/status/2138278117290430790",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138278006237835643",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T14:16:18.000Z",
-      "created_at_shanghai": "2026-12-30 22:16:18",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Physics is simply discovering the compression/decompression formulas for the Universe",
-      "quote": {
-        "author": "beffjezos",
-        "id": "2138212650009890992",
-        "images": [],
-        "media": [],
-        "name": "Beff",
-        "text": "A natural consequence of trying to compress everything in the universe: finding the hidden latent conceptual structure behind all of mathematics and physics\n\nIf you try to minimize cross entropy enough with limited parameters you force these models to discover latent truths\n\n引用 @schizothreads：\nTurns out mathematics is actually cosmology and the universe is made of algebraic structures. Physical reality is constituted by mathematical relationships and operations, rather than by material objects occupying a preexisting space. The Big Bang was never matter expanding into space, but a primordial mathematical structure undergoing differentiation, with spacetime emerging as its geometric expression.",
-        "url": "https://x.com/beffjezos/status/2138212650009890992"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 27,
-        "likes": 418,
-        "quotes": 6,
-        "replies": 128,
-        "retweets": 77,
-        "views": 297177
-      },
-      "url": "https://x.com/elonmusk/status/2138278006237835643",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4951,
+  "total": 4953,
   "total_pages": 50,
-  "updated_at_shanghai": "2027-01-01 05:10:02",
+  "updated_at_shanghai": "2027-01-01 05:14:07",
   "account": "elonmusk"
 }
