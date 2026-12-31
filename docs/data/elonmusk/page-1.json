@@ -1,6 +1,72 @@
 {
   "posts": [
     {
+      "id": "2138745704637956601",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:14:46.000Z",
+      "created_at_shanghai": "2027-01-01 05:14:46",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @DonRonnelly",
+      "quote": {
+        "author": "DonRonnelly",
+        "name": "Ryan Donnelly",
+        "text": "Photons in, controls out.\n\nJoin us.",
+        "url": "https://x.com/DonRonnelly/status/2138683304757092761"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1156,
+        "retweets": 89,
+        "replies": 24,
+        "bookmarks": 41,
+        "quotes": 4,
+        "views": 37172
+      },
+      "url": "https://x.com/elonmusk/status/2138745704637956601",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138745588376359344",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:14:18.000Z",
+      "created_at_shanghai": "2027-01-01 05:14:18",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @rauchg",
+      "quote": {
+        "author": "rauchg",
+        "name": "Guillermo Rauch",
+        "text": "I was able to test Grok 5 beta extensively pre-release on @fx.\n\nBy a huge margin the best SpaceXSI model ever. It has taste, it’s good at frontend, animation, WebGPU, data analysis…\n\n(Unsurprisingly?) great at math and physics simulations. Very fast, daily-driver-class model.",
+        "url": "https://x.com/rauchg/status/2138745027358831032"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 293,
+        "retweets": 32,
+        "replies": 38,
+        "bookmarks": 14,
+        "quotes": 4,
+        "views": 21706
+      },
+      "url": "https://x.com/elonmusk/status/2138745588376359344",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138745050104299647",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4606,94 +4672,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138278341236985977",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T14:17:38.000Z",
-      "created_at_shanghai": "2026-12-30 22:17:38",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Solid state transformers are the future",
-      "quote": {
-        "author": "XFreeze",
-        "id": "2138226140041134320",
-        "images": [
-          "https://pbs.twimg.com/media/HayBVsGbgAAuOSn.jpg"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HayBVsGbgAAuOSn.jpg",
-            "width": 2400,
-            "height": 1350
-          }
-        ],
-        "name": "X Freeze",
-        "text": "Tesla is replacing one of the oldest machines on the power grid, and now it can decide how fast SI data centers get built\n\nIt's called Powercore, and it does the work of three machines in one box: the transformer, the inverter and the breaker\n\nHere's why that matters. The grid runs on AC, but batteries, solar panels and SI chips all run on DC. So every big energy project needs heavy equipment in the middle to convert the power. The transformer in that chain is still mostly copper coils in a tank of oil, a design that is over 100 years old. Each one is made to order, and the wait for some of them now runs into years\n\nPowercore does the job with power electronics instead, the same kind of technology Tesla already builds into its cars, Superchargers and Megapacks:\n\n• 7.4 MW of continuous power from a single unit\n• 98.86% peak efficiency\n• Shuts off a fault up to 1,000x faster than a conventional breaker\n• No flammable oil, and parts can be swapped on site\n\nAt a battery site, power used to be converted twice. Powercore does it once, which cuts the losses in half. The same batteries deliver more energy\n\nIn a data center, it takes power from the grid line straight to the 800 volts DC that next-generation SI servers are moving to. Less power wasted on the way means more GPUs running on the same grid connection\n\nAnd it completes the set. Solar makes the power, Megapack stores it and Powercore delivers it. In many parts of the world, 500 MW of solar and 1.7 GWh of batteries can effectively run a 100 MW data center\n\nPowercore will be made in America, with the first units operating in 2027\n\nEveryone is racing to get more chips. Tesla is building the hardware that gets power to them",
-        "url": "https://x.com/XFreeze/status/2138226140041134320"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 21,
-        "likes": 277,
-        "quotes": 3,
-        "replies": 62,
-        "retweets": 47,
-        "views": 272984
-      },
-      "url": "https://x.com/elonmusk/status/2138278341236985977",
-      "images": [
-        "https://pbs.twimg.com/media/HayBVsGbgAAuOSn.jpg"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HayBVsGbgAAuOSn.jpg",
-          "width": 2400,
-          "height": 1350
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138278199024861446",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T14:17:04.000Z",
-      "created_at_shanghai": "2026-12-30 22:17:04",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@Chesschick01 💯😂",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "Chesschick01",
-      "engagement": {
-        "likes": 63,
-        "retweets": 5,
-        "replies": 17,
-        "bookmarks": 3,
-        "quotes": 0,
-        "views": 13915
-      },
-      "url": "https://x.com/elonmusk/status/2138278199024861446",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4953,
+  "total": 4955,
   "total_pages": 50,
-  "updated_at_shanghai": "2027-01-01 05:14:07",
+  "updated_at_shanghai": "2027-01-01 05:18:41",
   "account": "elonmusk"
 }
