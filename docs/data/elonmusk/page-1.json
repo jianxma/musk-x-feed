@@ -1,37 +1,415 @@
 {
   "posts": [
     {
+      "id": "2138743231043015155",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:04:56.000Z",
+      "created_at_shanghai": "2027-01-01 05:04:56",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle simulation to open research questions.\n\nIt's designed to hold firm against serious harm without refusing legitimate work in cybersecurity and biomedical research.",
+      "quote": null,
+      "retweet": {
+        "author": "SpaceXSI",
+        "name": "SpaceX Super Intelligence",
+        "id": "2138737896547057845",
+        "url": "https://x.com/SpaceXSI/status/2138737896547057845",
+        "text": "Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle simulation to open research questions.\n\nIt's designed to hold firm against serious harm without refusing legitimate work in cybersecurity and biomedical research.",
+        "images": [],
+        "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_200x200.jpg",
+        "created_at_utc": "2026-12-31T20:43:45.000Z",
+        "created_at_shanghai": "2027-01-01 04:43:45",
+        "media": []
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 546,
+        "retweets": 23,
+        "replies": 4,
+        "bookmarks": 13,
+        "quotes": 6,
+        "views": 20826
+      },
+      "url": "https://x.com/elonmusk/status/2138743231043015155",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138743211526934700",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:04:52.000Z",
+      "created_at_shanghai": "2027-01-01 05:04:52",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solving other difficult tasks",
+      "quote": null,
+      "retweet": {
+        "author": "SpaceXSI",
+        "name": "SpaceX Super Intelligence",
+        "id": "2138737894349029794",
+        "url": "https://x.com/SpaceXSI/status/2138737894349029794",
+        "text": "Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solving other difficult tasks",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138733852075884544/img/W6Y2akFziHN4Par9.jpg"
+        ],
+        "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_200x200.jpg",
+        "created_at_utc": "2026-12-31T20:43:44.000Z",
+        "created_at_shanghai": "2027-01-01 04:43:44",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138733852075884544/vid/avc1/1920x1080/62gVLvA5_ODd2fka.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138733852075884544/pl/cCYjfRTUywUcVXsq.m3u8?tag=29&tp=1",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138733852075884544/img/W6Y2akFziHN4Par9.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 25
+          }
+        ]
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 822,
+        "retweets": 46,
+        "replies": 5,
+        "bookmarks": 48,
+        "quotes": 20,
+        "views": 19734
+      },
+      "url": "https://x.com/elonmusk/status/2138743211526934700",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138733852075884544/img/W6Y2akFziHN4Par9.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138733852075884544/vid/avc1/1920x1080/62gVLvA5_ODd2fka.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2138733852075884544/pl/cCYjfRTUywUcVXsq.m3u8?tag=29&tp=1",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138733852075884544/img/W6Y2akFziHN4Par9.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 25
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2138743183966441662",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:04:45.000Z",
+      "created_at_shanghai": "2027-01-01 05:04:45",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level",
+      "quote": null,
+      "retweet": {
+        "author": "SpaceXSI",
+        "name": "SpaceX Super Intelligence",
+        "id": "2138737892050514315",
+        "url": "https://x.com/SpaceXSI/status/2138737892050514315",
+        "text": "Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5Pw8WWgAEjI0u.jpg?name=orig"
+        ],
+        "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_200x200.jpg",
+        "created_at_utc": "2026-12-31T20:43:43.000Z",
+        "created_at_shanghai": "2027-01-01 04:43:43",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5Pw8WWgAEjI0u.jpg?name=orig",
+            "width": 3200,
+            "height": 1800
+          }
+        ]
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 960,
+        "retweets": 64,
+        "replies": 9,
+        "bookmarks": 38,
+        "quotes": 19,
+        "views": 23315
+      },
+      "url": "https://x.com/elonmusk/status/2138743183966441662",
+      "images": [
+        "https://pbs.twimg.com/media/Ha5Pw8WWgAEjI0u.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5Pw8WWgAEjI0u.jpg?name=orig",
+          "width": 3200,
+          "height": 1800
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2138742953958834199",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:03:50.000Z",
+      "created_at_shanghai": "2027-01-01 05:03:50",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@shaunmmaguire @GavinSBaker Yeah",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "shaunmmaguire",
+      "engagement": {
+        "likes": 86,
+        "retweets": 7,
+        "replies": 13,
+        "bookmarks": 1,
+        "quotes": 1,
+        "views": 11392
+      },
+      "url": "https://x.com/elonmusk/status/2138742953958834199",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138742937915895969",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:03:46.000Z",
+      "created_at_shanghai": "2027-01-01 05:03:46",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "As @GavinSBaker said, this model has barely even been RL’ed, there’s a ton of room for this base model to run\n\nAlso, it seems like this model was trained very quickly — it shows how much SpaceX has improved its training infrastructure\n\nThese are optimistic signs for 2027 🚀",
+      "quote": {
+        "author": "SpaceXSI",
+        "id": "2138737888007487986",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
+            "width": 3200,
+            "height": 3200
+          }
+        ],
+        "name": "SpaceX Super Intelligence",
+        "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+        "url": "https://x.com/SpaceXSI/status/2138737888007487986"
+      },
+      "retweet": {
+        "author": "shaunmmaguire",
+        "name": "Shaun Maguire",
+        "id": "2138741976480813294",
+        "url": "https://x.com/shaunmmaguire/status/2138741976480813294",
+        "text": "As @GavinSBaker said, this model has barely even been RL’ed, there’s a ton of room for this base model to run\n\nAlso, it seems like this model was trained very quickly — it shows how much SpaceX has improved its training infrastructure\n\nThese are optimistic signs for 2027 🚀",
+        "images": [],
+        "avatar": "https://pbs.twimg.com/profile_images/1942940317784719360/47aIqszK_200x200.jpg",
+        "created_at_utc": "2026-12-31T20:59:57.000Z",
+        "created_at_shanghai": "2027-01-01 04:59:57",
+        "media": []
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 134,
+        "retweets": 22,
+        "replies": 8,
+        "bookmarks": 9,
+        "quotes": 0,
+        "views": 8614
+      },
+      "url": "https://x.com/elonmusk/status/2138742937915895969",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138742155451703787",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:00:40.000Z",
+      "created_at_shanghai": "2027-01-01 05:00:40",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+      "quote": null,
+      "retweet": {
+        "author": "SpaceXSI",
+        "name": "SpaceX Super Intelligence",
+        "id": "2138737888007487986",
+        "url": "https://x.com/SpaceXSI/status/2138737888007487986",
+        "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
+        ],
+        "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_200x200.jpg",
+        "created_at_utc": "2026-12-31T20:43:42.000Z",
+        "created_at_shanghai": "2027-01-01 04:43:42",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
+            "width": 3200,
+            "height": 3200
+          }
+        ]
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 4562,
+        "retweets": 787,
+        "replies": 349,
+        "bookmarks": 489,
+        "quotes": 556,
+        "views": 232249
+      },
+      "url": "https://x.com/elonmusk/status/2138742155451703787",
+      "images": [
+        "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
+          "width": 3200,
+          "height": 3200
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2138741860680306908",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T20:59:30.000Z",
+      "created_at_shanghai": "2027-01-01 04:59:30",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@ArtificialAnlys The 1M context Grok 5 is cooking and will be released in a few days",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "ArtificialAnlys",
+      "engagement": {
+        "likes": 577,
+        "retweets": 52,
+        "replies": 60,
+        "bookmarks": 16,
+        "quotes": 3,
+        "views": 18881
+      },
+      "url": "https://x.com/elonmusk/status/2138741860680306908",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138741684707951046",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2026-12-31T20:58:48.000Z",
       "created_at_shanghai": "2027-01-01 04:58:48",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @ArtificialAnlys",
-      "quote": {
+      "text": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models\n\nGrok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning\n\nCongratulations to @SpaceXSI and @ElonMusk on the release!\n\nKey takeaways\n\n➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)\n\n➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\n\n➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)\n\n➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\n\nModel details\n\n➤ Context window: 500K tokens\n\n➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (>256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)\n\n➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5\n\n➤ Effort levels: low, medium, high, and max\n\n➤ Availability: Grok 5 is currently available upon request on the @SpaceXSI platform",
+      "quote": null,
+      "retweet": {
         "author": "ArtificialAnlys",
         "name": "Artificial Analysis",
+        "id": "2138740972381184323",
+        "url": "https://x.com/ArtificialAnlys/status/2138740972381184323",
         "text": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models\n\nGrok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning\n\nCongratulations to @SpaceXSI and @ElonMusk on the release!\n\nKey takeaways\n\n➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)\n\n➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\n\n➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)\n\n➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\n\nModel details\n\n➤ Context window: 500K tokens\n\n➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (>256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)\n\n➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5\n\n➤ Effort levels: low, medium, high, and max\n\n➤ Availability: Grok 5 is currently available upon request on the @SpaceXSI platform",
-        "url": "https://x.com/ArtificialAnlys/status/2138740972381184323"
+        "images": [
+          "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg?name=orig"
+        ],
+        "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_200x200.jpg",
+        "created_at_utc": "2026-12-31T20:55:58.000Z",
+        "created_at_shanghai": "2027-01-01 04:55:58",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg?name=orig",
+            "width": 2232,
+            "height": 1036
+          }
+        ]
       },
-      "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 499,
-        "retweets": 81,
-        "replies": 34,
-        "bookmarks": 61,
-        "quotes": 16,
-        "views": 35169
+        "likes": 573,
+        "retweets": 88,
+        "replies": 40,
+        "bookmarks": 67,
+        "quotes": 21,
+        "views": 40522
       },
       "url": "https://x.com/elonmusk/status/2138741684707951046",
       "images": [
-        "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg?name=small"
+        "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg?name=orig"
       ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg?name=orig",
+          "width": 2232,
+          "height": 1036
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2138741124215029838",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T20:56:34.000Z",
+      "created_at_shanghai": "2027-01-01 04:56:34",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@DavidSacks ❤️",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "DavidSacks",
+      "engagement": {
+        "likes": 272,
+        "retweets": 13,
+        "replies": 56,
+        "bookmarks": 5,
+        "quotes": 4,
+        "views": 18777
+      },
+      "url": "https://x.com/elonmusk/status/2138741124215029838",
+      "images": [],
       "media": [],
       "enriched": true
     },
@@ -39,7 +417,7 @@
       "id": "2138741044728733747",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2026-12-31T20:56:15.000Z",
@@ -49,6 +427,18 @@
       "text": "Grok 5 will continue to improve rapidly almost every day. \n\nThere is now a clear path to #1.",
       "quote": {
         "author": "SpaceXSI",
+        "id": "2138737888007487986",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
+            "width": 3200,
+            "height": 3200
+          }
+        ],
         "name": "SpaceX Super Intelligence",
         "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
         "url": "https://x.com/SpaceXSI/status/2138737888007487986"
@@ -56,16 +446,25 @@
       "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 1348,
-        "retweets": 167,
-        "replies": 324,
-        "bookmarks": 69,
-        "quotes": 33,
-        "views": 319092
+        "likes": 1563,
+        "retweets": 188,
+        "replies": 373,
+        "bookmarks": 75,
+        "quotes": 36,
+        "views": 336358
       },
       "url": "https://x.com/elonmusk/status/2138741044728733747",
-      "images": [],
-      "media": [],
+      "images": [
+        "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
+          "width": 3200,
+          "height": 3200
+        }
+      ],
       "enriched": true
     },
     {
@@ -4261,328 +4660,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138276671379890615",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T14:11:00.000Z",
-      "created_at_shanghai": "2026-12-30 22:11:00",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Will adjust terms of service, so people can travel with their pets, whether or not they’re service animals. \n\nPeople still own the outcome of leaving the Cybercab clean, but it’s important to be able to travel with your pets.",
-      "quote": {
-        "author": "TheCaptainEli",
-        "id": "2138243424713089048",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2137969926459510784/img/L0Vu2yfxC0oda5dJ.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2137969926459510784/vid/avc1/1080x1920/IZcqDlCtkS_neouG.mp4?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137969926459510784/img/L0Vu2yfxC0oda5dJ.jpg",
-            "width": 1080,
-            "height": 1920,
-            "duration": 35.8
-          }
-        ],
-        "name": "Captain Eli",
-        "text": "The trend of women filming their rides in the Tesla Cybercab says a lot about where this technology is headed.\n\nIn this one, she brings her service dog along. The car detects the dog, and before the ride even starts, Robotaxi support calls to confirm it's a service dog. Minutes later she's asking Grok for music and forgetting there's nobody driving.\n\nThe beauty of it is how normal it all looks. A private ride with no stranger behind the wheel, and a system that pays attention to who gets in. These videos reach people who would never watch a tech review, and Tesla couldn't buy better advertising than this.",
-        "url": "https://x.com/TheCaptainEli/status/2138243424713089048"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 46,
-        "likes": 1392,
-        "quotes": 16,
-        "replies": 311,
-        "retweets": 169,
-        "views": 405914
-      },
-      "url": "https://x.com/elonmusk/status/2138276671379890615",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2137969926459510784/img/L0Vu2yfxC0oda5dJ.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2137969926459510784/vid/avc1/1080x1920/IZcqDlCtkS_neouG.mp4?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137969926459510784/img/L0Vu2yfxC0oda5dJ.jpg",
-          "width": 1080,
-          "height": 1920,
-          "duration": 35.8
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138275142660972943",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T14:04:55.000Z",
-      "created_at_shanghai": "2026-12-30 22:04:55",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@DrKnowItAll16 People who are the real deal care only about advancing understanding in a field or developing technologies that make a difference in the world, not titles or pieces of paper",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "DrKnowItAll16",
-      "engagement": {
-        "likes": 1150,
-        "retweets": 152,
-        "replies": 206,
-        "bookmarks": 78,
-        "quotes": 19,
-        "views": 35428
-      },
-      "url": "https://x.com/elonmusk/status/2138275142660972943",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138273497876992208",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T13:58:23.000Z",
-      "created_at_shanghai": "2026-12-30 21:58:23",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@beffjezos 1. They are not labs, they are literally for-profit corporations. Where did this bullshit “lab” term come from? SpaceX and Tesla have actual labs, they do not. \n\n2. The first thing many people from those corporations do is tell you they’re a “researcher/scientist” to distinguish themselves from mere engineers, even when their so-called “research” simply consists of trying to copy an algorithm from a competitor. \n\nExtremely pretentious.",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "beffjezos",
-      "engagement": {
-        "likes": 2306,
-        "retweets": 207,
-        "replies": 194,
-        "bookmarks": 88,
-        "quotes": 28,
-        "views": 50599
-      },
-      "url": "https://x.com/elonmusk/status/2138273497876992208",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138269371872985489",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T13:42:00.000Z",
-      "created_at_shanghai": "2026-12-30 21:42:00",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Less clicking. More launching.  \n\nJust tell your agent what you want, X Ads MCP does the rest.",
-      "quote": null,
-      "retweet": {
-        "author": "XBusiness",
-        "avatar": "https://pbs.twimg.com/profile_images/1937148284465770496/C36iyzqg_normal.jpg",
-        "created_at_shanghai": "2026-12-29 01:04:18",
-        "created_at_utc": "2026-12-28T17:04:18.000Z",
-        "id": "2137595509032272310",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2137592611947040768/img/pkMtPI4VZmarEck2.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2137592611947040768/vid/avc1/1920x1080/DV7o8DfpOAG1S0b3.mp4?tag=16",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137592611947040768/img/pkMtPI4VZmarEck2.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 32.166
-          }
-        ],
-        "name": "Business",
-        "text": "Less clicking. More launching.  \n\nJust tell your agent what you want, X Ads MCP does the rest.",
-        "url": "https://x.com/XBusiness/status/2137595509032272310"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 3146,
-        "likes": 3677,
-        "quotes": 96,
-        "replies": 255,
-        "retweets": 340,
-        "views": 6140687
-      },
-      "url": "https://x.com/elonmusk/status/2138269371872985489",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2137592611947040768/img/pkMtPI4VZmarEck2.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2137592611947040768/vid/avc1/1920x1080/DV7o8DfpOAG1S0b3.mp4?tag=16",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137592611947040768/img/pkMtPI4VZmarEck2.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 32.166
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138187251700122054",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T08:15:41.000Z",
-      "created_at_shanghai": "2026-12-30 16:15:41",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Internet chaos in Aspen, saved by Starlink.\n\n90% of Aspen uses Comcast/Xfinity for Internet, and yesterday afternoon, a fiber outage took down the town’s Internet and Verizon Wireless.\n\nRestaurants were scrambling as they couldn’t process reservations, payments, even background music. A friend who lives there uses Starlink for Internet backup and saved the night at his fav restaurant by grabbing his Starlink terminal and setting it up at the restaurant. \n\nNeedless to say, the restaurant owners are now ordering their own Starlink backup system.",
-      "quote": null,
-      "retweet": {
-        "author": "PTrubey",
-        "avatar": "https://pbs.twimg.com/profile_images/1587830540828176384/pluxUsgh_normal.jpg",
-        "created_at_shanghai": "2026-12-29 23:12:32",
-        "created_at_utc": "2026-12-29T15:12:32.000Z",
-        "id": "2137929769241227380",
-        "images": [
-          "https://pbs.twimg.com/media/HatzyynbkAAfKuv.jpg"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HatzyynbkAAfKuv.jpg",
-            "width": 1920,
-            "height": 1355
-          }
-        ],
-        "name": "Phil Trubey",
-        "text": "Internet chaos in Aspen, saved by Starlink.\n\n90% of Aspen uses Comcast/Xfinity for Internet, and yesterday afternoon, a fiber outage took down the town’s Internet and Verizon Wireless.\n\nRestaurants were scrambling as they couldn’t process reservations, payments, even background music. A friend who lives there uses Starlink for Internet backup and saved the night at his fav restaurant by grabbing his Starlink terminal and setting it up at the restaurant. \n\nNeedless to say, the restaurant owners are now ordering their own Starlink backup system.",
-        "url": "https://x.com/PTrubey/status/2137929769241227380"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 18,
-        "likes": 617,
-        "quotes": 8,
-        "replies": 41,
-        "retweets": 67,
-        "views": 36031
-      },
-      "url": "https://x.com/elonmusk/status/2138187251700122054",
-      "images": [
-        "https://pbs.twimg.com/media/HatzyynbkAAfKuv.jpg"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HatzyynbkAAfKuv.jpg",
-          "width": 1920,
-          "height": 1355
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138186744302571789",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T08:13:40.000Z",
-      "created_at_shanghai": "2026-12-30 16:13:40",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@WykesWalter @eladgil The spaceships are coming",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "WykesWalter",
-      "engagement": {
-        "likes": 50,
-        "retweets": 8,
-        "replies": 16,
-        "bookmarks": 3,
-        "quotes": 3,
-        "views": 11974
-      },
-      "url": "https://x.com/elonmusk/status/2138186744302571789",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138186478434066612",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T08:12:36.000Z",
-      "created_at_shanghai": "2026-12-30 16:12:36",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@tetsuoai Will add you to the beta program",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "tetsuoai",
-      "engagement": {
-        "likes": 75,
-        "retweets": 3,
-        "replies": 34,
-        "bookmarks": 1,
-        "quotes": 1,
-        "views": 13520
-      },
-      "url": "https://x.com/elonmusk/status/2138186478434066612",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138185996898574752",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T08:10:41.000Z",
-      "created_at_shanghai": "2026-12-30 16:10:41",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@grok @ylecun @Big_Picture_89 But he seems to be particularly unhinged about it",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "grok",
-      "engagement": {
-        "likes": 67,
-        "retweets": 5,
-        "replies": 24,
-        "bookmarks": 3,
-        "quotes": 0,
-        "views": 15381
-      },
-      "url": "https://x.com/elonmusk/status/2138185996898574752",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4942,
+  "total": 4950,
   "total_pages": 50,
-  "updated_at_shanghai": "2027-01-01 05:04:09",
+  "updated_at_shanghai": "2027-01-01 05:05:58",
   "account": "elonmusk"
 }
