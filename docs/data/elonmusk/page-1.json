@@ -1,32 +1,131 @@
 {
   "posts": [
     {
+      "id": "2138480471814156425",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T03:40:50.000Z",
+      "created_at_shanghai": "2026-12-31 11:40:50",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "grokbot over iMessage is goated",
+      "quote": null,
+      "retweet": {
+        "author": "0xgaut",
+        "name": "gaut",
+        "id": "2138449034431848906",
+        "url": "https://x.com/0xgaut/status/2138449034431848906",
+        "text": "grokbot over iMessage is goated",
+        "images": [
+          "https://pbs.twimg.com/media/Ha1MED8X0AA83QJ.jpg?name=orig"
+        ],
+        "avatar": "https://pbs.twimg.com/profile_images/1604808218135314432/3J-ABo1I_200x200.jpg",
+        "created_at_utc": "2026-12-31T01:35:54.000Z",
+        "created_at_shanghai": "2026-12-31 09:35:54",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha1MED8X0AA83QJ.jpg?name=orig",
+            "width": 1196,
+            "height": 1237
+          }
+        ]
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 70,
+        "retweets": 13,
+        "replies": 11,
+        "bookmarks": 12,
+        "quotes": 0,
+        "views": 7715
+      },
+      "url": "https://x.com/elonmusk/status/2138480471814156425",
+      "images": [
+        "https://pbs.twimg.com/media/Ha1MED8X0AA83QJ.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha1MED8X0AA83QJ.jpg?name=orig",
+          "width": 1196,
+          "height": 1237
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2138480228678934960",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T03:39:52.000Z",
+      "created_at_shanghai": "2026-12-31 11:39:52",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@hamilchin 🎯",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "hamilchin",
+      "engagement": {
+        "likes": 109,
+        "retweets": 10,
+        "replies": 17,
+        "bookmarks": 2,
+        "quotes": 2,
+        "views": 12827
+      },
+      "url": "https://x.com/elonmusk/status/2138480228678934960",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138480212983603428",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2026-12-31T03:39:48.000Z",
       "created_at_shanghai": "2026-12-31 11:39:48",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @hamilchin",
+      "text": "I (and a few other members of our excellent team) were personally responsible for making sure our data was clean from other model traces during SFT. Our performance wasn’t affected. \n\n4.8 is an incredibly strong model despite, and perhaps because of, our independence from other labs.",
       "quote": {
+        "author": "elonmusk",
+        "id": "2138338069463912780",
+        "images": [],
+        "media": [],
+        "name": "Elon Musk",
+        "text": "The NY Times trades in half-truths and outright lies. In 2013, they published a completely fabricated story about Tesla running out of charge and having to be towed, which was proven false by the vehicle logs! Utter garbage publication.  \n\nRegarding Grok, we train with ~130 trillion tokens. Some microscopic number of Anthropic coding examples is irrelevant. \n\nI was the one who briefly cut Anthropic usage off at SpaceX and Tesla recently over a dispute regarding what I would call “tainted data”. To be clear, they did not cut us off, I cut them off. \n\nIt simply cannot be the case that any SpaceX/Tesla data that is touched by Anthropic, OpenAI or Google means that they now own that data in any way shape or form, anymore than using other software applications to do engineering work means that that company now owns your IP!\n\nThis is an impossible situation for EVERYONE, as eventually all data will be contaminated by multiple AI/SI programs and no one will be able to do anything with it. An obvious absurdity.\n\nThe dispute with Anthropic was resolved rapidly in a common sense way and I restored access within a few days. Tesla signed a long-term usage agreement with Anthropic last week and the relationship with Anthropic is very positive.",
+        "url": "https://x.com/elonmusk/status/2138338069463912780"
+      },
+      "retweet": {
         "author": "hamilchin",
         "name": "Alexander",
+        "id": "2138397706469175475",
+        "url": "https://x.com/hamilchin/status/2138397706469175475",
         "text": "I (and a few other members of our excellent team) were personally responsible for making sure our data was clean from other model traces during SFT. Our performance wasn’t affected. \n\n4.8 is an incredibly strong model despite, and perhaps because of, our independence from other labs.",
-        "url": "https://x.com/hamilchin/status/2138397706469175475"
+        "images": [],
+        "avatar": "https://pbs.twimg.com/profile_images/2054345621201690624/4ipzSLyf_200x200.jpg",
+        "created_at_utc": "2026-12-30T22:11:57.000Z",
+        "created_at_shanghai": "2026-12-31 06:11:57",
+        "media": []
       },
-      "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 665,
-        "retweets": 57,
-        "replies": 29,
-        "bookmarks": 45,
+        "likes": 708,
+        "retweets": 62,
+        "replies": 32,
+        "bookmarks": 50,
         "quotes": 1,
-        "views": 27047
+        "views": 30752
       },
       "url": "https://x.com/elonmusk/status/2138480212983603428",
       "images": [],
@@ -37,33 +136,107 @@
       "id": "2138480031227593123",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2026-12-31T03:39:05.000Z",
       "created_at_shanghai": "2026-12-31 11:39:05",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @Scobleizer",
+      "text": "Asher works for me. \n\nHe automated my business with Hermes and has made us all a nice living this year.\n\nAnd he made https://alignednews.com with GrokBot.\n\nHe knows how to make money with AI.",
       "quote": {
+        "author": "elonmusk",
+        "id": "2138475914967330927",
+        "images": [
+          "https://pbs.twimg.com/media/Ha1aNcAXUAAfdlg.jpg?name=orig",
+          "https://pbs.twimg.com/media/Ha1aNcDXQAA-Ykr.jpg?name=orig",
+          "https://pbs.twimg.com/media/Ha1aNcGWsAAAw_P.jpg?name=orig",
+          "https://pbs.twimg.com/media/Ha1aNcUWoAEN2mv.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha1aNcAXUAAfdlg.jpg?name=orig",
+            "width": 1200,
+            "height": 1350
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha1aNcDXQAA-Ykr.jpg?name=orig",
+            "width": 1200,
+            "height": 1350
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha1aNcGWsAAAw_P.jpg?name=orig",
+            "width": 1200,
+            "height": 1350
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha1aNcUWoAEN2mv.jpg?name=orig",
+            "width": 1200,
+            "height": 1350
+          }
+        ],
+        "name": "Elon Musk",
+        "text": "Most people still don’t realize that Grok @Bot can both save and earn you money. \n\nA friend of mine had Bot call him to cancel a gym membership to see what it was like and Bot was relentless 😂\n\n引用 @AsherWeisberger：\nEveryone shares what they use @GrokBot for. Here's mine.\n\nMy mom paid $64.99/mo for Frontier Fiber 500. I pay $19.99 for the same plan 5 min away.\n\nGrok Bot found a $25 add-on she didn't need, got her OK, and called Frontier retention.\n\n28 minutes later: $19.99/mo. $540/yr saved.\n\nWhile I was at the gym!",
+        "url": "https://x.com/elonmusk/status/2138475914967330927"
+      },
+      "retweet": {
         "author": "Scobleizer",
         "name": "Robert Scoble",
+        "id": "2138477483511140844",
+        "url": "https://x.com/Scobleizer/status/2138477483511140844",
         "text": "Asher works for me. \n\nHe automated my business with Hermes and has made us all a nice living this year.\n\nAnd he made https://alignednews.com with GrokBot.\n\nHe knows how to make money with AI.",
-        "url": "https://x.com/Scobleizer/status/2138477483511140844"
+        "images": [],
+        "avatar": "https://pbs.twimg.com/profile_images/1915614118876504066/zVnfpAMf_200x200.jpg",
+        "created_at_utc": "2026-12-31T03:28:57.000Z",
+        "created_at_shanghai": "2026-12-31 11:28:57",
+        "media": []
       },
-      "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 51,
-        "retweets": 10,
-        "replies": 6,
-        "bookmarks": 5,
-        "quotes": 2,
-        "views": 2689
+        "likes": 102,
+        "retweets": 22,
+        "replies": 14,
+        "bookmarks": 14,
+        "quotes": 3,
+        "views": 16421
       },
       "url": "https://x.com/elonmusk/status/2138480031227593123",
-      "images": [],
-      "media": [],
+      "images": [
+        "https://pbs.twimg.com/media/Ha1aNcAXUAAfdlg.jpg?name=orig",
+        "https://pbs.twimg.com/media/Ha1aNcDXQAA-Ykr.jpg?name=orig",
+        "https://pbs.twimg.com/media/Ha1aNcGWsAAAw_P.jpg?name=orig",
+        "https://pbs.twimg.com/media/Ha1aNcUWoAEN2mv.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha1aNcAXUAAfdlg.jpg?name=orig",
+          "width": 1200,
+          "height": 1350
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha1aNcDXQAA-Ykr.jpg?name=orig",
+          "width": 1200,
+          "height": 1350
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha1aNcGWsAAAw_P.jpg?name=orig",
+          "width": 1200,
+          "height": 1350
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha1aNcUWoAEN2mv.jpg?name=orig",
+          "width": 1200,
+          "height": 1350
+        }
+      ],
       "enriched": true
     },
     {
@@ -4210,78 +4383,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2137880994271350801",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-29T11:58:43.000Z",
-      "created_at_shanghai": "2026-12-29 19:58:43",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@AdrianDittmann @tetsuoai The AIs all agree on the optimal steps for addressing the cancer?\n\nAlso worth asking about drugs currently available or in testing that may have off-label benefits. \n\nA friend of mine’s Mom was diagnosed with terminal cancer and the docs all said it was hopeless. My friend found a drug meant for a different cancer (Welireg), tried it on her and it worked!",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "AdrianDittmann",
-      "engagement": {
-        "likes": 148,
-        "retweets": 18,
-        "replies": 40,
-        "bookmarks": 25,
-        "quotes": 5,
-        "views": 16921
-      },
-      "url": "https://x.com/elonmusk/status/2137880994271350801",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2137878554776109447",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-29T11:49:01.000Z",
-      "created_at_shanghai": "2026-12-29 19:49:01",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Finalized the FSD v15.2.1 model tonight. Further improvements to speed (especially on YL) and parking.\n\nRolling out before the new year.",
-      "quote": null,
-      "retweet": {
-        "author": "pduan",
-        "avatar": "https://pbs.twimg.com/profile_images/1518641980649066496/WLsqZfOg_normal.jpg",
-        "created_at_shanghai": "2026-12-29 14:46:23",
-        "created_at_utc": "2026-12-29T06:46:23.000Z",
-        "id": "2137802391030542642",
-        "images": [],
-        "name": "Phil Duan",
-        "text": "Finalized the FSD v15.2.1 model tonight. Further improvements to speed (especially on YL) and parking.\n\nRolling out before the new year.",
-        "url": "https://x.com/pduan/status/2137802391030542642"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 64,
-        "likes": 3019,
-        "quotes": 60,
-        "replies": 282,
-        "retweets": 216,
-        "views": 136973
-      },
-      "url": "https://x.com/elonmusk/status/2137878554776109447",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4902,
+  "total": 4904,
   "total_pages": 50,
-  "updated_at_shanghai": "2026-12-31 11:41:06",
+  "updated_at_shanghai": "2026-12-31 11:42:45",
   "account": "elonmusk"
 }
