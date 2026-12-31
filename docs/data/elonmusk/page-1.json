@@ -1,6 +1,42 @@
 {
   "posts": [
     {
+      "id": "2138743852102287767",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:07:24.000Z",
+      "created_at_shanghai": "2027-01-01 05:07:24",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "We’re gonna need tougher evals!",
+      "quote": {
+        "author": "ngundotra",
+        "id": "2138690404522643856",
+        "images": [],
+        "media": [],
+        "name": "noah gundotra",
+        "text": "This week I presented the Starship Software eval results for Grok 5 to Elon.\n\nGrok 5 completely saturated our tasks for identifying Starship hardware-in-the-loop test case failures. None of the previous models came close. \n\nAs Elon said, we’re going to need a much harder eval\n\nThis model is going to be a banger. LFG 🔥🔥🔥",
+        "url": "https://x.com/ngundotra/status/2138690404522643856"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 484,
+        "retweets": 59,
+        "replies": 107,
+        "bookmarks": 12,
+        "quotes": 7,
+        "views": 252749
+      },
+      "url": "https://x.com/elonmusk/status/2138743852102287767",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138743231043015155",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4632,40 +4668,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138277535976931511",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T14:14:26.000Z",
-      "created_at_shanghai": "2026-12-30 22:14:26",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@XFreeze We will probably move that up to ~300kW of solar per satellite, maybe 400kW, for reasons that will become obvious in a few weeks",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "XFreeze",
-      "engagement": {
-        "likes": 197,
-        "retweets": 18,
-        "replies": 31,
-        "bookmarks": 14,
-        "quotes": 7,
-        "views": 17404
-      },
-      "url": "https://x.com/elonmusk/status/2138277535976931511",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4950,
+  "total": 4951,
   "total_pages": 50,
-  "updated_at_shanghai": "2027-01-01 05:05:58",
+  "updated_at_shanghai": "2027-01-01 05:10:02",
   "account": "elonmusk"
 }
