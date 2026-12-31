@@ -1,6 +1,60 @@
 {
   "posts": [
     {
+      "id": "2138088310027563104",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T01:42:31.000Z",
+      "created_at_shanghai": "2026-12-30 09:42:31",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Join us!",
+      "quote": {
+        "author": "marklhspace",
+        "id": "2138054420730663399",
+        "images": [
+          "https://pbs.twimg.com/media/HavjKa6aQAAYkMd.jpg"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HavjKa6aQAAYkMd.jpg",
+            "width": 900,
+            "height": 1200
+          }
+        ],
+        "name": "Mark Hill",
+        "text": "I recently joined @SpaceXSI to work on the new C++ training stack. It’s been really exciting working across the stack, from CUDA kernels to cluster networking. My work directly impacts the shape and capability of future models, which then build things like future Starship and Starlink generations!\n\nThank you to everyone at Etched, it was great learning from you all and building inference hardware. Writing performant C++ for accelerator firmware prepared me well for optimizing the custom C++ training codebase\n\nIf you want to join the team, reach out!",
+        "url": "https://x.com/marklhspace/status/2138054420730663399"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 54,
+        "likes": 938,
+        "quotes": 14,
+        "replies": 291,
+        "retweets": 110,
+        "views": 304257
+      },
+      "url": "https://x.com/elonmusk/status/2138088310027563104",
+      "images": [
+        "https://pbs.twimg.com/media/HavjKa6aQAAYkMd.jpg"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HavjKa6aQAAYkMd.jpg",
+          "width": 900,
+          "height": 1200
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2138079925211181422",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4296,40 +4350,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2137543141351886950",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-28T13:36:13.000Z",
-      "created_at_shanghai": "2026-12-28 21:36:13",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@beffjezos @naval Super intelligences on opposite sides of Earth will do exaflops of compute in the time it takes for light to travel back and forth",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "elonmusk",
-      "engagement": {
-        "likes": 44,
-        "retweets": 7,
-        "replies": 5,
-        "bookmarks": 4,
-        "quotes": 0,
-        "views": 14815
-      },
-      "url": "https://x.com/elonmusk/status/2137543141351886950",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 4929,
+  "total": 4930,
   "total_pages": 50,
-  "updated_at_shanghai": "2027-01-01 00:39:31",
+  "updated_at_shanghai": "2027-01-01 00:41:01",
   "account": "elonmusk"
 }
