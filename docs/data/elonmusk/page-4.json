@@ -1,6 +1,27 @@
 {
   "posts": [
     {
+      "id": "2136755607969599538",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T09:26:50.000Z",
+      "created_at_shanghai": "2026-12-26 17:26:50",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "SpaceX is now using 91% of its rated rack power while training Grok’s massive 3.6 TRILLION parameter looped model\n\nElon Musk shared a chart revealing how significantly SpaceX has improved power utilization across its main training runs\n\nEach rack has a rated power capacity of 136 kW\n\nHere’s how median power usage has progressed:\n\n• Grok 1.6T — 91 kW (67%)\n• Grok 1.7T — 100 kW (74%)\n• Grok 1.8T — 117 kW (86%)\n• Grok 3.6T — 124 kW (91%)\n\nIn just two months, SpaceX reduced the gap between median power consumption and rated rack capacity by 73%\n\nThis comes as SpaceX trains its 3.6T looped model on 220,000 NVIDIA GB300 GPUs, a run Elon expects to take about 20 days\n\nSpaceX is building massive computing infrastructure while continuously optimizing how much of that infrastructure it actually puts to work",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2136755607969599538",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136755329694306484",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3210,7 +3231,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
             "width": 1320,
             "height": 2304,
@@ -3426,33 +3447,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136330516307628055",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T05:17:40.000Z",
-      "created_at_shanghai": "2026-12-25 13:17:40",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "🎄🎄 Merry Christmas from all of us at Tesla 🎄🎄",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136330516307628055",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 4,
   "page_size": 100,
-  "total": 4925,
+  "total": 4926,
   "total_pages": 50,
-  "updated_at_shanghai": "2026-12-31 16:36:56",
+  "updated_at_shanghai": "2027-01-01 00:31:44",
   "account": "elonmusk"
 }
