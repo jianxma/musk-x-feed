@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2138753368541589924",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:45:13.000Z",
+      "created_at_shanghai": "2027-01-01 05:45:13",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Beautiful",
+      "quote": {
+        "author": "poteto",
+        "name": "lauren",
+        "text": "here's some 3d scenes i made with Grok 5 - everything is rendered in real time at 60 fps or higher, and with 0 dependencies. it wrote its own custom engine tailored to each scene, and everything is made with code only",
+        "url": "https://x.com/poteto/status/2138743424945881331"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 609,
+        "retweets": 92,
+        "replies": 138,
+        "bookmarks": 23,
+        "quotes": 5,
+        "views": 261774
+      },
+      "url": "https://x.com/elonmusk/status/2138753368541589924",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138751939575746665",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4598,72 +4631,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138316972198932738",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T16:51:08.000Z",
-      "created_at_shanghai": "2026-12-31 00:51:08",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Next few years will be big for Giga Berlin",
-      "quote": {
-        "author": "gigafactories",
-        "id": "2138314664131854607",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2138314240519716864/img/5kEgFoFq9n5yFzyN.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2138314240519716864/vid/avc1/3840x2160/f0awlRvQMUASwWPG.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2138314240519716864/pl/biVqDgNsi6IWnM5A.m3u8?tag=29&tp=1",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138314240519716864/img/5kEgFoFq9n5yFzyN.jpg",
-            "width": 3840,
-            "height": 2160,
-            "duration": 102.6
-          }
-        ],
-        "name": "Tesla Manufacturing",
-        "text": "2026 at Giga Berlin",
-        "url": "https://x.com/gigafactories/status/2138314664131854607"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 19,
-        "likes": 541,
-        "quotes": 11,
-        "replies": 119,
-        "retweets": 79,
-        "views": 299449
-      },
-      "url": "https://x.com/elonmusk/status/2138316972198932738",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2138314240519716864/img/5kEgFoFq9n5yFzyN.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2138314240519716864/vid/avc1/3840x2160/f0awlRvQMUASwWPG.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2138314240519716864/pl/biVqDgNsi6IWnM5A.m3u8?tag=29&tp=1",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138314240519716864/img/5kEgFoFq9n5yFzyN.jpg",
-          "width": 3840,
-          "height": 2160,
-          "duration": 102.6
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 4962,
+  "total": 4963,
   "total_pages": 50,
-  "updated_at_shanghai": "2027-01-01 05:40:39",
+  "updated_at_shanghai": "2027-01-01 05:48:37",
   "account": "elonmusk"
 }
