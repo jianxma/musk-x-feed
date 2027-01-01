@@ -1,6 +1,74 @@
 {
   "posts": [
     {
+      "id": "2138790650787061889",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T00:13:22.000Z",
+      "created_at_shanghai": "2027-01-01 08:13:22",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "An important benchmark",
+      "quote": {
+        "author": "ArtificialAnlys",
+        "name": "Artificial Analysis",
+        "text": "Grok 5 scores high on Transparency and Informativeness in AA-PersonalityBench\n\nGrok 5's strongest personality and communication traits are Flags Nuances, Literate (structure and precise word choice), Admits Uncertainty, Evidence-Based, and Truthful (factually accurate)\n\nFurther analysis on Artificial Analysis:\nhttps://artificialanalysis.ai/evaluations/aa-personalitybench?models=claude-opus-5-6%2Cclaude-fable-5-2%2Cgpt-6-3-astra%2Cgrok-5%2Cgemini-4-neon",
+        "url": "https://x.com/ArtificialAnlys/status/2138788466439942280"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 368,
+        "retweets": 59,
+        "replies": 87,
+        "bookmarks": 22,
+        "quotes": 2,
+        "views": 241325
+      },
+      "url": "https://x.com/elonmusk/status/2138790650787061889",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138789744888664353",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T00:09:46.000Z",
+      "created_at_shanghai": "2027-01-01 08:09:46",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @AdamHoltererer",
+      "quote": {
+        "author": "AdamHoltererer",
+        "name": "Adam Holter",
+        "text": "The crazy thing is that Grok 5 is actually *smaller* than 4.7",
+        "url": "https://x.com/AdamHoltererer/status/2138782853051609222"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 540,
+        "retweets": 50,
+        "replies": 37,
+        "bookmarks": 24,
+        "quotes": 3,
+        "views": 41201
+      },
+      "url": "https://x.com/elonmusk/status/2138789744888664353",
+      "images": [
+        "https://pbs.twimg.com/media/Ha57qx7WUAAaWnC.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138777966830068061",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5238,68 +5306,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138489666215305394",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T04:17:22.000Z",
-      "created_at_shanghai": "2026-12-31 12:17:22",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@TheRabbitHole NY Times is a depraved necrosis",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "TheRabbitHole",
-      "engagement": {
-        "likes": 910,
-        "retweets": 102,
-        "replies": 120,
-        "bookmarks": 15,
-        "quotes": 10,
-        "views": 34420
-      },
-      "url": "https://x.com/elonmusk/status/2138489666215305394",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138488274562011186",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T04:11:50.000Z",
-      "created_at_shanghai": "2026-12-31 12:11:50",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@daveswift @futurism 😂💯",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "daveswift",
-      "engagement": {
-        "likes": 111,
-        "retweets": 14,
-        "replies": 34,
-        "bookmarks": 1,
-        "quotes": 4,
-        "views": 15834
-      },
-      "url": "https://x.com/elonmusk/status/2138488274562011186",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5011,
+  "total": 5013,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 07:27:58",
+  "updated_at_shanghai": "2027-01-01 08:16:24",
   "account": "elonmusk"
 }
