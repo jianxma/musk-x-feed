@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": "2136999973866897692",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-27T01:37:51.000Z",
+      "created_at_shanghai": "2026-12-27 09:37:51",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@jdoliner All high-performance software at SpaceX and Tesla is C/C++. Some Rust here and there.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1712,
+        "retweets": 131,
+        "replies": 194,
+        "bookmarks": 114,
+        "quotes": 23,
+        "views": 55924
+      },
+      "url": "https://x.com/elonmusk/status/2136999973866897692",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136999706479993236",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -123,7 +151,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136871782611030016/vid/avc1/3840x2160/scZmoO-QJ5Z6ztS0.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136871782611030016/pl/ZvpOZGbmgWsFphLK.m3u8?tag=29&v=f16&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136871782611030016/pl/ZvpOZGbmgWsFphLK.m3u8?tag=29&v=f16",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136871782611030016/img/Px5MlxFXBe-wzpY6.jpg",
             "width": 3840,
             "height": 2160,
@@ -252,7 +280,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136874817773355008/vid/avc1/3840x2160/_yl4N20CA0Kdr76-.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136874817773355008/img/v_6OhHIDxv3-PrnA.jpg",
             "width": 3840,
             "height": 2160,
@@ -386,7 +414,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136874817773355008/vid/avc1/3840x2160/_yl4N20CA0Kdr76-.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136874817773355008/img/v_6OhHIDxv3-PrnA.jpg",
             "width": 3840,
             "height": 2160,
@@ -679,7 +707,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136849973257924608/vid/avc1/3838x2160/xaErcqaHLZGF_klp.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136849973257924608/pl/NBMCSQSVTOOpVMMp.m3u8?tag=29&v=f70&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136849973257924608/pl/NBMCSQSVTOOpVMMp.m3u8?tag=29&v=f70",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136849973257924608/img/4fbu1VDrbfWOEwPR.jpg",
             "width": 3838,
             "height": 2160,
@@ -3635,40 +3663,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136524361506967880",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T18:07:57.000Z",
-      "created_at_shanghai": "2026-12-26 02:07:57",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@cb_doge Garrett is great",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 110,
-        "retweets": 11,
-        "replies": 35,
-        "bookmarks": 4,
-        "quotes": 2,
-        "views": 15672
-      },
-      "url": "https://x.com/elonmusk/status/2136524361506967880",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 5052,
+  "total": 5053,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 23:08:56",
+  "updated_at_shanghai": "2027-01-01 23:10:46",
   "account": "elonmusk"
 }

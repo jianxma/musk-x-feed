@@ -1,6 +1,44 @@
 {
   "posts": [
     {
+      "id": "2137700704445710645",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-29T00:02:19.000Z",
+      "created_at_shanghai": "2026-12-29 08:02:19",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Before my Model Y L, I drove a diesel truck.\n\nI no longer needed the heavy towing, and FSD was the number one reason I bought the Tesla.\n\nSaturday it drove us to see family and parked in their driveway. The closest comparison I have is flying first class.",
+      "quote": null,
+      "retweet": {
+        "author": "gregbailey",
+        "avatar": "https://pbs.twimg.com/profile_images/1975722973060349952/UDjj0ghV_normal.jpg",
+        "created_at_shanghai": "2026-12-29 05:30:01",
+        "created_at_utc": "2026-12-28T21:30:01.000Z",
+        "id": "2137662376979874010",
+        "images": [],
+        "name": "Greg Bailey",
+        "text": "Before my Model Y L, I drove a diesel truck.\n\nI no longer needed the heavy towing, and FSD was the number one reason I bought the Tesla.\n\nSaturday it drove us to see family and parked in their driveway. The closest comparison I have is flying first class.",
+        "url": "https://x.com/gregbailey/status/2137662376979874010"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 15,
+        "likes": 715,
+        "quotes": 5,
+        "replies": 50,
+        "retweets": 53,
+        "views": 86372
+      },
+      "url": "https://x.com/elonmusk/status/2137700704445710645",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2137700245710786834",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -2875,7 +2913,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2137199444734918656/vid/avc1/1080x1920/3rBRE8WfA86mM-Uh.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2137199444734918656/pl/luk2UigOw_296qpS.m3u8?tag=29&v=40e&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2137199444734918656/pl/luk2UigOw_296qpS.m3u8?tag=29&v=40e",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137199444734918656/img/ALR-RQJrngPw0FAo.jpg",
             "width": 1080,
             "height": 1920,
@@ -2884,7 +2922,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2137199444714024961/vid/avc1/1124x1682/gTQKOU3-rkVDqjcy.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2137199444714024961/pl/gtJFrBMvF9tS2rce.m3u8?tag=29&v=cfc&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2137199444714024961/pl/gtJFrBMvF9tS2rce.m3u8?tag=29&v=cfc",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137199444714024961/img/g1GC7wMN8BK5PfBa.jpg",
             "width": 1124,
             "height": 1682,
@@ -3791,40 +3829,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136999973866897692",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-27T01:37:51.000Z",
-      "created_at_shanghai": "2026-12-27 09:37:51",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@jdoliner All high-performance software at SpaceX and Tesla is C/C++. Some Rust here and there.",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 1712,
-        "retweets": 131,
-        "replies": 194,
-        "bookmarks": 114,
-        "quotes": 23,
-        "views": 55924
-      },
-      "url": "https://x.com/elonmusk/status/2136999973866897692",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 4,
   "page_size": 100,
-  "total": 5052,
+  "total": 5053,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 23:08:56",
+  "updated_at_shanghai": "2027-01-01 23:10:46",
   "account": "elonmusk"
 }
