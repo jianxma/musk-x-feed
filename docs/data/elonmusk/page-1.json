@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2139074236769562762",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T19:00:14.000Z",
+      "created_at_shanghai": "2027-01-02 03:00:14",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @VineethSendil",
+      "quote": {
+        "author": "VineethSendil",
+        "name": "Vineeth Sendilraj",
+        "text": "Excited to bring you Grok 5 🚀\n\nIt's the first model on our new C++ stack. 1.8T looped, trained in 11 days on 220k GPUs. \n\n- Terminal-Bench: 25.3% → 67.7%\n- FrontierSWE: 29.5% → 71.9%\n- GDPx: 4% → 30%\n- AA Index: 34 → 60\n- AA-Briefcase: 1628 → 1822 (#1)\n\nstill priced at $2/$6. lmk your thoughts!",
+        "url": "https://x.com/VineethSendil/status/2138746355203858560"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 2103,
+        "retweets": 102,
+        "replies": 166,
+        "bookmarks": 160,
+        "quotes": 21,
+        "views": 106354
+      },
+      "url": "https://x.com/elonmusk/status/2139074236769562762",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2139072910383792584",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5541,59 +5574,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138766957986058702",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T22:39:13.000Z",
-      "created_at_shanghai": "2027-01-01 06:39:13",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "His dad founded Android at Google and was my boss when I was at Microsoft.\n\nWhen a Gundotra talks I listen.",
-      "quote": {
-        "author": "ngundotra",
-        "id": "2138741440733982871",
-        "images": [],
-        "media": [],
-        "name": "noah gundotra",
-        "text": "Go try it!!! It’s amazing",
-        "url": "https://x.com/ngundotra/status/2138741440733982871"
-      },
-      "retweet": {
-        "author": "Scobleizer",
-        "avatar": "https://pbs.twimg.com/profile_images/1915614118876504066/zVnfpAMf_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 05:31:16",
-        "created_at_utc": "2026-12-31T21:31:16.000Z",
-        "id": "2138749855925485767",
-        "images": [],
-        "media": [],
-        "name": "Robert Scoble",
-        "text": "His dad founded Android at Google and was my boss when I was at Microsoft.\n\nWhen a Gundotra talks I listen.",
-        "url": "https://x.com/Scobleizer/status/2138749855925485767"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 40,
-        "likes": 523,
-        "quotes": 2,
-        "replies": 20,
-        "retweets": 57,
-        "views": 89926
-      },
-      "url": "https://x.com/elonmusk/status/2138766957986058702",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5096,
+  "total": 5097,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-02 02:59:10",
+  "updated_at_shanghai": "2027-01-02 03:03:49",
   "account": "elonmusk"
 }
