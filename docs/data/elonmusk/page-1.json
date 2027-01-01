@@ -1,6 +1,48 @@
 {
   "posts": [
     {
+      "id": "2138807211526627400",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T01:19:11.000Z",
+      "created_at_shanghai": "2027-01-01 09:19:11",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @SawyerMerritt",
+      "quote": {
+        "author": "SawyerMerritt",
+        "name": "Sawyer Merritt",
+        "text": "SpaceX has just officially introduced Grok 5, its most powerful AI model to date.\n\nHighlights:\n• Scored 94.8% on SpaceX’s rocket guidance, navigation and control benchmark, up from 33.1% for Grok 4.7\n• Set a new record of 85.3% on TeslaBench, which tests Tesla vehicle and Optimus software engineering capabilities\n• Scored 60 on the Artificial Analysis Intelligence Index, up from 34 for Grok 4.7\n• Outperformed GPT-6.3 Astra and Claude Opus 5.6 on CodeBench 4.1’s TeslaBench counterpart, TeslaBench\n• Recreated over 45,000 Manhattan buildings in a playable 3D world, complete with functioning traffic lights and a rideable subway\n• Ran 29,000 AI agents and generated 4.5 million lines of code in a single session\n• Built a San Francisco racing game using over 350 AI agents and data from 11,000 businesses\n• Reconstructed an entire 3D office from just 82 seconds of smartphone footage\n• Wrote over 10,000 lines of Python to recreate a photo of a Starship booster in flight, simulating the exhaust from all 33 Raptor engines\n• Designed for complex engineering, chip design, flight software, vehicle simulation, coding and scientific research\n\nGrok Bot improvements with Grok 5:\n• ~25–40% faster per turn in early testing\n• ~60% faster initial responses\n• Improved writing quality and persistence when completing lengthy tasks, according to user feedback\n• Can delegate work to multiple specialized AI agents, dynamically selecting the appropriate model and reasoning effort for each task\n• User satisfaction now on par with other leading AI models, according to SpaceX\n\nYou can apply to join the Grok 5 beta now: https://grok.com/grok-5-beta\n\nGrok 5 is priced at $2/M input, $6/M output, and $0.2/M cached tokens. During the beta, API pricing is 50% off and will have substantially higher usage limits. Long context (1M) will be available at 3x the standard price after the beta period.\n\nMore info: https://spacexsi.com/news/grok-5",
+        "url": "https://x.com/SawyerMerritt/status/2138739974723813555"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 2281,
+        "retweets": 199,
+        "replies": 108,
+        "bookmarks": 268,
+        "quotes": 25,
+        "views": 156229
+      },
+      "url": "https://x.com/elonmusk/status/2138807211526627400",
+      "images": [
+        "https://pbs.twimg.com/media/Ha5TEa7WcAEBRLB.jpg?name=small",
+        "https://pbs.twimg.com/media/Ha5TKNiWcAA2txu.jpg?name=small",
+        "https://pbs.twimg.com/media/Ha5TMBaWMAAALPh.png?name=small",
+        "https://pbs.twimg.com/media/Ha5TOCZW4AEkwkp.jpg?name=small",
+        "https://pbs.twimg.com/media/Ha5TPTFWEAAtQ9-.jpg?name=small",
+        "https://pbs.twimg.com/media/Ha5TROIW4AAOLl1.jpg?name=small",
+        "https://pbs.twimg.com/media/Ha5TTQkWoAAcUw2.png?name=small",
+        "https://pbs.twimg.com/media/Ha5TVEZW4AAMMb6.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138801947625001243",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5287,40 +5329,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138501944373117349",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T05:06:09.000Z",
-      "created_at_shanghai": "2026-12-31 13:06:09",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@mayemusk True",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "mayemusk",
-      "engagement": {
-        "likes": 224,
-        "retweets": 17,
-        "replies": 62,
-        "bookmarks": 3,
-        "quotes": 2,
-        "views": 15467
-      },
-      "url": "https://x.com/elonmusk/status/2138501944373117349",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5018,
+  "total": 5019,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 09:12:05",
+  "updated_at_shanghai": "2027-01-01 09:22:50",
   "account": "elonmusk"
 }
