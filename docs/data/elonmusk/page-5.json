@@ -1,6 +1,107 @@
 {
   "posts": [
     {
+      "id": "2136955100224782464",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T22:39:33.000Z",
+      "created_at_shanghai": "2026-12-27 06:39:33",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Even more useful: “Hey Grok, find me a public restroom on the way home,” and it routes you to a Starbucks that only adds 2 minutes to the original trip.",
+      "quote": {
+        "author": "DevinOlsenn",
+        "avatar": "https://pbs.twimg.com/profile_images/2009148268140482562/1VI66DNN_200x200.jpg",
+        "created_at_shanghai": "2026-12-27 01:21:09",
+        "created_at_utc": "2026-12-26T17:21:09.000Z",
+        "id": "2136874971901419590",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2136874817773355008/img/v_6OhHIDxv3-PrnA.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136874817773355008/vid/avc1/3840x2160/_yl4N20CA0Kdr76-.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136874817773355008/img/v_6OhHIDxv3-PrnA.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 35.828
+          }
+        ],
+        "name": "Devin Olsen",
+        "text": "Hey Grok, drive me home, turn on some chill music, and put the screen to quiet mode. \n\nFSD V15.2 is going to blow your mind.",
+        "url": "https://x.com/DevinOlsenn/status/2136874971901419590",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": {
+        "author": "satofishi",
+        "avatar": "https://pbs.twimg.com/profile_images/1905025823553282048/WPWLErbm_200x200.jpg",
+        "created_at_shanghai": "2026-12-27 06:35:33",
+        "created_at_utc": "2026-12-26T22:35:33.000Z",
+        "id": "2136954095797756126",
+        "images": [],
+        "media": [],
+        "name": "Chun",
+        "text": "Even more useful: “Hey Grok, find me a public restroom on the way home,” and it routes you to a Starbucks that only adds 2 minutes to the original trip.",
+        "url": "https://x.com/satofishi/status/2136954095797756126",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 433,
+        "retweets": 51,
+        "replies": 53,
+        "bookmarks": 14,
+        "quotes": 5,
+        "views": 50583
+      },
+      "url": "https://x.com/elonmusk/status/2136955100224782464",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136874817773355008/img/v_6OhHIDxv3-PrnA.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2136952730593948051",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T22:30:08.000Z",
+      "created_at_shanghai": "2026-12-27 06:30:08",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Give Grok @Bot your hardest tasks",
+      "quote": {
+        "author": "GadSaad",
+        "name": "Gad Saad",
+        "text": "I was trying to find a way that @bot could help with my online content flow.  I just tried a few things, and it is absolutely amazing.  A MASSIVE thank you @elonmusk and the relevant team.",
+        "url": "https://x.com/GadSaad/status/2136895608279433425"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 948,
+        "retweets": 94,
+        "replies": 324,
+        "bookmarks": 55,
+        "quotes": 20,
+        "views": 350803
+      },
+      "url": "https://x.com/elonmusk/status/2136952730593948051",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136952141596299773",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -58,7 +159,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136874817773355008/vid/avc1/3840x2160/_yl4N20CA0Kdr76-.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136874817773355008/pl/b4RlrEMCoUrQ1Az0.m3u8?tag=29&v=65e",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136874817773355008/img/v_6OhHIDxv3-PrnA.jpg",
             "width": 3840,
             "height": 2160,
@@ -351,7 +452,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136849973257924608/vid/avc1/3838x2160/xaErcqaHLZGF_klp.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136849973257924608/pl/NBMCSQSVTOOpVMMp.m3u8?tag=29&v=f70&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136849973257924608/pl/NBMCSQSVTOOpVMMp.m3u8?tag=29&v=f70",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136849973257924608/img/4fbu1VDrbfWOEwPR.jpg",
             "width": 3838,
             "height": 2160,
@@ -3648,68 +3749,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136514650787209301",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T17:29:21.000Z",
-      "created_at_shanghai": "2026-12-26 01:29:21",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@shawnchauhan1 🎯",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 337,
-        "retweets": 19,
-        "replies": 68,
-        "bookmarks": 4,
-        "quotes": 4,
-        "views": 8993
-      },
-      "url": "https://x.com/elonmusk/status/2136514650787209301",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136514534214897976",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T17:28:54.000Z",
-      "created_at_shanghai": "2026-12-26 01:28:54",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@grok @nitroflight 🎯",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 141,
-        "retweets": 6,
-        "replies": 28,
-        "bookmarks": 3,
-        "quotes": 2,
-        "views": 21153
-      },
-      "url": "https://x.com/elonmusk/status/2136514534214897976",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 5045,
+  "total": 5047,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 22:53:42",
+  "updated_at_shanghai": "2027-01-01 23:04:26",
   "account": "elonmusk"
 }

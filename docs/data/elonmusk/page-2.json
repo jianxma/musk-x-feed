@@ -1,6 +1,90 @@
 {
   "posts": [
     {
+      "id": "2138742953958834199",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:03:50.000Z",
+      "created_at_shanghai": "2027-01-01 05:03:50",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@shaunmmaguire @GavinSBaker Yeah",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "shaunmmaguire",
+      "engagement": {
+        "likes": 86,
+        "retweets": 7,
+        "replies": 13,
+        "bookmarks": 1,
+        "quotes": 1,
+        "views": 11392
+      },
+      "url": "https://x.com/elonmusk/status/2138742953958834199",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138742937915895969",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:03:46.000Z",
+      "created_at_shanghai": "2027-01-01 05:03:46",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "As @GavinSBaker said, this model has barely even been RL’ed, there’s a ton of room for this base model to run\n\nAlso, it seems like this model was trained very quickly — it shows how much SpaceX has improved its training infrastructure\n\nThese are optimistic signs for 2027 🚀",
+      "quote": {
+        "author": "SpaceXSI",
+        "id": "2138737888007487986",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
+            "width": 3200,
+            "height": 3200
+          }
+        ],
+        "name": "SpaceX Super Intelligence",
+        "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+        "url": "https://x.com/SpaceXSI/status/2138737888007487986"
+      },
+      "retweet": {
+        "author": "shaunmmaguire",
+        "avatar": "https://pbs.twimg.com/profile_images/1942940317784719360/47aIqszK_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 04:59:57",
+        "created_at_utc": "2026-12-31T20:59:57.000Z",
+        "id": "2138741976480813294",
+        "images": [],
+        "media": [],
+        "name": "Shaun Maguire",
+        "text": "As @GavinSBaker said, this model has barely even been RL’ed, there’s a ton of room for this base model to run\n\nAlso, it seems like this model was trained very quickly — it shows how much SpaceX has improved its training infrastructure\n\nThese are optimistic signs for 2027 🚀",
+        "url": "https://x.com/shaunmmaguire/status/2138741976480813294"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 9,
+        "likes": 134,
+        "quotes": 0,
+        "replies": 8,
+        "retweets": 22,
+        "views": 8614
+      },
+      "url": "https://x.com/elonmusk/status/2138742937915895969",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138742155451703787",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4531,130 +4615,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138269371872985489",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T13:42:00.000Z",
-      "created_at_shanghai": "2026-12-30 21:42:00",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Less clicking. More launching.  \n\nJust tell your agent what you want, X Ads MCP does the rest.",
-      "quote": null,
-      "retweet": {
-        "author": "XBusiness",
-        "avatar": "https://pbs.twimg.com/profile_images/1937148284465770496/C36iyzqg_normal.jpg",
-        "created_at_shanghai": "2026-12-29 01:04:18",
-        "created_at_utc": "2026-12-28T17:04:18.000Z",
-        "id": "2137595509032272310",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2137592611947040768/img/pkMtPI4VZmarEck2.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2137592611947040768/vid/avc1/1920x1080/DV7o8DfpOAG1S0b3.mp4?tag=16",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137592611947040768/img/pkMtPI4VZmarEck2.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 32.166
-          }
-        ],
-        "name": "Business",
-        "text": "Less clicking. More launching.  \n\nJust tell your agent what you want, X Ads MCP does the rest.",
-        "url": "https://x.com/XBusiness/status/2137595509032272310"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 3146,
-        "likes": 3677,
-        "quotes": 96,
-        "replies": 255,
-        "retweets": 340,
-        "views": 6140687
-      },
-      "url": "https://x.com/elonmusk/status/2138269371872985489",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2137592611947040768/img/pkMtPI4VZmarEck2.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2137592611947040768/vid/avc1/1920x1080/DV7o8DfpOAG1S0b3.mp4?tag=16",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2137592611947040768/img/pkMtPI4VZmarEck2.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 32.166
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138187251700122054",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T08:15:41.000Z",
-      "created_at_shanghai": "2026-12-30 16:15:41",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Internet chaos in Aspen, saved by Starlink.\n\n90% of Aspen uses Comcast/Xfinity for Internet, and yesterday afternoon, a fiber outage took down the town’s Internet and Verizon Wireless.\n\nRestaurants were scrambling as they couldn’t process reservations, payments, even background music. A friend who lives there uses Starlink for Internet backup and saved the night at his fav restaurant by grabbing his Starlink terminal and setting it up at the restaurant. \n\nNeedless to say, the restaurant owners are now ordering their own Starlink backup system.",
-      "quote": null,
-      "retweet": {
-        "author": "PTrubey",
-        "avatar": "https://pbs.twimg.com/profile_images/1587830540828176384/pluxUsgh_normal.jpg",
-        "created_at_shanghai": "2026-12-29 23:12:32",
-        "created_at_utc": "2026-12-29T15:12:32.000Z",
-        "id": "2137929769241227380",
-        "images": [
-          "https://pbs.twimg.com/media/HatzyynbkAAfKuv.jpg"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HatzyynbkAAfKuv.jpg",
-            "width": 1920,
-            "height": 1355
-          }
-        ],
-        "name": "Phil Trubey",
-        "text": "Internet chaos in Aspen, saved by Starlink.\n\n90% of Aspen uses Comcast/Xfinity for Internet, and yesterday afternoon, a fiber outage took down the town’s Internet and Verizon Wireless.\n\nRestaurants were scrambling as they couldn’t process reservations, payments, even background music. A friend who lives there uses Starlink for Internet backup and saved the night at his fav restaurant by grabbing his Starlink terminal and setting it up at the restaurant. \n\nNeedless to say, the restaurant owners are now ordering their own Starlink backup system.",
-        "url": "https://x.com/PTrubey/status/2137929769241227380"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 18,
-        "likes": 617,
-        "quotes": 8,
-        "replies": 41,
-        "retweets": 67,
-        "views": 36031
-      },
-      "url": "https://x.com/elonmusk/status/2138187251700122054",
-      "images": [
-        "https://pbs.twimg.com/media/HatzyynbkAAfKuv.jpg"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HatzyynbkAAfKuv.jpg",
-          "width": 1920,
-          "height": 1355
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5045,
+  "total": 5047,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 22:53:42",
+  "updated_at_shanghai": "2027-01-01 23:04:26",
   "account": "elonmusk"
 }
