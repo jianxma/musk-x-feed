@@ -1,6 +1,109 @@
 {
   "posts": [
     {
+      "id": "2139072910383792584",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T18:54:58.000Z",
+      "created_at_shanghai": "2027-01-02 02:54:58",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @tejashaveridev",
+      "quote": {
+        "author": "tejashaveridev",
+        "name": "Tejas Haveri",
+        "text": "Grok 5 found a 214x runtime win in FTLC in 16 minutes!\n\nThe compiler was building `std::move(s) + x` in a way that forced a full copy after every append. A small fix reuses the buffer.",
+        "url": "https://x.com/tejashaveridev/status/2138773944156967256"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 394,
+        "retweets": 24,
+        "replies": 13,
+        "bookmarks": 69,
+        "quotes": 2,
+        "views": 18966
+      },
+      "url": "https://x.com/elonmusk/status/2139072910383792584",
+      "images": [
+        "https://pbs.twimg.com/media/Ha5yy-gWIAE780_.png?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2139072788019159421",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T18:54:29.000Z",
+      "created_at_shanghai": "2027-01-02 02:54:29",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @rileybrown",
+      "quote": {
+        "author": "rileybrown",
+        "name": "Riley Brown",
+        "text": "First impressions with grok 5\n\nwow. It is the best model to talk to about my business. It's so fun to strategize with. It's so smart, and so concise (and not too concise, like previous grok models).\n\nIt also has a different taste than the other models with video editing. It takes more risks that the other models wouldn't.\n\nVery very good model, grok build also feels really good, although will be hard to switch over fully and not just use t3.\n\nVideo incoming",
+        "url": "https://x.com/rileybrown/status/2139046731744739344"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 478,
+        "retweets": 32,
+        "replies": 66,
+        "bookmarks": 53,
+        "quotes": 0,
+        "views": 32658
+      },
+      "url": "https://x.com/elonmusk/status/2139072788019159421",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2139072548029481288",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T18:53:32.000Z",
+      "created_at_shanghai": "2027-01-02 02:53:32",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @cb_doge",
+      "quote": {
+        "author": "cb_doge",
+        "name": "DogeDesigner",
+        "text": "Grok 5 is built to seek the truth, and it beats models from OpenAI, Anthropic, Google, DeepSeek, Amazon, Mistral and Moonshot AI on Artificial Analysis’ Transparency Index, with an impressive score of 98/100.\n\nTruthful. Honest. Transparent. That’s Grok 5.",
+        "url": "https://x.com/cb_doge/status/2139071580508766319"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 220,
+        "retweets": 35,
+        "replies": 38,
+        "bookmarks": 11,
+        "quotes": 2,
+        "views": 28103
+      },
+      "url": "https://x.com/elonmusk/status/2139072548029481288",
+      "images": [
+        "https://pbs.twimg.com/media/Ha-CQ0ZbEAATSz7.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2139067641742627202",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5429,252 +5532,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138766192315670738",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T22:36:11.000Z",
-      "created_at_shanghai": "2027-01-01 06:36:11",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Consumer Reports asked the owners of over 300,000 cars whether they would buy the same car again.\n\nMercedes finished 25th out of 28 brands, at 54%.\n\nAudi was dead last, at 39%.",
-      "quote": null,
-      "retweet": {
-        "author": "JohnLeFevre",
-        "avatar": "https://pbs.twimg.com/profile_images/1018935027814445056/bZuGVHZk_200x200.jpg",
-        "created_at_shanghai": "2026-12-31 22:00:02",
-        "created_at_utc": "2026-12-31T14:00:02.000Z",
-        "id": "2138636299628404824",
-        "images": [
-          "https://pbs.twimg.com/media/Ha2fVWeXsAA995X.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha2fVWeXsAA995X.jpg?name=orig",
-            "width": 1600,
-            "height": 2000
-          }
-        ],
-        "name": "John LeFevre",
-        "text": "Consumer Reports asked the owners of over 300,000 cars whether they would buy the same car again.\n\nMercedes finished 25th out of 28 brands, at 54%.\n\nAudi was dead last, at 39%.",
-        "url": "https://x.com/JohnLeFevre/status/2138636299628404824"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 71,
-        "likes": 488,
-        "quotes": 12,
-        "replies": 63,
-        "retweets": 47,
-        "views": 35107
-      },
-      "url": "https://x.com/elonmusk/status/2138766192315670738",
-      "images": [
-        "https://pbs.twimg.com/media/Ha2fVWeXsAA995X.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha2fVWeXsAA995X.jpg?name=orig",
-          "width": 1600,
-          "height": 2000
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138766152436445322",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T22:36:01.000Z",
-      "created_at_shanghai": "2027-01-01 06:36:01",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Think you can make a better game than Concord?\n\nTHEN DO IT\n\nJoin the Asmongold Initiative Game Jam from Jan 1st to Jan 28th!!\n\nOver $100,000 in prizes\n\nALL DEVS, ALL TEAM SIZES, ALL TOOLS, EVERYONE IS INVITED\n\nLink to join in reply below",
-      "quote": null,
-      "retweet": {
-        "author": "Asmongold",
-        "avatar": "https://pbs.twimg.com/profile_images/1993607925017743360/-UDIaI_l_200x200.jpg",
-        "created_at_shanghai": "2026-12-31 06:46:52",
-        "created_at_utc": "2026-12-30T22:46:52.000Z",
-        "id": "2138406492332024258",
-        "images": [],
-        "media": [],
-        "name": "Zack",
-        "text": "Think you can make a better game than Concord?\n\nTHEN DO IT\n\nJoin the Asmongold Initiative Game Jam from Jan 1st to Jan 28th!!\n\nOver $100,000 in prizes\n\nALL DEVS, ALL TEAM SIZES, ALL TOOLS, EVERYONE IS INVITED\n\nLink to join in reply below",
-        "url": "https://x.com/Asmongold/status/2138406492332024258"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 2935,
-        "likes": 41825,
-        "quotes": 429,
-        "replies": 1329,
-        "retweets": 2448,
-        "views": 1931017
-      },
-      "url": "https://x.com/elonmusk/status/2138766152436445322",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138766002339119477",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T22:35:25.000Z",
-      "created_at_shanghai": "2027-01-01 06:35:25",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "These images are entirely code, built with Grok 5",
-      "quote": {
-        "author": "SpaceXSI",
-        "id": "2138737888007487986",
-        "images": [
-          "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
-            "width": 3200,
-            "height": 3200
-          }
-        ],
-        "name": "SpaceX Super Intelligence",
-        "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
-        "url": "https://x.com/SpaceXSI/status/2138737888007487986"
-      },
-      "retweet": {
-        "author": "mattyp",
-        "avatar": "https://pbs.twimg.com/profile_images/2111918243460030464/aVMpxoAo_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 05:18:59",
-        "created_at_utc": "2026-12-31T21:18:59.000Z",
-        "id": "2138746765754933697",
-        "images": [
-          "https://pbs.twimg.com/media/Ha5VTCxXIAAyW-l.jpg?name=orig",
-          "https://pbs.twimg.com/media/Ha5VS0tXQAITlpj.jpg?name=orig",
-          "https://pbs.twimg.com/media/Ha5VS0qW8AAIIO5.jpg?name=orig",
-          "https://pbs.twimg.com/media/Ha5VTTWW8AAulxq.jpg?name=orig",
-          "https://pbs.twimg.com/media/Ha5VUgHWcAEV2Ne.jpg?name=orig",
-          "https://pbs.twimg.com/media/Ha5VUghX0AEzB3u.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5VTCxXIAAyW-l.jpg?name=orig",
-            "width": 2160,
-            "height": 3840
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5VS0tXQAITlpj.jpg?name=orig",
-            "width": 2160,
-            "height": 3840
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5VS0qW8AAIIO5.jpg?name=orig",
-            "width": 2160,
-            "height": 3840
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5VTTWW8AAulxq.jpg?name=orig",
-            "width": 2160,
-            "height": 3840
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5VUgHWcAEV2Ne.jpg?name=orig",
-            "width": 2160,
-            "height": 3840
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5VUghX0AEzB3u.jpg?name=orig",
-            "width": 2160,
-            "height": 3840
-          }
-        ],
-        "name": "matt palmer",
-        "text": "These images are entirely code, built with Grok 5",
-        "url": "https://x.com/mattyp/status/2138746765754933697"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 232,
-        "likes": 1739,
-        "quotes": 46,
-        "replies": 173,
-        "retweets": 103,
-        "views": 56161
-      },
-      "url": "https://x.com/elonmusk/status/2138766002339119477",
-      "images": [
-        "https://pbs.twimg.com/media/Ha5VTCxXIAAyW-l.jpg?name=orig",
-        "https://pbs.twimg.com/media/Ha5VS0tXQAITlpj.jpg?name=orig",
-        "https://pbs.twimg.com/media/Ha5VS0qW8AAIIO5.jpg?name=orig",
-        "https://pbs.twimg.com/media/Ha5VTTWW8AAulxq.jpg?name=orig",
-        "https://pbs.twimg.com/media/Ha5VUgHWcAEV2Ne.jpg?name=orig",
-        "https://pbs.twimg.com/media/Ha5VUghX0AEzB3u.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha5VTCxXIAAyW-l.jpg?name=orig",
-          "width": 2160,
-          "height": 3840
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha5VS0tXQAITlpj.jpg?name=orig",
-          "width": 2160,
-          "height": 3840
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha5VS0qW8AAIIO5.jpg?name=orig",
-          "width": 2160,
-          "height": 3840
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha5VTTWW8AAulxq.jpg?name=orig",
-          "width": 2160,
-          "height": 3840
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha5VUgHWcAEV2Ne.jpg?name=orig",
-          "width": 2160,
-          "height": 3840
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha5VUghX0AEzB3u.jpg?name=orig",
-          "width": 2160,
-          "height": 3840
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5092,
+  "total": 5095,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-02 02:39:21",
+  "updated_at_shanghai": "2027-01-02 02:57:35",
   "account": "elonmusk"
 }
