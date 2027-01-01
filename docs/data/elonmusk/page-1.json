@@ -4,64 +4,109 @@
       "id": "2139072910383792584",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2027-01-01T18:54:58.000Z",
       "created_at_shanghai": "2027-01-02 02:54:58",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @tejashaveridev",
+      "text": "Grok 5 found a 214x runtime win in FTLC in 16 minutes!\n\nThe compiler was building `std::move(s) + x` in a way that forced a full copy after every append. A small fix reuses the buffer.",
       "quote": {
+        "author": "SpaceXSI",
+        "id": "2138737888007487986",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
+            "width": 3200,
+            "height": 3200
+          }
+        ],
+        "name": "SpaceX Super Intelligence",
+        "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+        "url": "https://x.com/SpaceXSI/status/2138737888007487986"
+      },
+      "retweet": {
         "author": "tejashaveridev",
         "name": "Tejas Haveri",
+        "id": "2138773944156967256",
+        "url": "https://x.com/tejashaveridev/status/2138773944156967256",
         "text": "Grok 5 found a 214x runtime win in FTLC in 16 minutes!\n\nThe compiler was building `std::move(s) + x` in a way that forced a full copy after every append. A small fix reuses the buffer.",
-        "url": "https://x.com/tejashaveridev/status/2138773944156967256"
+        "images": [
+          "https://pbs.twimg.com/media/Ha5yy-gWIAE780_.png?name=orig"
+        ],
+        "avatar": "https://pbs.twimg.com/profile_images/2066574015624511488/O1o3DVTJ_200x200.jpg",
+        "created_at_utc": "2026-12-31T23:06:59.000Z",
+        "created_at_shanghai": "2027-01-01 07:06:59",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5yy-gWIAE780_.png?name=orig",
+            "width": 759,
+            "height": 242
+          }
+        ]
       },
-      "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 394,
-        "retweets": 24,
-        "replies": 13,
-        "bookmarks": 69,
+        "likes": 450,
+        "retweets": 33,
+        "replies": 17,
+        "bookmarks": 74,
         "quotes": 2,
-        "views": 18966
+        "views": 33665
       },
       "url": "https://x.com/elonmusk/status/2139072910383792584",
       "images": [
-        "https://pbs.twimg.com/media/Ha5yy-gWIAE780_.png?name=small"
+        "https://pbs.twimg.com/media/Ha5yy-gWIAE780_.png?name=orig"
       ],
-      "media": [],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5yy-gWIAE780_.png?name=orig",
+          "width": 759,
+          "height": 242
+        }
+      ],
       "enriched": true
     },
     {
       "id": "2139072788019159421",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2027-01-01T18:54:29.000Z",
       "created_at_shanghai": "2027-01-02 02:54:29",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @rileybrown",
-      "quote": {
+      "text": "First impressions with grok 5\n\nwow. It is the best model to talk to about my business. It's so fun to strategize with. It's so smart, and so concise (and not too concise, like previous grok models).\n\nIt also has a different taste than the other models with video editing. It takes more risks that the other models wouldn't.\n\nVery very good model, grok build also feels really good, although will be hard to switch over fully and not just use t3.\n\nVideo incoming",
+      "quote": null,
+      "retweet": {
         "author": "rileybrown",
         "name": "Riley Brown",
+        "id": "2139046731744739344",
+        "url": "https://x.com/rileybrown/status/2139046731744739344",
         "text": "First impressions with grok 5\n\nwow. It is the best model to talk to about my business. It's so fun to strategize with. It's so smart, and so concise (and not too concise, like previous grok models).\n\nIt also has a different taste than the other models with video editing. It takes more risks that the other models wouldn't.\n\nVery very good model, grok build also feels really good, although will be hard to switch over fully and not just use t3.\n\nVideo incoming",
-        "url": "https://x.com/rileybrown/status/2139046731744739344"
+        "images": [],
+        "avatar": "https://pbs.twimg.com/profile_images/1898571530956873728/JALEVTSb_200x200.jpg",
+        "created_at_utc": "2027-01-01T17:10:57.000Z",
+        "created_at_shanghai": "2027-01-02 01:10:57",
+        "media": []
       },
-      "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 478,
-        "retweets": 32,
-        "replies": 66,
-        "bookmarks": 53,
+        "likes": 503,
+        "retweets": 36,
+        "replies": 69,
+        "bookmarks": 55,
         "quotes": 0,
-        "views": 32658
+        "views": 40749
       },
       "url": "https://x.com/elonmusk/status/2139072788019159421",
       "images": [],
@@ -72,34 +117,84 @@
       "id": "2139072548029481288",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2027-01-01T18:53:32.000Z",
       "created_at_shanghai": "2027-01-02 02:53:32",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @cb_doge",
-      "quote": {
+      "text": "Grok 5 is built to seek the truth, and it beats models from OpenAI, Anthropic, Google, DeepSeek, Amazon, Mistral and Moonshot AI on Artificial Analysis’ Transparency Index, with an impressive score of 98/100.\n\nTruthful. Honest. Transparent. That’s Grok 5.",
+      "quote": null,
+      "retweet": {
         "author": "cb_doge",
         "name": "DogeDesigner",
+        "id": "2139071580508766319",
+        "url": "https://x.com/cb_doge/status/2139071580508766319",
         "text": "Grok 5 is built to seek the truth, and it beats models from OpenAI, Anthropic, Google, DeepSeek, Amazon, Mistral and Moonshot AI on Artificial Analysis’ Transparency Index, with an impressive score of 98/100.\n\nTruthful. Honest. Transparent. That’s Grok 5.",
-        "url": "https://x.com/cb_doge/status/2139071580508766319"
+        "images": [
+          "https://pbs.twimg.com/media/Ha-CQ0ZbEAATSz7.jpg?name=orig"
+        ],
+        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
+        "created_at_utc": "2027-01-01T18:49:41.000Z",
+        "created_at_shanghai": "2027-01-02 02:49:41",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha-CQ0ZbEAATSz7.jpg?name=orig",
+            "width": 1254,
+            "height": 1254
+          }
+        ]
       },
-      "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 220,
-        "retweets": 35,
-        "replies": 38,
-        "bookmarks": 11,
+        "likes": 250,
+        "retweets": 38,
+        "replies": 42,
+        "bookmarks": 13,
         "quotes": 2,
-        "views": 28103
+        "views": 35579
       },
       "url": "https://x.com/elonmusk/status/2139072548029481288",
       "images": [
-        "https://pbs.twimg.com/media/Ha-CQ0ZbEAATSz7.jpg?name=small"
+        "https://pbs.twimg.com/media/Ha-CQ0ZbEAATSz7.jpg?name=orig"
       ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha-CQ0ZbEAATSz7.jpg?name=orig",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2139069662910439508",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T18:42:04.000Z",
+      "created_at_shanghai": "2027-01-02 02:42:04",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@aaronburnett The legacy media always writes stories when I’m late, but almost never when I am early. \n\nI try to make predictions at the 50% percentile, meaning they will be early half the time and late half the time, but I am (obviously) pathologically optimistic by nature, so my track record is more like 1/3 early and 2/3 late.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "aaronburnett",
+      "engagement": {
+        "likes": 897,
+        "retweets": 94,
+        "replies": 155,
+        "bookmarks": 39,
+        "quotes": 13,
+        "views": 36655
+      },
+      "url": "https://x.com/elonmusk/status/2139069662910439508",
+      "images": [],
       "media": [],
       "enriched": true
     },
@@ -5493,51 +5588,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138766263677571477",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T22:36:28.000Z",
-      "created_at_shanghai": "2027-01-01 06:36:28",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "This was our 2026\n\nJanuary\n– Unsupervised @robotaxi rides begin in Austin\n\nFebruary\n– First production Cybercab rolls off the line at Giga Texas – no steering wheel, no pedals\n\nMarch\n– Announced Terafab together with @SpaceXSI \n\n– Model Y crosses 4 million cumulative sales\n\nApril\n– The Netherlands becomes the first EU country to approve FSD\n\n– Unsupervised Robotaxi service expands to Dallas & Houston\n\n– First Semi rolls off the high-volume production line at Giga Nevada\n\nMay\n– Final Model S & Model X roll off the line as Fremont Factory shifts toward Optimus production\n\n– FSD in Europe expands to Lithuania & Estonia\n\nJune\n– FSD in Europe expands to Denmark & Belgium\n\n– v14 lite launches in North America for HW3 owners\n\n– Robotaxi fleet expands in Austin with more unsupervised miles\n\nJuly\n– Produced our 10 millionth vehicle, 6 years after producing our first million\n\n– v14 lite launches in Korea for HW3 owners\n\n– Unsupervised Robotaxi service launches in Miami, Orlando & Tampa, bringing autonomous rides to a total of 6 cities\n\nAugust\n– Megapack 3 production begins at Megafactory Texas (designed annual capacity of 50 GWh)\n\nSeptember\n– First public Cybercab rides offered in Austin\n\n– Robotaxi fleet reaches almost 2 million cumulative unsupervised miles\n\n– @tesla_semi w/ up to 500 mi of range enters high-volume production\n\n– FSD in Europe expands to Slovenia, Czechia & Croatia\n\nOctober\n– Next-gen flying Roadster revealed with SpaceX thrusters\n\n– Optimus early production begins at Fremont, with the first production-quality robots coming off the line\n\n– FSD in Europe expands to Slovakia & Latvia\n\n– FSD availability reaches 9 EU countries\n\nNovember\n– FSD v15 rolls out, bringing 25x improvement in safety-critical intervention rate, Reality View and more\n\n– Personal Cybercab orders open (invite-only) for $29,990\n\n– Cybercab rides expand to Dallas\n\n– FSD in Europe expands to Finland and Italy\n\nDecember\n– First privately owned Cybercab delivered\n\n– FSD:\nWins EU-wide approval vote & China rollout approval on select trims (called Tesla Assisted Driving in these regions)\n\n>1.7 million paying users \n\nLaunched in Chile, Colombia, Uruguay, Argentina, Switzerland, Germany, Sweden, Saudi Arabia\n\nv14 Lite Down Under launches in AU/NZ for HW3 owners\n\nStarted employee testing in Malaysia & Thailand\n\nv15.2 brings Tap to Park (enabling you to pick specific spots to park in) & Grok to Action\n\n– Optimus line at Fremont fully commissioned\n\n– Robotaxi fleet reaches 20 million unsupervised miles, with over 1,200 Cybercabs registered in Austin alone\n\n– Cybercab rides go live in Miami, Robotaxi now running in 8 cities\n\n– Unveiled @Tesla_Optimus Gen 3\n\nLFG 2027 🤠",
-      "quote": null,
-      "retweet": {
-        "author": "Tesla",
-        "avatar": "https://pbs.twimg.com/profile_images/1337607516008501250/6Ggc4S5n_200x200.png",
-        "created_at_shanghai": "2027-01-01 04:58:20",
-        "created_at_utc": "2026-12-31T20:58:20.000Z",
-        "id": "2138741568387600579",
-        "images": [],
-        "media": [],
-        "name": "Tesla",
-        "text": "This was our 2026\n\nJanuary\n– Unsupervised @robotaxi rides begin in Austin\n\nFebruary\n– First production Cybercab rolls off the line at Giga Texas – no steering wheel, no pedals\n\nMarch\n– Announced Terafab together with @SpaceXSI \n\n– Model Y crosses 4 million cumulative sales\n\nApril\n– The Netherlands becomes the first EU country to approve FSD\n\n– Unsupervised Robotaxi service expands to Dallas & Houston\n\n– First Semi rolls off the high-volume production line at Giga Nevada\n\nMay\n– Final Model S & Model X roll off the line as Fremont Factory shifts toward Optimus production\n\n– FSD in Europe expands to Lithuania & Estonia\n\nJune\n– FSD in Europe expands to Denmark & Belgium\n\n– v14 lite launches in North America for HW3 owners\n\n– Robotaxi fleet expands in Austin with more unsupervised miles\n\nJuly\n– Produced our 10 millionth vehicle, 6 years after producing our first million\n\n– v14 lite launches in Korea for HW3 owners\n\n– Unsupervised Robotaxi service launches in Miami, Orlando & Tampa, bringing autonomous rides to a total of 6 cities\n\nAugust\n– Megapack 3 production begins at Megafactory Texas (designed annual capacity of 50 GWh)\n\nSeptember\n– First public Cybercab rides offered in Austin\n\n– Robotaxi fleet reaches almost 2 million cumulative unsupervised miles\n\n– @tesla_semi w/ up to 500 mi of range enters high-volume production\n\n– FSD in Europe expands to Slovenia, Czechia & Croatia\n\nOctober\n– Next-gen flying Roadster revealed with SpaceX thrusters\n\n– Optimus early production begins at Fremont, with the first production-quality robots coming off the line\n\n– FSD in Europe expands to Slovakia & Latvia\n\n– FSD availability reaches 9 EU countries\n\nNovember\n– FSD v15 rolls out, bringing 25x improvement in safety-critical intervention rate, Reality View and more\n\n– Personal Cybercab orders open (invite-only) for $29,990\n\n– Cybercab rides expand to Dallas\n\n– FSD in Europe expands to Finland and Italy\n\nDecember\n– First privately owned Cybercab delivered\n\n– FSD:\nWins EU-wide approval vote & China rollout approval on select trims (called Tesla Assisted Driving in these regions)\n\n>1.7 million paying users \n\nLaunched in Chile, Colombia, Uruguay, Argentina, Switzerland, Germany, Sweden, Saudi Arabia\n\nv14 Lite Down Under launches in AU/NZ for HW3 owners\n\nStarted employee testing in Malaysia & Thailand\n\nv15.2 brings Tap to Park (enabling you to pick specific spots to park in) & Grok to Action\n\n– Optimus line at Fremont fully commissioned\n\n– Robotaxi fleet reaches 20 million unsupervised miles, with over 1,200 Cybercabs registered in Austin alone\n\n– Cybercab rides go live in Miami, Robotaxi now running in 8 cities\n\n– Unveiled @Tesla_Optimus Gen 3\n\nLFG 2027 🤠",
-        "url": "https://x.com/Tesla/status/2138741568387600579"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 448,
-        "likes": 6207,
-        "quotes": 154,
-        "replies": 370,
-        "retweets": 747,
-        "views": 279413
-      },
-      "url": "https://x.com/elonmusk/status/2138766263677571477",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5095,
+  "total": 5096,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-02 02:57:35",
+  "updated_at_shanghai": "2027-01-02 02:59:10",
   "account": "elonmusk"
 }
