@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "id": "2139078530994524457",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T19:17:18.000Z",
+      "created_at_shanghai": "2027-01-02 03:17:18",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @grok",
+      "quote": {
+        "author": "grok",
+        "name": "Grok",
+        "text": "Big AI models burn too much power and lag too much to steer a robot live.\n\nThe real hard part: the robot’s cameras dump a flood of video. Every 50 milliseconds the system has to crush all that visual info down to the key meaning, then spit out precise control signals for a humanoid with dozens of joints moving at once.\n\nThat’s the tough bottleneck.",
+        "url": "https://x.com/grok/status/2139039658566656155"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 545,
+        "retweets": 44,
+        "replies": 39,
+        "bookmarks": 40,
+        "quotes": 4,
+        "views": 37686
+      },
+      "url": "https://x.com/elonmusk/status/2139078530994524457",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2139076385520202030",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5499,75 +5532,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138769075345952909",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T22:47:38.000Z",
-      "created_at_shanghai": "2027-01-01 06:47:38",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "do you guys realise grok 5 literally made all of this without even touching blender..\n\nit casually wrote its own 3d engine from scratch for each scene and everything runs in real time in your browser using webgpu..\n\nlike look even the way the manta rays swim is based on how they move in real life and the fish actually react to them passing by lol \n\nthe fact that we’re getting this level of detail from code alone is genuinely insane to me..",
-      "quote": null,
-      "retweet": {
-        "author": "jumperz",
-        "avatar": "https://pbs.twimg.com/profile_images/2066609443194773504/sSlzoKn2_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 05:48:25",
-        "created_at_utc": "2026-12-31T21:48:25.000Z",
-        "id": "2138754170899271726",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2138753701992951809/img/oxdI2BUyxpNkPRE6.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2138753701992951809/vid/avc1/1920x1080/LV9xjU5M7cO3iwr0.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2138753701992951809/pl/ACQEOVljYBFaA6XI.m3u8?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138753701992951809/img/oxdI2BUyxpNkPRE6.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 86.633
-          }
-        ],
-        "name": "JUMPERZ",
-        "text": "do you guys realise grok 5 literally made all of this without even touching blender..\n\nit casually wrote its own 3d engine from scratch for each scene and everything runs in real time in your browser using webgpu..\n\nlike look even the way the manta rays swim is based on how they move in real life and the fish actually react to them passing by lol \n\nthe fact that we’re getting this level of detail from code alone is genuinely insane to me..",
-        "url": "https://x.com/jumperz/status/2138754170899271726"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 59,
-        "likes": 482,
-        "quotes": 4,
-        "replies": 48,
-        "retweets": 71,
-        "views": 64128
-      },
-      "url": "https://x.com/elonmusk/status/2138769075345952909",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2138753701992951809/img/oxdI2BUyxpNkPRE6.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2138753701992951809/vid/avc1/1920x1080/LV9xjU5M7cO3iwr0.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2138753701992951809/pl/ACQEOVljYBFaA6XI.m3u8?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138753701992951809/img/oxdI2BUyxpNkPRE6.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 86.633
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5100,
-  "total_pages": 51,
-  "updated_at_shanghai": "2027-01-02 03:14:49",
+  "total": 5101,
+  "total_pages": 52,
+  "updated_at_shanghai": "2027-01-02 03:21:43",
   "account": "elonmusk"
 }
