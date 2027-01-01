@@ -1,32 +1,83 @@
 {
   "posts": [
     {
+      "id": "2139075108400726159",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T19:03:42.000Z",
+      "created_at_shanghai": "2027-01-02 03:03:42",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@billyuchenlin @alexirobbins True, amazing intelligence improvement from the SFT team",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "billyuchenlin",
+      "engagement": {
+        "likes": 38,
+        "retweets": 5,
+        "replies": 5,
+        "bookmarks": 3,
+        "quotes": 2,
+        "views": 11123
+      },
+      "url": "https://x.com/elonmusk/status/2139075108400726159",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2139074236769562762",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2027-01-01T19:00:14.000Z",
       "created_at_shanghai": "2027-01-02 03:00:14",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @VineethSendil",
+      "text": "Excited to bring you Grok 5 🚀\n\nIt's the first model on our new C++ stack. 1.8T looped, trained in 11 days on 220k GPUs. \n\n- Terminal-Bench: 25.3% → 67.7%\n- FrontierSWE: 29.5% → 71.9%\n- GDPx: 4% → 30%\n- AA Index: 34 → 60\n- AA-Briefcase: 1628 → 1822 (#1)\n\nstill priced at $2/$6. lmk your thoughts!",
       "quote": {
+        "author": "SpaceXSI",
+        "id": "2138737888007487986",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
+            "width": 3200,
+            "height": 3200
+          }
+        ],
+        "name": "SpaceX Super Intelligence",
+        "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+        "url": "https://x.com/SpaceXSI/status/2138737888007487986"
+      },
+      "retweet": {
         "author": "VineethSendil",
         "name": "Vineeth Sendilraj",
+        "id": "2138746355203858560",
+        "url": "https://x.com/VineethSendil/status/2138746355203858560",
         "text": "Excited to bring you Grok 5 🚀\n\nIt's the first model on our new C++ stack. 1.8T looped, trained in 11 days on 220k GPUs. \n\n- Terminal-Bench: 25.3% → 67.7%\n- FrontierSWE: 29.5% → 71.9%\n- GDPx: 4% → 30%\n- AA Index: 34 → 60\n- AA-Briefcase: 1628 → 1822 (#1)\n\nstill priced at $2/$6. lmk your thoughts!",
-        "url": "https://x.com/VineethSendil/status/2138746355203858560"
+        "images": [],
+        "avatar": "https://pbs.twimg.com/profile_images/1998167199534747648/yWRayYA2_200x200.jpg",
+        "created_at_utc": "2026-12-31T21:17:21.000Z",
+        "created_at_shanghai": "2027-01-01 05:17:21",
+        "media": []
       },
-      "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 2103,
-        "retweets": 102,
-        "replies": 166,
+        "likes": 2143,
+        "retweets": 109,
+        "replies": 169,
         "bookmarks": 160,
         "quotes": 21,
-        "views": 106354
+        "views": 115296
       },
       "url": "https://x.com/elonmusk/status/2139074236769562762",
       "images": [],
@@ -5493,93 +5544,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138768344425828537",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T22:44:44.000Z",
-      "created_at_shanghai": "2027-01-01 06:44:44",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "I don’t believe false predictions which can only be known in the future are worse than reporting false news which can be verifiable in the present. \n\nBut it does reveal the current state of media and experts who live in a constant fog of falsehood that makes accurate forecasts nearly impossible.\n\nThey confidently predicted Tesla would never turn a profit and would be bankrupt by 2019. \nThey said Twitter would die within a week of Musk buying it. \n\nYet, Tesla made billions in profit, joined the S&P 500, and you’re reading this on X.",
-      "quote": {
-        "author": "Rothmus",
-        "id": "2138425128270569745",
-        "images": [
-          "https://pbs.twimg.com/media/Ha02UiFXsAAnG55.jpg?name=orig",
-          "https://pbs.twimg.com/media/Ha02UiGXsAAOdXf.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha02UiFXsAAnG55.jpg?name=orig",
-            "width": 1792,
-            "height": 1008
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha02UiGXsAAOdXf.jpg?name=orig",
-            "width": 1792,
-            "height": 1008
-          }
-        ],
-        "name": "Rothmus 🏴",
-        "text": "Wow. \n\nI’m starting to think the New York Times is less interested in reporting the news and more driven by an agenda that isn’t exactly subtle.",
-        "url": "https://x.com/Rothmus/status/2138425128270569745"
-      },
-      "retweet": {
-        "author": "Rothmus",
-        "avatar": "https://pbs.twimg.com/profile_images/1427434033290661891/hLTTZ5lt_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 02:42:40",
-        "created_at_utc": "2026-12-31T18:42:40.000Z",
-        "id": "2138707427465822300",
-        "images": [
-          "https://pbs.twimg.com/media/Ha43Ef-W8AEHGU1.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha43Ef-W8AEHGU1.jpg?name=orig",
-            "width": 1080,
-            "height": 1350
-          }
-        ],
-        "name": "Rothmus 🏴",
-        "text": "I don’t believe false predictions which can only be known in the future are worse than reporting false news which can be verifiable in the present. \n\nBut it does reveal the current state of media and experts who live in a constant fog of falsehood that makes accurate forecasts nearly impossible.\n\nThey confidently predicted Tesla would never turn a profit and would be bankrupt by 2019. \nThey said Twitter would die within a week of Musk buying it. \n\nYet, Tesla made billions in profit, joined the S&P 500, and you’re reading this on X.",
-        "url": "https://x.com/Rothmus/status/2138707427465822300"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 19,
-        "likes": 389,
-        "quotes": 5,
-        "replies": 41,
-        "retweets": 73,
-        "views": 68709
-      },
-      "url": "https://x.com/elonmusk/status/2138768344425828537",
-      "images": [
-        "https://pbs.twimg.com/media/Ha43Ef-W8AEHGU1.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha43Ef-W8AEHGU1.jpg?name=orig",
-          "width": 1080,
-          "height": 1350
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5097,
+  "total": 5098,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-02 03:03:49",
+  "updated_at_shanghai": "2027-01-02 03:05:16",
   "account": "elonmusk"
 }
