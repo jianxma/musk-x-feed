@@ -1,6 +1,89 @@
 {
   "posts": [
     {
+      "id": "2134021929879413054",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T20:24:10.000Z",
+      "created_at_shanghai": "2026-12-19 04:24:10",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@JessePeltan Yes",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 282,
+        "retweets": 23,
+        "replies": 47,
+        "views": 18386,
+        "bookmarks": 5,
+        "quotes": 1
+      },
+      "url": "https://x.com/elonmusk/status/2134021929879413054",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2133993902692548961",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-18T18:32:48.000Z",
+      "created_at_shanghai": "2026-12-19 02:32:48",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "In case you’re wondering why Starship is made of stainless steel, which most people normally think of as too heavy for flying objects",
+      "quote": {
+        "author": "Dogetothemoon",
+        "avatar": "https://pbs.twimg.com/profile_images/2090278758972571648/3ihoplje_200x200.jpg",
+        "created_at_shanghai": "2026-12-18 04:28:39",
+        "created_at_utc": "2026-12-17T20:28:39.000Z",
+        "id": "2133660666976469182",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2133429174413168640/img/3q_9as6V-UXKeX7Q.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2133429174413168640/vid/avc1/1080x1920/Rsr6cyFRgril787t.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2133429174413168640/pl/Aa-v5svsz9qaBuTM.m3u8?tag=29&v=6d7",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2133429174413168640/img/3q_9as6V-UXKeX7Q.jpg",
+            "width": 1080,
+            "height": 1920,
+            "duration": 565.766
+          }
+        ],
+        "name": "Doge Tipping",
+        "text": "If you want a detailed explanation of why Elon Musk switched Starship from carbon fiber to stainless steel.",
+        "url": "https://x.com/Dogetothemoon/status/2133660666976469182",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 1097,
+        "retweets": 157,
+        "replies": 221,
+        "views": 403054,
+        "bookmarks": 116,
+        "quotes": 16
+      },
+      "url": "https://x.com/elonmusk/status/2133993902692548961",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2133429174413168640/img/3q_9as6V-UXKeX7Q.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2133993482519797814",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4056,80 +4139,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2133264159555068278",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-16T18:13:04.000Z",
-      "created_at_shanghai": "2026-12-17 02:13:04",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks.\n\nIt excels across seven core cyber defense capabilities: vulnerability discovery, exploitation, penetration testing, patching, reverse engineering malware, security operations, and AI red teaming.\n\nTitanium leads ExploitBench PLUS at 63.5% (testing whether AI agents can exploit known bugs in Chrome's JS engine) and tops CWE-bench v2 at patching vulnerabilities with 77.1% pass@1.\n\nAvailable to approved partners through Fairwind Beacon, a new dedicated tier of our Fairwind Program with additional vetting and the strongest security controls.",
-      "quote": {
-        "author": "sundarpichai",
-        "name": "Sundar Pichai",
-        "text": "Gemini Titanium is our new frontier cybersecurity model with state-of-the-art performance built for the hardest security tasks.\n\nIt excels across seven core cyber defense capabilities: vulnerability discovery, exploitation, penetration testing, patching, reverse engineering malware, security operations, and AI red teaming.\n\nTitanium leads ExploitBench PLUS at 63.5% (testing whether AI agents can exploit known bugs in Chrome's JS engine) and tops CWE-bench v2 at patching vulnerabilities with 77.1% pass@1.\n\nAvailable to approved partners through Fairwind Beacon, a new dedicated tier of our Fairwind Program with additional vetting and the strongest security controls.",
-        "url": "https://x.com/sundarpichai/status/2133230996388827377"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 1357,
-        "likes": 12909,
-        "quotes": 517,
-        "replies": 538,
-        "retweets": 989,
-        "views": 514459
-      },
-      "url": "https://x.com/elonmusk/status/2133264159555068278",
-      "images": [
-        "https://pbs.twimg.com/media/HZq_K4kaAAALhMB.png?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2133264056345878737",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-16T18:12:39.000Z",
-      "created_at_shanghai": "2026-12-17 02:12:39",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Neuralink",
-      "quote": {
-        "author": "neuralink",
-        "name": "Neuralink",
-        "text": "A piece from @LIFE and @corememory that covers our third participant, his wife, and their three children as they navigate life with ALS with the help of a Neuralink.",
-        "url": "https://x.com/neuralink/status/2133257973879480412"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 398,
-        "retweets": 70,
-        "replies": 94,
-        "bookmarks": 19,
-        "quotes": 12,
-        "views": 296319
-      },
-      "url": "https://x.com/elonmusk/status/2133264056345878737",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 12,
   "page_size": 100,
-  "total": 5129,
+  "total": 5131,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 07:21:21",
+  "updated_at_shanghai": "2027-01-02 07:29:14",
   "account": "elonmusk"
 }

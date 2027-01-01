@@ -1,6 +1,140 @@
 {
   "posts": [
     {
+      "id": "2138888149996867938",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T06:40:48.000Z",
+      "created_at_shanghai": "2027-01-01 14:40:48",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Since building highly realistic games is known to be challenging, so we @abundant_labs  ask Grok 5 and Astra 6.3 to build air combat games in 3js. \n\nI guess the winner goes without saying :-D\n\nComplete flight test: https://grok-astra-flight-test.bigcove16.chatgpt.site/",
+      "quote": null,
+      "retweet": {
+        "author": "liurundotuotuo",
+        "avatar": "https://pbs.twimg.com/profile_images/2128549367355236352/XKjZ1WDN_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 10:16:00",
+        "created_at_utc": "2027-01-01T02:16:00.000Z",
+        "id": "2138821510580068612",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138819806358802432/img/Y78AMiMLga6F3D9V.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138819806358802432/vid/avc1/1080x1350/hpNEirB2O3LAdSsb.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138819806358802432/pl/bKUW3ZsW3JEAXkhT.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138819806358802432/img/Y78AMiMLga6F3D9V.jpg",
+            "width": 1080,
+            "height": 1350,
+            "duration": 7.3
+          }
+        ],
+        "name": "Eric Liu",
+        "text": "Since building highly realistic games is known to be challenging, so we @abundant_labs  ask Grok 5 and Astra 6.3 to build air combat games in 3js. \n\nI guess the winner goes without saying :-D\n\nComplete flight test: https://grok-astra-flight-test.bigcove16.chatgpt.site/",
+        "url": "https://x.com/liurundotuotuo/status/2138821510580068612"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 65,
+        "likes": 406,
+        "quotes": 4,
+        "replies": 20,
+        "retweets": 33,
+        "views": 31480
+      },
+      "url": "https://x.com/elonmusk/status/2138888149996867938",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138819806358802432/img/Y78AMiMLga6F3D9V.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138819806358802432/vid/avc1/1080x1350/hpNEirB2O3LAdSsb.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2138819806358802432/pl/bKUW3ZsW3JEAXkhT.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138819806358802432/img/Y78AMiMLga6F3D9V.jpg",
+          "width": 1080,
+          "height": 1350,
+          "duration": 7.3
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2138888130161737888",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T06:40:43.000Z",
+      "created_at_shanghai": "2027-01-01 14:40:43",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "This is f*cking insane. Hours after Elon Musk officially named SpaceXSI's new frontier model Grok 5 across 3.58 million views as it beats every public model on real Tesla and SpaceX engineering benchmarks, SpaceXSI lead Lauren Tan dropped her 6-role Software Factory org chart landing 5,386 commits on main in 7 days with only 3 reverts:\n\n\"Stop cramming everything into one bot. Split Researcher and Engineering Manager across six specialist roles that spawn ephemeral agent swarms on demand, with one Lander as the only writer to main.\"\n\nIn 2 minutes, you watch her real Grok Bot fleet audit, fire a drifting bot and enforce strict specialist ownership live on screen\n\nGrok 5 Beta → Backlog → Research → Formalizer → Executor → Perf Demon → Lander: 5,386 Commits\n\nYou do not need a $30,000 engineering payroll or bloated local apps tracking your laptop to run an autonomous 6-bot Software Factory on isolated cloud machines tonight\n\nBookmark this before the algorithm buries it\n\nEverything below is 100% FREE:\n\nOfficial SpaceXSI Grok Docs: full guides for Grok models, tools and multi-agent loops\nhttps://docs.x.ai/\n\nOpen-Source Grok Weights: official model architecture released by SpaceXSI\nhttps://github.com/xai-org/grok-1\n\nBrowser Use: let autonomous AI agents test and control real web apps end to end\nhttps://github.com/browser-use/browser-use\n\nLangGraph: build deterministic stateful agent graphs with clean retry recovery\nhttps://github.com/langchain-ai/langgraph\n\nCrewAI: coordinate role-based teams of specialist AI workers on one mission\nhttps://github.com/crewAIInc/crewAI\n\nOpenAI Agents SDK: lightweight Python runtime for verified multi-agent handoffs\nhttps://github.com/openai/openai-agents-python\n\nE2B Sandboxes: isolated cloud machines for running mechanical checks safely\nhttps://github.com/e2b-dev/e2b\n\nOfficial MCP Servers: connect repos, CI pipelines and live docs in four clicks\nhttps://github.com/modelcontextprotocol/servers\n\nn8n: open-source visual automation engine built for 24/7 agent pipelines\nhttps://github.com/n8n-io/n8n\n\nMem0: persistent memory layer so specialist bots stop re-reading bloated chats\nhttps://github.com/mem0ai/mem0\n\nTotal cost: $0\n\nMost builders watch Grok 5 hit closed beta and 5,386 commits land in 7 days with 3 reverts, yet still run their whole codebase inside one messy chat tab\n\n99% will wait for Grok 5 public rollout and still run Level 1 prompts\nThe 1% who wire six clear specialist roles with one Lander tonight will ship 10x faster on day one\n\nSave this and send it to anyone building autonomous dev teams in 2027\n\nWatch it today, then read the full \"Grok Bot: 6 Bots, 200+ Agents, a Smaller Bill\" setup below ↓",
+      "quote": {
+        "author": "m4lkxx",
+        "id": "2115775972536434946",
+        "images": [],
+        "media": [],
+        "name": "m4lka",
+        "text": "Your Grok Bot is not expensive\n\nYour setup is\n\n75% of my Grok Bot tokens went to re-reading old chat. About 1% went to actual work\n\nI broke down the 6-bot setup the Grok Bot team runs, and the 9 leaks eating your bill ↓ https://x.com/i/article/2115717724043112448",
+        "url": "https://x.com/m4lkxx/status/2115775972536434946"
+      },
+      "retweet": {
+        "author": "0xdav1d_k",
+        "avatar": "https://pbs.twimg.com/profile_images/2113761791813529600/xIdbQTtP_200x200.jpg",
+        "created_at_shanghai": "2026-12-31 17:35:49",
+        "created_at_utc": "2026-12-31T09:35:49.000Z",
+        "id": "2138569807217692871",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138547938313781249/img/bE-yuMQqGlExqVlg.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138547938313781249/vid/avc1/1080x1920/aB6aeggx4RagvUxK.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138547938313781249/pl/yzraanA_M1lhubEp.m3u8?tag=29&v=ec0",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138547938313781249/img/bE-yuMQqGlExqVlg.jpg",
+            "width": 1080,
+            "height": 1920,
+            "duration": 133.137
+          }
+        ],
+        "name": "David Keln",
+        "text": "This is f*cking insane. Hours after Elon Musk officially named SpaceXSI's new frontier model Grok 5 across 3.58 million views as it beats every public model on real Tesla and SpaceX engineering benchmarks, SpaceXSI lead Lauren Tan dropped her 6-role Software Factory org chart landing 5,386 commits on main in 7 days with only 3 reverts:\n\n\"Stop cramming everything into one bot. Split Researcher and Engineering Manager across six specialist roles that spawn ephemeral agent swarms on demand, with one Lander as the only writer to main.\"\n\nIn 2 minutes, you watch her real Grok Bot fleet audit, fire a drifting bot and enforce strict specialist ownership live on screen\n\nGrok 5 Beta → Backlog → Research → Formalizer → Executor → Perf Demon → Lander: 5,386 Commits\n\nYou do not need a $30,000 engineering payroll or bloated local apps tracking your laptop to run an autonomous 6-bot Software Factory on isolated cloud machines tonight\n\nBookmark this before the algorithm buries it\n\nEverything below is 100% FREE:\n\nOfficial SpaceXSI Grok Docs: full guides for Grok models, tools and multi-agent loops\nhttps://docs.x.ai/\n\nOpen-Source Grok Weights: official model architecture released by SpaceXSI\nhttps://github.com/xai-org/grok-1\n\nBrowser Use: let autonomous AI agents test and control real web apps end to end\nhttps://github.com/browser-use/browser-use\n\nLangGraph: build deterministic stateful agent graphs with clean retry recovery\nhttps://github.com/langchain-ai/langgraph\n\nCrewAI: coordinate role-based teams of specialist AI workers on one mission\nhttps://github.com/crewAIInc/crewAI\n\nOpenAI Agents SDK: lightweight Python runtime for verified multi-agent handoffs\nhttps://github.com/openai/openai-agents-python\n\nE2B Sandboxes: isolated cloud machines for running mechanical checks safely\nhttps://github.com/e2b-dev/e2b\n\nOfficial MCP Servers: connect repos, CI pipelines and live docs in four clicks\nhttps://github.com/modelcontextprotocol/servers\n\nn8n: open-source visual automation engine built for 24/7 agent pipelines\nhttps://github.com/n8n-io/n8n\n\nMem0: persistent memory layer so specialist bots stop re-reading bloated chats\nhttps://github.com/mem0ai/mem0\n\nTotal cost: $0\n\nMost builders watch Grok 5 hit closed beta and 5,386 commits land in 7 days with 3 reverts, yet still run their whole codebase inside one messy chat tab\n\n99% will wait for Grok 5 public rollout and still run Level 1 prompts\nThe 1% who wire six clear specialist roles with one Lander tonight will ship 10x faster on day one\n\nSave this and send it to anyone building autonomous dev teams in 2027\n\nWatch it today, then read the full \"Grok Bot: 6 Bots, 200+ Agents, a Smaller Bill\" setup below ↓",
+        "url": "https://x.com/0xdav1d_k/status/2138569807217692871"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 1040,
+        "likes": 558,
+        "quotes": 1,
+        "replies": 13,
+        "retweets": 35,
+        "views": 82753
+      },
+      "url": "https://x.com/elonmusk/status/2138888130161737888",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138547938313781249/img/bE-yuMQqGlExqVlg.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138547938313781249/vid/avc1/1080x1920/aB6aeggx4RagvUxK.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2138547938313781249/pl/yzraanA_M1lhubEp.m3u8?tag=29&v=ec0",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138547938313781249/img/bE-yuMQqGlExqVlg.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 133.137
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2138887352307048471",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5424,103 +5558,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138717617649295584",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T19:23:10.000Z",
-      "created_at_shanghai": "2027-01-01 03:23:10",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@GavinSBaker @mattyp @theinformation 💯😂",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "GavinSBaker",
-      "engagement": {
-        "likes": 240,
-        "retweets": 14,
-        "replies": 40,
-        "bookmarks": 7,
-        "quotes": 2,
-        "views": 23228
-      },
-      "url": "https://x.com/elonmusk/status/2138717617649295584",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138675802698912212",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T16:37:00.000Z",
-      "created_at_shanghai": "2027-01-01 00:37:00",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "“The test of friendship is who supports you when the chips are down and the times are tough and everyone’s against you. That’s a real friend, and that’s you, Ron.”\n\nThat’s @elonmusk on @RonBaronAnalyst, an early backer and one of his most important partners at @Tesla and @SpaceX.\n\nTo close out 2026, we sat down with Ron. Two generations ago, his family sold shoes from a pushcart on the Lower East Side.\n\nStories like his are why we built @BigShotPodcast.\n\nThe full episode is out now.",
-      "quote": null,
-      "retweet": {
-        "author": "harleyf",
-        "avatar": "https://pbs.twimg.com/profile_images/2070221310513532928/N7DZWNny_200x200.jpg",
-        "created_at_shanghai": "2026-12-31 23:15:47",
-        "created_at_utc": "2026-12-31T15:15:47.000Z",
-        "id": "2138655364316876807",
-        "images": [
-          "https://pbs.twimg.com/media/Ha4H2o4b0AAzlUD.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2138654913324544000/vid/avc1/1920x1080/c2gNzGuHPMFOVBiV.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2138654913324544000/pl/NRGQt7yivj3ZjO3n.m3u8?tag=29&v=3f6",
-            "thumbnail_url": "https://pbs.twimg.com/media/Ha4H2o4b0AAzlUD.jpg",
-            "width": 1080,
-            "height": 720,
-            "duration": 59.907
-          }
-        ],
-        "name": "Harley Finkelstein",
-        "text": "“The test of friendship is who supports you when the chips are down and the times are tough and everyone’s against you. That’s a real friend, and that’s you, Ron.”\n\nThat’s @elonmusk on @RonBaronAnalyst, an early backer and one of his most important partners at @Tesla and @SpaceX.\n\nTo close out 2026, we sat down with Ron. Two generations ago, his family sold shoes from a pushcart on the Lower East Side.\n\nStories like his are why we built @BigShotPodcast.\n\nThe full episode is out now.",
-        "url": "https://x.com/harleyf/status/2138655364316876807"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 23,
-        "likes": 342,
-        "quotes": 2,
-        "replies": 33,
-        "retweets": 52,
-        "views": 23871
-      },
-      "url": "https://x.com/elonmusk/status/2138675802698912212",
-      "images": [
-        "https://pbs.twimg.com/media/Ha4H2o4b0AAzlUD.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2138654913324544000/vid/avc1/1920x1080/c2gNzGuHPMFOVBiV.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2138654913324544000/pl/NRGQt7yivj3ZjO3n.m3u8?tag=29&v=3f6",
-          "thumbnail_url": "https://pbs.twimg.com/media/Ha4H2o4b0AAzlUD.jpg",
-          "width": 1080,
-          "height": 720,
-          "duration": 59.907
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5129,
+  "total": 5131,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 07:21:21",
+  "updated_at_shanghai": "2027-01-02 07:29:14",
   "account": "elonmusk"
 }
