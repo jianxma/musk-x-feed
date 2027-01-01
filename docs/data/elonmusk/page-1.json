@@ -1,6 +1,76 @@
 {
   "posts": [
     {
+      "id": "2139016303579132110",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T15:10:02.000Z",
+      "created_at_shanghai": "2027-01-01 23:10:02",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @arnabgho",
+      "quote": {
+        "author": "arnabgho",
+        "name": "Arnab Ghosh",
+        "text": "Grok 5 built the 3D engine, built London, and caught the rocket. \n\nSimplicity is the ultimate sophistication.",
+        "url": "https://x.com/arnabgho/status/2138980011101335941"
+      },
+      "retweet": {
+        "author": "arnabgho",
+        "avatar": "https://pbs.twimg.com/profile_images/2061585773472669696/PV3MLG4u_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 20:45:49",
+        "created_at_utc": "2027-01-01T12:45:49.000Z",
+        "id": "2138980011101335941",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138979046759559168/img/nrqdHYR5A89gsO1z.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138979046759559168/vid/avc1/1920x1080/4pAiKj0XKwVxAsRU.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138979046759559168/pl/r2J6rZTeO7EokJ2I.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138979046759559168/img/nrqdHYR5A89gsO1z.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 20
+          }
+        ],
+        "name": "Arnab Ghosh",
+        "text": "Grok 5 built the 3D engine, built London, and caught the rocket. \n\nSimplicity is the ultimate sophistication.",
+        "url": "https://x.com/arnabgho/status/2138980011101335941",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 502,
+        "retweets": 44,
+        "replies": 49,
+        "bookmarks": 34,
+        "quotes": 2,
+        "views": 60097
+      },
+      "url": "https://x.com/elonmusk/status/2139016303579132110",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138979046759559168/img/nrqdHYR5A89gsO1z.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138979046759559168/vid/avc1/1920x1080/4pAiKj0XKwVxAsRU.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2138979046759559168/pl/r2J6rZTeO7EokJ2I.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138979046759559168/img/nrqdHYR5A89gsO1z.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 20
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2139016067909571067",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5808,51 +5878,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138745588376359344",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T21:14:18.000Z",
-      "created_at_shanghai": "2027-01-01 05:14:18",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "I was able to test Grok 5 beta extensively pre-release on @fx.\n\nBy a huge margin the best SpaceXSI model ever. It has taste, it’s good at frontend, animation, WebGPU, data analysis…\n\n(Unsurprisingly?) great at math and physics simulations. Very fast, daily-driver-class model.",
-      "quote": null,
-      "retweet": {
-        "author": "rauchg",
-        "avatar": "https://pbs.twimg.com/profile_images/1783856060249595904/8TfcCN0r_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 05:12:05",
-        "created_at_utc": "2026-12-31T21:12:05.000Z",
-        "id": "2138745027358831032",
-        "images": [],
-        "media": [],
-        "name": "Guillermo Rauch",
-        "text": "I was able to test Grok 5 beta extensively pre-release on @fx.\n\nBy a huge margin the best SpaceXSI model ever. It has taste, it’s good at frontend, animation, WebGPU, data analysis…\n\n(Unsurprisingly?) great at math and physics simulations. Very fast, daily-driver-class model.",
-        "url": "https://x.com/rauchg/status/2138745027358831032"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 17,
-        "likes": 328,
-        "quotes": 4,
-        "replies": 40,
-        "retweets": 35,
-        "views": 28274
-      },
-      "url": "https://x.com/elonmusk/status/2138745588376359344",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5053,
+  "total": 5054,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 23:10:46",
+  "updated_at_shanghai": "2027-01-01 23:20:58",
   "account": "elonmusk"
 }

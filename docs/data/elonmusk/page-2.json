@@ -1,6 +1,45 @@
 {
   "posts": [
     {
+      "id": "2138745588376359344",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:14:18.000Z",
+      "created_at_shanghai": "2027-01-01 05:14:18",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "I was able to test Grok 5 beta extensively pre-release on @fx.\n\nBy a huge margin the best SpaceXSI model ever. It has taste, it’s good at frontend, animation, WebGPU, data analysis…\n\n(Unsurprisingly?) great at math and physics simulations. Very fast, daily-driver-class model.",
+      "quote": null,
+      "retweet": {
+        "author": "rauchg",
+        "avatar": "https://pbs.twimg.com/profile_images/1783856060249595904/8TfcCN0r_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 05:12:05",
+        "created_at_utc": "2026-12-31T21:12:05.000Z",
+        "id": "2138745027358831032",
+        "images": [],
+        "media": [],
+        "name": "Guillermo Rauch",
+        "text": "I was able to test Grok 5 beta extensively pre-release on @fx.\n\nBy a huge margin the best SpaceXSI model ever. It has taste, it’s good at frontend, animation, WebGPU, data analysis…\n\n(Unsurprisingly?) great at math and physics simulations. Very fast, daily-driver-class model.",
+        "url": "https://x.com/rauchg/status/2138745027358831032"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 17,
+        "likes": 328,
+        "quotes": 4,
+        "replies": 40,
+        "retweets": 35,
+        "views": 28274
+      },
+      "url": "https://x.com/elonmusk/status/2138745588376359344",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138745050104299647",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4660,40 +4699,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138278199024861446",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T14:17:04.000Z",
-      "created_at_shanghai": "2026-12-30 22:17:04",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@Chesschick01 💯😂",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "Chesschick01",
-      "engagement": {
-        "likes": 63,
-        "retweets": 5,
-        "replies": 17,
-        "bookmarks": 3,
-        "quotes": 0,
-        "views": 13915
-      },
-      "url": "https://x.com/elonmusk/status/2138278199024861446",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5053,
+  "total": 5054,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 23:10:46",
+  "updated_at_shanghai": "2027-01-01 23:20:58",
   "account": "elonmusk"
 }
