@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": "2137541615128625517",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-28T13:30:09.000Z",
+      "created_at_shanghai": "2026-12-28 21:30:09",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@_sholtodouglas True",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "_sholtodouglas",
+      "engagement": {
+        "likes": 202,
+        "retweets": 20,
+        "replies": 56,
+        "bookmarks": 4,
+        "quotes": 4,
+        "views": 18380
+      },
+      "url": "https://x.com/elonmusk/status/2137541615128625517",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2137541234704920682",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -2876,7 +2904,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136871782611030016/vid/avc1/3840x2160/scZmoO-QJ5Z6ztS0.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136871782611030016/pl/ZvpOZGbmgWsFphLK.m3u8?tag=29&v=f16&tp=1",
+            "hls_url": "https://video.twimg.com/amplify_video/2136871782611030016/pl/ZvpOZGbmgWsFphLK.m3u8?tag=29&v=f16",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136871782611030016/img/Px5MlxFXBe-wzpY6.jpg",
             "width": 3840,
             "height": 2160,
@@ -3942,33 +3970,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2136755939231564066",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-26T09:28:09.000Z",
-      "created_at_shanghai": "2026-12-26 17:28:09",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@jack @jaredctate 🎯",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136755939231564066",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 4,
   "page_size": 100,
-  "total": 5027,
+  "total": 5028,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 14:36:14",
+  "updated_at_shanghai": "2027-01-01 14:37:34",
   "account": "elonmusk"
 }
