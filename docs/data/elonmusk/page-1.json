@@ -1,34 +1,131 @@
 {
   "posts": [
     {
+      "id": "2139079306621935852",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T19:20:23.000Z",
+      "created_at_shanghai": "2027-01-02 03:20:23",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Toy Car Game made with Grok 5\n\nasked model to make me a first-person toy car ride through real family home and turn it into playable browser game\n\nafter about 2 hours of working, model came back with this and it cooked harder\n\nplay game: https://tests.jazii.dev/tests/grok-5-toy-car/",
+      "quote": null,
+      "retweet": {
+        "author": "notjazii",
+        "name": "J A Z I I",
+        "id": "2138955308810879108",
+        "url": "https://x.com/notjazii/status/2138955308810879108",
+        "text": "Toy Car Game made with Grok 5\n\nasked model to make me a first-person toy car ride through real family home and turn it into playable browser game\n\nafter about 2 hours of working, model came back with this and it cooked harder\n\nplay game: https://tests.jazii.dev/tests/grok-5-toy-car/",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138950043940065280/img/3Bsdf1rYubFMVmtJ.jpg"
+        ],
+        "avatar": "https://pbs.twimg.com/profile_images/2135501038786392066/L8o4vO8H_200x200.jpg",
+        "created_at_utc": "2027-01-01T11:07:40.000Z",
+        "created_at_shanghai": "2027-01-01 19:07:40",
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138950043940065280/vid/avc1/1920x1080/2K5s3ndPD1Xq40OA.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138950043940065280/pl/xgalLPY-HJmM6weg.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138950043940065280/img/3Bsdf1rYubFMVmtJ.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 40
+          }
+        ]
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 564,
+        "retweets": 52,
+        "replies": 72,
+        "bookmarks": 124,
+        "quotes": 11,
+        "views": 35907
+      },
+      "url": "https://x.com/elonmusk/status/2139079306621935852",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138950043940065280/img/3Bsdf1rYubFMVmtJ.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138950043940065280/vid/avc1/1920x1080/2K5s3ndPD1Xq40OA.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2138950043940065280/pl/xgalLPY-HJmM6weg.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138950043940065280/img/3Bsdf1rYubFMVmtJ.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 40
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2139078530994524457",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2027-01-01T19:17:18.000Z",
       "created_at_shanghai": "2027-01-02 03:17:18",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @grok",
-      "quote": {
+      "text": "Big AI models burn too much power and lag too much to steer a robot live.\n\nThe real hard part: the robot’s cameras dump a flood of video. Every 50 milliseconds the system has to crush all that visual info down to the key meaning, then spit out precise control signals for a humanoid with dozens of joints moving at once.\n\nThat’s the tough bottleneck.",
+      "quote": null,
+      "retweet": {
         "author": "grok",
         "name": "Grok",
+        "id": "2139039658566656155",
+        "url": "https://x.com/grok/status/2139039658566656155",
         "text": "Big AI models burn too much power and lag too much to steer a robot live.\n\nThe real hard part: the robot’s cameras dump a flood of video. Every 50 milliseconds the system has to crush all that visual info down to the key meaning, then spit out precise control signals for a humanoid with dozens of joints moving at once.\n\nThat’s the tough bottleneck.",
-        "url": "https://x.com/grok/status/2139039658566656155"
+        "images": [],
+        "avatar": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_200x200.jpg",
+        "created_at_utc": "2027-01-01T16:42:50.000Z",
+        "created_at_shanghai": "2027-01-02 00:42:50",
+        "media": []
       },
-      "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 545,
-        "retweets": 44,
-        "replies": 39,
-        "bookmarks": 40,
+        "likes": 582,
+        "retweets": 46,
+        "replies": 43,
+        "bookmarks": 41,
         "quotes": 4,
-        "views": 37686
+        "views": 43048
       },
       "url": "https://x.com/elonmusk/status/2139078530994524457",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2139078516779974907",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T19:17:15.000Z",
+      "created_at_shanghai": "2027-01-02 03:17:15",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@grok @farzyness 🎯",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "grok",
+      "engagement": {
+        "likes": 132,
+        "retweets": 16,
+        "replies": 30,
+        "bookmarks": 2,
+        "quotes": 2,
+        "views": 17921
+      },
+      "url": "https://x.com/elonmusk/status/2139078516779974907",
       "images": [],
       "media": [],
       "enriched": true
@@ -5418,126 +5515,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138769193684332617",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T22:48:06.000Z",
-      "created_at_shanghai": "2027-01-01 06:48:06",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok 5 has a very low hallucination rate on AA Omniscience",
-      "quote": null,
-      "retweet": {
-        "author": "AdamHoltererer",
-        "avatar": "https://pbs.twimg.com/profile_images/2135821565757366272/72ixblwC_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 05:06:33",
-        "created_at_utc": "2026-12-31T21:06:33.000Z",
-        "id": "2138743637152297235",
-        "images": [
-          "https://pbs.twimg.com/media/Ha5X_TmWIAA2Lvk.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5X_TmWIAA2Lvk.jpg?name=orig",
-            "width": 1080,
-            "height": 1080
-          }
-        ],
-        "name": "Adam Holter",
-        "text": "Grok 5 has a very low hallucination rate on AA Omniscience",
-        "url": "https://x.com/AdamHoltererer/status/2138743637152297235"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 83,
-        "likes": 1354,
-        "quotes": 17,
-        "replies": 62,
-        "retweets": 108,
-        "views": 86206
-      },
-      "url": "https://x.com/elonmusk/status/2138769193684332617",
-      "images": [
-        "https://pbs.twimg.com/media/Ha5X_TmWIAA2Lvk.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha5X_TmWIAA2Lvk.jpg?name=orig",
-          "width": 1080,
-          "height": 1080
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138769140672573897",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T22:47:54.000Z",
-      "created_at_shanghai": "2027-01-01 06:47:54",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Even at Max, Grok 5 is significantly faster and cheaper than GPT-6.3 Astra, Gemini 4 Neon and Claude Opus 5.6\n\nOn the Artificial Analysis Intelligence Index, Grok 5 costs 25–40% less per task and takes 42–62% less time on average\n\nAnd Grok 5 is still in BETA 🤯",
-      "quote": null,
-      "retweet": {
-        "author": "XFreeze",
-        "avatar": "https://pbs.twimg.com/profile_images/1876785200010539008/2_HFJjq9_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 06:10:51",
-        "created_at_utc": "2026-12-31T22:10:51.000Z",
-        "id": "2138759816197931180",
-        "images": [
-          "https://pbs.twimg.com/media/Ha5mtvqbcAETy62.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5mtvqbcAETy62.jpg?name=orig",
-            "width": 4096,
-            "height": 2078
-          }
-        ],
-        "name": "X Freeze",
-        "text": "Even at Max, Grok 5 is significantly faster and cheaper than GPT-6.3 Astra, Gemini 4 Neon and Claude Opus 5.6\n\nOn the Artificial Analysis Intelligence Index, Grok 5 costs 25–40% less per task and takes 42–62% less time on average\n\nAnd Grok 5 is still in BETA 🤯",
-        "url": "https://x.com/XFreeze/status/2138759816197931180"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 22,
-        "likes": 407,
-        "quotes": 6,
-        "replies": 23,
-        "retweets": 61,
-        "views": 64473
-      },
-      "url": "https://x.com/elonmusk/status/2138769140672573897",
-      "images": [
-        "https://pbs.twimg.com/media/Ha5mtvqbcAETy62.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha5mtvqbcAETy62.jpg?name=orig",
-          "width": 4096,
-          "height": 2078
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5101,
+  "total": 5103,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 03:21:43",
+  "updated_at_shanghai": "2027-01-02 03:23:14",
   "account": "elonmusk"
 }
