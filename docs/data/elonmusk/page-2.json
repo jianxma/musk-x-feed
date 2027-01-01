@@ -1,6 +1,60 @@
 {
   "posts": [
     {
+      "id": "2138801526424707371",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T00:56:35.000Z",
+      "created_at_shanghai": "2027-01-01 08:56:35",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Exactly",
+      "quote": {
+        "author": "dylan522p",
+        "id": "2138797491889807412",
+        "images": [
+          "https://pbs.twimg.com/media/Ha6I-9DXEAAcx7J.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha6I-9DXEAAcx7J.jpg?name=orig",
+            "width": 1600,
+            "height": 2000
+          }
+        ],
+        "name": "Dylan Patel",
+        "text": "People keep saying Grok 5 is distilled from Anthropic\nIt very clearly isn't\nIt scores very different in different domains on GDPx\nVibes are also different using it\nThe failure mode analysis we did, shows different intelligences failing in very different ways",
+        "url": "https://x.com/dylan522p/status/2138797491889807412"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 43,
+        "likes": 1189,
+        "quotes": 11,
+        "replies": 201,
+        "retweets": 130,
+        "views": 349926
+      },
+      "url": "https://x.com/elonmusk/status/2138801526424707371",
+      "images": [
+        "https://pbs.twimg.com/media/Ha6I-9DXEAAcx7J.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6I-9DXEAAcx7J.jpg?name=orig",
+          "width": 1600,
+          "height": 2000
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2138791546082505005",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5251,77 +5305,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138501510350692588",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T05:04:26.000Z",
-      "created_at_shanghai": "2026-12-31 13:04:26",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "They have done immense damage to our discourse",
-      "quote": {
-        "author": "elonmusk",
-        "id": "2138489666215305394",
-        "images": [],
-        "media": [],
-        "name": "Elon Musk",
-        "text": "@TheRabbitHole NY Times is a depraved necrosis",
-        "url": "https://x.com/elonmusk/status/2138489666215305394"
-      },
-      "retweet": {
-        "author": "TheRabbitHole",
-        "avatar": "https://pbs.twimg.com/profile_images/1522017422550528001/6AceRKJQ_200x200.png",
-        "created_at_shanghai": "2026-12-31 12:59:21",
-        "created_at_utc": "2026-12-31T04:59:21.000Z",
-        "id": "2138500233059512626",
-        "images": [
-          "https://pbs.twimg.com/media/Ha16oQ_bQAASarb.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha16oQ_bQAASarb.jpg?name=orig",
-            "width": 1070,
-            "height": 1049
-          }
-        ],
-        "name": "The Rabbit Hole",
-        "text": "They have done immense damage to our discourse",
-        "url": "https://x.com/TheRabbitHole/status/2138500233059512626"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 17,
-        "likes": 385,
-        "quotes": 4,
-        "replies": 36,
-        "retweets": 62,
-        "views": 34260
-      },
-      "url": "https://x.com/elonmusk/status/2138501510350692588",
-      "images": [
-        "https://pbs.twimg.com/media/Ha16oQ_bQAASarb.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha16oQ_bQAASarb.jpg?name=orig",
-          "width": 1070,
-          "height": 1049
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5116,
+  "total": 5117,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 06:57:01",
+  "updated_at_shanghai": "2027-01-02 07:03:41",
   "account": "elonmusk"
 }
