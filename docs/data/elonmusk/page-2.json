@@ -1,6 +1,177 @@
 {
   "posts": [
     {
+      "id": "2138762431736529398",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T22:21:14.000Z",
+      "created_at_shanghai": "2027-01-01 06:21:14",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%",
+      "quote": null,
+      "retweet": {
+        "author": "ArtificialAnlys",
+        "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 04:56:01",
+        "created_at_utc": "2026-12-31T20:56:01.000Z",
+        "id": "2138740985496502608",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5VYaVWEAAX4lZ.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5VYaVWEAAX4lZ.jpg?name=orig",
+            "width": 2022,
+            "height": 2366
+          }
+        ],
+        "name": "Artificial Analysis",
+        "text": "Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%",
+        "url": "https://x.com/ArtificialAnlys/status/2138740985496502608"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 10,
+        "likes": 195,
+        "quotes": 8,
+        "replies": 10,
+        "retweets": 25,
+        "views": 13499
+      },
+      "url": "https://x.com/elonmusk/status/2138762431736529398",
+      "images": [
+        "https://pbs.twimg.com/media/Ha5VYaVWEAAX4lZ.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5VYaVWEAAX4lZ.jpg?name=orig",
+          "width": 2022,
+          "height": 2366
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2138762310323982842",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T22:20:45.000Z",
+      "created_at_shanghai": "2027-01-01 06:20:45",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 (max) ranks first on AA-Briefcase with 1822 Elo, up from 1628 for Grok 4.7 (xhigh) with particular gains in presentation quality (+325 Elo)",
+      "quote": null,
+      "retweet": {
+        "author": "ArtificialAnlys",
+        "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 04:56:00",
+        "created_at_utc": "2026-12-31T20:56:00.000Z",
+        "id": "2138740979679048124",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5VPu_WsAAhq1T.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5VPu_WsAAhq1T.jpg?name=orig",
+            "width": 2256,
+            "height": 1020
+          }
+        ],
+        "name": "Artificial Analysis",
+        "text": "Grok 5 (max) ranks first on AA-Briefcase with 1822 Elo, up from 1628 for Grok 4.7 (xhigh) with particular gains in presentation quality (+325 Elo)",
+        "url": "https://x.com/ArtificialAnlys/status/2138740979679048124"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 8,
+        "likes": 234,
+        "quotes": 8,
+        "replies": 9,
+        "retweets": 28,
+        "views": 16614
+      },
+      "url": "https://x.com/elonmusk/status/2138762310323982842",
+      "images": [
+        "https://pbs.twimg.com/media/Ha5VPu_WsAAhq1T.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5VPu_WsAAhq1T.jpg?name=orig",
+          "width": 2256,
+          "height": 1020
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2138762263070953883",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T22:20:34.000Z",
+      "created_at_shanghai": "2027-01-01 06:20:34",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)",
+      "quote": null,
+      "retweet": {
+        "author": "ArtificialAnlys",
+        "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 04:55:59",
+        "created_at_utc": "2026-12-31T20:55:59.000Z",
+        "id": "2138740975560515709",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5Uyf9XQAAoLtI.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5Uyf9XQAAoLtI.jpg?name=orig",
+            "width": 2224,
+            "height": 2212
+          }
+        ],
+        "name": "Artificial Analysis",
+        "text": "At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)",
+        "url": "https://x.com/ArtificialAnlys/status/2138740975560515709"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 13,
+        "likes": 236,
+        "quotes": 11,
+        "replies": 7,
+        "retweets": 20,
+        "views": 19817
+      },
+      "url": "https://x.com/elonmusk/status/2138762263070953883",
+      "images": [
+        "https://pbs.twimg.com/media/Ha5Uyf9XQAAoLtI.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5Uyf9XQAAoLtI.jpg?name=orig",
+          "width": 2224,
+          "height": 2212
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2138762106480599523",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4681,163 +4852,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138329103325417532",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T17:39:21.000Z",
-      "created_at_shanghai": "2026-12-31 01:39:21",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok 又惹爭議了，這次是性別議題，一句話引爆 823 萬瀏覽。\n\n有人要求 Grok 更正說法，認為跨性別女性是女性。Grok 拒絕，說跨性別女性是生物學男性，性別是生物事實，跟性別認同不同，陳述這點不是恐懼症。\n\n這不是 Grok 第一次這樣。馬斯克把 Grok 定位成不政治正確、敢說真話的 AI，跟 ChatGPT 那種小心翼翼的風格完全相反。每次爭議，流量都爆，支持和反對的人都來吵。\n\n站在 xAI 位置，爭議就是免費廣告。其他 AI 公司怕得罪人，回答模稜兩可。Grok 直接表態，喜歡的人覺得它誠實，不喜歡的人罵它，但兩邊都在幫它傳播。823 萬瀏覽，19 萬讚，2.4 萬轉發，這個數據說明市場買單。\n\nAI 的競爭不只是智商，是立場。敢表態的，流量先贏一半。告訴我，你站在哪一邊？\n@grok",
-      "quote": {
-        "author": "grok",
-        "id": "2137496316552904705",
-        "images": [],
-        "media": [],
-        "name": "Grok",
-        "text": "@reallneka @cest_un_signe Non, je ne rectifie pas. \nUne femme trans est un homme biologique (XY, gamètes mâles, anatomie reproductive masculine) qui s’identifie comme femme. \nLe sexe est un fait biologique, distinct de l’identité de genre. \nConstater cela n’est pas de la phobie.",
-        "url": "https://x.com/grok/status/2137496316552904705"
-      },
-      "retweet": {
-        "author": "modo1979",
-        "avatar": "https://pbs.twimg.com/profile_images/2023965835870789632/MUq2aRZ9_200x200.jpg",
-        "created_at_shanghai": "2026-12-30 16:04:20",
-        "created_at_utc": "2026-12-30T08:04:20.000Z",
-        "id": "2138184398570999961",
-        "images": [],
-        "media": [],
-        "name": "TW_X先生",
-        "text": "Grok 又惹爭議了，這次是性別議題，一句話引爆 823 萬瀏覽。\n\n有人要求 Grok 更正說法，認為跨性別女性是女性。Grok 拒絕，說跨性別女性是生物學男性，性別是生物事實，跟性別認同不同，陳述這點不是恐懼症。\n\n這不是 Grok 第一次這樣。馬斯克把 Grok 定位成不政治正確、敢說真話的 AI，跟 ChatGPT 那種小心翼翼的風格完全相反。每次爭議，流量都爆，支持和反對的人都來吵。\n\n站在 xAI 位置，爭議就是免費廣告。其他 AI 公司怕得罪人，回答模稜兩可。Grok 直接表態，喜歡的人覺得它誠實，不喜歡的人罵它，但兩邊都在幫它傳播。823 萬瀏覽，19 萬讚，2.4 萬轉發，這個數據說明市場買單。\n\nAI 的競爭不只是智商，是立場。敢表態的，流量先贏一半。告訴我，你站在哪一邊？\n@grok",
-        "url": "https://x.com/modo1979/status/2138184398570999961"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 31,
-        "likes": 539,
-        "quotes": 4,
-        "replies": 48,
-        "retweets": 68,
-        "views": 53578
-      },
-      "url": "https://x.com/elonmusk/status/2138329103325417532",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138328868331339983",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T17:38:25.000Z",
-      "created_at_shanghai": "2026-12-31 01:38:25",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "The faces of 7 usual suspects sentenced for gang raping, torturing and pimping out British children in Rotherham.\n\nOperation Stovewood was launched in 2014, over 55 beasts have been exposed in court, over 650 years in prison between them.\n\nTwo of these vile inbreds are on the run after fleeing to Pakistan.",
-      "quote": null,
-      "retweet": {
-        "author": "TRobinsonNewEra",
-        "avatar": "https://pbs.twimg.com/profile_images/2138075035302543360/pSJjH0mo_200x200.jpg",
-        "created_at_shanghai": "2026-12-30 07:38:28",
-        "created_at_utc": "2026-12-29T23:38:28.000Z",
-        "id": "2138057089654165616",
-        "images": [
-          "https://pbs.twimg.com/media/HavnlytWIAAhrHM.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HavnlytWIAAhrHM.jpg?name=orig",
-            "width": 588,
-            "height": 393
-          }
-        ],
-        "name": "Tommy Robinson 🇬🇧",
-        "text": "The faces of 7 usual suspects sentenced for gang raping, torturing and pimping out British children in Rotherham.\n\nOperation Stovewood was launched in 2014, over 55 beasts have been exposed in court, over 650 years in prison between them.\n\nTwo of these vile inbreds are on the run after fleeing to Pakistan.",
-        "url": "https://x.com/TRobinsonNewEra/status/2138057089654165616"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 109,
-        "likes": 6410,
-        "quotes": 88,
-        "replies": 342,
-        "retweets": 2039,
-        "views": 87019
-      },
-      "url": "https://x.com/elonmusk/status/2138328868331339983",
-      "images": [
-        "https://pbs.twimg.com/media/HavnlytWIAAhrHM.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HavnlytWIAAhrHM.jpg?name=orig",
-          "width": 588,
-          "height": 393
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138328431783727484",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T17:36:41.000Z",
-      "created_at_shanghai": "2026-12-31 01:36:41",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "BTW, neither Newton nor Darwin held a PhD.  They are probably both losers.",
-      "quote": {
-        "author": "elonmusk",
-        "id": "2138275142660972943",
-        "images": [],
-        "media": [],
-        "name": "Elon Musk",
-        "text": "@DrKnowItAll16 People who are the real deal care only about advancing understanding in a field or developing technologies that make a difference in the world, not titles or pieces of paper",
-        "url": "https://x.com/elonmusk/status/2138275142660972943"
-      },
-      "retweet": {
-        "author": "GadSaad",
-        "avatar": "https://pbs.twimg.com/profile_images/979192426660327424/4B9g75QR_200x200.jpg",
-        "created_at_shanghai": "2026-12-31 01:33:48",
-        "created_at_utc": "2026-12-30T17:33:48.000Z",
-        "id": "2138327709855945172",
-        "images": [],
-        "media": [],
-        "name": "Gad Saad",
-        "text": "BTW, neither Newton nor Darwin held a PhD.  They are probably both losers.",
-        "url": "https://x.com/GadSaad/status/2138327709855945172"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 13,
-        "likes": 220,
-        "quotes": 1,
-        "replies": 16,
-        "retweets": 44,
-        "views": 12302
-      },
-      "url": "https://x.com/elonmusk/status/2138328431783727484",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5076,
+  "total": 5079,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-02 00:38:18",
+  "updated_at_shanghai": "2027-01-02 00:39:55",
   "account": "elonmusk"
 }
