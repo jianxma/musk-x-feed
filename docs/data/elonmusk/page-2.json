@@ -1,6 +1,63 @@
 {
   "posts": [
     {
+      "id": "2138888446965875042",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T06:41:59.000Z",
+      "created_at_shanghai": "2027-01-01 14:41:59",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 ranks #1 with a hallucination rate of just 6%, outperforming every other AI model tested.",
+      "quote": null,
+      "retweet": {
+        "author": "cb_doge",
+        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 09:41:09",
+        "created_at_utc": "2027-01-01T01:41:09.000Z",
+        "id": "2138812741968388112",
+        "images": [
+          "https://pbs.twimg.com/media/Ha6W2YFa4AAC7xa.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha6W2YFa4AAC7xa.jpg?name=orig",
+            "width": 1254,
+            "height": 1254
+          }
+        ],
+        "name": "DogeDesigner",
+        "text": "Grok 5 ranks #1 with a hallucination rate of just 6%, outperforming every other AI model tested.",
+        "url": "https://x.com/cb_doge/status/2138812741968388112"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 18,
+        "likes": 296,
+        "quotes": 4,
+        "replies": 33,
+        "retweets": 43,
+        "views": 19951
+      },
+      "url": "https://x.com/elonmusk/status/2138888446965875042",
+      "images": [
+        "https://pbs.twimg.com/media/Ha6W2YFa4AAC7xa.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha6W2YFa4AAC7xa.jpg?name=orig",
+          "width": 1254,
+          "height": 1254
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2138888149996867938",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5530,40 +5587,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138717652600102912",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T19:23:18.000Z",
-      "created_at_shanghai": "2027-01-01 03:23:18",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@mattyp @theinformation lmao even",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "mattyp",
-      "engagement": {
-        "likes": 602,
-        "retweets": 34,
-        "replies": 94,
-        "bookmarks": 18,
-        "quotes": 7,
-        "views": 28048
-      },
-      "url": "https://x.com/elonmusk/status/2138717652600102912",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5131,
+  "total": 5132,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 07:44:52",
+  "updated_at_shanghai": "2027-01-02 07:57:16",
   "account": "elonmusk"
 }
