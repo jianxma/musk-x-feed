@@ -1,6 +1,69 @@
 {
   "posts": [
     {
+      "id": "2138763025288946024",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T22:23:36.000Z",
+      "created_at_shanghai": "2027-01-01 06:23:36",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 is incredible at 3D rendering.\n\nOn the left is a real SpaceX photo of Starship’s booster in flight. On the right is a render created entirely with code by Grok 5.\n\nIt wrote over 10,000 lines of Python to recreate the exhaust from all 33 Raptor engines into one giant plume.",
+      "quote": null,
+      "retweet": {
+        "author": "cb_doge",
+        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 05:00:06",
+        "created_at_utc": "2026-12-31T21:00:06.000Z",
+        "id": "2138742011629015239",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138741991760601088/img/HgzzSuNWxEjnSTrO.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138741991760601088/vid/avc1/1018x584/0rNVH0yQhJ6kYwMf.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138741991760601088/pl/4RnnvHX93tX1wA5T.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138741991760601088/img/HgzzSuNWxEjnSTrO.jpg",
+            "width": 1018,
+            "height": 584,
+            "duration": 8.466
+          }
+        ],
+        "name": "DogeDesigner",
+        "text": "Grok 5 is incredible at 3D rendering.\n\nOn the left is a real SpaceX photo of Starship’s booster in flight. On the right is a render created entirely with code by Grok 5.\n\nIt wrote over 10,000 lines of Python to recreate the exhaust from all 33 Raptor engines into one giant plume.",
+        "url": "https://x.com/cb_doge/status/2138742011629015239"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 27,
+        "likes": 468,
+        "quotes": 5,
+        "replies": 49,
+        "retweets": 58,
+        "views": 100068
+      },
+      "url": "https://x.com/elonmusk/status/2138763025288946024",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138741991760601088/img/HgzzSuNWxEjnSTrO.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138741991760601088/vid/avc1/1018x584/0rNVH0yQhJ6kYwMf.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2138741991760601088/pl/4RnnvHX93tX1wA5T.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138741991760601088/img/HgzzSuNWxEjnSTrO.jpg",
+          "width": 1018,
+          "height": 584,
+          "duration": 8.466
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2138762431736529398",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4824,40 +4887,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138329333550748086",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T17:40:16.000Z",
-      "created_at_shanghai": "2026-12-31 01:40:16",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@cb_doge Too kind",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "cb_doge",
-      "engagement": {
-        "likes": 195,
-        "retweets": 10,
-        "replies": 54,
-        "bookmarks": 8,
-        "quotes": 2,
-        "views": 15820
-      },
-      "url": "https://x.com/elonmusk/status/2138329333550748086",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5079,
+  "total": 5080,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-02 00:39:55",
+  "updated_at_shanghai": "2027-01-02 01:51:31",
   "account": "elonmusk"
 }
