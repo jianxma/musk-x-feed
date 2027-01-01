@@ -1,32 +1,113 @@
 {
   "posts": [
     {
+      "id": "2138844825914843610",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T03:48:38.000Z",
+      "created_at_shanghai": "2027-01-01 11:48:38",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@yunta_tsai 🔥🔥",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "yunta_tsai",
+      "engagement": {
+        "likes": 158,
+        "retweets": 16,
+        "replies": 43,
+        "bookmarks": 8,
+        "quotes": 3,
+        "views": 14809
+      },
+      "url": "https://x.com/elonmusk/status/2138844825914843610",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138844766989177114",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2027-01-01T03:48:24.000Z",
       "created_at_shanghai": "2027-01-01 11:48:24",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @yunta_tsai",
+      "text": "Play the game made by Grok 5 here: https://sanctuary-fan-arpg.vercel.app/",
       "quote": {
         "author": "yunta_tsai",
+        "id": "2138757094245318975",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138753000617156608/img/PZBsoQ3myovvKZLP.jpg",
+          "https://pbs.twimg.com/media/Ha5g3jcXYAA3HjD.jpg?name=orig",
+          "https://pbs.twimg.com/amplify_video_thumb/2138754462415978496/img/qTqo77o1kLy-t68K.jpg",
+          "https://pbs.twimg.com/amplify_video_thumb/2138755962953424896/img/FjqDRl-C9RGO_5_7.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138753000617156608/vid/avc1/1600x900/fSOD1yNu-ziObRdm.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138753000617156608/pl/bsDd4geLqHkQIuua.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138753000617156608/img/PZBsoQ3myovvKZLP.jpg",
+            "width": 1600,
+            "height": 900,
+            "duration": 72
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5g3jcXYAA3HjD.jpg?name=orig",
+            "width": 1500,
+            "height": 1800
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138754462415978496/vid/avc1/1920x1080/K6bUrCtiMtMh_fyt.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138754462415978496/pl/IrW7romMCk-Qx1Cu.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138754462415978496/img/qTqo77o1kLy-t68K.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 85
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138755962953424896/vid/avc1/1920x1080/zWyrQmClCNRX-unz.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138755962953424896/pl/G-2DxOpMLWJPoEgn.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138755962953424896/img/FjqDRl-C9RGO_5_7.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 52
+          }
+        ],
         "name": "Yun-Ta Tsai",
-        "text": "Play the game made by Grok 5 here: https://sanctuary-fan-arpg.vercel.app/",
-        "url": "https://x.com/yunta_tsai/status/2138838489387110871"
+        "text": "I had Grok 5 rebuild an entire Diablo-like game simply by watching publicly available gameplay videos—while simultaneously shipping FSD v15 and handling many other tasks.\n\nOne of the most labor-intensive parts of game development is character animation. Grok 5 self-improved by generating generalized skeletal joints and blend shapes, then optimized performance all the way down to low-level texture caching.\n\nIt also independently built rich dialogue trees and intelligent NPCs. I ended up spending countless hours playing the Diablo clone.",
+        "url": "https://x.com/yunta_tsai/status/2138757094245318975"
       },
-      "retweet": null,
+      "retweet": {
+        "author": "yunta_tsai",
+        "name": "Yun-Ta Tsai",
+        "id": "2138838489387110871",
+        "url": "https://x.com/yunta_tsai/status/2138838489387110871",
+        "text": "Play the game made by Grok 5 here: https://sanctuary-fan-arpg.vercel.app/",
+        "images": [],
+        "avatar": "https://pbs.twimg.com/profile_images/2035915849819938816/b6kIsNMe_200x200.jpg",
+        "created_at_utc": "2027-01-01T03:23:28.000Z",
+        "created_at_shanghai": "2027-01-01 11:23:28",
+        "media": []
+      },
       "reply_to": "",
       "engagement": {
-        "likes": 227,
-        "retweets": 36,
-        "replies": 19,
-        "bookmarks": 33,
-        "quotes": 6,
-        "views": 18428
+        "likes": 285,
+        "retweets": 45,
+        "replies": 25,
+        "bookmarks": 41,
+        "quotes": 12,
+        "views": 25749
       },
       "url": "https://x.com/elonmusk/status/2138844766989177114",
       "images": [],
@@ -5398,40 +5479,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138512981260718579",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T05:50:01.000Z",
-      "created_at_shanghai": "2026-12-31 13:50:01",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@MTSmkts Mueller is legit",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "MTSmkts",
-      "engagement": {
-        "likes": 1280,
-        "retweets": 75,
-        "replies": 144,
-        "bookmarks": 16,
-        "quotes": 8,
-        "views": 38753
-      },
-      "url": "https://x.com/elonmusk/status/2138512981260718579",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5022,
+  "total": 5023,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 11:51:02",
+  "updated_at_shanghai": "2027-01-01 11:52:30",
   "account": "elonmusk"
 }
