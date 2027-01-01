@@ -1,32 +1,125 @@
 {
   "posts": [
     {
+      "id": "2138880863404163108",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T06:11:50.000Z",
+      "created_at_shanghai": "2027-01-01 14:11:50",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Congrats to the Grok team on launching Grok 5! It ranks third overall on GDPx at 29.9%, behind only Claude Opus 5.6 (33.7%) and GPT-Ada (33.6%).\n\nIt scores slightly above GPT-6.3 Astra (29.3%) at less than half the cost: $51.28 per task on average at list price, vs. $117.89. Opus 5.6 costs $48.36.\n\nGrok 4.7 scored 3.9%. (1/6)🧵",
+      "quote": null,
+      "retweet": {
+        "author": "SemiAnalysis_",
+        "name": "SemiAnalysis",
+        "id": "2138743159324660041",
+        "url": "https://x.com/SemiAnalysis_/status/2138743159324660041",
+        "text": "Congrats to the Grok team on launching Grok 5! It ranks third overall on GDPx at 29.9%, behind only Claude Opus 5.6 (33.7%) and GPT-Ada (33.6%).\n\nIt scores slightly above GPT-6.3 Astra (29.3%) at less than half the cost: $51.28 per task on average at list price, vs. $117.89. Opus 5.6 costs $48.36.\n\nGrok 4.7 scored 3.9%. (1/6)🧵",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5XkdXXAAA51B_.jpg?name=orig"
+        ],
+        "avatar": "https://pbs.twimg.com/profile_images/2062973370157694976/CdplNoi1_200x200.jpg",
+        "created_at_utc": "2026-12-31T21:04:39.000Z",
+        "created_at_shanghai": "2027-01-01 05:04:39",
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5XkdXXAAA51B_.jpg?name=orig",
+            "width": 1024,
+            "height": 1280
+          }
+        ]
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 1574,
+        "retweets": 127,
+        "replies": 45,
+        "bookmarks": 178,
+        "quotes": 24,
+        "views": 99122
+      },
+      "url": "https://x.com/elonmusk/status/2138880863404163108",
+      "images": [
+        "https://pbs.twimg.com/media/Ha5XkdXXAAA51B_.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5XkdXXAAA51B_.jpg?name=orig",
+          "width": 1024,
+          "height": 1280
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2138880263190888498",
       "author": "elonmusk",
       "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
       "author_verified": true,
       "author_verified_type": "individual",
       "created_at_utc": "2027-01-01T06:09:27.000Z",
       "created_at_shanghai": "2027-01-01 14:09:27",
       "type": "转发",
       "type_label": "转发",
-      "text": "RT @poteto",
+      "text": "One Prompt Man",
       "quote": {
+        "author": "Taitdoe",
+        "id": "2138807087430013029",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138806653944217600/img/XE_k_70M_53FpKBJ.jpg",
+          "https://pbs.twimg.com/amplify_video_thumb/2138806664912355328/img/dSkuctu2KnuG5apK.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138806653944217600/vid/avc1/972x1728/p0nqKMPHRjKxMUt1.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138806653944217600/pl/e8XT1BYjyKrWRvh9.m3u8?tag=29&v=28d",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138806653944217600/img/XE_k_70M_53FpKBJ.jpg",
+            "width": 972,
+            "height": 1728,
+            "duration": 60
+          },
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138806664912355328/vid/avc1/1920x1080/JCJAf_ysWEuiQCle.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138806664912355328/pl/cioP6ttAgoP-jocE.m3u8?tag=29&v=ec8",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138806664912355328/img/dSkuctu2KnuG5apK.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 60
+          }
+        ],
+        "name": "Tait Antonia",
+        "text": "This is how @xQc & @poteto's game development stream is going.\n This was built in on 1 prompt with Grok 5",
+        "url": "https://x.com/Taitdoe/status/2138807087430013029"
+      },
+      "retweet": {
         "author": "poteto",
         "name": "lauren",
+        "id": "2138823874665988118",
+        "url": "https://x.com/poteto/status/2138823874665988118",
         "text": "One Prompt Man",
-        "url": "https://x.com/poteto/status/2138823874665988118"
+        "images": [],
+        "avatar": "https://pbs.twimg.com/profile_images/2093473719830315008/oo09g1Ov_200x200.jpg",
+        "created_at_utc": "2027-01-01T02:25:23.000Z",
+        "created_at_shanghai": "2027-01-01 10:25:23",
+        "media": []
       },
-      "retweet": null,
       "reply_to": "",
       "engagement": {
-        "likes": 4817,
-        "retweets": 153,
-        "replies": 190,
-        "bookmarks": 539,
+        "likes": 4860,
+        "retweets": 156,
+        "replies": 192,
+        "bookmarks": 543,
         "quotes": 22,
-        "views": 176946
+        "views": 184811
       },
       "url": "https://x.com/elonmusk/status/2138880263190888498",
       "images": [],
@@ -5458,40 +5551,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138656523702137111",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T15:20:24.000Z",
-      "created_at_shanghai": "2026-12-31 23:20:24",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@visegrad24 !!",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "visegrad24",
-      "engagement": {
-        "likes": 1402,
-        "retweets": 72,
-        "replies": 190,
-        "bookmarks": 20,
-        "quotes": 8,
-        "views": 57149
-      },
-      "url": "https://x.com/elonmusk/status/2138656523702137111",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5025,
+  "total": 5026,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 14:13:08",
+  "updated_at_shanghai": "2027-01-01 14:14:37",
   "account": "elonmusk"
 }
