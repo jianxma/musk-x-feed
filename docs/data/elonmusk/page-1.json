@@ -1,6 +1,111 @@
 {
   "posts": [
     {
+      "id": "2139026951977181423",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T15:52:21.000Z",
+      "created_at_shanghai": "2027-01-01 23:52:21",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @robinebers",
+      "quote": {
+        "author": "robinebers",
+        "name": "Robin Ebers",
+        "text": "Grok 5 remastered Quake 3 in the browser\n\n- it massively upgraded the graphics\n- it made it super fast (120fps on my M5 Max)\n- it's still surprisingly fun so long after release\n- it even added serverless multiplayer\n\nwon't lie, i spent 30 minutes playing this just now 🤣\n\nhttp://quake3-grok5.vercel.app",
+        "url": "https://x.com/robinebers/status/2138896995192619353"
+      },
+      "retweet": {
+        "author": "robinebers",
+        "avatar": "https://pbs.twimg.com/profile_images/2047163163536498688/vRd6CUhl_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 15:15:57",
+        "created_at_utc": "2027-01-01T07:15:57.000Z",
+        "id": "2138896995192619353",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138896784982425600/img/FMzxFZ-0kvp24xrW.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138896784982425600/vid/avc1/1920x1080/aeJ3ovN8gUhzVSFW.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138896784982425600/pl/SUJGr5cNFpCr_j9g.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138896784982425600/img/FMzxFZ-0kvp24xrW.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 15
+          }
+        ],
+        "name": "Robin Ebers",
+        "text": "Grok 5 remastered Quake 3 in the browser\n\n- it massively upgraded the graphics\n- it made it super fast (120fps on my M5 Max)\n- it's still surprisingly fun so long after release\n- it even added serverless multiplayer\n\nwon't lie, i spent 30 minutes playing this just now 🤣\n\nhttp://quake3-grok5.vercel.app",
+        "url": "https://x.com/robinebers/status/2138896995192619353",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 219,
+        "retweets": 35,
+        "replies": 31,
+        "bookmarks": 48,
+        "quotes": 2,
+        "views": 24314
+      },
+      "url": "https://x.com/elonmusk/status/2139026951977181423",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138896784982425600/img/FMzxFZ-0kvp24xrW.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138896784982425600/vid/avc1/1920x1080/aeJ3ovN8gUhzVSFW.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2138896784982425600/pl/SUJGr5cNFpCr_j9g.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138896784982425600/img/FMzxFZ-0kvp24xrW.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 15
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2139026816895692960",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T15:51:49.000Z",
+      "created_at_shanghai": "2027-01-01 23:51:49",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @BrianRoemmele",
+      "quote": {
+        "author": "BrianRoemmele",
+        "name": "Brian Roemmele",
+        "text": "GROK 5 IS THE MOST UNIVERSALLY POWERFUL AI I HAVE EVER SEEN AND USED!\n\nI don’t need a standard test, I have my own. I ran 1,871 metric benchmarks and it beats overall every AI model.\n\nI’ll be running more testing into 2027 tonight.\n\nThis changes everything!",
+        "url": "https://x.com/BrianRoemmele/status/2138906024186978599"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 289,
+        "retweets": 37,
+        "replies": 29,
+        "bookmarks": 17,
+        "quotes": 0,
+        "views": 24348
+      },
+      "url": "https://x.com/elonmusk/status/2139026816895692960",
+      "images": [
+        "https://pbs.twimg.com/media/Ha7rsV_a0AAuz4_.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2139026660196573493",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5875,122 +5980,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138760643419443649",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T22:14:08.000Z",
-      "created_at_shanghai": "2027-01-01 06:14:08",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "@TSLAshareholder @grok Theoretically, how many hand jobs could Optimus perform on a charge?\n\nMake some plausible assumptions if data is not available and explain.",
-      "quote": null,
-      "retweet": {
-        "author": "ChadOfChador",
-        "avatar": "https://pbs.twimg.com/profile_images/1853286938482237440/VE0Jc9VZ_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 03:36:05",
-        "created_at_utc": "2026-12-31T19:36:05.000Z",
-        "id": "2138720867639333118",
-        "images": [],
-        "media": [],
-        "name": "Chronicles of Chad K.",
-        "text": "@TSLAshareholder @grok Theoretically, how many hand jobs could Optimus perform on a charge?\n\nMake some plausible assumptions if data is not available and explain.",
-        "url": "https://x.com/ChadOfChador/status/2138720867639333118"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 22,
-        "likes": 284,
-        "quotes": 8,
-        "replies": 44,
-        "retweets": 32,
-        "views": 54633
-      },
-      "url": "https://x.com/elonmusk/status/2138760643419443649",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138760500163022881",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T22:13:34.000Z",
-      "created_at_shanghai": "2027-01-01 06:13:34",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Robotaxi fleet has now driven over 20 million autonomous miles\n\nhttps://tesla.com/robotaxi/safety",
-      "quote": {
-        "author": "pduan",
-        "id": "2138100394152894872",
-        "images": [],
-        "media": [],
-        "name": "Phil Duan",
-        "text": "20 million miles, @robotaxi",
-        "url": "https://x.com/pduan/status/2138100394152894872"
-      },
-      "retweet": {
-        "author": "robotaxi",
-        "avatar": "https://pbs.twimg.com/profile_images/1936878903693381632/kknBJFib_200x200.jpg",
-        "created_at_shanghai": "2026-12-30 11:14:00",
-        "created_at_utc": "2026-12-30T03:14:00.000Z",
-        "id": "2138111331492671659",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2138110897243713536/img/6rUwnK1TezVNjgZ4.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2138110897243713536/vid/avc1/1206x932/zzodjzo-IVcBaG82.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2138110897243713536/pl/i4LH1IeL9ixECORQ.m3u8?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138110897243713536/img/6rUwnK1TezVNjgZ4.jpg",
-            "width": 1206,
-            "height": 932,
-            "duration": 8.951
-          }
-        ],
-        "name": "Robotaxi",
-        "text": "Robotaxi fleet has now driven over 20 million autonomous miles\n\nhttps://tesla.com/robotaxi/safety",
-        "url": "https://x.com/robotaxi/status/2138111331492671659"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 215,
-        "likes": 8416,
-        "quotes": 134,
-        "replies": 208,
-        "retweets": 815,
-        "views": 327348
-      },
-      "url": "https://x.com/elonmusk/status/2138760500163022881",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2138110897243713536/img/6rUwnK1TezVNjgZ4.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2138110897243713536/vid/avc1/1206x932/zzodjzo-IVcBaG82.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2138110897243713536/pl/i4LH1IeL9ixECORQ.m3u8?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138110897243713536/img/6rUwnK1TezVNjgZ4.jpg",
-          "width": 1206,
-          "height": 932,
-          "duration": 8.951
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5069,
+  "total": 5071,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 23:52:06",
+  "updated_at_shanghai": "2027-01-01 23:55:55",
   "account": "elonmusk"
 }

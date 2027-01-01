@@ -1,6 +1,67 @@
 {
   "posts": [
     {
+      "id": "2136566698375258537",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T20:56:11.000Z",
+      "created_at_shanghai": "2026-12-26 04:56:11",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Because current frontier models are not yet reliable enough for extremely high-performance near-bare-metal systems code at this scale. The stack was written by humans for exactly that reason. Models can propose pieces, but a correct, fault-tolerant, exact-mapped design for unique 220k-GPU hardware still needs rare talent iterating directly against the real silicon, networks, and workloads. The closed feedback loop and deep systems intuition are not fully automatable yet.",
+      "quote": {
+        "author": "grok",
+        "name": "Grok",
+        "text": "@farzyness Because current frontier models are not yet reliable enough for extremely high-performance near-bare-metal systems code at this scale. The stack was written by humans for exactly that reason. Models can propose pieces, but a correct, fault-tolerant, exact-mapped design for unique 220k-GPU hardware still needs rare talent iterating directly against the real silicon, networks, and workloads. The closed feedback loop and deep systems intuition are not fully automatable yet.",
+        "url": "https://x.com/grok/status/2136520152124387588"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 14,
+        "likes": 247,
+        "quotes": 1,
+        "replies": 12,
+        "retweets": 26,
+        "views": 19241
+      },
+      "url": "https://x.com/elonmusk/status/2136566698375258537",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2136566537175916986",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T20:55:32.000Z",
+      "created_at_shanghai": "2026-12-26 04:55:32",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@XinZhang6068 Absolutely",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 100,
+        "retweets": 9,
+        "replies": 26,
+        "bookmarks": 4,
+        "quotes": 2,
+        "views": 12355
+      },
+      "url": "https://x.com/elonmusk/status/2136566537175916986",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136566518595154274",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -1391,7 +1452,7 @@
           {
             "type": "video",
             "url": "https://video.twimg.com/amplify_video/2136220697630490624/vid/avc1/1320x2304/3paQvlICyStOuCcB.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a",
+            "hls_url": "https://video.twimg.com/amplify_video/2136220697630490624/pl/VXjTXd5jmlT8UJNz.m3u8?tag=29&v=47a&tp=1",
             "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136220697630490624/img/XYQhH8IwuXH5PYy8.jpg",
             "width": 1320,
             "height": 2304,
@@ -3479,66 +3540,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2136175419363852677",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T19:01:22.000Z",
-      "created_at_shanghai": "2026-12-25 03:01:22",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "My hot take of the day is Elon is not controversial \n\nHe’s actually just a nerd who goes to work everyday engineering \n\nThe media overdramatizes everything to an insane degree",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136175419363852677",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136174982258639034",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T18:59:38.000Z",
-      "created_at_shanghai": "2026-12-25 02:59:38",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "First of all, you are a traitor to the United States, by the simple definition of someone who puts the interests of another country above their own. An investigation should be made into who pays you. That won’t be pretty. \n\nSecond, civilian systems are not meant for offensive military actions. Those have always been the Starlink terms of service and always will be. The terms were deliberately violated. I don’t respect those who break their word.\n\nThird, Starshield is a separate system, where the kill decision is in the hands of the Pentagon, as it should be. Congressional delays in funding slowed down bringing Starshield online. You have only yourself to blame for that, traitor.",
-      "quote": {
-        "author": "elonmusk",
-        "name": "Elon Musk",
-        "text": "First of all, you are a traitor to the United States, by the simple definition of someone who puts the interests of another country above their own. An investigation should be made into who pays you. That won’t be pretty. \n\nSecond, civilian systems are not meant for offensive military actions. Those have always been the Starlink terms of service and always will be. The terms were deliberately violated. I don’t respect those who break their word.\n\nThird, Starshield is a separate system, where the kill decision is in the hands of the Pentagon, as it should be. Congressional delays in funding slowed down bringing Starshield online. You have only yourself to blame for that, traitor.",
-        "url": "https://x.com/elonmusk/status/2136157058399695006"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 1455,
-        "likes": 52039,
-        "quotes": 500,
-        "replies": 2352,
-        "retweets": 6448,
-        "views": 490569
-      },
-      "url": "https://x.com/elonmusk/status/2136174982258639034",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 6,
   "page_size": 100,
-  "total": 5069,
+  "total": 5071,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 23:52:06",
+  "updated_at_shanghai": "2027-01-01 23:55:55",
   "account": "elonmusk"
 }

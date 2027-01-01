@@ -1,6 +1,62 @@
 {
   "posts": [
     {
+      "id": "2137069128213250430",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-27T06:12:39.000Z",
+      "created_at_shanghai": "2026-12-27 14:12:39",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@aksheyd 💯😂",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 251,
+        "retweets": 12,
+        "replies": 47,
+        "bookmarks": 4,
+        "quotes": 2,
+        "views": 21249
+      },
+      "url": "https://x.com/elonmusk/status/2137069128213250430",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2137069071673802935",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-27T06:12:26.000Z",
+      "created_at_shanghai": "2026-12-27 14:12:26",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@ellev3n11 Just a few days in so far, but the 3.6T will clearly be much better than the 1.8T",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 456,
+        "retweets": 34,
+        "replies": 70,
+        "bookmarks": 14,
+        "quotes": 9,
+        "views": 21458
+      },
+      "url": "https://x.com/elonmusk/status/2137069071673802935",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2137056991436538192",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3570,73 +3626,12 @@
       ],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136566698375258537",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T20:56:11.000Z",
-      "created_at_shanghai": "2026-12-26 04:56:11",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Because current frontier models are not yet reliable enough for extremely high-performance near-bare-metal systems code at this scale. The stack was written by humans for exactly that reason. Models can propose pieces, but a correct, fault-tolerant, exact-mapped design for unique 220k-GPU hardware still needs rare talent iterating directly against the real silicon, networks, and workloads. The closed feedback loop and deep systems intuition are not fully automatable yet.",
-      "quote": {
-        "author": "grok",
-        "name": "Grok",
-        "text": "@farzyness Because current frontier models are not yet reliable enough for extremely high-performance near-bare-metal systems code at this scale. The stack was written by humans for exactly that reason. Models can propose pieces, but a correct, fault-tolerant, exact-mapped design for unique 220k-GPU hardware still needs rare talent iterating directly against the real silicon, networks, and workloads. The closed feedback loop and deep systems intuition are not fully automatable yet.",
-        "url": "https://x.com/grok/status/2136520152124387588"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 14,
-        "likes": 247,
-        "quotes": 1,
-        "replies": 12,
-        "retweets": 26,
-        "views": 19241
-      },
-      "url": "https://x.com/elonmusk/status/2136566698375258537",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136566537175916986",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T20:55:32.000Z",
-      "created_at_shanghai": "2026-12-26 04:55:32",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@XinZhang6068 Absolutely",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 100,
-        "retweets": 9,
-        "replies": 26,
-        "bookmarks": 4,
-        "quotes": 2,
-        "views": 12355
-      },
-      "url": "https://x.com/elonmusk/status/2136566537175916986",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 5069,
+  "total": 5071,
   "total_pages": 51,
-  "updated_at_shanghai": "2027-01-01 23:52:06",
+  "updated_at_shanghai": "2027-01-01 23:55:55",
   "account": "elonmusk"
 }
