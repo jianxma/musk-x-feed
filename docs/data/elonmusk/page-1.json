@@ -1,6 +1,41 @@
 {
   "posts": [
     {
+      "id": "2139158637113160125",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-02T00:35:37.000Z",
+      "created_at_shanghai": "2027-01-02 08:35:37",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @Elshayib",
+      "quote": {
+        "author": "Elshayib",
+        "name": "Elshayib",
+        "text": "Grok 5 is not only a frontier model but also faster than flash models.\n\nHere's Grok 5 time per task and it's beating freaking Luna and Helium which is a really fast model already.\n\nFrontier Intelligence and flash speed 🔥",
+        "url": "https://x.com/Elshayib/status/2138872846885515437"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 356,
+        "retweets": 39,
+        "replies": 36,
+        "bookmarks": 23,
+        "quotes": 4,
+        "views": 47183
+      },
+      "url": "https://x.com/elonmusk/status/2139158637113160125",
+      "images": [
+        "https://pbs.twimg.com/media/Ha7Ng76XoAAKwc1.jpg?name=small"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2139147053192094038",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4993,40 +5028,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138891172365865168",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T06:52:48.000Z",
-      "created_at_shanghai": "2027-01-01 14:52:48",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@_jainyash Trained in BF16, running inference in MXFP8. \n\nNext big training run will be mostly in MXFP8 and hopefully inferring mostly in NVFP4.",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "_jainyash",
-      "engagement": {
-        "likes": 143,
-        "retweets": 19,
-        "replies": 34,
-        "bookmarks": 17,
-        "quotes": 8,
-        "views": 18749
-      },
-      "url": "https://x.com/elonmusk/status/2138891172365865168",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5132,
+  "total": 5133,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 07:58:43",
+  "updated_at_shanghai": "2027-01-02 08:41:27",
   "account": "elonmusk"
 }
