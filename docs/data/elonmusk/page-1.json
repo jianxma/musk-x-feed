@@ -1,6 +1,137 @@
 {
   "posts": [
     {
+      "id": "2139179487929766115",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-02T01:58:28.000Z",
+      "created_at_shanghai": "2027-01-02 09:58:28",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @venturetwins",
+      "quote": {
+        "author": "venturetwins",
+        "name": "Justine Moore",
+        "text": "Another Grok 5 test: turn an architectural sketch into a full 3D render (and video).\n\nIt can simulate the scene from many different angles / times of day + make swapping materials easy. All rendered in code!\n\nMay become the default way architects show their designs to clients...",
+        "url": "https://x.com/venturetwins/status/2139177056726548780"
+      },
+      "retweet": {
+        "author": "venturetwins",
+        "avatar": "https://pbs.twimg.com/profile_images/2080756230893838336/q4VqZuw2_200x200.jpg",
+        "created_at_shanghai": "2027-01-02 09:48:48",
+        "created_at_utc": "2027-01-02T01:48:48.000Z",
+        "id": "2139177056726548780",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2139175441898647552/img/6kWT154AKEivnMRC.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2139175441898647552/vid/avc1/1080x1920/VbFNCh5ehVtpxWcl.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2139175441898647552/pl/Ru0fh_U2RSYnf36-.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139175441898647552/img/6kWT154AKEivnMRC.jpg",
+            "width": 1080,
+            "height": 1920,
+            "duration": 27.96
+          }
+        ],
+        "name": "Justine Moore",
+        "text": "Another Grok 5 test: turn an architectural sketch into a full 3D render (and video).\n\nIt can simulate the scene from many different angles / times of day + make swapping materials easy. All rendered in code!\n\nMay become the default way architects show their designs to clients...",
+        "url": "https://x.com/venturetwins/status/2139177056726548780",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 208,
+        "retweets": 31,
+        "replies": 32,
+        "bookmarks": 34,
+        "quotes": 1,
+        "views": 35114
+      },
+      "url": "https://x.com/elonmusk/status/2139179487929766115",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2139175441898647552/img/6kWT154AKEivnMRC.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2139175441898647552/vid/avc1/1080x1920/VbFNCh5ehVtpxWcl.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2139175441898647552/pl/Ru0fh_U2RSYnf36-.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139175441898647552/img/6kWT154AKEivnMRC.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 27.96
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2139179424780067309",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-02T01:58:13.000Z",
+      "created_at_shanghai": "2027-01-02 09:58:13",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Grok 5",
+      "quote": {
+        "author": "TimSweeneyEpic",
+        "name": "Tim Sweeney",
+        "text": "Tried Grok 5. A bit faster and way more reliable than Neon, has a similar ability to concisely explain high level reasoning (vs spewing facts and equations), and so far looks comparable in intelligence to Opus 5.6 and Astra 6.3 at ~3x their speed. SpaceXAI is a contender!",
+        "url": "https://x.com/TimSweeneyEpic/status/2139176558183293074"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 771,
+        "retweets": 91,
+        "replies": 198,
+        "bookmarks": 20,
+        "quotes": 18,
+        "views": 279517
+      },
+      "url": "https://x.com/elonmusk/status/2139179424780067309",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2139171073308737567",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-02T01:25:02.000Z",
+      "created_at_shanghai": "2027-01-02 09:25:02",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@hddndoors True",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 83,
+        "retweets": 8,
+        "replies": 22,
+        "bookmarks": 2,
+        "quotes": 3,
+        "views": 15224
+      },
+      "url": "https://x.com/elonmusk/status/2139171073308737567",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2139170865715585052",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4859,160 +4990,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2139005586222338213",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T14:27:27.000Z",
-      "created_at_shanghai": "2027-01-01 22:27:27",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok 5 made this video in just over an hour.\n\nI gave it a song, a few skills I wrote and almost no instructions.\n\nThis would’ve taken me two days with any other model.\n\nI’m genuinely at a loss for words. Nothing I could say would do this model justice.",
-      "quote": null,
-      "retweet": {
-        "author": "tetsuoai",
-        "avatar": "https://pbs.twimg.com/profile_images/2138742694465953792/BA66nwpa_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 17:21:51",
-        "created_at_utc": "2027-01-01T09:21:51.000Z",
-        "id": "2138928681829781590",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2138926923657158656/img/kejIDIh3-P9Z7jn6.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2138926923657158656/vid/avc1/1920x1080/vq2DpElE-38KpJ8l.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2138926923657158656/pl/CMvfOs6dF73G8yL9.m3u8?tag=29&v=cfc",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138926923657158656/img/kejIDIh3-P9Z7jn6.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 188.625
-          }
-        ],
-        "name": "tetsuo",
-        "text": "Grok 5 made this video in just over an hour.\n\nI gave it a song, a few skills I wrote and almost no instructions.\n\nThis would’ve taken me two days with any other model.\n\nI’m genuinely at a loss for words. Nothing I could say would do this model justice.",
-        "url": "https://x.com/tetsuoai/status/2138928681829781590"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 114,
-        "likes": 796,
-        "quotes": 16,
-        "replies": 94,
-        "retweets": 100,
-        "views": 44924
-      },
-      "url": "https://x.com/elonmusk/status/2139005586222338213",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2138926923657158656/img/kejIDIh3-P9Z7jn6.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2138926923657158656/vid/avc1/1920x1080/vq2DpElE-38KpJ8l.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2138926923657158656/pl/CMvfOs6dF73G8yL9.m3u8?tag=29&v=cfc",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138926923657158656/img/kejIDIh3-P9Z7jn6.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 188.625
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2139005518161047758",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T14:27:10.000Z",
-      "created_at_shanghai": "2027-01-01 22:27:10",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "I gave Grok 5 a few sentences and it built me a full 3D game. About 30 minutes later I had a playable game.\n\nYou don't need any experience to do this now. Games, apps, tools, whatever you've been wanting to make. Describe it in Grok Build, then publish it and share the link with anyone.\n\nThe whole thing is about 23 MB and runs in your browser.\n\nIt works on your phone too. It has full touch controls, aim assist and a lighter 10 MB mobile version.\n\nLink to play in my comments.",
-      "quote": null,
-      "retweet": {
-        "author": "tetsuoai",
-        "avatar": "https://pbs.twimg.com/profile_images/2138742694465953792/BA66nwpa_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 19:51:48",
-        "created_at_utc": "2027-01-01T11:51:48.000Z",
-        "id": "2138966417479549200",
-        "images": [
-          "https://pbs.twimg.com/media/Ha8iMnabsAAycLs.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha8iMnabsAAycLs.jpg?name=orig",
-            "width": 1688,
-            "height": 780
-          }
-        ],
-        "name": "tetsuo",
-        "text": "I gave Grok 5 a few sentences and it built me a full 3D game. About 30 minutes later I had a playable game.\n\nYou don't need any experience to do this now. Games, apps, tools, whatever you've been wanting to make. Describe it in Grok Build, then publish it and share the link with anyone.\n\nThe whole thing is about 23 MB and runs in your browser.\n\nIt works on your phone too. It has full touch controls, aim assist and a lighter 10 MB mobile version.\n\nLink to play in my comments.",
-        "url": "https://x.com/tetsuoai/status/2138966417479549200"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 72,
-        "likes": 538,
-        "quotes": 16,
-        "replies": 92,
-        "retweets": 99,
-        "views": 38790
-      },
-      "url": "https://x.com/elonmusk/status/2139005518161047758",
-      "images": [
-        "https://pbs.twimg.com/media/Ha8iMnabsAAycLs.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha8iMnabsAAycLs.jpg?name=orig",
-          "width": 1688,
-          "height": 780
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138899035448611061",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T07:24:03.000Z",
-      "created_at_shanghai": "2027-01-01 15:24:03",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "Happy 2027. This year will be a banger!",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 448,
-        "likes": 21514,
-        "quotes": 475,
-        "replies": 3159,
-        "retweets": 2491,
-        "views": 611706
-      },
-      "url": "https://x.com/elonmusk/status/2138899035448611061",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5138,
+  "total": 5141,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 09:25:34",
+  "updated_at_shanghai": "2027-01-02 10:04:03",
   "account": "elonmusk"
 }
