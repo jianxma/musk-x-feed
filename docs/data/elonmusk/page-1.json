@@ -1,6 +1,236 @@
 {
   "posts": [
     {
+      "id": "2139237597553783227",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-02T05:49:23.000Z",
+      "created_at_shanghai": "2027-01-02 13:49:23",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @tetsuoai",
+      "quote": {
+        "author": "tetsuoai",
+        "name": "tetsuo",
+        "text": "When I posted the first version of my Grok 5 game, people said \"Yes, but this lacks depth and isn't a full game.\"\n\nFair enough. That demo was one hero, two skills and one enemy type in a single room.\n\nAfter building it, I gave Grok 5 one more prompt: turn this into a full Diablo-style game with a town, dungeons, character selection, cutscenes, everything. Then I went to sleep.\n\nAbout 15 hours later, this is what it had built in Unreal Engine 5. It's called The Drowned Reliquary.\n\nCLASSES\n• 3 playable classes: Bellwarden (armored holy warrior), Tidecaller (storm and frost mage) and Brineknife (dual-blade assassin)\n• 30 skills, 60 skill modifiers, 24 passives and 9 keystones across 9 build paths\n• Character creation with different armor looks and colors, 8 character slots and a permadeath Hardcore mode\n• Free respecs and 3 saved loadouts\n\nCAMPAIGN\n• A 3-act story set in a sunken cathedral city\n• 6 zones and 9 instanced dungeons with layouts generated from 54 rooms\n• 12 main quests, 6 side quests, world events, shrines and 18 lore tablets\n• 12 in-engine cutscenes\n• A town with 8 NPCs, vendors, crafting, a shared stash, waypoints and a training dummy with a damage meter. The town changes as the story moves forward\n\nCOMBAT\n• 12 enemy types, 16 named lieutenants and 10 elite affixes like Waller, Jailer and Vampiric\n• 7 multi-phase bosses, each with a stagger bar and its own signature mechanic\n• 8 status effects, kill streaks, massacres, dismemberment and gore\n• A rare treasure crab that flees and drops a pile of loot if you catch it\n\nLOOT AND CRAFTING\n• 6 rarities, 24 legendary powers, 18 uniques and 9 gear sets that change how your skills work\n• Temper, reforge, reroll and upgrade gear, socket pearls, and save legendary powers to put on other items\n• Loot filters, comparison tooltips, drops weighted toward your class and bad luck protection\n\nENDGAME\n• 50 tiers of timed Descents with random modifiers\n• Bounties, echo bosses to farm for uniques and account-wide Renown after level 40\n• A pinnacle boss, the Leviathan Mother, who sinks whole sections of the arena\n• 30 achievements and a codex for your collections\n\nEVERYTHING ELSE\n• 310 voiced lines, 15 music tracks and 219 sound effects\n• 4 difficulty levels, autosaves with backups, rebindable controls, accessibility settings and full controller support\n\nHOW GROK 5 BUILT IT\nIt started by researching what makes ARPGs addictive and wrote its own game design document. Then it split the work across parallel agents for gameplay, the world, UI, effects, audio and cutscenes.\n\nThe game logic runs in a custom C simulation, with Unreal C++ on top for rendering. Grok simulated over 1,000 full campaigns to tune balance and drop rates, then had bots play the actual game through mouse, keyboard and controller input.\n\nWhen a test run crashed 55 minutes in, it traced the crash to a conflict between asset packs inside Unreal's renderer, fixed it and ran the full test again.\n\nGrok generated the voices, custom props and the Leviathan Mother locally on my GPU.\n\nI wrote one paragraph. Grok 5 wrote the game.",
+        "url": "https://x.com/tetsuoai/status/2139169991530586526"
+      },
+      "retweet": {
+        "author": "tetsuoai",
+        "avatar": "https://pbs.twimg.com/profile_images/2138742694465953792/BA66nwpa_200x200.jpg",
+        "created_at_shanghai": "2027-01-02 09:20:44",
+        "created_at_utc": "2027-01-02T01:20:44.000Z",
+        "id": "2139169991530586526",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2139168883202564096/img/J2_yZW8ygEcznabR.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2139168883202564096/vid/avc1/1920x1080/NX0ECDxS8sNdN6lP.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2139168883202564096/pl/rlmfgDTRApwE4FcL.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139168883202564096/img/J2_yZW8ygEcznabR.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 139.4
+          }
+        ],
+        "name": "tetsuo",
+        "text": "When I posted the first version of my Grok 5 game, people said \"Yes, but this lacks depth and isn't a full game.\"\n\nFair enough. That demo was one hero, two skills and one enemy type in a single room.\n\nAfter building it, I gave Grok 5 one more prompt: turn this into a full Diablo-style game with a town, dungeons, character selection, cutscenes, everything. Then I went to sleep.\n\nAbout 15 hours later, this is what it had built in Unreal Engine 5. It's called The Drowned Reliquary.\n\nCLASSES\n• 3 playable classes: Bellwarden (armored holy warrior), Tidecaller (storm and frost mage) and Brineknife (dual-blade assassin)\n• 30 skills, 60 skill modifiers, 24 passives and 9 keystones across 9 build paths\n• Character creation with different armor looks and colors, 8 character slots and a permadeath Hardcore mode\n• Free respecs and 3 saved loadouts\n\nCAMPAIGN\n• A 3-act story set in a sunken cathedral city\n• 6 zones and 9 instanced dungeons with layouts generated from 54 rooms\n• 12 main quests, 6 side quests, world events, shrines and 18 lore tablets\n• 12 in-engine cutscenes\n• A town with 8 NPCs, vendors, crafting, a shared stash, waypoints and a training dummy with a damage meter. The town changes as the story moves forward\n\nCOMBAT\n• 12 enemy types, 16 named lieutenants and 10 elite affixes like Waller, Jailer and Vampiric\n• 7 multi-phase bosses, each with a stagger bar and its own signature mechanic\n• 8 status effects, kill streaks, massacres, dismemberment and gore\n• A rare treasure crab that flees and drops a pile of loot if you catch it\n\nLOOT AND CRAFTING\n• 6 rarities, 24 legendary powers, 18 uniques and 9 gear sets that change how your skills work\n• Temper, reforge, reroll and upgrade gear, socket pearls, and save legendary powers to put on other items\n• Loot filters, comparison tooltips, drops weighted toward your class and bad luck protection\n\nENDGAME\n• 50 tiers of timed Descents with random modifiers\n• Bounties, echo bosses to farm for uniques and account-wide Renown after level 40\n• A pinnacle boss, the Leviathan Mother, who sinks whole sections of the arena\n• 30 achievements and a codex for your collections\n\nEVERYTHING ELSE\n• 310 voiced lines, 15 music tracks and 219 sound effects\n• 4 difficulty levels, autosaves with backups, rebindable controls, accessibility settings and full controller support\n\nHOW GROK 5 BUILT IT\nIt started by researching what makes ARPGs addictive and wrote its own game design document. Then it split the work across parallel agents for gameplay, the world, UI, effects, audio and cutscenes.\n\nThe game logic runs in a custom C simulation, with Unreal C++ on top for rendering. Grok simulated over 1,000 full campaigns to tune balance and drop rates, then had bots play the actual game through mouse, keyboard and controller input.\n\nWhen a test run crashed 55 minutes in, it traced the crash to a conflict between asset packs inside Unreal's renderer, fixed it and ran the full test again.\n\nGrok generated the voices, custom props and the Leviathan Mother locally on my GPU.\n\nI wrote one paragraph. Grok 5 wrote the game.",
+        "url": "https://x.com/tetsuoai/status/2139169991530586526",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 817,
+        "retweets": 96,
+        "replies": 170,
+        "bookmarks": 166,
+        "quotes": 29,
+        "views": 41243
+      },
+      "url": "https://x.com/elonmusk/status/2139237597553783227",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2139168883202564096/img/J2_yZW8ygEcznabR.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2139168883202564096/vid/avc1/1920x1080/NX0ECDxS8sNdN6lP.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2139168883202564096/pl/rlmfgDTRApwE4FcL.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139168883202564096/img/J2_yZW8ygEcznabR.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 139.4
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2139237270137815052",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-02T05:48:04.000Z",
+      "created_at_shanghai": "2027-01-02 13:48:04",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @wesbos",
+      "quote": {
+        "author": "wesbos",
+        "avatar": "https://pbs.twimg.com/profile_images/877525007185858562/7G9vGTca_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 21:51:18",
+        "created_at_utc": "2027-01-01T13:51:18.000Z",
+        "id": "2138996490949242986",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138996422963875841/img/gxwoqd8qkv9CGvQq.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138996422963875841/vid/avc1/1920x1080/Pesu2FXrte_TL9OZ.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138996422963875841/pl/vV_QmMtMMOTevvtP.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138996422963875841/img/gxwoqd8qkv9CGvQq.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 76
+          }
+        ],
+        "name": "Wes Bos",
+        "text": "I regret to inform you that Grok 5 is really good \n \n25 3D printable toys - each one run through hundreds to simulations and tests  for strength, printability and ease of assembly \n\nThen it made this crazy video overnight \n\nSolidcraft CAD and 3mf files are up on github. Which one should I print first?",
+        "url": "https://x.com/wesbos/status/2138996490949242986",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": {
+        "author": "wesbos",
+        "avatar": "https://pbs.twimg.com/profile_images/877525007185858562/7G9vGTca_200x200.jpg",
+        "created_at_shanghai": "2027-01-02 09:23:22",
+        "created_at_utc": "2027-01-02T01:23:22.000Z",
+        "id": "2139170653164949981",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2139170566619779072/img/R2w4jSRjZ7gWlDBp.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2139170566619779072/vid/avc1/1080x1920/T2AMvJVte99sMRHe.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2139170566619779072/pl/v9Iia-ysgtgIthNg.m3u8?tag=29&v=e0c",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139170566619779072/img/R2w4jSRjZ7gWlDBp.jpg",
+            "width": 1080,
+            "height": 1920,
+            "duration": 52.666
+          }
+        ],
+        "name": "Wes Bos",
+        "text": "damn even the video slop from Grok 5 is good \n\nit does roast me though",
+        "url": "https://x.com/wesbos/status/2139170653164949981",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 205,
+        "retweets": 20,
+        "replies": 27,
+        "bookmarks": 44,
+        "quotes": 1,
+        "views": 23888
+      },
+      "url": "https://x.com/elonmusk/status/2139237270137815052",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2139170566619779072/img/R2w4jSRjZ7gWlDBp.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2139170566619779072/vid/avc1/1080x1920/T2AMvJVte99sMRHe.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2139170566619779072/pl/v9Iia-ysgtgIthNg.m3u8?tag=29&v=e0c",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139170566619779072/img/R2w4jSRjZ7gWlDBp.jpg",
+          "width": 1080,
+          "height": 1920,
+          "duration": 52.666
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2139236831719760282",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-02T05:46:20.000Z",
+      "created_at_shanghai": "2027-01-02 13:46:20",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @MatthewBerman",
+      "quote": {
+        "author": "MatthewBerman",
+        "name": "Matthew Berman",
+        "text": "Grok 5 Review",
+        "url": "https://x.com/MatthewBerman/status/2139180235069514022"
+      },
+      "retweet": {
+        "author": "MatthewBerman",
+        "avatar": "https://pbs.twimg.com/profile_images/2125035454475247616/V_u0RCM4_200x200.jpg",
+        "created_at_shanghai": "2027-01-02 10:01:26",
+        "created_at_utc": "2027-01-02T02:01:26.000Z",
+        "id": "2139180235069514022",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2139175324596502528/img/t3i_VpW9aOr7iDzV.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/3840x2160/7o_VbJjJNcaCNtg6.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2139175324596502528/pl/LbGWyOwuT-ntUmLt.m3u8?tag=29&v=5dd",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139175324596502528/img/t3i_VpW9aOr7iDzV.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 1260.158
+          }
+        ],
+        "name": "Matthew Berman",
+        "text": "Grok 5 Review",
+        "url": "https://x.com/MatthewBerman/status/2139180235069514022",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 511,
+        "retweets": 47,
+        "replies": 42,
+        "bookmarks": 140,
+        "quotes": 4,
+        "views": 42588
+      },
+      "url": "https://x.com/elonmusk/status/2139236831719760282",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2139175324596502528/img/t3i_VpW9aOr7iDzV.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2139175324596502528/vid/avc1/3840x2160/7o_VbJjJNcaCNtg6.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2139175324596502528/pl/LbGWyOwuT-ntUmLt.m3u8?tag=29&v=5dd",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139175324596502528/img/t3i_VpW9aOr7iDzV.jpg",
+          "width": 3840,
+          "height": 2160,
+          "duration": 1260.158
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2139233576839258243",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -62,6 +292,62 @@
         "views": 56360
       },
       "url": "https://x.com/elonmusk/status/2139233361595973696",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2139233177432392147",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-02T05:31:49.000Z",
+      "created_at_shanghai": "2027-01-02 13:31:49",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@minchoi It’s a chunky boy. Not for everyday use.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 440,
+        "retweets": 24,
+        "replies": 97,
+        "bookmarks": 17,
+        "quotes": 11,
+        "views": 24531
+      },
+      "url": "https://x.com/elonmusk/status/2139233177432392147",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2139231027407061004",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-02T05:23:16.000Z",
+      "created_at_shanghai": "2027-01-02 13:23:16",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@arjendevos True",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 422,
+        "retweets": 32,
+        "replies": 85,
+        "bookmarks": 13,
+        "quotes": 6,
+        "views": 25704
+      },
+      "url": "https://x.com/elonmusk/status/2139231027407061004",
       "images": [],
       "media": [],
       "enriched": true
@@ -4680,324 +4966,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2139016303579132110",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T15:10:02.000Z",
-      "created_at_shanghai": "2027-01-01 23:10:02",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok 5 built the 3D engine, built London, and caught the rocket. \n\nSimplicity is the ultimate sophistication.",
-      "quote": null,
-      "retweet": {
-        "author": "arnabgho",
-        "avatar": "https://pbs.twimg.com/profile_images/2061585773472669696/PV3MLG4u_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 20:45:49",
-        "created_at_utc": "2027-01-01T12:45:49.000Z",
-        "id": "2138980011101335941",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2138979046759559168/img/nrqdHYR5A89gsO1z.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2138979046759559168/vid/avc1/1920x1080/4pAiKj0XKwVxAsRU.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2138979046759559168/pl/r2J6rZTeO7EokJ2I.m3u8?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138979046759559168/img/nrqdHYR5A89gsO1z.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 20
-          }
-        ],
-        "name": "Arnab Ghosh",
-        "text": "Grok 5 built the 3D engine, built London, and caught the rocket. \n\nSimplicity is the ultimate sophistication.",
-        "url": "https://x.com/arnabgho/status/2138980011101335941"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 37,
-        "likes": 550,
-        "quotes": 2,
-        "replies": 54,
-        "retweets": 50,
-        "views": 69504
-      },
-      "url": "https://x.com/elonmusk/status/2139016303579132110",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2138979046759559168/img/nrqdHYR5A89gsO1z.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2138979046759559168/vid/avc1/1920x1080/4pAiKj0XKwVxAsRU.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2138979046759559168/pl/r2J6rZTeO7EokJ2I.m3u8?tag=29",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138979046759559168/img/nrqdHYR5A89gsO1z.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 20
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2139016067909571067",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T15:09:06.000Z",
-      "created_at_shanghai": "2027-01-01 23:09:06",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Value for money",
-      "quote": {
-        "author": "techdevnotes",
-        "id": "2138986590152147222",
-        "images": [
-          "https://pbs.twimg.com/media/Ha803tDWgAA4bFy.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha803tDWgAA4bFy.jpg?name=orig",
-            "width": 1290,
-            "height": 1797
-          }
-        ],
-        "name": "Tech Dev Notes",
-        "text": "Grok 5 Beta Medium ranks #1 in Intelligence per dollar",
-        "url": "https://x.com/techdevnotes/status/2138986590152147222"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 7,
-        "likes": 274,
-        "quotes": 1,
-        "replies": 75,
-        "retweets": 28,
-        "views": 264069
-      },
-      "url": "https://x.com/elonmusk/status/2139016067909571067",
-      "images": [
-        "https://pbs.twimg.com/media/Ha803tDWgAA4bFy.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha803tDWgAA4bFy.jpg?name=orig",
-          "width": 1290,
-          "height": 1797
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2139015188904894931",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T15:05:36.000Z",
-      "created_at_shanghai": "2027-01-01 23:05:36",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok 5 is the new leader on FrontierRSI! Amazing work by @elonmusk and @SpaceXSI team!!",
-      "quote": {
-        "author": "elonmusk",
-        "id": "2138751939575746665",
-        "images": [],
-        "media": [],
-        "name": "Elon Musk",
-        "text": "Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. \n\nAs with Tesla making all its patents open source and SpaceX launching even directly competitive satellite constellations, we believe in helping others in our fields. \n\nhttps://frontier-rsi.org",
-        "url": "https://x.com/elonmusk/status/2138751939575746665"
-      },
-      "retweet": {
-        "author": "abundant_labs",
-        "avatar": "https://pbs.twimg.com/profile_images/1842347992394891264/U2Ea9w86_200x200.png",
-        "created_at_shanghai": "2027-01-01 06:59:38",
-        "created_at_utc": "2026-12-31T22:59:38.000Z",
-        "id": "2138772093655498919",
-        "images": [
-          "https://pbs.twimg.com/media/Ha5xRjtaIAAevq6.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5xRjtaIAAevq6.jpg?name=orig",
-            "width": 1920,
-            "height": 2082
-          }
-        ],
-        "name": "Abundant",
-        "text": "Grok 5 is the new leader on FrontierRSI! Amazing work by @elonmusk and @spacexai team!!",
-        "url": "https://x.com/abundant_labs/status/2138772093655498919"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 15,
-        "likes": 246,
-        "quotes": 5,
-        "replies": 16,
-        "retweets": 41,
-        "views": 27586
-      },
-      "url": "https://x.com/elonmusk/status/2139015188904894931",
-      "images": [
-        "https://pbs.twimg.com/media/Ha5xRjtaIAAevq6.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha5xRjtaIAAevq6.jpg?name=orig",
-          "width": 1920,
-          "height": 2082
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2139015137646555321",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T15:05:24.000Z",
-      "created_at_shanghai": "2027-01-01 23:05:24",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Really strong performance by Grok 5 on LAB 2.0, a challenging eval of complex, real-world legal tasks. We only recently announced LAB 2.0 and haven’t shared the tasks publicly yet, so it couldn’t have been benchmaxxed - which makes this all the more impressive.\n\nNotably, LAB 2.0 is quite different from traditional coding and tool use benchmarks which focus on programmatically verifiable rewards; LAB 2.0 measures performance on an Elo scale using a GRM carefully calibrated against expert lawyer preference. I wouldn’t have expected Grok to perform as well as it does here, since other AI labs have generally been chasing Anthropic and focusing mainly on coding.",
-      "quote": {
-        "author": "SpaceXSI",
-        "id": "2138737888007487986",
-        "images": [
-          "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
-            "width": 3200,
-            "height": 3200
-          }
-        ],
-        "name": "SpaceX Super Intelligence",
-        "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
-        "url": "https://x.com/SpaceXSI/status/2138737888007487986"
-      },
-      "retweet": {
-        "author": "asadovsky",
-        "avatar": "https://pbs.twimg.com/profile_images/1680810758509330432/bTWax5B6_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 06:30:33",
-        "created_at_utc": "2026-12-31T22:30:33.000Z",
-        "id": "2138764776553730174",
-        "images": [],
-        "media": [],
-        "name": "Adam Sadovsky",
-        "text": "Really strong performance by Grok 5 on LAB 2.0, a challenging eval of complex, real-world legal tasks. We only recently announced LAB 2.0 and haven’t shared the tasks publicly yet, so it couldn’t have been benchmaxxed - which makes this all the more impressive.\n\nNotably, LAB 2.0 is quite different from traditional coding and tool use benchmarks which focus on programmatically verifiable rewards; LAB 2.0 measures performance on an Elo scale using a GRM carefully calibrated against expert lawyer preference. I wouldn’t have expected Grok to perform as well as it does here, since other AI labs have generally been chasing Anthropic and focusing mainly on coding.",
-        "url": "https://x.com/asadovsky/status/2138764776553730174"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 8,
-        "likes": 135,
-        "quotes": 1,
-        "replies": 7,
-        "retweets": 21,
-        "views": 23466
-      },
-      "url": "https://x.com/elonmusk/status/2139015137646555321",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2139015027567026447",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T15:04:58.000Z",
-      "created_at_shanghai": "2027-01-01 23:04:58",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok 5 from @SpaceXSI improves on APEX-Agents 1.1 and its harder successor, APEX-Agents Pro.\n\nCompared with Grok 4.7:\n\nAPEX-Agents 1.1 Pass@1: 70.0% → 84.0% (+14.0)\nAPEX-Agents Pro rubric score: 28.4% → 49.6% (+21.2)\n\nOn APEX-Agents 1.1, only Gemini 4 Carbon (84.2%) ranks higher.\n\nCongrats to the @SpaceXSI team.",
-      "quote": {
-        "author": "SpaceXSI",
-        "id": "2138737888007487986",
-        "images": [
-          "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
-            "width": 3200,
-            "height": 3200
-          }
-        ],
-        "name": "SpaceX Super Intelligence",
-        "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
-        "url": "https://x.com/SpaceXSI/status/2138737888007487986"
-      },
-      "retweet": {
-        "author": "mercor",
-        "avatar": "https://pbs.twimg.com/profile_images/2051774732341854208/DR6w6FDH_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 06:36:09",
-        "created_at_utc": "2026-12-31T22:36:09.000Z",
-        "id": "2138766186599112730",
-        "images": [
-          "https://pbs.twimg.com/media/Ha5rR0JbgAA3UxB.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5rR0JbgAA3UxB.jpg?name=orig",
-            "width": 4096,
-            "height": 1971
-          }
-        ],
-        "name": "Mercor",
-        "text": "Grok 5 from @spacexai improves on APEX-Agents 1.1 and its harder successor, APEX-Agents Pro.\n\nCompared with Grok 4.7:\n\nAPEX-Agents 1.1 Pass@1: 70.0% → 84.0% (+14.0)\nAPEX-Agents Pro rubric score: 28.4% → 49.6% (+21.2)\n\nOn APEX-Agents 1.1, only Gemini 4 Carbon (84.2%) ranks higher.\n\nCongrats to the @spacexai team.",
-        "url": "https://x.com/mercor/status/2138766186599112730"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 53,
-        "likes": 481,
-        "quotes": 4,
-        "replies": 18,
-        "retweets": 42,
-        "views": 159802
-      },
-      "url": "https://x.com/elonmusk/status/2139015027567026447",
-      "images": [
-        "https://pbs.twimg.com/media/Ha5rR0JbgAA3UxB.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha5rR0JbgAA3UxB.jpg?name=orig",
-          "width": 4096,
-          "height": 1971
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5149,
+  "total": 5154,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 13:41:37",
+  "updated_at_shanghai": "2027-01-02 13:51:48",
   "account": "elonmusk"
 }
