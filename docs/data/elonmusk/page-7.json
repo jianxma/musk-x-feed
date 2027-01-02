@@ -1,6 +1,139 @@
 {
   "posts": [
     {
+      "id": "2136553813024854368",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T20:04:58.000Z",
+      "created_at_shanghai": "2026-12-26 04:04:58",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@genericname2134 Lot of room for improvement here. This is with the smallest unit being BF16. \n\nAn optimally quantized run going down to NVFP4 where possible would be much faster, especially for improving NVLink and Ethernet throughput, which are major limiting factors (we have plenty of excess compute).\n\nThere is also the practical grind of fixing/removing straggler GPUs, which becomes very hard with large runs. \n\nSpecial acknowledgement to the Starlink software team. Their expertise in optimizing large network communication between satellites was invaluable to solve flappy links and reduce packet overhead. This run would not be possible without using Starlink software for the training networking layer. Very big deal.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2136553813024854368",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2136549641315594365",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T19:48:24.000Z",
+      "created_at_shanghai": "2026-12-26 03:48:24",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@genericname2134 ~2.5e26",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2136549641315594365",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2136546995233853631",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T19:37:53.000Z",
+      "created_at_shanghai": "2026-12-26 03:37:53",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@ying11231 True",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2136546995233853631",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2136536496119349347",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-25T18:56:10.000Z",
+      "created_at_shanghai": "2026-12-26 02:56:10",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Did American really landed on the moon in 1969",
+      "quote": {
+        "author": "_SnapStars",
+        "name": "Snap Stars",
+        "text": "Did American really landed on the moon in 1969",
+        "url": "https://x.com/_SnapStars/status/2136373298015691217"
+      },
+      "retweet": {
+        "author": "_SnapStars",
+        "avatar": "https://pbs.twimg.com/profile_images/2117674213624438787/NKKBXd8N_200x200.jpg",
+        "created_at_shanghai": "2026-12-25 16:07:40",
+        "created_at_utc": "2026-12-25T08:07:40.000Z",
+        "id": "2136373298015691217",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2136373042590707712/img/Oxn6bhUXF9MeisE3.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136373042590707712/vid/avc1/1280x720/h3iOz6EhzUBmGrwV.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2136373042590707712/pl/lhKpXiMfOMH1Lq7J.m3u8?tag=29&v=08e",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136373042590707712/img/Oxn6bhUXF9MeisE3.jpg",
+            "width": 1280,
+            "height": 720,
+            "duration": 399.613
+          }
+        ],
+        "name": "Snap Stars",
+        "text": "Did American really landed on the moon in 1969",
+        "url": "https://x.com/_SnapStars/status/2136373298015691217",
+        "verified": false,
+        "verified_type": ""
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 5119,
+        "likes": 8878,
+        "quotes": 76,
+        "replies": 378,
+        "retweets": 1417,
+        "views": 553235
+      },
+      "url": "https://x.com/elonmusk/status/2136536496119349347",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136373042590707712/img/Oxn6bhUXF9MeisE3.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2136373042590707712/vid/avc1/1280x720/h3iOz6EhzUBmGrwV.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2136373042590707712/pl/lhKpXiMfOMH1Lq7J.m3u8?tag=29&v=08e",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136373042590707712/img/Oxn6bhUXF9MeisE3.jpg",
+          "width": 1280,
+          "height": 720,
+          "duration": 399.613
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2136533761332269116",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3420,122 +3553,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136138107795960042",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T16:33:07.000Z",
-      "created_at_shanghai": "2026-12-25 00:33:07",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Clint Eastwood was one of the last ones in Hollywood willing to reject wokeness and denounced the PC culture for 50 years\n\nRIP to an American legend",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136138107795960042",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136138076024140104",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T16:32:59.000Z",
-      "created_at_shanghai": "2026-12-25 00:32:59",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "200 Miles per gallon equivalent might be possible for Cybercab",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {},
-      "url": "https://x.com/elonmusk/status/2136138076024140104",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136137425844118014",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T16:30:24.000Z",
-      "created_at_shanghai": "2026-12-25 00:30:24",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "SpaceX’s Starship reached orbit just THREE times this year and already ranks #2 in the world for total payload mass delivered to orbit\n\nThe only rocket ahead of it is SpaceX’s own Falcon 9, with 132 successful launches\n\nAnd Starship did it carrying roughly HALF its designed payload capacity\n\nTop rockets by estimated payload delivered to orbit in 2026 so far\n\n• Falcon 9 — 1,816 tonnes\n• Starship — 156 tonnes \n• Soyuz-2 — 86 tonnes\n• Ariane 6 — 76 tonnes\n• Atlas V — 68 tonnes\n• Long March 8A — 48 tonnes\n• Long March 6A — 38 tonnes\n\nAcross Flights 14, 15 and 16, Starship deployed 76 next-generation Starlink V3 satellites, averaging an estimated 52 tonnes per orbital flight\n\nStarship is designed to carry more than 100 tonnes to orbit in its fully reusable configuration\n\nSpaceX already holds the #1 and #2 spots globally, and Starship is still in early development\n\nNow imagine what happens when Starship starts flying every week",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "SpaceX’s Starship reached orbit just THREE times this year and already ranks #2 in the world for total payload mass delivered to orbit\n\nThe only rocket ahead of it is SpaceX’s own Falcon 9, with 132 successful launches\n\nAnd Starship did it carrying roughly HALF its designed payload capacity\n\nTop rockets by estimated payload delivered to orbit in 2026 so far\n\n• Falcon 9 — 1,816 tonnes\n• Starship — 156 tonnes \n• Soyuz-2 — 86 tonnes\n• Ariane 6 — 76 tonnes\n• Atlas V — 68 tonnes\n• Long March 8A — 48 tonnes\n• Long March 6A — 38 tonnes\n\nAcross Flights 14, 15 and 16, Starship deployed 76 next-generation Starlink V3 satellites, averaging an estimated 52 tonnes per orbital flight\n\nStarship is designed to carry more than 100 tonnes to orbit in its fully reusable configuration\n\nSpaceX already holds the #1 and #2 spots globally, and Starship is still in early development\n\nNow imagine what happens when Starship starts flying every week",
-        "url": "https://x.com/XFreeze/status/2135980620589510731"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 32,
-        "likes": 411,
-        "quotes": 4,
-        "replies": 28,
-        "retweets": 85,
-        "views": 28866
-      },
-      "url": "https://x.com/elonmusk/status/2136137425844118014",
-      "images": [
-        "https://pbs.twimg.com/media/HaSG_aZbUAAyvCF.jpg?name=small"
-      ],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2136137127520043098",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-24T16:29:13.000Z",
-      "created_at_shanghai": "2026-12-25 00:29:13",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Twice as many people die every year in Japan as are born. \n\nJapan is dying, as are many other countries.",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "Japan’s death rate is now more than TWICE its birth rate 🇯🇵\n\nElon Musk has been warning about Japan’s population crisis for years\n\nBack in May 2022, Elon warned:\n\n“Unless something changes to cause the birth rate to exceed the death rate, Japan will eventually cease to exist”\n\nFour years later, Japan’s latest official figures reveal the scale of the crisis\n\nBirths from January to October:\n\n• 2016 → 848,233\n• 2021 → 703,698\n• 2025 → 588,274\n• 2026 → 583,728\n\nThat’s 264,505 fewer births in just a decade, a decline of 31.2%\n\nIn the first 10 months of 2026 alone:\n\n• Births — 583,728\n• Deaths — 1,276,640\n• Natural population decline — 692,912\n\nJapan recorded 219 deaths for every 100 births, with its natural population decline nearly tripling in a decade",
-        "url": "https://x.com/XFreeze/status/2136119982467735638"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 588,
-        "retweets": 104,
-        "replies": 200,
-        "bookmarks": 21,
-        "quotes": 18,
-        "views": 313392
-      },
-      "url": "https://x.com/elonmusk/status/2136137127520043098",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 7,
   "page_size": 100,
-  "total": 5159,
+  "total": 5163,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 14:13:46",
+  "updated_at_shanghai": "2027-01-02 14:27:19",
   "account": "elonmusk"
 }
