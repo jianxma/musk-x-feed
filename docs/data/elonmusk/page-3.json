@@ -1,6 +1,91 @@
 {
   "posts": [
     {
+      "id": "2138741860680306908",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T20:59:30.000Z",
+      "created_at_shanghai": "2027-01-01 04:59:30",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@ArtificialAnlys The 1M context Grok 5 is cooking and will be released in a few days",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "ArtificialAnlys",
+      "engagement": {
+        "likes": 577,
+        "retweets": 52,
+        "replies": 60,
+        "bookmarks": 16,
+        "quotes": 3,
+        "views": 18881
+      },
+      "url": "https://x.com/elonmusk/status/2138741860680306908",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138741684707951046",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T20:58:48.000Z",
+      "created_at_shanghai": "2027-01-01 04:58:48",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models\n\nGrok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning\n\nCongratulations to @SpaceXSI and @ElonMusk on the release!\n\nKey takeaways\n\n➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)\n\n➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\n\n➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)\n\n➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\n\nModel details\n\n➤ Context window: 500K tokens\n\n➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (>256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)\n\n➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5\n\n➤ Effort levels: low, medium, high, and max\n\n➤ Availability: Grok 5 is currently available upon request on the @SpaceXSI platform",
+      "quote": null,
+      "retweet": {
+        "author": "ArtificialAnlys",
+        "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 04:55:58",
+        "created_at_utc": "2026-12-31T20:55:58.000Z",
+        "id": "2138740972381184323",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg?name=orig",
+            "width": 2232,
+            "height": 1036
+          }
+        ],
+        "name": "Artificial Analysis",
+        "text": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models\n\nGrok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning\n\nCongratulations to @SpaceXSI and @ElonMusk on the release!\n\nKey takeaways\n\n➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)\n\n➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\n\n➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)\n\n➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\n\nModel details\n\n➤ Context window: 500K tokens\n\n➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (>256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)\n\n➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5\n\n➤ Effort levels: low, medium, high, and max\n\n➤ Availability: Grok 5 is currently available upon request on the @SpaceXSI platform",
+        "url": "https://x.com/ArtificialAnlys/status/2138740972381184323"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 67,
+        "likes": 573,
+        "quotes": 21,
+        "replies": 40,
+        "retweets": 88,
+        "views": 40522
+      },
+      "url": "https://x.com/elonmusk/status/2138741684707951046",
+      "images": [
+        "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg?name=orig",
+          "width": 2232,
+          "height": 1036
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2138741124215029838",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4535,68 +4620,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138186478434066612",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T08:12:36.000Z",
-      "created_at_shanghai": "2026-12-30 16:12:36",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@tetsuoai Will add you to the beta program",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "tetsuoai",
-      "engagement": {
-        "likes": 75,
-        "retweets": 3,
-        "replies": 34,
-        "bookmarks": 1,
-        "quotes": 1,
-        "views": 13520
-      },
-      "url": "https://x.com/elonmusk/status/2138186478434066612",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138185996898574752",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T08:10:41.000Z",
-      "created_at_shanghai": "2026-12-30 16:10:41",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@grok @ylecun @Big_Picture_89 But he seems to be particularly unhinged about it",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "grok",
-      "engagement": {
-        "likes": 67,
-        "retweets": 5,
-        "replies": 24,
-        "bookmarks": 3,
-        "quotes": 0,
-        "views": 15381
-      },
-      "url": "https://x.com/elonmusk/status/2138185996898574752",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 5142,
+  "total": 5144,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 10:21:50",
+  "updated_at_shanghai": "2027-01-02 11:42:35",
   "account": "elonmusk"
 }

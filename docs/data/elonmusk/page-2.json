@@ -1,6 +1,110 @@
 {
   "posts": [
     {
+      "id": "2139007448564515112",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T14:34:51.000Z",
+      "created_at_shanghai": "2027-01-01 22:34:51",
+      "type": "原文",
+      "type_label": "原文",
+      "text": "Grok 5 one-shotted this.",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {},
+      "url": "https://x.com/elonmusk/status/2139007448564515112",
+      "images": [],
+      "media": [],
+      "enriched": false
+    },
+    {
+      "id": "2139007383611527241",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T14:34:35.000Z",
+      "created_at_shanghai": "2027-01-01 22:34:35",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 is crazy. After the Mars video, I asked it to show me what a Starship landing on the Moon would look like, and it literally made this entire video with code. I still can’t believe how good it is 🤯",
+      "quote": {
+        "author": "XFreeze",
+        "id": "2138868319323070653",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138853391015292928/img/2VTNviE1WPB6Vh-I.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138853391015292928/vid/avc1/1920x1080/qprlU9R6Jvyf5NBh.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138853391015292928/pl/9jy38pBKoA37EY-O.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138853391015292928/img/2VTNviE1WPB6Vh-I.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 67.413
+          }
+        ],
+        "name": "X Freeze",
+        "text": "Grok 5 literally made this entire 67-second video of a futuristic city on Mars, with Cybertrucks driving through the streets and Optimus robots watching Starship come in for a landing\n\nGrok 5 is absolutely insane 🤯",
+        "url": "https://x.com/XFreeze/status/2138868319323070653"
+      },
+      "retweet": {
+        "author": "XFreeze",
+        "avatar": "https://pbs.twimg.com/profile_images/1876785200010539008/2_HFJjq9_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 15:29:27",
+        "created_at_utc": "2027-01-01T07:29:27.000Z",
+        "id": "2138900396139856233",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138899495048167424/img/0IBjbQ-KDMDWrsEt.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138899495048167424/vid/avc1/1920x1080/az7mz3ePzVuRwpXe.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138899495048167424/pl/IIrmdIt40DEChFJd.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138899495048167424/img/0IBjbQ-KDMDWrsEt.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 85.013
+          }
+        ],
+        "name": "X Freeze",
+        "text": "Grok 5 is crazy. After the Mars video, I asked it to show me what a Starship landing on the Moon would look like, and it literally made this entire video with code. I still can’t believe how good it is 🤯",
+        "url": "https://x.com/XFreeze/status/2138900396139856233"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 91,
+        "likes": 899,
+        "quotes": 16,
+        "replies": 99,
+        "retweets": 117,
+        "views": 124621
+      },
+      "url": "https://x.com/elonmusk/status/2139007383611527241",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138899495048167424/img/0IBjbQ-KDMDWrsEt.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138899495048167424/vid/avc1/1920x1080/az7mz3ePzVuRwpXe.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2138899495048167424/pl/IIrmdIt40DEChFJd.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138899495048167424/img/0IBjbQ-KDMDWrsEt.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 85.013
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2139006916059910450",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5604,97 +5708,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138741860680306908",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T20:59:30.000Z",
-      "created_at_shanghai": "2027-01-01 04:59:30",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@ArtificialAnlys The 1M context Grok 5 is cooking and will be released in a few days",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "ArtificialAnlys",
-      "engagement": {
-        "likes": 577,
-        "retweets": 52,
-        "replies": 60,
-        "bookmarks": 16,
-        "quotes": 3,
-        "views": 18881
-      },
-      "url": "https://x.com/elonmusk/status/2138741860680306908",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138741684707951046",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T20:58:48.000Z",
-      "created_at_shanghai": "2027-01-01 04:58:48",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models\n\nGrok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning\n\nCongratulations to @SpaceXSI and @ElonMusk on the release!\n\nKey takeaways\n\n➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)\n\n➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\n\n➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)\n\n➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\n\nModel details\n\n➤ Context window: 500K tokens\n\n➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (>256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)\n\n➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5\n\n➤ Effort levels: low, medium, high, and max\n\n➤ Availability: Grok 5 is currently available upon request on the @SpaceXSI platform",
-      "quote": null,
-      "retweet": {
-        "author": "ArtificialAnlys",
-        "avatar": "https://pbs.twimg.com/profile_images/2042402069320290304/A8C1lP07_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 04:55:58",
-        "created_at_utc": "2026-12-31T20:55:58.000Z",
-        "id": "2138740972381184323",
-        "images": [
-          "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg?name=orig",
-            "width": 2232,
-            "height": 1036
-          }
-        ],
-        "name": "Artificial Analysis",
-        "text": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models\n\nGrok 5 moves up 25 points on the Intelligence Index from Grok 4.7, with strong performance on agentic knowledge work, coding, and scientific reasoning\n\nCongratulations to @SpaceXSI and @ElonMusk on the release!\n\nKey takeaways\n\n➤ Grok 5 ranks #1 on AA-Briefcase: Grok 5 (max) scores 1822 Elo on AA-Briefcase, our benchmark for agentic knowledge work, slightly ahead of Claude Sonnet 5.5 (max)\n\n➤ Significantly improved Intelligence per dollar over Grok 4.7: At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)\n\n➤ The biggest gains come in terminal use: Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, substantial improvements over 13% and 25% for Grok 4.7 (xhigh)\n\n➤ Grok 5 is transparent and informative: Grok 5 ranks in the 99th percentile for transparency and 82nd for informativeness on AA-PersonalityBench, and achieves one of the lowest hallucination rates on AA-Omniscience at 6%\n\nModel details\n\n➤ Context window: 500K tokens\n\n➤ Pricing: Split between standard ($2 input, $0.20 cached, $6 output / 1M tokens) and long context (>256K tokens; $4 input, $0.40 cached, $12 output / 1M tokens)\n\n➤ Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5\n\n➤ Effort levels: low, medium, high, and max\n\n➤ Availability: Grok 5 is currently available upon request on the @SpaceXSI platform",
-        "url": "https://x.com/ArtificialAnlys/status/2138740972381184323"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 67,
-        "likes": 573,
-        "quotes": 21,
-        "replies": 40,
-        "retweets": 88,
-        "views": 40522
-      },
-      "url": "https://x.com/elonmusk/status/2138741684707951046",
-      "images": [
-        "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha5Uu3eXsAEF7Sr.jpg?name=orig",
-          "width": 2232,
-          "height": 1036
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5142,
+  "total": 5144,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 10:21:50",
+  "updated_at_shanghai": "2027-01-02 11:42:35",
   "account": "elonmusk"
 }
