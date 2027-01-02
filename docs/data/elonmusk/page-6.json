@@ -1,6 +1,61 @@
 {
   "posts": [
     {
+      "id": "2136872354425024760",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T17:10:45.000Z",
+      "created_at_shanghai": "2026-12-27 01:10:45",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Try the latest Tesla self-driving software!",
+      "quote": {
+        "author": "niccruzpatane",
+        "avatar": "https://pbs.twimg.com/profile_images/1805666868071391232/1qAqAOng_200x200.jpg",
+        "created_at_shanghai": "2026-12-26 23:44:53",
+        "created_at_utc": "2026-12-26T15:44:53.000Z",
+        "id": "2136850748701065526",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2136849973257924608/img/4fbu1VDrbfWOEwPR.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2136849973257924608/vid/avc1/3838x2160/xaErcqaHLZGF_klp.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2136849973257924608/pl/NBMCSQSVTOOpVMMp.m3u8?tag=29&v=f70",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2136849973257924608/img/4fbu1VDrbfWOEwPR.jpg",
+            "width": 3838,
+            "height": 2160,
+            "duration": 123.65
+          }
+        ],
+        "name": "Nic Cruz Patane",
+        "text": "Tesla FSD V15.2 is an absolute game changer. \n\nYou can now control Self-Driving with just your voice through Grok. You can tell it to speed up, slow down, take a turn, adjust your destination settings, and more. \n\nThis is the start of something magical.",
+        "url": "https://x.com/niccruzpatane/status/2136850748701065526",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 499,
+        "retweets": 73,
+        "replies": 139,
+        "bookmarks": 11,
+        "quotes": 9,
+        "views": 307407
+      },
+      "url": "https://x.com/elonmusk/status/2136872354425024760",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2136849973257924608/img/4fbu1VDrbfWOEwPR.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136871325927125203",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3529,45 +3584,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136508298677612651",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T17:04:07.000Z",
-      "created_at_shanghai": "2026-12-26 01:04:07",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
-      "quote": {
-        "author": "elonmusk",
-        "name": "Elon Musk",
-        "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
-        "url": "https://x.com/elonmusk/status/2136508265571721228"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 34,
-        "likes": 583,
-        "quotes": 15,
-        "replies": 100,
-        "retweets": 53,
-        "views": 32358
-      },
-      "url": "https://x.com/elonmusk/status/2136508298677612651",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 6,
   "page_size": 100,
-  "total": 5137,
+  "total": 5138,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 09:24:19",
+  "updated_at_shanghai": "2027-01-02 09:25:34",
   "account": "elonmusk"
 }
