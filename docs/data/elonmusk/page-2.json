@@ -1,6 +1,162 @@
 {
   "posts": [
     {
+      "id": "2139022429091426707",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T15:34:22.000Z",
+      "created_at_shanghai": "2027-01-01 23:34:22",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Grok 5",
+      "quote": {
+        "author": "tetsuoai",
+        "id": "2138943366410703256",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138943003943464960/img/aYdkxFQNC8DML7Gz.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138943003943464960/vid/avc1/1920x1080/zkmbOO8RcQ0VBjPP.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138943003943464960/pl/UBJTK0M6mKUb5MhO.m3u8?tag=29&v=cfc",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138943003943464960/img/aYdkxFQNC8DML7Gz.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 58
+          }
+        ],
+        "name": "tetsuo",
+        "text": "I asked Grok 5 to build me a 3D engine from scratch. A few hours later I was flying a bush plane through the Canadian Rockies.\n\nIt wrote its own WebGPU engine in plain JavaScript with zero dependencies, shaped the valley from real lidar of Jasper, and built the floatplane, the flight physics, the water spray and all of the sound in code.\n\nAbout 450,000 trees, ray-traced bounce light, and it runs live in Chrome at over 120 fps. Everything you see here was rendered by the engine.",
+        "url": "https://x.com/tetsuoai/status/2138943366410703256"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 59,
+        "likes": 1527,
+        "quotes": 26,
+        "replies": 341,
+        "retweets": 147,
+        "views": 384775
+      },
+      "url": "https://x.com/elonmusk/status/2139022429091426707",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138943003943464960/img/aYdkxFQNC8DML7Gz.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138943003943464960/vid/avc1/1920x1080/zkmbOO8RcQ0VBjPP.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2138943003943464960/pl/UBJTK0M6mKUb5MhO.m3u8?tag=29&v=cfc",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138943003943464960/img/aYdkxFQNC8DML7Gz.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 58
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2139022282055897323",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T15:33:47.000Z",
+      "created_at_shanghai": "2027-01-01 23:33:47",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "It is such a joy to use Grok 5, like it genuinely feels like the first model built for actual hard engineering problems. Hard to put into words, but it's such a work horse. Just so good",
+      "quote": null,
+      "retweet": {
+        "author": "JonasBadalic",
+        "avatar": "https://pbs.twimg.com/profile_images/2083276603501490176/TvlpCb2k_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 23:18:44",
+        "created_at_utc": "2027-01-01T15:18:44.000Z",
+        "id": "2139018493567582641",
+        "images": [],
+        "media": [],
+        "name": "Jonas",
+        "text": "It is such a joy to use Grok 5, like it genuinely feels like the first model built for actual hard engineering problems. Hard to put into words, but it's such a work horse. Just so good",
+        "url": "https://x.com/JonasBadalic/status/2139018493567582641"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 6,
+        "likes": 235,
+        "quotes": 1,
+        "replies": 16,
+        "retweets": 35,
+        "views": 39153
+      },
+      "url": "https://x.com/elonmusk/status/2139022282055897323",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2139022036210950630",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T15:32:49.000Z",
+      "created_at_shanghai": "2027-01-01 23:32:49",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 is now #1 on threejseval for creating 3D scenes with code, outperforming Claude Opus 5.6 and GPT-6.3 Astra\n\nIt ranks #1 in 9 of the 16 scenes and in the top 3 in EVERY SINGLE ONE\n\nAt just $0.69 per scene on average, Grok 5 costs 64% less than Opus and 30% less than Astra\n\nEven its most expensive scene, a Falcon 9 lifting off from a coastal launchpad, cost just 97 cents",
+      "quote": null,
+      "retweet": {
+        "author": "XFreeze",
+        "avatar": "https://pbs.twimg.com/profile_images/1876785200010539008/2_HFJjq9_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 22:04:58",
+        "created_at_utc": "2027-01-01T14:04:58.000Z",
+        "id": "2138999928743678454",
+        "images": [
+          "https://pbs.twimg.com/media/Ha9BFp2bMAEbUW2.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha9BFp2bMAEbUW2.jpg?name=orig",
+            "width": 2440,
+            "height": 1280
+          }
+        ],
+        "name": "X Freeze",
+        "text": "Grok 5 is now #1 on threejseval for creating 3D scenes with code, outperforming Claude Opus 5.6 and GPT-6.3 Astra\n\nIt ranks #1 in 9 of the 16 scenes and in the top 3 in EVERY SINGLE ONE\n\nAt just $0.69 per scene on average, Grok 5 costs 64% less than Opus and 30% less than Astra\n\nEven its most expensive scene, a Falcon 9 lifting off from a coastal launchpad, cost just 97 cents",
+        "url": "https://x.com/XFreeze/status/2138999928743678454"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 37,
+        "likes": 472,
+        "quotes": 5,
+        "replies": 51,
+        "retweets": 68,
+        "views": 50041
+      },
+      "url": "https://x.com/elonmusk/status/2139022036210950630",
+      "images": [
+        "https://pbs.twimg.com/media/Ha9BFp2bMAEbUW2.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9BFp2bMAEbUW2.jpg?name=orig",
+          "width": 2440,
+          "height": 1280
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2139016303579132110",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5745,138 +5901,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138747966642958442",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T21:23:45.000Z",
-      "created_at_shanghai": "2027-01-01 05:23:45",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL. \n\nOur 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training. Total training (aka pre-training) time for this model will be only 18 days!",
-      "quote": null,
-      "retweet": {
-        "author": "elonmusk",
-        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 05:23:11",
-        "created_at_utc": "2026-12-31T21:23:11.000Z",
-        "id": "2138747821062861268",
-        "images": [],
-        "media": [],
-        "name": "Elon Musk",
-        "text": "This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL. \n\nOur 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training. Total training (aka pre-training) time for this model will be only 18 days!",
-        "url": "https://x.com/elonmusk/status/2138747821062861268"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 64,
-        "likes": 1280,
-        "quotes": 35,
-        "replies": 163,
-        "retweets": 108,
-        "views": 55545
-      },
-      "url": "https://x.com/elonmusk/status/2138747966642958442",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138747821062861268",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T21:23:11.000Z",
-      "created_at_shanghai": "2027-01-01 05:23:11",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL. \n\nOur 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training. Total training (aka pre-training) time for this model will be only 18 days!",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "elonmusk",
-      "engagement": {
-        "bookmarks": 64,
-        "likes": 1280,
-        "quotes": 35,
-        "replies": 163,
-        "retweets": 108,
-        "views": 55545
-      },
-      "url": "https://x.com/elonmusk/status/2138747821062861268",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138745704637956601",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T21:14:46.000Z",
-      "created_at_shanghai": "2027-01-01 05:14:46",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Photons in, controls out.\n\nJoin us.",
-      "quote": {
-        "author": "Tesla",
-        "id": "2138675713834365309",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/3840x2160/wHiNbt9lxaSjDipN.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2138675508095152128/pl/xgamiIihDo50jVgK.m3u8?tag=29",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg",
-            "width": 3840,
-            "height": 2160,
-            "duration": 158.869
-          }
-        ],
-        "name": "Tesla",
-        "text": "Optimus Gen 3\n\nEverything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself.\n\nJoin us @Tesla_Optimus!",
-        "url": "https://x.com/Tesla/status/2138675713834365309"
-      },
-      "retweet": {
-        "author": "DonRonnelly",
-        "avatar": "https://pbs.twimg.com/profile_images/1941187786188673024/_9mbopQw_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 01:06:49",
-        "created_at_utc": "2026-12-31T17:06:49.000Z",
-        "id": "2138683304757092761",
-        "images": [],
-        "media": [],
-        "name": "Ryan Donnelly",
-        "text": "Photons in, controls out.\n\nJoin us.",
-        "url": "https://x.com/DonRonnelly/status/2138683304757092761"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 44,
-        "likes": 1234,
-        "quotes": 5,
-        "replies": 31,
-        "retweets": 93,
-        "views": 47666
-      },
-      "url": "https://x.com/elonmusk/status/2138745704637956601",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5154,
+  "total": 5157,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 13:51:48",
+  "updated_at_shanghai": "2027-01-02 13:56:42",
   "account": "elonmusk"
 }

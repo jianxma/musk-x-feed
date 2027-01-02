@@ -1,6 +1,132 @@
 {
   "posts": [
     {
+      "id": "2138747966642958442",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:23:45.000Z",
+      "created_at_shanghai": "2027-01-01 05:23:45",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL. \n\nOur 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training. Total training (aka pre-training) time for this model will be only 18 days!",
+      "quote": null,
+      "retweet": {
+        "author": "elonmusk",
+        "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 05:23:11",
+        "created_at_utc": "2026-12-31T21:23:11.000Z",
+        "id": "2138747821062861268",
+        "images": [],
+        "media": [],
+        "name": "Elon Musk",
+        "text": "This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL. \n\nOur 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training. Total training (aka pre-training) time for this model will be only 18 days!",
+        "url": "https://x.com/elonmusk/status/2138747821062861268"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 64,
+        "likes": 1280,
+        "quotes": 35,
+        "replies": 163,
+        "retweets": 108,
+        "views": 55545
+      },
+      "url": "https://x.com/elonmusk/status/2138747966642958442",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138747821062861268",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:23:11.000Z",
+      "created_at_shanghai": "2027-01-01 05:23:11",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "This is all based on the 1.8T looped foundation model, which will improve significantly with continued supplemental training and RL. \n\nOur 3.6T looped, which beats the 1.8T in every respect, is now 35% complete in training. Total training (aka pre-training) time for this model will be only 18 days!",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "elonmusk",
+      "engagement": {
+        "bookmarks": 64,
+        "likes": 1280,
+        "quotes": 35,
+        "replies": 163,
+        "retweets": 108,
+        "views": 55545
+      },
+      "url": "https://x.com/elonmusk/status/2138747821062861268",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2138745704637956601",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-31T21:14:46.000Z",
+      "created_at_shanghai": "2027-01-01 05:14:46",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Photons in, controls out.\n\nJoin us.",
+      "quote": {
+        "author": "Tesla",
+        "id": "2138675713834365309",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138675508095152128/vid/avc1/3840x2160/wHiNbt9lxaSjDipN.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138675508095152128/pl/xgamiIihDo50jVgK.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138675508095152128/img/iGItSQDo5zX4ulAl.jpg",
+            "width": 3840,
+            "height": 2160,
+            "duration": 158.869
+          }
+        ],
+        "name": "Tesla",
+        "text": "Optimus Gen 3\n\nEverything you see is autonomous & no teleop, running fully based on the cameras & the AI compute on the bot itself.\n\nJoin us @Tesla_Optimus!",
+        "url": "https://x.com/Tesla/status/2138675713834365309"
+      },
+      "retweet": {
+        "author": "DonRonnelly",
+        "avatar": "https://pbs.twimg.com/profile_images/1941187786188673024/_9mbopQw_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 01:06:49",
+        "created_at_utc": "2026-12-31T17:06:49.000Z",
+        "id": "2138683304757092761",
+        "images": [],
+        "media": [],
+        "name": "Ryan Donnelly",
+        "text": "Photons in, controls out.\n\nJoin us.",
+        "url": "https://x.com/DonRonnelly/status/2138683304757092761"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 44,
+        "likes": 1234,
+        "quotes": 5,
+        "replies": 31,
+        "retweets": 93,
+        "views": 47666
+      },
+      "url": "https://x.com/elonmusk/status/2138745704637956601",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2138745588376359344",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4535,176 +4661,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138279051252957429",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T14:20:27.000Z",
-      "created_at_shanghai": "2026-12-30 22:20:27",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "FSD(Supervised)* V14 เร็ว ๆ นี้ที่ประเทศไทย🇹🇭",
-      "quote": null,
-      "retweet": {
-        "author": "tesla_thailand",
-        "avatar": "https://pbs.twimg.com/profile_images/2008814393795198978/f9jtlVDM_normal.jpg",
-        "created_at_shanghai": "2026-12-30 12:00:00",
-        "created_at_utc": "2026-12-30T04:00:00.000Z",
-        "id": "2138122907431923805",
-        "images": [],
-        "media": [],
-        "name": "Tesla Thailand",
-        "text": "FSD(Supervised)* V14 เร็ว ๆ นี้ที่ประเทศไทย🇹🇭",
-        "url": "https://x.com/tesla_thailand/status/2138122907431923805"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 92,
-        "likes": 2381,
-        "quotes": 223,
-        "replies": 105,
-        "retweets": 452,
-        "views": 271872
-      },
-      "url": "https://x.com/elonmusk/status/2138279051252957429",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138278599060812208",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T14:18:39.000Z",
-      "created_at_shanghai": "2026-12-30 22:18:39",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Ben (39), a Dutch father of five, was murdered last Sunday by three \"teenage boys\". On Saturday he had stood up for his daughter when the same boys harassed her.\n\nThe next day, they took revenge and stabbed Ben several times. He tried to escape in his car, but lost control and crashed into a house, dying from his stab wounds and blood loss.\n\nThe media are completely silent about the suspects' background. That tells us enough. Things like this, these types of retaliation killings, didn't used to happen here. \n\nA father who does what every father should do, standing up for his daughter, pays for it with his life in Europe 2026; because some pieces of shit think they have the right to rob five Dutch children and a wife of their beloved husband and father, just because he reprimanded them. \n\nHow many more times is all I can ask. \n\nRest in peace, Ben. You died a hero standing up for your child, but this should never have happened to you. We will fight for you with @SaveEuropeAct. \n\nHere’s the GoFundMe started by his friends to cover the funeral costs and to support his wife and children: \n\nhttps://www.gofundme.com/f/voor-ben-steun-zijn-vrouw-en-vijf-kinderen?cp_src=m",
-      "quote": null,
-      "retweet": {
-        "author": "EvaVlaar",
-        "avatar": "https://pbs.twimg.com/profile_images/2076271674702405632/DfLkN7BC_normal.jpg",
-        "created_at_shanghai": "2026-12-30 18:26:56",
-        "created_at_utc": "2026-12-30T10:26:56.000Z",
-        "id": "2138220282833699299",
-        "images": [
-          "https://pbs.twimg.com/media/Hax6k04XcAA7S-V.jpg",
-          "https://pbs.twimg.com/media/Hax6k03XgAAVdfp.jpg"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Hax6k04XcAA7S-V.jpg",
-            "width": 1199,
-            "height": 674
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Hax6k03XgAAVdfp.jpg",
-            "width": 1195,
-            "height": 1200
-          }
-        ],
-        "name": "Eva Vlaardingerbroek",
-        "text": "Ben (39), a Dutch father of five, was murdered last Sunday by three \"teenage boys\". On Saturday he had stood up for his daughter when the same boys harassed her.\n\nThe next day, they took revenge and stabbed Ben several times. He tried to escape in his car, but lost control and crashed into a house, dying from his stab wounds and blood loss.\n\nThe media are completely silent about the suspects' background. That tells us enough. Things like this, these types of retaliation killings, didn't used to happen here. \n\nA father who does what every father should do, standing up for his daughter, pays for it with his life in Europe 2026; because some pieces of shit think they have the right to rob five Dutch children and a wife of their beloved husband and father, just because he reprimanded them. \n\nHow many more times is all I can ask. \n\nRest in peace, Ben. You died a hero standing up for your child, but this should never have happened to you. We will fight for you with @SaveEuropeAct. \n\nHere’s the GoFundMe started by his friends to cover the funeral costs and to support his wife and children: \n\nhttps://www.gofundme.com/f/voor-ben-steun-zijn-vrouw-en-vijf-kinderen?cp_src=m",
-        "url": "https://x.com/EvaVlaar/status/2138220282833699299"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 523,
-        "likes": 13260,
-        "quotes": 144,
-        "replies": 487,
-        "retweets": 3815,
-        "views": 235160
-      },
-      "url": "https://x.com/elonmusk/status/2138278599060812208",
-      "images": [
-        "https://pbs.twimg.com/media/Hax6k04XcAA7S-V.jpg",
-        "https://pbs.twimg.com/media/Hax6k03XgAAVdfp.jpg"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Hax6k04XcAA7S-V.jpg",
-          "width": 1199,
-          "height": 674
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Hax6k03XgAAVdfp.jpg",
-          "width": 1195,
-          "height": 1200
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138278341236985977",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-30T14:17:38.000Z",
-      "created_at_shanghai": "2026-12-30 22:17:38",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Solid state transformers are the future",
-      "quote": {
-        "author": "XFreeze",
-        "id": "2138226140041134320",
-        "images": [
-          "https://pbs.twimg.com/media/HayBVsGbgAAuOSn.jpg"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/HayBVsGbgAAuOSn.jpg",
-            "width": 2400,
-            "height": 1350
-          }
-        ],
-        "name": "X Freeze",
-        "text": "Tesla is replacing one of the oldest machines on the power grid, and now it can decide how fast SI data centers get built\n\nIt's called Powercore, and it does the work of three machines in one box: the transformer, the inverter and the breaker\n\nHere's why that matters. The grid runs on AC, but batteries, solar panels and SI chips all run on DC. So every big energy project needs heavy equipment in the middle to convert the power. The transformer in that chain is still mostly copper coils in a tank of oil, a design that is over 100 years old. Each one is made to order, and the wait for some of them now runs into years\n\nPowercore does the job with power electronics instead, the same kind of technology Tesla already builds into its cars, Superchargers and Megapacks:\n\n• 7.4 MW of continuous power from a single unit\n• 98.86% peak efficiency\n• Shuts off a fault up to 1,000x faster than a conventional breaker\n• No flammable oil, and parts can be swapped on site\n\nAt a battery site, power used to be converted twice. Powercore does it once, which cuts the losses in half. The same batteries deliver more energy\n\nIn a data center, it takes power from the grid line straight to the 800 volts DC that next-generation SI servers are moving to. Less power wasted on the way means more GPUs running on the same grid connection\n\nAnd it completes the set. Solar makes the power, Megapack stores it and Powercore delivers it. In many parts of the world, 500 MW of solar and 1.7 GWh of batteries can effectively run a 100 MW data center\n\nPowercore will be made in America, with the first units operating in 2027\n\nEveryone is racing to get more chips. Tesla is building the hardware that gets power to them",
-        "url": "https://x.com/XFreeze/status/2138226140041134320"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 21,
-        "likes": 277,
-        "quotes": 3,
-        "replies": 62,
-        "retweets": 47,
-        "views": 272984
-      },
-      "url": "https://x.com/elonmusk/status/2138278341236985977",
-      "images": [
-        "https://pbs.twimg.com/media/HayBVsGbgAAuOSn.jpg"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/HayBVsGbgAAuOSn.jpg",
-          "width": 2400,
-          "height": 1350
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 5154,
+  "total": 5157,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 13:51:48",
+  "updated_at_shanghai": "2027-01-02 13:56:42",
   "account": "elonmusk"
 }
