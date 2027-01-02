@@ -1,6 +1,34 @@
 {
   "posts": [
     {
+      "id": "2136870504304976140",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T17:03:24.000Z",
+      "created_at_shanghai": "2026-12-27 01:03:24",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@grok @bartjehoel @genericname2134 @SpaceX We’re running the GPUs much closer to peak utilization than “MFU” would suggest. You literally cannot hit sustained 100% MFU, as the denominator is impossibly high. \n\nBest realistic metrics for a given bit width are average and peak power to the training cluster divided by the max sustained power that can be delivered. \n\nHBM power draw can be surprisingly significant.\n\nAll that actually matters for training iteration speed is calendar time (iso-intelligence).",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 91,
+        "retweets": 13,
+        "replies": 24,
+        "bookmarks": 6,
+        "quotes": 2,
+        "views": 15524
+      },
+      "url": "https://x.com/elonmusk/status/2136870504304976140",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136867145707376732",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3525,47 +3553,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136496895295881605",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T16:18:48.000Z",
-      "created_at_shanghai": "2026-12-26 00:18:48",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "For the first time in history, solar has overtaken coal as China's largest source of installed electricity generation capacity 🇨🇳\n\nThe historic crossover happened in July 2026\n\n• Solar — 1,286 GW\n• Coal — 1,285 GW\n\nJust four months later, China's installed solar capacity reached 1,340 GW, up 15.7% year over year\n\nChina now has more than 2 TERAWATTS of combined solar and wind capacity\n\n• Solar — 1,340 GW\n• Wind — 720 GW\n\nThe world's largest consumer of coal is also leading the world's solar revolution",
-      "quote": {
-        "author": "XFreeze",
-        "name": "X Freeze",
-        "text": "For the first time in history, solar has overtaken coal as China's largest source of installed electricity generation capacity 🇨🇳\n\nThe historic crossover happened in July 2026\n\n• Solar — 1,286 GW\n• Coal — 1,285 GW\n\nJust four months later, China's installed solar capacity reached 1,340 GW, up 15.7% year over year\n\nChina now has more than 2 TERAWATTS of combined solar and wind capacity\n\n• Solar — 1,340 GW\n• Wind — 720 GW\n\nThe world's largest consumer of coal is also leading the world's solar revolution",
-        "url": "https://x.com/XFreeze/status/2136355718286499943"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 265,
-        "retweets": 51,
-        "replies": 29,
-        "views": 17383,
-        "bookmarks": 16,
-        "quotes": 6
-      },
-      "url": "https://x.com/elonmusk/status/2136496895295881605",
-      "images": [
-        "https://pbs.twimg.com/media/HaXcM5HakAAL5R7.jpg"
-      ],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 6,
   "page_size": 100,
-  "total": 5134,
+  "total": 5135,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 08:42:50",
+  "updated_at_shanghai": "2027-01-02 09:00:04",
   "account": "elonmusk"
 }
