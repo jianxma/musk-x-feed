@@ -1,6 +1,93 @@
 {
   "posts": [
     {
+      "id": "2139242349758927336",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-02T06:08:16.000Z",
+      "created_at_shanghai": "2027-01-02 14:08:16",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "RT @yunta_tsai",
+      "quote": {
+        "author": "yunta_tsai",
+        "avatar": "https://pbs.twimg.com/profile_images/2035915849819938816/b6kIsNMe_200x200.jpg",
+        "created_at_shanghai": "2027-01-02 07:39:51",
+        "created_at_utc": "2027-01-01T23:39:51.000Z",
+        "id": "2139144604737737214",
+        "images": [
+          "https://pbs.twimg.com/media/Ha_EmvmXgAA8VrI.jpg?name=small"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha_EmvmXgAA8VrI.jpg?name=small",
+            "width": 3112,
+            "height": 1732
+          }
+        ],
+        "name": "Yun-Ta Tsai",
+        "text": "Due to popular demand, gaming controller is supported now.",
+        "url": "https://x.com/yunta_tsai/status/2139144604737737214",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "retweet": {
+        "author": "yunta_tsai",
+        "avatar": "https://pbs.twimg.com/profile_images/2035915849819938816/b6kIsNMe_200x200.jpg",
+        "created_at_shanghai": "2027-01-02 13:44:09",
+        "created_at_utc": "2027-01-02T05:44:09.000Z",
+        "id": "2139236284111692123",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2139234779140640768/img/0CLcNUY27f_hDNZc.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1920x1080/0g5XFHJ1kcf3Y5xP.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2139234779140640768/pl/NoJzbcTkesQnS04V.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139234779140640768/img/0CLcNUY27f_hDNZc.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 81.5
+          }
+        ],
+        "name": "Yun-Ta Tsai",
+        "text": "Grok 5 just shipped a major gaming update: Torment mode, End-Game content, and full mobile support, refined through extensive self-play and real player feedback.\n\nThis is a recursive self-improving ARPG that evolves with every run.\n\nPlay it here: https://sanctuary-fan-arpg.vercel.app/",
+        "url": "https://x.com/yunta_tsai/status/2139236284111692123",
+        "verified": true,
+        "verified_type": "individual"
+      },
+      "reply_to": "",
+      "engagement": {
+        "likes": 248,
+        "retweets": 33,
+        "replies": 31,
+        "bookmarks": 41,
+        "quotes": 2,
+        "views": 25507
+      },
+      "url": "https://x.com/elonmusk/status/2139242349758927336",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2139234779140640768/img/0CLcNUY27f_hDNZc.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2139234779140640768/vid/avc1/1920x1080/0g5XFHJ1kcf3Y5xP.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2139234779140640768/pl/NoJzbcTkesQnS04V.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2139234779140640768/img/0CLcNUY27f_hDNZc.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 81.5
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2139238642644402453",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -32,6 +119,34 @@
       "images": [
         "https://pbs.twimg.com/media/Ha___cyaoAARuUl.jpg?name=small"
       ],
+      "media": [],
+      "enriched": true
+    },
+    {
+      "id": "2139238624369451462",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-02T05:53:27.000Z",
+      "created_at_shanghai": "2027-01-02 13:53:27",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@ArtificialAnlys Grok Max now offers major intelligence gains, but they only show up in very complex tasks, like big games and simulations",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 165,
+        "retweets": 9,
+        "replies": 41,
+        "bookmarks": 5,
+        "quotes": 5,
+        "views": 15339
+      },
+      "url": "https://x.com/elonmusk/status/2139238624369451462",
+      "images": [],
       "media": [],
       "enriched": true
     },
@@ -4819,113 +4934,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2139023333794455703",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T15:37:58.000Z",
-      "created_at_shanghai": "2027-01-01 23:37:58",
-      "type": "引用",
-      "type_label": "引用",
-      "text": "Troubling",
-      "quote": {
-        "author": "kevinnbass",
-        "id": "2138824346541924541",
-        "images": [
-          "https://pbs.twimg.com/media/Ha6hTgYW8AA6Uea.png?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha6hTgYW8AA6Uea.png?name=orig",
-            "width": 3000,
-            "height": 3440
-          }
-        ],
-        "name": "Kevin Bass",
-        "text": "If girls were as far behind as boys are, it would be a national emergency.\n\nMen are now rarer in college than women were in 1972.\n\nThat was the year Congress passed Title IX.\n\nThat fall women were 43.1% of America's college students [1].\n\nIn the fall of 2024 men were 42.3% [2].\n\nIn 1947 men were 71% [1].\n\nWomen passed them in 1979 and have been the majority every year since.\n\nMore men are in college now than in 1972, 8.3 million against 5.2 million [1,2].\n\nWomen went from 4.0 million to 11.3 million.\n\nMen were already down to 42.9% in 2003, and they've stayed near there since.\n\nWhere do the men go missing?\n\nAfter high school.\n\nBoys were half of the public high school graduates in 2023 [3].\n\nOf the girls who finished high school in 2024, 69.5% were in college by October [4].\n\nOf the boys, 55.4%.\n\nIn 1972 the boys were ahead, 52.7% to 46.0%.\n\nDo colleges turn men away?\n\nMen sent 43% of the applications for the fall of 2023 and were 44% of the new students [5].\n\nColleges said yes to 56% of the men's applications and 61% of the women's.\n\nIs it choice?\n\nPartly.\n\nIn 2021 Pew asked adults who had no bachelor's degree and weren't in school [6].\n\n34% of the men said a major reason was that they just didn't want to finish college.\n\n25% of the women said so.\n\nThree economists followed the high school classes of 1957, 1972 and 1992 [7].\n\nGirls narrowed the gap in math, science and test scores.\n\nBoys still got into more trouble at school and did less homework, and that's part of how women went past half.\n\nIn 1972 women were 43% of the students, and Congress banned sex discrimination in schools that take federal money [8].\n\nMen are at 42%.\n\nReferences\n\n[1] U.S. Department of Education, \"Digest of Education Statistics, table 303.10\", 2024. All college students by sex, 1947 to 2023: https://nces.ed.gov/programs/digest/d24/tables/dt24_303.10.asp\n[2] U.S. Department of Education, \"Digest of Education Statistics, table 306.10\", 2025. Fall 2024: 8,321,300 men and 11,338,300 women: https://nces.ed.gov/programs/digest/d25/tables/dt25_306.10.asp\n[3] U.S. Department of Education, \"Digest of Education Statistics, table 219.10\", 2024. School year 2022-23: 1,712,277 boys and 1,711,072 girls: https://nces.ed.gov/programs/digest/d24/tables/dt24_219.10.asp\n[4] U.S. Department of Education, \"Digest of Education Statistics, table 302.10\", 2025. In college by October of the year they finished high school, from a Census Bureau survey: https://nces.ed.gov/programs/digest/d25/tables/dt25_302.10.asp\n[5] U.S. Department of Education, \"IPEDS Admissions\", fall 2023. Our sum for the 1,814 colleges with entry requirements: https://nces.ed.gov/ipeds/datacenter/data/ADM2023.zip\n[6] Pew Research Center, \"What's behind the growing gap between men and women in college completion?\", November 8, 2021. 9,676 adults surveyed: https://www.pewresearch.org/short-reads/2021/11/08/whats-behind-the-growing-gap-between-men-and-women-in-college-completion/\n[7] Claudia Goldin, Lawrence Katz and Ilyana Kuziemko, \"The Homecoming of American College Women\", Journal of Economic Perspectives, 2006: https://www.aeaweb.org/articles?id=10.1257/jep.20.4.133\n[8] U.S. Congress, \"Education Amendments of 1972, title IX, section 901\", June 23, 1972. Page 373: https://www.govinfo.gov/content/pkg/STATUTE-86/pdf/STATUTE-86-Pg235.pdf",
-        "url": "https://x.com/kevinnbass/status/2138824346541924541"
-      },
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 50,
-        "likes": 909,
-        "quotes": 17,
-        "replies": 210,
-        "retweets": 126,
-        "views": 351615
-      },
-      "url": "https://x.com/elonmusk/status/2139023333794455703",
-      "images": [
-        "https://pbs.twimg.com/media/Ha6hTgYW8AA6Uea.png?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha6hTgYW8AA6Uea.png?name=orig",
-          "width": 3000,
-          "height": 3440
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2139022912069775649",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T15:36:18.000Z",
-      "created_at_shanghai": "2027-01-01 23:36:18",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Happy New Year, the acceleration will continue, Grok is #1 at recursive self-improvement, patriots are in control, and it’s all going to be okay.",
-      "quote": {
-        "author": "elonmusk",
-        "id": "2138751939575746665",
-        "images": [],
-        "media": [],
-        "name": "Elon Musk",
-        "text": "Importantly, Grok 5 is NOT nerfed for helping you with your AI/SI work and scores #1 in the world at doing so. \n\nAs with Tesla making all its patents open source and SpaceX launching even directly competitive satellite constellations, we believe in helping others in our fields. \n\nhttps://frontier-rsi.org",
-        "url": "https://x.com/elonmusk/status/2138751939575746665"
-      },
-      "retweet": {
-        "author": "ArtemisConsort",
-        "avatar": "https://pbs.twimg.com/profile_images/1988022644302823425/Pj3FlroP_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 06:58:38",
-        "created_at_utc": "2026-12-31T22:58:38.000Z",
-        "id": "2138771843133886596",
-        "images": [],
-        "media": [],
-        "name": "Hunter Ash",
-        "text": "Happy New Year, the acceleration will continue, Grok is #1 at recursive self-improvement, patriots are in control, and it’s all going to be okay.",
-        "url": "https://x.com/ArtemisConsort/status/2138771843133886596"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 52,
-        "likes": 1207,
-        "quotes": 6,
-        "replies": 35,
-        "retweets": 83,
-        "views": 64369
-      },
-      "url": "https://x.com/elonmusk/status/2139022912069775649",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 1,
   "page_size": 100,
-  "total": 5157,
+  "total": 5159,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 13:56:42",
+  "updated_at_shanghai": "2027-01-02 14:13:46",
   "account": "elonmusk"
 }
