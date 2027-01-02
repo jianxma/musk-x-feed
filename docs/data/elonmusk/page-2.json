@@ -1,6 +1,69 @@
 {
   "posts": [
     {
+      "id": "2139006916059910450",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T14:32:44.000Z",
+      "created_at_shanghai": "2027-01-01 22:32:44",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 takes a crack at the Grid explainer video test. \n\nFor this test, Grok 5 had access to my explainer pipeline with rendering tools, but handled the job completely solo. Writing, animating, etc.",
+      "quote": null,
+      "retweet": {
+        "author": "mikepat711",
+        "avatar": "https://pbs.twimg.com/profile_images/2006022578251419649/krgWrQpt_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 21:37:53",
+        "created_at_utc": "2027-01-01T13:37:53.000Z",
+        "id": "2138993111816876234",
+        "images": [
+          "https://pbs.twimg.com/amplify_video_thumb/2138993004996153345/img/Lv8gk_INJvWSpoZh.jpg"
+        ],
+        "media": [
+          {
+            "type": "video",
+            "url": "https://video.twimg.com/amplify_video/2138993004996153345/vid/avc1/1920x1080/Pi4AOJy6wf0xNt9P.mp4?tag=29",
+            "hls_url": "https://video.twimg.com/amplify_video/2138993004996153345/pl/hy07v8ODjhJKQq8F.m3u8?tag=29",
+            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138993004996153345/img/Lv8gk_INJvWSpoZh.jpg",
+            "width": 1920,
+            "height": 1080,
+            "duration": 276.339
+          }
+        ],
+        "name": "Mike P",
+        "text": "Grok 5 takes a crack at the Grid explainer video test. \n\nFor this test, Grok 5 had access to my explainer pipeline with rendering tools, but handled the job completely solo. Writing, animating, etc.",
+        "url": "https://x.com/mikepat711/status/2138993111816876234"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 70,
+        "likes": 405,
+        "quotes": 5,
+        "replies": 40,
+        "retweets": 53,
+        "views": 99394
+      },
+      "url": "https://x.com/elonmusk/status/2139006916059910450",
+      "images": [
+        "https://pbs.twimg.com/amplify_video_thumb/2138993004996153345/img/Lv8gk_INJvWSpoZh.jpg"
+      ],
+      "media": [
+        {
+          "type": "video",
+          "url": "https://video.twimg.com/amplify_video/2138993004996153345/vid/avc1/1920x1080/Pi4AOJy6wf0xNt9P.mp4?tag=29",
+          "hls_url": "https://video.twimg.com/amplify_video/2138993004996153345/pl/hy07v8ODjhJKQq8F.m3u8?tag=29",
+          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138993004996153345/img/Lv8gk_INJvWSpoZh.jpg",
+          "width": 1920,
+          "height": 1080,
+          "duration": 276.339
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2139005586222338213",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5626,40 +5689,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138741124215029838",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T20:56:34.000Z",
-      "created_at_shanghai": "2027-01-01 04:56:34",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@DavidSacks ❤️",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "DavidSacks",
-      "engagement": {
-        "likes": 272,
-        "retweets": 13,
-        "replies": 56,
-        "bookmarks": 5,
-        "quotes": 4,
-        "views": 18777
-      },
-      "url": "https://x.com/elonmusk/status/2138741124215029838",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5141,
+  "total": 5142,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 10:04:03",
+  "updated_at_shanghai": "2027-01-02 10:21:50",
   "account": "elonmusk"
 }
