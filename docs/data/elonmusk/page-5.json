@@ -1,6 +1,117 @@
 {
   "posts": [
     {
+      "id": "2138088310027563104",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T01:42:31.000Z",
+      "created_at_shanghai": "2026-12-30 09:42:31",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Join us!",
+      "quote": {
+        "author": "marklhspace",
+        "id": "2138054420730663399",
+        "images": [
+          "https://pbs.twimg.com/media/HavjKa6aQAAYkMd.jpg"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/HavjKa6aQAAYkMd.jpg",
+            "width": 900,
+            "height": 1200
+          }
+        ],
+        "name": "Mark Hill",
+        "text": "I recently joined @SpaceXSI to work on the new C++ training stack. It’s been really exciting working across the stack, from CUDA kernels to cluster networking. My work directly impacts the shape and capability of future models, which then build things like future Starship and Starlink generations!\n\nThank you to everyone at Etched, it was great learning from you all and building inference hardware. Writing performant C++ for accelerator firmware prepared me well for optimizing the custom C++ training codebase\n\nIf you want to join the team, reach out!",
+        "url": "https://x.com/marklhspace/status/2138054420730663399"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 54,
+        "likes": 938,
+        "quotes": 14,
+        "replies": 291,
+        "retweets": 110,
+        "views": 304257
+      },
+      "url": "https://x.com/elonmusk/status/2138088310027563104",
+      "images": [
+        "https://pbs.twimg.com/media/HavjKa6aQAAYkMd.jpg"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/HavjKa6aQAAYkMd.jpg",
+          "width": 900,
+          "height": 1200
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2138079925211181422",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-30T01:09:12.000Z",
+      "created_at_shanghai": "2026-12-30 09:09:12",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "FSD made this owner cry 😭 \nJust saw the post on Reddit. It's beautiful, isn't it?\n\n@elonmusk @TeslaSI @aelluswamy @Tesla",
+      "quote": null,
+      "retweet": {
+        "author": "magiicmark95",
+        "avatar": "https://pbs.twimg.com/profile_images/1974834068417040385/PWGQVHi3_normal.jpg",
+        "created_at_shanghai": "2026-12-30 03:43:55",
+        "created_at_utc": "2026-12-29T19:43:55.000Z",
+        "id": "2137998064015261713",
+        "images": [
+          "https://pbs.twimg.com/media/Haux58DWgAAlsSi.jpg"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Haux58DWgAAlsSi.jpg",
+            "width": 1440,
+            "height": 868
+          }
+        ],
+        "name": "Mark Hansen 🇩🇰",
+        "text": "FSD made this owner cry 😭 \nJust saw the post on Reddit. It's beautiful, isn't it?\n\n@elonmusk @TeslaSI @aelluswamy @Tesla",
+        "url": "https://x.com/magiicmark95/status/2137998064015261713"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 28,
+        "likes": 873,
+        "quotes": 5,
+        "replies": 35,
+        "retweets": 89,
+        "views": 34737
+      },
+      "url": "https://x.com/elonmusk/status/2138079925211181422",
+      "images": [
+        "https://pbs.twimg.com/media/Haux58DWgAAlsSi.jpg"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Haux58DWgAAlsSi.jpg",
+          "width": 1440,
+          "height": 868
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2138079449136636356",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4239,164 +4350,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2137543141351886950",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-28T13:36:13.000Z",
-      "created_at_shanghai": "2026-12-28 21:36:13",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@beffjezos @naval Super intelligences on opposite sides of Earth will do exaflops of compute in the time it takes for light to travel back and forth",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "elonmusk",
-      "engagement": {
-        "likes": 44,
-        "retweets": 7,
-        "replies": 5,
-        "bookmarks": 4,
-        "quotes": 0,
-        "views": 14815
-      },
-      "url": "https://x.com/elonmusk/status/2137543141351886950",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2137541623642796173",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-28T13:30:11.000Z",
-      "created_at_shanghai": "2026-12-28 21:30:11",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "In the near future, all fuel will be produced directly from solar panels, air, and water. It’ll solve climate change and radically rebalance global power (who cares about the Straits of Hormuz when any open land is enough for energy independence).",
-      "quote": {
-        "author": "CJHandmer",
-        "id": "2137423405225779501",
-        "images": [
-          "https://pbs.twimg.com/media/Haj9GMobwAAreic.jpg",
-          "https://pbs.twimg.com/media/Haj9GMpbIAAJoPo.jpg",
-          "https://pbs.twimg.com/media/Haj9GMpasAA_TC9.jpg"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Haj9GMobwAAreic.jpg",
-            "width": 1536,
-            "height": 2048
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Haj9GMpbIAAJoPo.jpg",
-            "width": 1536,
-            "height": 2048
-          },
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Haj9GMpasAA_TC9.jpg",
-            "width": 1536,
-            "height": 2048
-          }
-        ],
-        "name": "Casey Handmer",
-        "quote": {
-          "author": "KyleCherrick",
-          "id": "2137236313091051624",
-          "images": [
-            "https://pbs.twimg.com/media/Haj9GMobwAAreic.jpg",
-            "https://pbs.twimg.com/media/Haj9GMpbIAAJoPo.jpg",
-            "https://pbs.twimg.com/media/Haj9GMpasAA_TC9.jpg"
-          ],
-          "media": [
-            {
-              "height": 2048,
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/Haj9GMobwAAreic.jpg",
-              "width": 1536
-            },
-            {
-              "height": 2048,
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/Haj9GMpbIAAJoPo.jpg",
-              "width": 1536
-            },
-            {
-              "height": 2048,
-              "type": "photo",
-              "url": "https://pbs.twimg.com/media/Haj9GMpasAA_TC9.jpg",
-              "width": 1536
-            }
-          ],
-          "name": "Kyle Cherrick",
-          "text": "And so it begins. The era of synthetic hydrocarbons made from sunlight, air, and water was ushered in by technologists including @CJHandmer and the team at @TerraformIndies \n\nGoodbye fossil fuels.",
-          "url": "https://x.com/KyleCherrick/status/2137236313091051624"
-        },
-        "text": "Five years of toil @TerraformIndies and we got synthetic fuel in the hands of customers. We could have done it faster if we cut a bunch of corners but we did it in the best style and have a very clear path to scale and profit. Looking forward to 2027 when the trickle becomes a flood.\n\n引用 @KyleCherrick：\nAnd so it begins. The era of synthetic hydrocarbons made from sunlight, air, and water was ushered in by technologists including @CJHandmer and the team at @TerraformIndies \n\nGoodbye fossil fuels.",
-        "url": "https://x.com/CJHandmer/status/2137423405225779501"
-      },
-      "retweet": {
-        "author": "_sholtodouglas",
-        "avatar": "https://pbs.twimg.com/profile_images/2003274349906919424/GyoVg0kX_normal.jpg",
-        "created_at_shanghai": "2026-12-28 17:23:56",
-        "created_at_utc": "2026-12-28T09:23:56.000Z",
-        "id": "2137479653036318720",
-        "images": [],
-        "name": "Sholto Douglas",
-        "text": "In the near future, all fuel will be produced directly from solar panels, air, and water. It’ll solve climate change and radically rebalance global power (who cares about the Straits of Hormuz when any open land is enough for energy independence).",
-        "url": "https://x.com/_sholtodouglas/status/2137479653036318720"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 81,
-        "likes": 511,
-        "quotes": 7,
-        "replies": 31,
-        "retweets": 34,
-        "views": 24219
-      },
-      "url": "https://x.com/elonmusk/status/2137541623642796173",
-      "images": [
-        "https://pbs.twimg.com/media/Haj9GMobwAAreic.jpg",
-        "https://pbs.twimg.com/media/Haj9GMpbIAAJoPo.jpg",
-        "https://pbs.twimg.com/media/Haj9GMpasAA_TC9.jpg"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Haj9GMobwAAreic.jpg",
-          "width": 1536,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Haj9GMpbIAAJoPo.jpg",
-          "width": 1536,
-          "height": 2048
-        },
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Haj9GMpasAA_TC9.jpg",
-          "width": 1536,
-          "height": 2048
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 5,
   "page_size": 100,
-  "total": 5228,
+  "total": 5230,
   "total_pages": 53,
-  "updated_at_shanghai": "2027-01-02 20:58:25",
+  "updated_at_shanghai": "2027-01-02 21:03:03",
   "account": "elonmusk"
 }
