@@ -1,6 +1,63 @@
 {
   "posts": [
     {
+      "id": "2138897498634649836",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T07:17:57.000Z",
+      "created_at_shanghai": "2027-01-01 15:17:57",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "BREAKING: Grok 5 takes the #1 spot on the Three.js benchmark for generating 3D scenes, beating 66 other AI models.\n\nAt just $0.69 per evaluation, it is also 64% cheaper than Opus 5.6 High and 30% cheaper than GPT-6.3 Astra High.",
+      "quote": null,
+      "retweet": {
+        "author": "cb_doge",
+        "avatar": "https://pbs.twimg.com/profile_images/1498070100393754625/C2V-fbll_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 13:21:12",
+        "created_at_utc": "2027-01-01T05:21:12.000Z",
+        "id": "2138868117988352318",
+        "images": [
+          "https://pbs.twimg.com/media/Ha7JNt9agAA0_u9.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha7JNt9agAA0_u9.jpg?name=orig",
+            "width": 1253,
+            "height": 1094
+          }
+        ],
+        "name": "DogeDesigner",
+        "text": "BREAKING: Grok 5 takes the #1 spot on the Three.js benchmark for generating 3D scenes, beating 66 other AI models.\n\nAt just $0.69 per evaluation, it is also 64% cheaper than Opus 5.6 High and 30% cheaper than GPT-6.3 Astra High.",
+        "url": "https://x.com/cb_doge/status/2138868117988352318"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 34,
+        "likes": 465,
+        "quotes": 10,
+        "replies": 58,
+        "retweets": 61,
+        "views": 71844
+      },
+      "url": "https://x.com/elonmusk/status/2138897498634649836",
+      "images": [
+        "https://pbs.twimg.com/media/Ha7JNt9agAA0_u9.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7JNt9agAA0_u9.jpg?name=orig",
+          "width": 1253,
+          "height": 1094
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2138897431504801971",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5559,51 +5616,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138724133496078695",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T19:49:03.000Z",
-      "created_at_shanghai": "2027-01-01 03:49:03",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok 5 feels underappreciated by the market.\n\nFirst time Elon has said that any version of Grok is “exceeding all publicly released frontier models” on their proprietary, internal engineering benchmarks and continuing to improve.\n\nMeans that SpaceX will likely allocate more compute internally so tighter supply/demand for compute overall.\n\nThis is the most competitive the frontier has ever been. Training spend should stay strong and perhaps even accelerate despite “compute multipliers.”\n\ni.e. Google and Meta have spent ~$650 billion on capex since 2023 and they are finally at the frontier (or near it in the case of Meta). And people think they are going to cut training spend and/or capex? Now? Right when they’ve gotten what they were chasing?\n\nStranger things have happened, but I think more likely they put the pedal down and SpaceX has had the pedal down the entire time. Which will make it hard for Anthropic or OpenAI to change course.\n\nOne lab dominated the frontier for most of 2026 with Neon and Astra entering the chat late in the year. \n\nGrok 5 means there will clearly be four labs at the frontier as we enter 2027 and a new version of Muse could make it five. \n\nSuper different competitive dynamics with important implications for AI infra *and* apps.",
-      "quote": null,
-      "retweet": {
-        "author": "GavinSBaker",
-        "avatar": "https://pbs.twimg.com/profile_images/2121420454007287808/qfwPVEKD_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 01:05:30",
-        "created_at_utc": "2026-12-31T17:05:30.000Z",
-        "id": "2138682976095392060",
-        "images": [],
-        "media": [],
-        "name": "Gavin Baker",
-        "text": "Grok 5 feels underappreciated by the market.\n\nFirst time Elon has said that any version of Grok is “exceeding all publicly released frontier models” on their proprietary, internal engineering benchmarks and continuing to improve.\n\nMeans that SpaceX will likely allocate more compute internally so tighter supply/demand for compute overall.\n\nThis is the most competitive the frontier has ever been. Training spend should stay strong and perhaps even accelerate despite “compute multipliers.”\n\ni.e. Google and Meta have spent ~$650 billion on capex since 2023 and they are finally at the frontier (or near it in the case of Meta). And people think they are going to cut training spend and/or capex? Now? Right when they’ve gotten what they were chasing?\n\nStranger things have happened, but I think more likely they put the pedal down and SpaceX has had the pedal down the entire time. Which will make it hard for Anthropic or OpenAI to change course.\n\nOne lab dominated the frontier for most of 2026 with Neon and Astra entering the chat late in the year. \n\nGrok 5 means there will clearly be four labs at the frontier as we enter 2027 and a new version of Muse could make it five. \n\nSuper different competitive dynamics with important implications for AI infra *and* apps.",
-        "url": "https://x.com/GavinSBaker/status/2138682976095392060"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 170,
-        "likes": 1732,
-        "quotes": 31,
-        "replies": 182,
-        "retweets": 136,
-        "views": 145821
-      },
-      "url": "https://x.com/elonmusk/status/2138724133496078695",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5135,
+  "total": 5136,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 09:00:04",
+  "updated_at_shanghai": "2027-01-02 09:01:34",
   "account": "elonmusk"
 }
