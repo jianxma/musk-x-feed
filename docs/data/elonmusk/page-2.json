@@ -1,6 +1,162 @@
 {
   "posts": [
     {
+      "id": "2139014982553800768",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T15:04:47.000Z",
+      "created_at_shanghai": "2027-01-01 23:04:47",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 Beta stands out on our @databricks' benchmarks. It excels at the data reasoning and long-horizon tasks for enterprises. \n\n• On our OfficeQA Pro V2 benchmark, it now sits at the frontier tier with 6.3 Astra and Gemini Neon. \n• It achieves the new SOTA score on our LongHorizonBench, demonstrating great performance at the long-running tasks!\n\nA truly big leap forward. Congrats to the @SpaceXSI team!",
+      "quote": null,
+      "retweet": {
+        "author": "ivanzhouyq",
+        "avatar": "https://pbs.twimg.com/profile_images/1845305605642387456/7-sWk9rb_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 14:08:17",
+        "created_at_utc": "2027-01-01T06:08:17.000Z",
+        "id": "2138879966637154401",
+        "images": [
+          "https://pbs.twimg.com/media/Ha7Tv77bgAAaBcw.jpg?name=orig",
+          "https://pbs.twimg.com/media/Ha7Txy5b0AAr4Aj.jpg?name=orig",
+          "https://pbs.twimg.com/media/Ha7TzU6aUAAg2Ol.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha7Tv77bgAAaBcw.jpg?name=orig",
+            "width": 1600,
+            "height": 2000
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha7Txy5b0AAr4Aj.jpg?name=orig",
+            "width": 1600,
+            "height": 1600
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha7TzU6aUAAg2Ol.jpg?name=orig",
+            "width": 1600,
+            "height": 1600
+          }
+        ],
+        "name": "Ivan Zhou",
+        "text": "Grok 5 Beta stands out on our @databricks' benchmarks. It excels at the data reasoning and long-horizon tasks for enterprises. \n\n• On our OfficeQA Pro V2 benchmark, it now sits at the frontier tier with 6.3 Astra and Gemini Neon. \n• It achieves the new SOTA score on our LongHorizonBench, demonstrating great performance at the long-running tasks!\n\nA truly big leap forward. Congrats to the @SpaceXSI team!",
+        "url": "https://x.com/ivanzhouyq/status/2138879966637154401"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 28,
+        "likes": 303,
+        "quotes": 3,
+        "replies": 8,
+        "retweets": 32,
+        "views": 28225
+      },
+      "url": "https://x.com/elonmusk/status/2139014982553800768",
+      "images": [
+        "https://pbs.twimg.com/media/Ha7Tv77bgAAaBcw.jpg?name=orig",
+        "https://pbs.twimg.com/media/Ha7Txy5b0AAr4Aj.jpg?name=orig",
+        "https://pbs.twimg.com/media/Ha7TzU6aUAAg2Ol.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7Tv77bgAAaBcw.jpg?name=orig",
+          "width": 1600,
+          "height": 2000
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7Txy5b0AAr4Aj.jpg?name=orig",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha7TzU6aUAAg2Ol.jpg?name=orig",
+          "width": 1600,
+          "height": 1600
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2139014945052479604",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T15:04:38.000Z",
+      "created_at_shanghai": "2027-01-01 23:04:38",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Grok 5 looks really strong, especially in the external evaluations from Databricks, Semianalysis, Mercor, Harvey and FrontierRSI thus far.\n\nWe now have the most competitive frontier ever and Grok 5 should improve rapidly given it has likely only had a fraction of the RL that went into Astra 6.3, Opus 5.6 and Neon. A successful 3.6T training run for Grok would be significant as would move rapidly from there to even larger models that can be used as teachers.\n\nThe fact that Grok 5 looks like the best model for cybersecurity has important commercial implications: cybersecurity and coding are likely now the two biggest verticals with the lowest switching costs.\n\nSpaceX will likely allocate less compute externally *and* everyone at the frontier will probably spend more on training than anticipated a few months ago.\n\nAfter spending 6 months discussing compute multipliers and efficiencies, everyone is going to rediscover scaling laws especially as the Rubin clusters come online.\n\nCombination of less external compute supply and higher demand should be good for AI infrastructure. Prices for large coherent clusters should go up significantly as a result. Possible that SpaceX compute revenue is similar/higher than expected while dedicating less gigawatts to external customers if prices go up as a result of improving supply/demand. Painful for competitors who are not vertically integrated if it works out this way.\n\nMore competition at the frontier is also really good for the app layer. We were already seeing significantly more discounting from the frontier labs late in the fourth quarter as a result of the increasing competitiveness of Astra 6.3 and Neon.",
+      "quote": null,
+      "retweet": {
+        "author": "GavinSBaker",
+        "avatar": "https://pbs.twimg.com/profile_images/2121420454007287808/qfwPVEKD_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 22:04:39",
+        "created_at_utc": "2027-01-01T14:04:39.000Z",
+        "id": "2138999850565767522",
+        "images": [
+          "https://pbs.twimg.com/media/Ha9BBuvW0AAefB8.jpg?name=orig",
+          "https://pbs.twimg.com/media/Ha9BBuxWsAA__8j.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha9BBuvW0AAefB8.jpg?name=orig",
+            "width": 1088,
+            "height": 612
+          },
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha9BBuxWsAA__8j.jpg?name=orig",
+            "width": 972,
+            "height": 972
+          }
+        ],
+        "name": "Gavin Baker",
+        "text": "Grok 5 looks really strong, especially in the external evaluations from Databricks, Semianalysis, Mercor, Harvey and FrontierRSI thus far.\n\nWe now have the most competitive frontier ever and Grok 5 should improve rapidly given it has likely only had a fraction of the RL that went into Astra 6.3, Opus 5.6 and Neon. A successful 3.6T training run for Grok would be significant as would move rapidly from there to even larger models that can be used as teachers.\n\nThe fact that Grok 5 looks like the best model for cybersecurity has important commercial implications: cybersecurity and coding are likely now the two biggest verticals with the lowest switching costs.\n\nSpaceX will likely allocate less compute externally *and* everyone at the frontier will probably spend more on training than anticipated a few months ago.\n\nAfter spending 6 months discussing compute multipliers and efficiencies, everyone is going to rediscover scaling laws especially as the Rubin clusters come online.\n\nCombination of less external compute supply and higher demand should be good for AI infrastructure. Prices for large coherent clusters should go up significantly as a result. Possible that SpaceX compute revenue is similar/higher than expected while dedicating less gigawatts to external customers if prices go up as a result of improving supply/demand. Painful for competitors who are not vertically integrated if it works out this way.\n\nMore competition at the frontier is also really good for the app layer. We were already seeing significantly more discounting from the frontier labs late in the fourth quarter as a result of the increasing competitiveness of Astra 6.3 and Neon.",
+        "url": "https://x.com/GavinSBaker/status/2138999850565767522"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 101,
+        "likes": 580,
+        "quotes": 10,
+        "replies": 67,
+        "retweets": 54,
+        "views": 49869
+      },
+      "url": "https://x.com/elonmusk/status/2139014945052479604",
+      "images": [
+        "https://pbs.twimg.com/media/Ha9BBuvW0AAefB8.jpg?name=orig",
+        "https://pbs.twimg.com/media/Ha9BBuxWsAA__8j.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9BBuvW0AAefB8.jpg?name=orig",
+          "width": 1088,
+          "height": 612
+        },
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9BBuxWsAA__8j.jpg?name=orig",
+          "width": 972,
+          "height": 972
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2139013810967249367",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5601,132 +5757,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138743211526934700",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T21:04:52.000Z",
-      "created_at_shanghai": "2027-01-01 05:04:52",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solving other difficult tasks",
-      "quote": null,
-      "retweet": {
-        "author": "SpaceXSI",
-        "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 04:43:44",
-        "created_at_utc": "2026-12-31T20:43:44.000Z",
-        "id": "2138737894349029794",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2138733852075884544/img/W6Y2akFziHN4Par9.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2138733852075884544/vid/avc1/1920x1080/62gVLvA5_ODd2fka.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2138733852075884544/pl/cCYjfRTUywUcVXsq.m3u8?tag=29&tp=1",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138733852075884544/img/W6Y2akFziHN4Par9.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 25
-          }
-        ],
-        "name": "SpaceX Super Intelligence",
-        "text": "Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solving other difficult tasks",
-        "url": "https://x.com/SpaceXSI/status/2138737894349029794"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 48,
-        "likes": 822,
-        "quotes": 20,
-        "replies": 5,
-        "retweets": 46,
-        "views": 19734
-      },
-      "url": "https://x.com/elonmusk/status/2138743211526934700",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2138733852075884544/img/W6Y2akFziHN4Par9.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2138733852075884544/vid/avc1/1920x1080/62gVLvA5_ODd2fka.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2138733852075884544/pl/cCYjfRTUywUcVXsq.m3u8?tag=29&tp=1",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138733852075884544/img/W6Y2akFziHN4Par9.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 25
-        }
-      ],
-      "enriched": true
-    },
-    {
-      "id": "2138743183966441662",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T21:04:45.000Z",
-      "created_at_shanghai": "2027-01-01 05:04:45",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level",
-      "quote": null,
-      "retweet": {
-        "author": "SpaceXSI",
-        "avatar": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 04:43:43",
-        "created_at_utc": "2026-12-31T20:43:43.000Z",
-        "id": "2138737892050514315",
-        "images": [
-          "https://pbs.twimg.com/media/Ha5Pw8WWgAEjI0u.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha5Pw8WWgAEjI0u.jpg?name=orig",
-            "width": 3200,
-            "height": 1800
-          }
-        ],
-        "name": "SpaceX Super Intelligence",
-        "text": "Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level",
-        "url": "https://x.com/SpaceXSI/status/2138737892050514315"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 38,
-        "likes": 960,
-        "quotes": 19,
-        "replies": 9,
-        "retweets": 64,
-        "views": 23315
-      },
-      "url": "https://x.com/elonmusk/status/2138743183966441662",
-      "images": [
-        "https://pbs.twimg.com/media/Ha5Pw8WWgAEjI0u.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha5Pw8WWgAEjI0u.jpg?name=orig",
-          "width": 3200,
-          "height": 1800
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5147,
+  "total": 5149,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 11:58:43",
+  "updated_at_shanghai": "2027-01-02 13:41:37",
   "account": "elonmusk"
 }
