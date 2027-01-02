@@ -1,6 +1,91 @@
 {
   "posts": [
     {
+      "id": "2139138136555012107",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T23:14:09.000Z",
+      "created_at_shanghai": "2027-01-02 07:14:09",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "On clean, uncontaminated benchmarks, Grok 5 just debuted at #1 by the widest margin we've recorded.\n\nBenchAudit True Index (audited, clean evals only):\n\n- Overall: 77.9 vs. Opus 5.6 at 73.9 (+4 lead)\n- Long-Horizon: 76.3 vs. Opus 5.6 at 73.8 (+2.5 lead)\n- Domains leads vs. Opus 5.6: Programming & Cyber at 83.5 (+8.2), Science & Medical at 80.5 (+4.5) and Legal at 73.3 (+1.5)\n\nHuge turnaround from Grok 4.7 by @elonmusk and @SpaceXSI \n\nStill early, expect movement as more independent evals land. TrueIndex v2 is coming soon with stricter coverage rules and updated weighting/scoring formula.",
+      "quote": null,
+      "retweet": {
+        "author": "BenchAudit",
+        "avatar": "https://pbs.twimg.com/profile_images/2131537021134950400/Aq9spF1R_200x200.jpg",
+        "created_at_shanghai": "2027-01-02 00:39:51",
+        "created_at_utc": "2027-01-01T16:39:51.000Z",
+        "id": "2139038907366883798",
+        "images": [
+          "https://pbs.twimg.com/media/Ha9kX_yXYAAQIyr.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha9kX_yXYAAQIyr.jpg?name=orig",
+            "width": 1742,
+            "height": 942
+          }
+        ],
+        "name": "BenchAudit",
+        "text": "On clean, uncontaminated benchmarks, Grok 5 just debuted at #1 by the widest margin we've recorded.\n\nBenchAudit True Index (audited, clean evals only):\n\n- Overall: 77.9 vs. Opus 5.6 at 73.9 (+4 lead)\n- Long-Horizon: 76.3 vs. Opus 5.6 at 73.8 (+2.5 lead)\n- Domains leads vs. Opus 5.6: Programming & Cyber at 83.5 (+8.2), Science & Medical at 80.5 (+4.5) and Legal at 73.3 (+1.5)\n\nHuge turnaround from Grok 4.7 by @elonmusk and @spacexai \n\nStill early, expect movement as more independent evals land. TrueIndex v2 is coming soon with stricter coverage rules and updated weighting/scoring formula.",
+        "url": "https://x.com/BenchAudit/status/2139038907366883798"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 80,
+        "likes": 702,
+        "quotes": 15,
+        "replies": 26,
+        "retweets": 85,
+        "views": 57268
+      },
+      "url": "https://x.com/elonmusk/status/2139138136555012107",
+      "images": [
+        "https://pbs.twimg.com/media/Ha9kX_yXYAAQIyr.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha9kX_yXYAAQIyr.jpg?name=orig",
+          "width": 1742,
+          "height": 942
+        }
+      ],
+      "enriched": true
+    },
+    {
+      "id": "2139137186490363987",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T23:10:23.000Z",
+      "created_at_shanghai": "2027-01-02 07:10:23",
+      "type": "回复",
+      "type_label": "回复",
+      "text": "@dogeofficialceo We are changing our ToS to be consistent with this philosophy",
+      "quote": null,
+      "retweet": null,
+      "reply_to": "dogeofficialceo",
+      "engagement": {
+        "likes": 487,
+        "retweets": 43,
+        "replies": 82,
+        "bookmarks": 19,
+        "quotes": 14,
+        "views": 21392
+      },
+      "url": "https://x.com/elonmusk/status/2139137186490363987",
+      "images": [],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2139137013236244589",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5014,103 +5099,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2138886923020054718",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T06:35:55.000Z",
-      "created_at_shanghai": "2027-01-01 14:35:55",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@XFreeze The NLL is not yet better than the 1.8T, but it’s absolutely trending there and will end up significantly better",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "XFreeze",
-      "engagement": {
-        "likes": 53,
-        "retweets": 9,
-        "replies": 14,
-        "bookmarks": 4,
-        "quotes": 1,
-        "views": 11222
-      },
-      "url": "https://x.com/elonmusk/status/2138886923020054718",
-      "images": [],
-      "media": [],
-      "enriched": true
-    },
-    {
-      "id": "2138886033399767275",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T06:32:23.000Z",
-      "created_at_shanghai": "2027-01-01 14:32:23",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "Grok 5 literally made this entire 67-second video of a futuristic city on Mars, with Cybertrucks driving through the streets and Optimus robots watching Starship come in for a landing\n\nGrok 5 is absolutely insane 🤯",
-      "quote": null,
-      "retweet": {
-        "author": "XFreeze",
-        "avatar": "https://pbs.twimg.com/profile_images/1876785200010539008/2_HFJjq9_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 13:22:00",
-        "created_at_utc": "2027-01-01T05:22:00.000Z",
-        "id": "2138868319323070653",
-        "images": [
-          "https://pbs.twimg.com/amplify_video_thumb/2138853391015292928/img/2VTNviE1WPB6Vh-I.jpg"
-        ],
-        "media": [
-          {
-            "type": "video",
-            "url": "https://video.twimg.com/amplify_video/2138853391015292928/vid/avc1/1920x1080/qprlU9R6Jvyf5NBh.mp4?tag=29",
-            "hls_url": "https://video.twimg.com/amplify_video/2138853391015292928/pl/9jy38pBKoA37EY-O.m3u8?tag=29&v=cfc",
-            "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138853391015292928/img/2VTNviE1WPB6Vh-I.jpg",
-            "width": 1920,
-            "height": 1080,
-            "duration": 67.413
-          }
-        ],
-        "name": "X Freeze",
-        "text": "Grok 5 literally made this entire 67-second video of a futuristic city on Mars, with Cybertrucks driving through the streets and Optimus robots watching Starship come in for a landing\n\nGrok 5 is absolutely insane 🤯",
-        "url": "https://x.com/XFreeze/status/2138868319323070653"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 40,
-        "likes": 492,
-        "quotes": 16,
-        "replies": 69,
-        "retweets": 62,
-        "views": 27181
-      },
-      "url": "https://x.com/elonmusk/status/2138886033399767275",
-      "images": [
-        "https://pbs.twimg.com/amplify_video_thumb/2138853391015292928/img/2VTNviE1WPB6Vh-I.jpg"
-      ],
-      "media": [
-        {
-          "type": "video",
-          "url": "https://video.twimg.com/amplify_video/2138853391015292928/vid/avc1/1920x1080/qprlU9R6Jvyf5NBh.mp4?tag=29",
-          "hls_url": "https://video.twimg.com/amplify_video/2138853391015292928/pl/9jy38pBKoA37EY-O.m3u8?tag=29&v=cfc",
-          "thumbnail_url": "https://pbs.twimg.com/amplify_video_thumb/2138853391015292928/img/2VTNviE1WPB6Vh-I.jpg",
-          "width": 1920,
-          "height": 1080,
-          "duration": 67.413
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5226,
+  "total": 5228,
   "total_pages": 53,
-  "updated_at_shanghai": "2027-01-02 20:56:50",
+  "updated_at_shanghai": "2027-01-02 20:58:25",
   "account": "elonmusk"
 }
