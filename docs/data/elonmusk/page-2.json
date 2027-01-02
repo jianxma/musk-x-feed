@@ -1,6 +1,60 @@
 {
   "posts": [
     {
+      "id": "2139179424780067309",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-02T01:58:13.000Z",
+      "created_at_shanghai": "2027-01-02 09:58:13",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Grok 5",
+      "quote": {
+        "author": "TimSweeneyEpic",
+        "id": "2139176558183293074",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
+            "width": 3200,
+            "height": 3200
+          }
+        ],
+        "name": "Tim Sweeney",
+        "text": "Tried Grok 5. A bit faster and way more reliable than Neon, has a similar ability to concisely explain high level reasoning (vs spewing facts and equations), and so far looks comparable in intelligence to Opus 5.6 and Astra 6.3 at ~3x their speed. SpaceXAI is a contender!\n\n引用 @SpaceXSI：\nGrok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies.",
+        "url": "https://x.com/TimSweeneyEpic/status/2139176558183293074"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 23,
+        "likes": 886,
+        "quotes": 20,
+        "replies": 225,
+        "retweets": 104,
+        "views": 290054
+      },
+      "url": "https://x.com/elonmusk/status/2139179424780067309",
+      "images": [
+        "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg?name=orig",
+          "width": 3200,
+          "height": 3200
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2139171073308737567",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -4950,69 +5004,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2139005518161047758",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2027-01-01T14:27:10.000Z",
-      "created_at_shanghai": "2027-01-01 22:27:10",
-      "type": "转发",
-      "type_label": "转发",
-      "text": "I gave Grok 5 a few sentences and it built me a full 3D game. About 30 minutes later I had a playable game.\n\nYou don't need any experience to do this now. Games, apps, tools, whatever you've been wanting to make. Describe it in Grok Build, then publish it and share the link with anyone.\n\nThe whole thing is about 23 MB and runs in your browser.\n\nIt works on your phone too. It has full touch controls, aim assist and a lighter 10 MB mobile version.\n\nLink to play in my comments.",
-      "quote": null,
-      "retweet": {
-        "author": "tetsuoai",
-        "avatar": "https://pbs.twimg.com/profile_images/2138742694465953792/BA66nwpa_200x200.jpg",
-        "created_at_shanghai": "2027-01-01 19:51:48",
-        "created_at_utc": "2027-01-01T11:51:48.000Z",
-        "id": "2138966417479549200",
-        "images": [
-          "https://pbs.twimg.com/media/Ha8iMnabsAAycLs.jpg?name=orig"
-        ],
-        "media": [
-          {
-            "type": "photo",
-            "url": "https://pbs.twimg.com/media/Ha8iMnabsAAycLs.jpg?name=orig",
-            "width": 1688,
-            "height": 780
-          }
-        ],
-        "name": "tetsuo",
-        "text": "I gave Grok 5 a few sentences and it built me a full 3D game. About 30 minutes later I had a playable game.\n\nYou don't need any experience to do this now. Games, apps, tools, whatever you've been wanting to make. Describe it in Grok Build, then publish it and share the link with anyone.\n\nThe whole thing is about 23 MB and runs in your browser.\n\nIt works on your phone too. It has full touch controls, aim assist and a lighter 10 MB mobile version.\n\nLink to play in my comments.",
-        "url": "https://x.com/tetsuoai/status/2138966417479549200"
-      },
-      "reply_to": "",
-      "engagement": {
-        "bookmarks": 72,
-        "likes": 538,
-        "quotes": 16,
-        "replies": 92,
-        "retweets": 99,
-        "views": 38790
-      },
-      "url": "https://x.com/elonmusk/status/2139005518161047758",
-      "images": [
-        "https://pbs.twimg.com/media/Ha8iMnabsAAycLs.jpg?name=orig"
-      ],
-      "media": [
-        {
-          "type": "photo",
-          "url": "https://pbs.twimg.com/media/Ha8iMnabsAAycLs.jpg?name=orig",
-          "width": 1688,
-          "height": 780
-        }
-      ],
-      "enriched": true
     }
   ],
   "page": 2,
   "page_size": 100,
-  "total": 5239,
+  "total": 5240,
   "total_pages": 53,
-  "updated_at_shanghai": "2027-01-02 21:18:17",
+  "updated_at_shanghai": "2027-01-02 21:19:51",
   "account": "elonmusk"
 }
