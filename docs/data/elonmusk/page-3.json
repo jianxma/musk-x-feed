@@ -1,6 +1,63 @@
 {
   "posts": [
     {
+      "id": "2138880863404163108",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2027-01-01T06:11:50.000Z",
+      "created_at_shanghai": "2027-01-01 14:11:50",
+      "type": "转发",
+      "type_label": "转发",
+      "text": "Congrats to the Grok team on launching Grok 5! It ranks third overall on GDPx at 29.9%, behind only Claude Opus 5.6 (33.7%) and GPT-Ada (33.6%).\n\nIt scores slightly above GPT-6.3 Astra (29.3%) at less than half the cost: $51.28 per task on average at list price, vs. $117.89. Opus 5.6 costs $48.36.\n\nGrok 4.7 scored 3.9%. (1/6)🧵",
+      "quote": null,
+      "retweet": {
+        "author": "SemiAnalysis_",
+        "avatar": "https://pbs.twimg.com/profile_images/2062973370157694976/CdplNoi1_200x200.jpg",
+        "created_at_shanghai": "2027-01-01 05:04:39",
+        "created_at_utc": "2026-12-31T21:04:39.000Z",
+        "id": "2138743159324660041",
+        "images": [
+          "https://pbs.twimg.com/media/Ha5XkdXXAAA51B_.jpg?name=orig"
+        ],
+        "media": [
+          {
+            "type": "photo",
+            "url": "https://pbs.twimg.com/media/Ha5XkdXXAAA51B_.jpg?name=orig",
+            "width": 1024,
+            "height": 1280
+          }
+        ],
+        "name": "SemiAnalysis",
+        "text": "Congrats to the Grok team on launching Grok 5! It ranks third overall on GDPx at 29.9%, behind only Claude Opus 5.6 (33.7%) and GPT-Ada (33.6%).\n\nIt scores slightly above GPT-6.3 Astra (29.3%) at less than half the cost: $51.28 per task on average at list price, vs. $117.89. Opus 5.6 costs $48.36.\n\nGrok 4.7 scored 3.9%. (1/6)🧵",
+        "url": "https://x.com/SemiAnalysis_/status/2138743159324660041"
+      },
+      "reply_to": "",
+      "engagement": {
+        "bookmarks": 178,
+        "likes": 1574,
+        "quotes": 24,
+        "replies": 45,
+        "retweets": 127,
+        "views": 99122
+      },
+      "url": "https://x.com/elonmusk/status/2138880863404163108",
+      "images": [
+        "https://pbs.twimg.com/media/Ha5XkdXXAAA51B_.jpg?name=orig"
+      ],
+      "media": [
+        {
+          "type": "photo",
+          "url": "https://pbs.twimg.com/media/Ha5XkdXXAAA51B_.jpg?name=orig",
+          "width": 1024,
+          "height": 1280
+        }
+      ],
+      "enriched": true
+    },
+    {
       "id": "2138880263190888498",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -5494,40 +5551,12 @@
         }
       ],
       "enriched": true
-    },
-    {
-      "id": "2138656523702137111",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_normal.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-31T15:20:24.000Z",
-      "created_at_shanghai": "2026-12-31 23:20:24",
-      "type": "回复",
-      "type_label": "回复",
-      "text": "@visegrad24 !!",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "visegrad24",
-      "engagement": {
-        "likes": 1402,
-        "retweets": 72,
-        "replies": 190,
-        "bookmarks": 20,
-        "quotes": 8,
-        "views": 57149
-      },
-      "url": "https://x.com/elonmusk/status/2138656523702137111",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 3,
   "page_size": 100,
-  "total": 5225,
+  "total": 5226,
   "total_pages": 53,
-  "updated_at_shanghai": "2027-01-02 20:54:57",
+  "updated_at_shanghai": "2027-01-02 20:56:50",
   "account": "elonmusk"
 }
