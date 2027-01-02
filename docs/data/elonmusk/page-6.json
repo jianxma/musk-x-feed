@@ -1,6 +1,41 @@
 {
   "posts": [
     {
+      "id": "2136871325927125203",
+      "author": "elonmusk",
+      "author_name": "Elon Musk",
+      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
+      "author_verified": true,
+      "author_verified_type": "individual",
+      "created_at_utc": "2026-12-26T17:06:39.000Z",
+      "created_at_shanghai": "2026-12-27 01:06:39",
+      "type": "引用",
+      "type_label": "引用",
+      "text": "Use your Grok @Bot like a team of employees with specific roles",
+      "quote": {
+        "author": "mattyp",
+        "name": "matt palmer",
+        "text": "We see 3 levels of Grok Bot adoption:\n\n1. Assistant\n2. Employee\n3. Team of employees\n\nNew users gravitate towards level 1, but our biggest power users are sitting on level 3\n\nHere’s how I see engineers using @bot at level 3",
+        "url": "https://x.com/mattyp/status/2136837347169726718"
+      },
+      "retweet": null,
+      "reply_to": "",
+      "engagement": {
+        "likes": 2,
+        "retweets": 0,
+        "replies": 0,
+        "bookmarks": 1,
+        "quotes": 0,
+        "views": 0
+      },
+      "url": "https://x.com/elonmusk/status/2136871325927125203",
+      "images": [
+        "https://pbs.twimg.com/media/HZO6K1BagAAcqsS.jpg"
+      ],
+      "media": [],
+      "enriched": true
+    },
+    {
       "id": "2136870837131030891",
       "author": "elonmusk",
       "author_name": "Elon Musk",
@@ -3527,40 +3562,12 @@
       "images": [],
       "media": [],
       "enriched": true
-    },
-    {
-      "id": "2136508265571721228",
-      "author": "elonmusk",
-      "author_name": "Elon Musk",
-      "author_avatar": "https://pbs.twimg.com/profile_images/2053244804520427520/m8mdWZCG_200x200.jpg",
-      "author_verified": true,
-      "author_verified_type": "individual",
-      "created_at_utc": "2026-12-25T17:03:59.000Z",
-      "created_at_shanghai": "2026-12-26 01:03:59",
-      "type": "原文",
-      "type_label": "原文",
-      "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
-      "quote": null,
-      "retweet": null,
-      "reply_to": "",
-      "engagement": {
-        "likes": 462,
-        "retweets": 42,
-        "replies": 78,
-        "bookmarks": 23,
-        "quotes": 11,
-        "views": 24010
-      },
-      "url": "https://x.com/elonmusk/status/2136508265571721228",
-      "images": [],
-      "media": [],
-      "enriched": true
     }
   ],
   "page": 6,
   "page_size": 100,
-  "total": 5136,
+  "total": 5137,
   "total_pages": 52,
-  "updated_at_shanghai": "2027-01-02 09:01:34",
+  "updated_at_shanghai": "2027-01-02 09:24:19",
   "account": "elonmusk"
 }
